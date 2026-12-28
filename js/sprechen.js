@@ -1,4 +1,4 @@
-// Station „Sprechen“, all inside the app, no AI account needed.
+// Station „Sprechen“ inside the app, no AI account needed. Free talks with ChatGPT: js/gespraeche.js.
 // Day 1 and 3: play a part in the dialogue. Day 2 and 4: answer questions, compare with a model answer.
 // Day 5: stage check without help, then self-assessment (4 of 5 points = stamp).
 // The same conversation comes back with less help each time (task repetition, R20). Nothing is graded automatically:
@@ -6,9 +6,9 @@
 import { S, save, block } from './store.js';
 import { currentStage, dayIndex, commitDay, todayKey } from './content.js';
 import { textUrl, play, stop, playSequence } from './audio.js';
-import { canRecord, startRecording } from './recorder.js';
+import { canRecord, startRecording, abortRecording } from './recorder.js';
 import { giveStamp } from './reise.js';
-import { esc, toast } from './ui.js';
+import { esc } from './ui.js';
 import { mountCheer } from './pip.js';
 
 const MODES = [
@@ -37,6 +37,7 @@ function dialogTurns(stage) {
 export async function renderSprechen(root) {
   const stage = await currentStage();
   if (!stage) return void (location.hash = '#/');
+  if (location.hash !== '#/sprechen') return; // left while loading
   const day = dayIndex();
   const mode = MODES[day];
   root.innerHTML = `${head()}
@@ -46,24 +47,9 @@ export async function renderSprechen(root) {
       <p class="cando">${esc(stage.speak.situation)}</p>
       <div class="panel"><p>${mode.intro}</p>${canRecord ? '<p class="small">Wenn du willst, nimm dich auf und hör dir den Vergleich an. Aufnahmen werden nicht gespeichert.</p>' : ''}</div>
       <button class="btn primary wide" id="go">Gespräch beginnen</button>
-      <details class="more"><summary>Lieber frei mit einer KI sprechen</summary>
-        <p class="small">Falls du Claude oder ChatGPT auf dem Handy hast: Text kopieren, dort einfügen, abschicken und in den Sprachmodus wechseln.</p>
-        <button class="btn ghost wide" id="copy">Text kopieren</button>
-        <pre class="prompt" id="ptext">${esc(prompt(stage))}</pre>
-        <button class="btn ghost wide" id="did">Gespräch geführt, abhaken</button>
-      </details>
+      <section class="panel"><p><b>Oder frei sprechen</b></p><p class="small">Mit einem fertigen Text führst du in ChatGPT ein echtes Gespräch zum Thema. Es zählt genauso.</p><a class="btn ghost wide" href="#/gespraeche">Mit ChatGPT sprechen</a></section>
     </main>`;
   root.querySelector('#go').addEventListener('click', () => run(root, stage, mode));
-  root.querySelector('#copy').addEventListener('click', async (e) => {
-    const b = e.currentTarget;
-    try {
-      await navigator.clipboard.writeText(prompt(stage));
-      b.textContent = 'Kopiert';
-    } catch {
-      toast('Bitte den Text unten markieren und kopieren');
-    }
-  });
-  root.querySelector('#did').addEventListener('click', () => (finish(), (location.hash = '#/')));
 }
 
 function finish() {
@@ -78,6 +64,8 @@ function run(root, stage, mode) {
   let stopRec = null;
   const step = () => {
     stop();
+    abortRecording();
+    stopRec = null;
     const t = turns[i];
     if (!t) return mode.exam ? check(root, stage) : done(root, mode);
     window.scrollTo(0, 0);
@@ -105,14 +93,17 @@ function run(root, stage, mode) {
     let mine = null;
     root.querySelector('#rec')?.addEventListener('click', async (e) => {
       const b = e.currentTarget;
+      if (b.disabled) return;
       if (!stopRec) {
         stop();
+        b.disabled = true;
         try {
           stopRec = await startRecording();
           b.textContent = '■ Stopp';
         } catch {
           b.textContent = 'Mikrofon nicht erlaubt';
         }
+        b.disabled = false;
         return;
       }
       mine = await stopRec();
@@ -169,15 +160,4 @@ function check(root, stage) {
     }
     root.innerHTML = `${head()}<main class="ws center"><p class="big">${n} von 5 Punkten</p><p class="small">Noch kein Stempel, aber das Gespräch zählt. Du kannst den Check jederzeit auf der Startseite wiederholen.</p><a class="btn primary" href="#/">Zurück zu Heute</a></main>`;
   });
-}
-
-function prompt(stage) {
-  const p = S.profile ?? {};
-  const words = stage.words.flat().map((w) => w.en).join(', ');
-  return `You are Emma, a friendly and patient English tutor. I am ${p.name || 'a German learner'}, my level is about ${p.level ?? 'A2 to B1'}. Speak slowly and clearly, use short sentences, and ask one question at a time.
-Role play: ${stage.speak.situationEn}
-Try to use some of these words with me: ${words}.
-Rules: Correct only real mistakes, at most one per answer. Say the correct sentence and let me repeat it once. If I am stuck, give me a small hint in German.
-Play the situation once, then again with a small change. When I say "finish", tell me in German at most three things to practise.
-Start now with a short greeting and your first question.`;
 }

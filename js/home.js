@@ -9,6 +9,7 @@ import { currentStage, stepsFor, dayIndex, DAYS_PER_STAGE, EXERCISES, GRAM, toda
 import { getStatus, syncNow } from './sync.js';
 import { weekCount, GOAL, anchors, reviewDone, stamps } from './reise.js';
 import { createPip, flatPip } from './pip.js';
+import { newLesson } from './lektionen.js';
 import { esc, toast } from './ui.js';
 
 const DAYS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
@@ -73,6 +74,7 @@ export function renderHome(root) {
   const todayDone = BLOCKS.filter((k) => block(tKey, k).done).length;
   const reviewDue = (now.getDay() >= 5 || now.getDay() === 0) && !reviewDone();
   const an = anchors();
+  const lesson = newLesson();
 
   root.innerHTML = `
     <div class="topbar">
@@ -92,6 +94,8 @@ export function renderHome(root) {
         <span><b>Lerntag ${dayIndex() + 1}</b> ${FOCUS[dayIndex()]}</span>
         <span class="tl-count">${todayDone}/${BLOCKS.length}</span>
       </div>
+      ${S.test ? '<a class="nudge" href="#/test">Einstufungstest fortsetzen ›</a>' : !S.profile.result ? '<a class="nudge" href="#/test">Einstufungstest machen, etwa 15 Minuten ›</a>' : ''}
+      ${lesson ? `<a class="nudge" href="#/lektionen/${encodeURIComponent(lesson.id)}">Neu für dich: ${esc(lesson.title)} ›</a>` : ''}
       ${reviewDue ? '<a class="nudge" href="#/reise">Wochenrückblick ist offen, 2 Minuten ›</a>' : ''}
       ${Object.values(an).some(Boolean) ? '' : '<a class="nudge soft" href="#/anker">Wann übst du am liebsten? Feste Momente festlegen ›</a>'}
       <div class="path" id="path"><div class="path-loading">${flatPip()}</div></div>
@@ -100,7 +104,8 @@ export function renderHome(root) {
   root.querySelector('#sync')?.addEventListener('click', () => syncNow());
 
   currentStage().then((stage) => {
-    if (!stage || !root.querySelector('#path')) return;
+    if (!root.querySelector('#path')) return;
+    if (!stage) return void (root.querySelector('#path').innerHTML = '<p class="small center">Die Etappe konnte nicht geladen werden. Prüf die Internetverbindung und öffne die App noch einmal.</p>');
     const { nodes, groups } = buildNodes(stage);
     const blocksDone = nodes.filter((n) => KIND[n.kind] && n.done).length;
     const blocksAll = nodes.filter((n) => KIND[n.kind]).length;
@@ -372,7 +377,7 @@ function openPop(box, stage, nodes, pos, i, info) {
       recall: info.nDue ? [rest ? `${rest} fällig` : '', info.nNew ? `${info.nNew} neu` : ''].filter(Boolean).join(', ') : 'Drei neue Karten warten',
       werkstatt: stepsFor(n.i).map(([x]) => EXERCISES[x]).join(', '),
       grammatik: n.isToday ? grammatikSub() : 'Neues Thema, Wiederholung, eigener Satz',
-      sprechen: n.exam ? 'Gespräch ohne Hilfe, danach schätzt du dich selbst ein' : 'Ein Gespräch laut mitspielen',
+      sprechen: n.exam ? 'Gespräch ohne Hilfe, danach schätzt du dich selbst ein' : 'Ein Gespräch laut mitspielen oder mit ChatGPT sprechen',
     }[n.kind];
     if (n.state === 'today') {
       html = `${eyebrow}${title}<p>${esc(sub)}</p>${anc(n.kind)}

@@ -24,6 +24,12 @@ export async function startWerkstatt(only) {
   go('#/werkstatt');
 }
 
+/** Words of a personal lesson with the same exercise; does not count as the workshop of the day. */
+export function startWords(words, title, back) {
+  ses = { stage: { nr: S.course.stage, name: title, cando: '', words: [words] }, steps: [['words', 0]], i: 0, start: Date.now(), results: [], ended: false, back };
+  go('#/werkstatt');
+}
+
 function go(hash) {
   if (location.hash === hash) window.dispatchEvent(new HashChangeEvent('hashchange'));
   else location.hash = hash;
@@ -87,6 +93,7 @@ function overview(root) {
 function summary(root) {
   const day = todayKey();
   const b = block(day, 'werkstatt');
+  if (ses.back) ses.saved = true;
   if (!ses.saved) {
     b.minutes += Math.max(1, elapsedMin());
     b.done = true;
@@ -100,9 +107,10 @@ function summary(root) {
     <header class="bar"><a class="back" href="#/" aria-label="Zurück">‹</a><div class="bar-title">Werkstatt</div><div class="bar-meta"></div></header>
     <main class="ws center">
       <div class="pip-slot"></div>
-      <p class="big">Werkstatt erledigt</p>
+      <p class="big">${ses.back ? 'Neue Wörter gelernt' : 'Werkstatt erledigt'}</p>
       <ul class="plain">${lines}</ul>
       <p class="small">${Math.max(1, elapsedMin()) === 1 ? '1 Minute' : Math.max(1, elapsedMin()) + ' Minuten'}.${ses.results.some((r) => r.name === 'words') ? ' Die neuen Wörter kommen morgen beim Abrufen wieder.' : ''}</p>
+      ${ses.back ? `<a class="btn ghost" href="${ses.back}">Zurück zur Lektion</a>` : ''}
       <a class="btn primary" href="#/">Zurück zu Heute</a>
     </main>`;
   mountCheer(root);
@@ -416,13 +424,16 @@ EX.shadow = (root, st, _a, done, frame) => {
     root.querySelector('#hear')?.addEventListener('click', () => play(textUrl(l.en)));
     root.querySelector('#rec')?.addEventListener('click', async (e) => {
       const b = e.currentTarget;
+      if (b.disabled) return;
       if (!stopRec) {
+        b.disabled = true;
         try {
           stopRec = await startRecording();
           b.textContent = '■ Stopp';
         } catch {
           b.textContent = 'Mikrofon nicht erlaubt';
         }
+        b.disabled = false;
       } else {
         mine = await stopRec();
         stopRec = null;
@@ -430,7 +441,7 @@ EX.shadow = (root, st, _a, done, frame) => {
         root.querySelector('#mine').classList.remove('hidden');
       }
     });
-    root.querySelector('#mine').addEventListener('click', () => mine && new Audio(mine).play());
+    root.querySelector('#mine').addEventListener('click', () => mine && play(mine));
     root.querySelector('#n').addEventListener('click', async () => {
       if (stopRec) await stopRec();
       k += 1;
@@ -474,12 +485,13 @@ EX.talk = (root, st, _a, done, frame) => {
         stopRec = null;
         const m = root.querySelector('#mine');
         m.classList.remove('hidden');
-        m.onclick = () => new Audio(url).play();
+        m.onclick = () => play(url);
       }
       go.textContent = r < 2 ? 'Nächste Runde' : 'Fertig';
       go.onclick = () => ((r += 1), step());
     };
     go.onclick = async () => {
+      go.onclick = null; // no second start while the browser asks for the microphone
       if (canRecord) {
         try {
           stopRec = await startRecording();

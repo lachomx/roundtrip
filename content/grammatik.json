@@ -1,8 +1,460 @@
 {
  "patterns": [
   {
-   "id": "praesens",
+   "id": "be",
    "nr": 1,
+   "level": "A1",
+   "name": "I am / you are / he is",
+   "kurz": "sein",
+   "beispiel": {
+    "en": "I am from Germany and my wife is from Austria.",
+    "de": "Ich komme aus Deutschland, und meine Frau kommt aus Österreich."
+   },
+   "erklaerung": "Das Verb „sein“ hat im Englischen drei Formen: am, is und are. Gesprochen werden sie meistens verkürzt: I’m, he’s, we’re.",
+   "formen": "I am · you are · he/she/it is · we/you/they are\nVerneinung: I’m not, he isn’t, they aren’t\nFrage: Plätze tauschen, Are you tired?",
+   "beispiele": [
+    {
+     "en": "He is a teacher.",
+     "de": "Er ist Lehrer."
+    },
+    {
+     "en": "We aren’t hungry.",
+     "de": "Wir haben keinen Hunger."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "My children ___ at home.",
+     "options": [
+      "are",
+      "is"
+     ],
+     "answer": "are",
+     "de": "Meine Kinder sind zu Hause."
+    },
+    {
+     "type": "choice",
+     "en": "I ___ tired today.",
+     "options": [
+      "am",
+      "is"
+     ],
+     "answer": "am",
+     "de": "Ich bin heute müde."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "Is",
+      "your brother",
+      "at work?"
+     ],
+     "de": "Ist dein Bruder bei der Arbeit?"
+    }
+   ],
+   "hinweis": "Alter mit be: „I am 60“, nicht „I have 60 years“. Auch Hunger und Durst: „I am hungry“.",
+   "probe": "\\b(am|is|are|isn't|aren't)\\b|'(m|s|re)\\b"
+  },
+  {
+   "id": "have",
+   "nr": 2,
+   "level": "A1",
+   "name": "I have / he has",
+   "kurz": "haben",
+   "beispiel": {
+    "en": "I have two sons and my sister has a daughter.",
+    "de": "Ich habe zwei Söhne, und meine Schwester hat eine Tochter."
+   },
+   "erklaerung": "Haben heißt have. Nur bei he, she und it wird daraus has. In Großbritannien hörst du auch oft I’ve got, das bedeutet dasselbe.",
+   "formen": "I/you/we/they have · he/she/it has\nVerneinung: I don’t have, she doesn’t have\nFrage: Do you have …? Does he have …?",
+   "beispiele": [
+    {
+     "en": "She has a small garden.",
+     "de": "Sie hat einen kleinen Garten."
+    },
+    {
+     "en": "Do you have a pen?",
+     "de": "Haben Sie einen Stift?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "My neighbour ___ a dog.",
+     "options": [
+      "has",
+      "have"
+     ],
+     "answer": "has",
+     "de": "Mein Nachbar hat einen Hund."
+    },
+    {
+     "type": "choice",
+     "en": "We ___ a big kitchen.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": "have",
+     "de": "Wir haben eine große Küche."
+    },
+    {
+     "type": "choice",
+     "en": "Does she ___ a car?",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": "have",
+     "de": "Hat sie ein Auto?"
+    }
+   ],
+   "hinweis": "Nach does und doesn’t steht immer have: „She doesn’t have time“, nicht „She doesn’t has“.",
+   "probe": "\\b(have|has)\\b"
+  },
+  {
+   "id": "simple-s",
+   "nr": 3,
+   "level": "A1",
+   "name": "I work / she works",
+   "kurz": "Was man regelmäßig tut",
+   "beispiel": {
+    "en": "I live in a village and my son lives in the city.",
+    "de": "Ich wohne in einem Dorf, und mein Sohn wohnt in der Stadt."
+   },
+   "erklaerung": "Für Gewohnheiten und Tatsachen nimmst du die Grundform. Bei he, she und it kommt ein -s ans Verb. Das ist die einzige Endung.",
+   "formen": "I/you/we/they work · he/she/it works\nNach -ch, -sh, -s, -o: watches, goes\ny wird zu ies: study → studies",
+   "beispiele": [
+    {
+     "en": "He works in a hospital.",
+     "de": "Er arbeitet in einem Krankenhaus."
+    },
+    {
+     "en": "They play football on Sundays.",
+     "de": "Sie spielen sonntags Fußball."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "My wife ___ tea every morning.",
+     "options": [
+      "drinks",
+      "drink"
+     ],
+     "answer": "drinks",
+     "de": "Meine Frau trinkt jeden Morgen Tee."
+    },
+    {
+     "type": "gap",
+     "en": "He ___ to work by bus. (go)",
+     "answer": "goes",
+     "de": "Er fährt mit dem Bus zur Arbeit.",
+     "loesung": "He goes to work by bus."
+    },
+    {
+     "type": "choice",
+     "en": "We ___ in the evening.",
+     "options": [
+      "read",
+      "reads"
+     ],
+     "answer": "read",
+     "de": "Wir lesen abends."
+    }
+   ],
+   "hinweis": "Merkhilfe: „He, she, it – das s muss mit.“",
+   "probe": "\\w+"
+  },
+  {
+   "id": "dont",
+   "nr": 4,
+   "level": "A1",
+   "name": "I don’t / she doesn’t",
+   "kurz": "Sätze verneinen",
+   "beispiel": {
+    "en": "I don’t drink coffee and he doesn’t eat fish.",
+    "de": "Ich trinke keinen Kaffee, und er isst keinen Fisch."
+   },
+   "erklaerung": "Um einen Satz zu verneinen, brauchst du don’t oder bei he, she, it doesn’t. Danach steht das Verb in der Grundform.",
+   "formen": "I/you/we/they don’t + Verb\nhe/she/it doesn’t + Verb\nMit be ohne do: I’m not, she isn’t",
+   "beispiele": [
+    {
+     "en": "We don’t live here.",
+     "de": "Wir wohnen nicht hier."
+    },
+    {
+     "en": "She doesn’t speak German.",
+     "de": "Sie spricht kein Deutsch."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I ___ understand.",
+     "options": [
+      "don’t",
+      "doesn’t"
+     ],
+     "answer": "don’t",
+     "de": "Ich verstehe nicht."
+    },
+    {
+     "type": "choice",
+     "en": "He doesn’t ___ meat.",
+     "options": [
+      "like",
+      "likes"
+     ],
+     "answer": "like",
+     "de": "Er mag kein Fleisch."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "They",
+      "don’t",
+      "watch",
+      "TV."
+     ],
+     "de": "Sie sehen nicht fern."
+    }
+   ],
+   "hinweis": "Nicht „I not understand“ oder „I understand not“, sondern „I don’t understand“.",
+   "probe": "\\b(don't|doesn't)\\b"
+  },
+  {
+   "id": "there-is",
+   "nr": 5,
+   "level": "A1",
+   "name": "there is / there are",
+   "kurz": "es gibt, da ist",
+   "beispiel": {
+    "en": "There is a bakery in our street and there are two supermarkets.",
+    "de": "In unserer Straße gibt es eine Bäckerei und zwei Supermärkte."
+   },
+   "erklaerung": "Mit there is sagst du, dass es etwas gibt oder dass etwas irgendwo ist. Bei mehreren Dingen heißt es there are.",
+   "formen": "there is (there’s) + Einzahl\nthere are + Mehrzahl\nFrage: Is there …? Are there …?",
+   "beispiele": [
+    {
+     "en": "There are three people in the room.",
+     "de": "Es sind drei Personen im Zimmer."
+    },
+    {
+     "en": "Is there a toilet here?",
+     "de": "Gibt es hier eine Toilette?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "___ a problem with my key.",
+     "options": [
+      "There is",
+      "There are"
+     ],
+     "answer": "There is",
+     "de": "Es gibt ein Problem mit meinem Schlüssel."
+    },
+    {
+     "type": "choice",
+     "en": "___ many tourists in summer.",
+     "options": [
+      "There are",
+      "There is"
+     ],
+     "answer": "There are",
+     "de": "Im Sommer gibt es viele Touristen."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "Is there",
+      "a bus stop",
+      "near here?"
+     ],
+     "de": "Gibt es hier in der Nähe eine Bushaltestelle?"
+    }
+   ],
+   "hinweis": "„Es gibt“ heißt nie „it gives“, sondern immer „there is“ oder „there are“.",
+   "probe": "\\bthere('s| is| are|)\\b|\\b(is|are) there\\b"
+  },
+  {
+   "id": "artikel",
+   "nr": 6,
+   "level": "A1",
+   "name": "a, an, the + Mehrzahl",
+   "kurz": "Artikel und Mehrzahl",
+   "beispiel": {
+    "en": "I need an umbrella and a map. The umbrellas are over there.",
+    "de": "Ich brauche einen Schirm und einen Stadtplan. Die Schirme sind dort drüben."
+   },
+   "erklaerung": "A und an heißen „ein, eine“. An steht vor einem gesprochenen Vokal: an apple, an hour. The heißt „der, die, das“ und ändert sich nie. Die Mehrzahl bekommt meistens ein -s.",
+   "formen": "a car · an egg · the car · the cars\nMehrzahl: box → boxes, city → cities\nUnregelmäßig: man → men, woman → women, child → children, person → people",
+   "beispiele": [
+    {
+     "en": "She has an old bike.",
+     "de": "Sie hat ein altes Fahrrad."
+    },
+    {
+     "en": "The children are in the garden.",
+     "de": "Die Kinder sind im Garten."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Would you like ___ apple?",
+     "options": [
+      "an",
+      "a"
+     ],
+     "answer": "an",
+     "de": "Möchtest du einen Apfel?"
+    },
+    {
+     "type": "choice",
+     "en": "Two ___ are waiting outside.",
+     "options": [
+      "women",
+      "womans"
+     ],
+     "answer": "women",
+     "de": "Zwei Frauen warten draußen."
+    },
+    {
+     "type": "choice",
+     "en": "I’m ___ engineer.",
+     "options": [
+      "an",
+      "the"
+     ],
+     "answer": "an",
+     "de": "Ich bin Ingenieur."
+    }
+   ],
+   "hinweis": "Bei Berufen steht im Englischen ein Artikel: „I’m a teacher“, nicht „I’m teacher“.",
+   "probe": "\\b(a|an|the)\\b"
+  },
+  {
+   "id": "besitz",
+   "nr": 7,
+   "level": "A1",
+   "name": "my, your, his, her",
+   "kurz": "Wem etwas gehört",
+   "beispiel": {
+    "en": "This is my brother and that is his wife.",
+    "de": "Das ist mein Bruder, und das ist seine Frau."
+   },
+   "erklaerung": "Diese Wörter ändern sich nie, egal ob danach eine Person, eine Sache oder eine Mehrzahl kommt. Bei Namen hängst du ’s an: Peter’s car.",
+   "formen": "my · your · his · her · its · our · their\nName + ’s: my mother’s house\nthis (hier) / that (dort), Mehrzahl: these / those",
+   "beispiele": [
+    {
+     "en": "Her husband is very friendly.",
+     "de": "Ihr Mann ist sehr freundlich."
+    },
+    {
+     "en": "This is Anna’s bag.",
+     "de": "Das ist Annas Tasche."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Peter and ___ wife live in Leeds.",
+     "options": [
+      "his",
+      "her"
+     ],
+     "answer": "his",
+     "de": "Peter und seine Frau wohnen in Leeds."
+    },
+    {
+     "type": "choice",
+     "en": "We love ___ garden.",
+     "options": [
+      "our",
+      "their"
+     ],
+     "answer": "our",
+     "de": "Wir lieben unseren Garten."
+    },
+    {
+     "type": "choice",
+     "en": "Is this ___ car?",
+     "options": [
+      "your brother’s",
+      "your brothers"
+     ],
+     "answer": "your brother’s",
+     "de": "Ist das das Auto deines Bruders?"
+    }
+   ],
+   "hinweis": "His gehört zu einem Mann, her zu einer Frau. Entscheidend ist, wem es gehört: „Tom and his sister“.",
+   "probe": "\\b(my|your|his|her|its|our|their)\\b|\\w's\\b"
+  },
+  {
+   "id": "can",
+   "nr": 8,
+   "level": "A1",
+   "name": "I can / can you …?",
+   "kurz": "Können, dürfen, um etwas bitten",
+   "beispiel": {
+    "en": "I can swim, but I can’t ski.",
+    "de": "Ich kann schwimmen, aber ich kann nicht Ski fahren."
+   },
+   "erklaerung": "Can bleibt bei allen Personen gleich und bekommt kein -s. Danach steht das Verb in der Grundform. Mit Can you … bittest du um etwas, mit Can I … fragst du, ob du darfst.",
+   "formen": "Person + can/can’t + Verb\nFrage: Can you help me? Can I sit here?",
+   "beispiele": [
+    {
+     "en": "Can you help me, please?",
+     "de": "Können Sie mir bitte helfen?"
+    },
+    {
+     "en": "She can speak French.",
+     "de": "Sie kann Französisch sprechen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "He can ___ very well.",
+     "options": [
+      "cook",
+      "cooks"
+     ],
+     "answer": "cook",
+     "de": "Er kann sehr gut kochen."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "Can",
+      "I",
+      "pay",
+      "by card?"
+     ],
+     "de": "Kann ich mit Karte bezahlen?"
+    },
+    {
+     "type": "dialog",
+     "a": "Can you hear me?",
+     "options": [
+      "Yes, I can.",
+      "Yes, I do can.",
+      "Yes, I hear can."
+     ],
+     "answer": "Yes, I can.",
+     "de": "Kannst du mich hören? – Ja."
+    }
+   ],
+   "hinweis": "Ohne to: „I can swim“, nicht „I can to swim“. Und Sprachen immer mit speak: „I can speak English“.",
+   "probe": "\\b(can|can't|cannot)\\b"
+  },
+  {
+   "id": "praesens",
+   "nr": 9,
    "level": "A2",
    "name": "I work / I am working",
    "kurz": "Gewohnheit oder gerade jetzt",
@@ -59,7 +511,7 @@
   },
   {
    "id": "past-simple",
-   "nr": 2,
+   "nr": 10,
    "level": "A2",
    "name": "I went / I didn’t go",
    "kurz": "Abgeschlossen in der Vergangenheit",
@@ -113,7 +565,7 @@
   },
   {
    "id": "fragen",
-   "nr": 3,
+   "nr": 11,
    "level": "A2",
    "name": "Do you …? / Did you …?",
    "kurz": "Fragen stellen",
@@ -172,7 +624,7 @@
   },
   {
    "id": "wortstellung",
-   "nr": 4,
+   "nr": 12,
    "level": "A2",
    "name": "I often go there on Mondays",
    "kurz": "Reihenfolge im Satz",
@@ -230,7 +682,7 @@
   },
   {
    "id": "mengen",
-   "nr": 5,
+   "nr": 13,
    "level": "A2",
    "name": "much, many, some, any",
    "kurz": "Mengen angeben",
@@ -287,7 +739,7 @@
   },
   {
    "id": "zukunft",
-   "nr": 6,
+   "nr": 14,
    "level": "A2",
    "name": "I’ll … / I’m going to …",
    "kurz": "Spontan entschieden oder schon geplant",
@@ -342,7 +794,7 @@
   },
   {
    "id": "termine",
-   "nr": 7,
+   "nr": 15,
    "level": "A2",
    "name": "We’re meeting at six",
    "kurz": "Feste Verabredungen",
@@ -400,7 +852,7 @@
   },
   {
    "id": "vergleiche",
-   "nr": 8,
+   "nr": 16,
    "level": "A2",
    "name": "bigger than / as big as",
    "kurz": "Vergleichen",
@@ -454,7 +906,7 @@
   },
   {
    "id": "ing-to",
-   "nr": 9,
+   "nr": 17,
    "level": "A2",
    "name": "enjoy doing / want to do",
    "kurz": "Zwei Verben verbinden",
@@ -508,7 +960,7 @@
   },
   {
    "id": "muessen",
-   "nr": 10,
+   "nr": 18,
    "level": "A2",
    "name": "have to, should, mustn’t",
    "kurz": "Müssen, sollen, nicht dürfen",
@@ -563,7 +1015,7 @@
   },
   {
    "id": "zeit",
-   "nr": 11,
+   "nr": 19,
    "level": "A2",
    "name": "at, on, in / by, until",
    "kurz": "Zeitangaben",
@@ -617,7 +1069,7 @@
   },
   {
    "id": "perfekt",
-   "nr": 12,
+   "nr": 20,
    "level": "A2",
    "name": "I have been / I’ve lost",
    "kurz": "Bis jetzt, ohne Zeitpunkt",
@@ -672,7 +1124,7 @@
   },
   {
    "id": "past-cont",
-   "nr": 13,
+   "nr": 21,
    "level": "A2",
    "name": "I was driving when …",
    "kurz": "Was gerade im Gang war",
@@ -731,7 +1183,7 @@
   },
   {
    "id": "if1",
-   "nr": 14,
+   "nr": 22,
    "level": "A2",
    "name": "If it rains, we’ll …",
    "kurz": "Wenn … dann (gut möglich)",
@@ -785,7 +1237,7 @@
   },
   {
    "id": "perfekt-past",
-   "nr": 15,
+   "nr": 23,
    "level": "B1",
    "name": "I’ve seen it / I saw it yesterday",
    "kurz": "Perfekt oder Vergangenheit",
@@ -842,7 +1294,7 @@
   },
   {
    "id": "since-for",
-   "nr": 16,
+   "nr": 24,
    "level": "B1",
    "name": "I’ve lived here for ten years",
    "kurz": "Seit wann, wie lange schon",
@@ -899,7 +1351,7 @@
   },
   {
    "id": "too-enough",
-   "nr": 17,
+   "nr": 25,
    "level": "B1",
    "name": "too heavy / not strong enough",
    "kurz": "Zu viel, nicht genug",
@@ -956,7 +1408,7 @@
   },
   {
    "id": "vermuten",
-   "nr": 18,
+   "nr": 26,
    "level": "B1",
    "name": "must be, might be, can’t be",
    "kurz": "Vermuten und schließen",
@@ -1014,7 +1466,7 @@
   },
   {
    "id": "if2",
-   "nr": 19,
+   "nr": 27,
    "level": "B1",
    "name": "If I had time, I would …",
    "kurz": "Was wäre, wenn",
@@ -1070,7 +1522,7 @@
   },
   {
    "id": "passiv",
-   "nr": 20,
+   "nr": 28,
    "level": "B1",
    "name": "It was built in 1890",
    "kurz": "Was gemacht wird (Passiv)",
@@ -1124,7 +1576,7 @@
   },
   {
    "id": "indirekt",
-   "nr": 21,
+   "nr": 29,
    "level": "B1",
    "name": "She said (that) she was …",
    "kurz": "Erzählen, was jemand gesagt hat",
@@ -1178,7 +1630,7 @@
   },
   {
    "id": "past-perfect",
-   "nr": 22,
+   "nr": 30,
    "level": "B1",
    "name": "I had already left",
    "kurz": "Noch früher als die Vergangenheit",
@@ -1234,7 +1686,7 @@
   },
   {
    "id": "used-to",
-   "nr": 23,
+   "nr": 31,
    "level": "B1",
    "name": "I used to smoke",
    "kurz": "Früher immer, heute nicht mehr",
@@ -1289,7 +1741,7 @@
   },
   {
    "id": "relativ",
-   "nr": 24,
+   "nr": 32,
    "level": "B1",
    "name": "the man who …, the book that …",
    "kurz": "Genauer beschreiben",
@@ -1343,7 +1795,7 @@
   },
   {
    "id": "verbinden",
-   "nr": 25,
+   "nr": 33,
    "level": "B1",
    "name": "although, because, so, however",
    "kurz": "Sätze verbinden",
@@ -1401,7 +1853,7 @@
   },
   {
    "id": "should-have",
-   "nr": 26,
+   "nr": 34,
    "level": "B1",
    "name": "I should have asked",
    "kurz": "Was besser gewesen wäre",
@@ -1457,7 +1909,7 @@
   },
   {
    "id": "phrasal",
-   "nr": 27,
+   "nr": 35,
    "level": "B1",
    "name": "turn off, pick up, find out",
    "kurz": "Verben mit Zusatz",
@@ -1516,7 +1968,7 @@
   },
   {
    "id": "hoeflich",
-   "nr": 28,
+   "nr": 36,
    "level": "B1",
    "name": "Could you tell me where …?",
    "kurz": "Höflich fragen, nachhaken",

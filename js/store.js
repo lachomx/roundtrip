@@ -28,6 +28,8 @@ export const DEFAULT_SETTINGS = { learnSteps: [1, 8, 15], levels: [1, 2, 4, 7, 1
 function empty() {
   return {
     profile: null, // { name, goals[], level, startStage, gramFirst[], result, createdAt, updatedAt }
+    talks: {}, // conversations from ChatGPT (js/gespraeche.js)
+    lessons: {}, // personal lessons (js/lektionen.js)
     course: { stage: 1, days: [], history: {}, updatedAt: 0 }, // days = dates of the learning days of the current stage (max 5)
     test: null, // placement test in progress
     cards: {},

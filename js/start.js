@@ -10,14 +10,14 @@ export function renderStart(root) {
   root.innerHTML = `
     <main class="welcome">
       <h1>Englisch,<br>Etappe für Etappe</h1>
-      <p class="lead">Zwölf Stationen einer Reise, jeden Tag ein paar Minuten. Zuerst schauen wir, wo du stehst.</p>
+      <p class="lead">Zwölf Stationen einer Reise, jeden Tag ein paar Minuten. Zuerst zeigt ein Test, wo du stehst.</p>
       <form class="stack" id="f">
         <label for="name">Wie heißt du?</label>
         <input class="input" id="name" autocomplete="given-name" value="${esc(d.name)}" placeholder="Vorname" />
         <fieldset><legend>Wofür möchtest du Englisch können?</legend>
           <div class="chips">${GOALS.map((g) => `<button type="button" class="chip big-chip ${d.goals.includes(g) ? 'on' : ''}" aria-pressed="${d.goals.includes(g)}" data-g="${g}">${g}</button>`).join('')}</div>
         </fieldset>
-        <button class="btn primary wide" type="submit">Weiter zum Einstufungstest</button>
+        <button class="btn primary wide" type="submit">Zum Einstufungstest</button>
       </form>
       <p class="small">Der Test dauert etwa 15 Minuten. Du kannst ihn unterbrechen und später weitermachen.</p>
       <p class="small"><a href="#/niveau">Niveau selbst wählen</a><br><a href="#/konto">Ich habe schon ein Konto</a></p>
@@ -35,6 +35,7 @@ export function renderStart(root) {
 }
 
 const LEVELS = [
+  ['A1', 1, 'Ich kenne einzelne Wörter und Sätze und möchte von vorn anfangen.'],
   ['A2', 1, 'Ich kann mich in einfachen Situationen verständigen, brauche aber oft Hilfe.'],
   ['A2+', 3, 'Einfache Gespräche klappen, bei längeren Sätzen und Vergangenheit wird es schwierig.'],
   ['B1', 5, 'Auf Reisen komme ich zurecht und kann von Erlebnissen erzählen.'],
@@ -52,11 +53,12 @@ export function renderLevel(root) {
   }));
 }
 
-export function createProfile(p) {
+/** keep = repeated test: level and weak spots are new, the current stage and its days stay. */
+export function createProfile(p, keep = false) {
   const now = Date.now();
   const old = S.profile;
   S.profile = { name: S.draft?.name || old?.name || '', goals: S.draft?.goals ?? old?.goals ?? [], createdAt: old?.createdAt ?? now, ...p, updatedAt: now };
-  S.course = { stage: p.startStage, days: [], history: S.course?.history ?? {}, updatedAt: now };
+  if (!keep) S.course = { stage: p.startStage, days: [], history: S.course?.history ?? {}, updatedAt: now };
   save();
   markMeta('en-profil');
 }

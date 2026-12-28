@@ -4,6 +4,9 @@
 // Conflicts: the newer change wins; done blocks, sentences and stamps are united.
 import { S, save, isTest, onSave } from './store.js';
 import { mergeReise } from './reise.js';
+import { TALK, mergeTalk } from './gespraeche.js';
+import { LESSON, mergeLesson, mergeSeen } from './lektionen.js';
+import { storeClips } from './audio.js';
 
 const SUPABASE_URL = 'https://pjearscszkvvbxipgrkm.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_KcXfeuzOgTd4HpSuHsF5EA_QgDJMV8H';
@@ -101,6 +104,8 @@ function markAll() {
   if (S.profile) m[PROFILE_ROW] = true;
   if (S.reise) m['en-reise'] = true;
   if (S.sentences || S.mistakes) m['en-werkstatt'] = true;
+  if (S.lessonSeen) m['en-lektion-status'] = true;
+  for (const id of Object.keys(S.talks ?? {})) m[TALK + id] = true;
 }
 
 export function later(ms = 3000) {
@@ -156,7 +161,8 @@ async function pull(c) {
     const { data, error } = await q;
     if (error) throw error;
     for (const row of data) {
-      if (apply(row)) changed = true;
+      if (row.id.startsWith('en-ton|')) await storeClips(row.data?.clips);
+      else if (apply(row)) changed = true;
       if (!maxSeen || row.server_updated_at > maxSeen) maxSeen = row.server_updated_at;
     }
     if (data.length < PAGE) break;
@@ -183,6 +189,9 @@ function apply(row) {
     if (d.course && (d.course.updatedAt ?? 0) > (S.course?.updatedAt ?? 0)) (S.course = d.course), (changed = true);
     return changed;
   }
+  if (row.id.startsWith(TALK)) return mergeTalk(row.id.slice(TALK.length), d);
+  if (row.id.startsWith(LESSON)) return mergeLesson(d);
+  if (row.id === 'en-lektion-status') return mergeSeen(d);
   if (row.id === 'en-reise') return mergeReise(d);
   if (row.id === 'en-werkstatt') return mergeWerkstatt(d);
   if (row.id === BLOCKS_ROW) return mergeBlocks(d);
@@ -221,12 +230,13 @@ export function markChanged(cardId) {
   later(2000);
 }
 
-const metaData = (id) => ({
+const metaData = (id) => (id.startsWith(TALK) ? S.talks?.[id.slice(TALK.length)] ?? null : ({
+  'en-lektion-status': () => S.lessonSeen ?? {},
   [BLOCKS_ROW]: recentBlocks,
   [PROFILE_ROW]: () => (S.profile ? { profile: S.profile, course: S.course } : null),
   'en-werkstatt': () => ({ sentences: S.sentences ?? [], mistakes: S.mistakes ?? [] }),
   'en-reise': () => S.reise ?? null,
-})[id]?.() ?? null;
+})[id]?.() ?? null);
 
 export function markMeta(id) {
   (S.sync.dirtyMeta ??= {})[id] = true;

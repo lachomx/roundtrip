@@ -8,6 +8,7 @@ import { audioUrl, play, stop, textUrl } from './audio.js';
 import { esc, focusTop } from './ui.js';
 import { todayKey, commitDay, GRAM } from './content.js';
 import { mountCheer } from './pip.js';
+import { plan } from './lektionen.js';
 
 const WS_ROW = 'en-werkstatt';
 const MAX_REVIEWS = 12;
@@ -18,12 +19,11 @@ const grammarCards = () => Object.values(S.cards).filter((c) => isGrammar(c) && 
 export function dueGrammar(now = Date.now()) {
   return grammarCards().filter((c) => c.state !== 'new' && c.due <= now).sort((a, b) => a.due - b.due);
 }
-/** Order: weak spots of the placement test, then the course from the start level on, then what lies below it. */
+/** Order: what the newest personal lesson puts first, the basics (A1), weak spots of the placement test, personal topics, then the course from easy to hard. */
 export function grammarOrder() {
   const all = Object.values(GRAM).sort((a, b) => a.nr - b.nr);
-  const from = S.profile?.startStage >= 5 ? 'B1' : 'A2';
-  const first = (S.profile?.gramFirst ?? []).map((id) => GRAM[id]).filter(Boolean);
-  return [...new Set([...first, ...all.filter((p) => p.level >= from), ...all])];
+  const byId = (ids) => (ids ?? []).map((id) => GRAM[id]).filter(Boolean);
+  return [...new Set([...byId(plan().gramFirst), ...all.filter((p) => p.level === 'A1' && !p.personal), ...byId(S.profile?.gramFirst), ...all.filter((p) => p.personal), ...all])];
 }
 /** Today's new pattern id (one per day, fixed once started). */
 export function newGrammarToday() {
@@ -73,7 +73,7 @@ function intro(root) {
   const nr = ses.nNew - ses.queue.length;
   root.innerHTML = `${header(ses.nNew > 1 ? `Neu ${nr}/${ses.nNew}` : 'Neu')}
     <main class="recall gram">
-      <p class="gram-tag">${(S.profile?.gramFirst ?? []).includes(c.gid) ? 'Neues Thema, aus deinem Test' : 'Neues Thema'}</p>
+      <p class="gram-tag">${e?.personal ? 'Neues Thema, für dich' : e?.level === 'A1' ? 'Grundlagen' : (S.profile?.gramFirst ?? []).includes(c.gid) ? 'Neues Thema, aus deinem Test' : 'Neues Thema'}</p>
       <div class="card-face en gram-head">${esc(g.pattern)}</div>
       <p class="gram-meaning">${esc(g.meaning)}</p>
       <section class="gram-box">

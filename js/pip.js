@@ -308,7 +308,7 @@ export async function createPip(el, opts = {}) {
     el.innerHTML = flatPip();
     const svg = el.firstElementChild;
     const anim = (cls, ms) => new Promise((r) => { svg.classList.remove(cls); void svg.offsetWidth; svg.classList.add(cls); setTimeout(r, ms); });
-    return { hop: (ms = 520) => anim('hop', ms), cheer: () => anim('cheer', 900), wiggle: () => anim('wiggle', 500),
+    return { hop: (ms = 520) => anim('hop', ms), cheer: () => anim('cheer', 900), wiggle: () => anim('wiggle', 500), drop: () => anim('hop', 520),
       async thumbs() {
         const show = (on) => { svg.querySelector('.arme').style.display = on ? 'none' : ''; svg.querySelector('.daumen').style.display = on ? '' : 'none'; };
         show(true); await anim('hop', 2000); show(false);

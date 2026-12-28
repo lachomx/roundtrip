@@ -10,40 +10,63 @@ import { renderSprechen } from './sprechen.js';
 import { renderReise, renderAnker } from './reise.js';
 import { renderStart, renderLevel } from './start.js';
 import { renderTest } from './test.js';
-import { stop } from './audio.js';
+import { renderGespraeche } from './gespraeche.js';
+import { renderLektionen, registerLessons } from './lektionen.js';
+import { stop, audioReady, loadClips } from './audio.js';
+import { abortRecording } from './recorder.js';
 import { esc, toast } from './ui.js';
 
 const root = document.getElementById('app');
 const path = () => location.hash.replace(/^#/, '') || '/';
 
-function route() {
+/** A page that fails shows a way back instead of a blank screen. */
+function crashed(e) {
+  console.error(e);
+  root.innerHTML = `<main class="ws center"><p class="big">Da hat etwas nicht geklappt</p><p class="small">Dein Lernstand ist gespeichert.</p><button class="btn primary" id="re">Neu laden</button></main>`;
+  root.querySelector('#re').addEventListener('click', () => ((location.hash = '#/'), location.reload()));
+}
+async function route() {
+  try {
+    await show();
+  } catch (e) {
+    crashed(e);
+  }
+}
+async function show() {
   const r = path();
   document.querySelector('.tabbar')?.remove();
   document.body.classList.remove('has-tabs');
   stop();
+  abortRecording();
   if (r !== '/') window.scrollTo(0, 0); // the path page scrolls itself to the figure
   if (r === '/test') return renderTest(root);
   if (r === '/niveau') return renderLevel(root);
   if (r === '/start') return renderStart(root);
+  let page;
   if (r === '/konto') renderAccount();
   else if (!S.profile) return renderStart(root);
-  else if (r === '/abrufen') return renderRecall(root);
-  else if (r === '/werkstatt') return renderWerkstatt(root);
-  else if (r === '/grammatik') return renderGrammatik(root);
-  else if (r === '/sprechen') return renderSprechen(root);
-  else if (r === '/reise' || r.startsWith('/reise/')) renderReise(root, r.slice(7));
+  else if (r === '/abrufen') page = renderRecall(root);
+  else if (r === '/werkstatt') page = renderWerkstatt(root);
+  else if (r === '/grammatik') page = renderGrammatik(root);
+  else if (r === '/sprechen') page = renderSprechen(root);
+  else if (r === '/gespraeche' || r.startsWith('/gespraeche/')) page = renderGespraeche(root, r.slice(12));
+  else if (r === '/lektionen' || r.startsWith('/lektionen/')) page = renderLektionen(root, r.slice(11));
+  else if (r === '/reise' || r.startsWith('/reise/')) page = renderReise(root, r.slice(7));
   else if (r === '/anker') renderAnker(root);
   else renderHome(root);
-  if (S.profile) tabbar(r);
+  if (S.profile && !BUSY.includes(r)) tabbar(r);
+  await page;
 }
 
+const BUSY = ['/abrufen', '/werkstatt', '/grammatik', '/sprechen']; // exercises use the whole screen
 const TABS = [
   ['/', 'Heute', '<svg viewBox="0 0 24 24"><path d="M6 19c0-4 3-4 3-8s-3-4-3-6"/><circle cx="6" cy="19.5" r="1.5"/><circle cx="18" cy="5" r="2.5"/><path d="M9 11c3 0 9 0 9-6"/></svg>'],
   ['/reise', 'Reise', '<svg viewBox="0 0 24 24"><path d="M9 4.5l-5 2v13l5-2 6 2 5-2v-13l-5 2z"/><path d="M9 4.5v13M15 6.5v13"/></svg>'],
+  ['/gespraeche', 'Gespräche', '<svg viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 9.5h7M8.5 12.5h4"/></svg>'],
   ['/konto', 'Konto', '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1-3.5 3.8-5 7-5s6 1.5 7 5"/></svg>'],
 ];
 function tabbar(r) {
-  const cur = r.startsWith('/reise') || r === '/anker' ? '/reise' : r === '/konto' ? '/konto' : '/';
+  const cur = r.startsWith('/reise') || r === '/anker' ? '/reise' : r.startsWith('/gespraeche') ? '/gespraeche' : r === '/konto' || r.startsWith('/lektionen') ? '/konto' : '/';
   const nav = document.createElement('nav');
   nav.className = 'tabbar';
   nav.innerHTML = TABS.map(([h, t, ic]) => `<a class="tab ${h === cur ? 'on' : ''}" href="#${h}" ${h === cur ? 'aria-current="page"' : ''}>${ic}<span>${t}</span></a>`).join('');
@@ -68,7 +91,7 @@ function renderAccount() {
           <button class="btn ghost" type="submit" data-mode="up">Neues Konto erstellen</button>
           <p class="msg" id="msg" role="status"></p>
         </form>`}
-      ${p ? `<section class="panel"><p><b>${p.name ? esc(p.name) + ', ' : ''}Niveau ${esc(p.level)}</b></p>${p.result ? `<p class="small">Einstufung vom ${p.result.day.split('-').reverse().join('.')}</p>` : ''}<button class="btn ghost wide" id="again">Einstufungstest ${p.result ? 'wiederholen' : 'machen'}</button></section>` : ''}
+      ${p ? `<section class="panel"><p><b>${p.name ? esc(p.name) + ', ' : ''}Niveau ${esc(p.level)}</b></p>${p.result ? `<p class="small">Einstufung vom ${p.result.day.split('-').reverse().join('.')}</p>` : ''}<button class="btn ghost wide" id="again">Einstufungstest ${S.test ? 'fortsetzen' : p.result ? 'wiederholen' : 'machen'}</button></section><a class="btn ghost wide" href="#/lektionen">Deine Lektionen</a>` : ''}
     </main>`;
   let mode = 'in';
   root.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => (mode = b.dataset.mode)));
@@ -96,17 +119,18 @@ function renderAccount() {
     btns.forEach((b) => (b.disabled = false));
   });
   root.querySelector('#out')?.addEventListener('click', async () => (await signOut(), route()));
-  root.querySelector('#again')?.addEventListener('click', () => ((S.test = null), save(), (location.hash = '#/test')));
+  root.querySelector('#again')?.addEventListener('click', () => (location.hash = '#/test'));
   root.querySelector('#reset')?.addEventListener('click', () => (resetTo({}), toast('Gelöscht'), (location.hash = '#/')));
 }
 
 (async () => {
-  await Promise.all([load(), loadContent()]);
+  await Promise.all([load(), loadContent(), audioReady, loadClips()]);
+  registerLessons();
   window.addEventListener('hashchange', route);
   const refresh = () => path() === '/' && route(); // never redraw a running exercise
   onStatus(refresh);
   await initSync(refresh);
   route();
-})();
+})().catch(crashed);
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:' && !isTest) navigator.serviceWorker.register('sw.js').catch(() => {});

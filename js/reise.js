@@ -83,6 +83,7 @@ export async function renderReise(root, arg) {
   const idx = await loadIndex();
   const route = idx.route ?? [];
   const cur = await currentStage();
+  if (!location.hash.startsWith('#/reise')) return; // left while loading
   const st = stamps();
   if (arg?.startsWith('stempel/')) return renderNewStamp(root, Number(arg.split('/')[1]));
 

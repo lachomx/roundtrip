@@ -3,7 +3,7 @@
 // Scoring like X-Lex: every invented word marked as known costs points. The bands of our words are an estimate, so the
 // result is a starting point, not a certificate. Progress is saved after every answer.
 import { S, save } from './store.js';
-import { loadTest, GRAM } from './content.js';
+import { loadTest, GRAM, todayKey } from './content.js';
 import { createProfile } from './start.js';
 import { textUrl, play, stop } from './audio.js';
 import { esc } from './ui.js';
@@ -27,7 +27,7 @@ export async function renderTest(root) {
   }
   window.scrollTo(0, 0);
   const frame = (inner) => (root.innerHTML = `
-    <header class="bar"><a class="back" href="#/start" aria-label="Unterbrechen">‹</a><div class="bar-title">${PARTS[st.part]}</div><div class="bar-meta">Teil ${st.part + 1}/4</div></header>
+    <header class="bar"><a class="back" href="${S.profile ? '#/konto' : '#/start'}" aria-label="Unterbrechen">‹</a><div class="bar-title">${PARTS[st.part]}</div><div class="bar-meta">Teil ${st.part + 1}/4</div></header>
     <div class="progress"><span style="width:${((before + st.i) / total) * 100}%"></span></div>
     <main class="recall">${inner}</main>`);
 
@@ -116,6 +116,7 @@ const START = { 1: 1, 2: 1, 2.5: 3, 3: 5, 4: 5 };
 
 function result(root, T, st) {
   const r = (st.result ??= score(T, st));
+  const running = !!S.profile && (S.course.days.length > 0 || Object.keys(S.course.history ?? {}).length > 0); // test repeated in the middle of the course
   const row = (l, v, extra = '') => `<div class="res-row"><span>${l}</span><b>${v}</b>${extra ? `<small>${extra}</small>` : ''}</div>`;
   root.innerHTML = `
     <main class="welcome">
@@ -129,15 +130,18 @@ function result(root, T, st) {
         ${row('Sprechen', `${r.self} von ${T.self.length * 2}`, 'deine eigene Einschätzung, zählt nicht mit')}
       </section>
       ${r.fakes > 2 ? '<p class="small">Du hast mehrere erfundene Wörter angekreuzt. Der Wortschatz ist deshalb vorsichtig geschätzt.</p>' : ''}
-      ${r.weak.length ? `<section class="panel"><p><b>Damit fängt die Grammatik an</b></p><ul class="plain">${r.weak.slice(0, 5).map((id) => `<li>${esc(GRAM[id].name)}</li>`).join('')}</ul></section>` : ''}
-      <button class="btn primary wide" id="ok">Reise beginnen</button>
+      ${r.weak.length ? `<section class="panel"><p><b>Die Grammatik beginnt mit den Grundlagen. Danach kommt:</b></p><ul class="plain">${r.weak.slice(0, 5).map((id) => `<li>${esc(GRAM[id].name)}</li>`).join('')}</ul></section>` : ''}
+      <button class="btn primary wide" id="ok">${running ? `Etappe ${S.course.stage} fortsetzen` : 'Reise beginnen'}</button>
+      ${running && START[r.overall] !== S.course.stage ? `<button class="btn ghost wide" id="jump">Zu Etappe ${START[r.overall]} wechseln</button>` : ''}
       <p class="small">Der Test gibt eine Richtung vor, er ist kein Zertifikat. Ist eine Etappe zu leicht oder zu schwer, kannst du auf der Reisekarte wechseln.</p>
     </main>`;
   window.scrollTo(0, 0);
-  root.querySelector('#ok').addEventListener('click', () => {
-    createProfile({ level: NAME[r.overall], startStage: START[r.overall], gramFirst: r.weak, result: { ...r, day: new Date().toISOString().slice(0, 10) } });
+  const take = (keep) => {
+    createProfile({ level: NAME[r.overall], startStage: START[r.overall], gramFirst: r.weak, result: { ...r, day: todayKey() } }, keep);
     S.test = null;
     save();
     location.hash = '#/';
-  });
+  };
+  root.querySelector('#ok').addEventListener('click', () => take(running));
+  root.querySelector('#jump')?.addEventListener('click', () => take(false));
 }

@@ -4,8 +4,11 @@ import { S, save, block } from './store.js';
 import { newCardFields, addDays, dayKey } from './scheduler.js';
 import { markChanged } from './sync.js';
 import { GRAM, EXTRAS, todayKey } from './content.js';
+import { openWords, plan } from './lektionen.js';
 
-const NEW_PER_DAY = 12; // cards, not words (proposal)
+const NEW_PER_DAY = 12; // cards, not words (proposal); a personal lesson may change it
+const perDay = () => Math.min(20, Math.max(4, Number(plan().newCards) || NEW_PER_DAY));
+const PERSONAL_PER_DAY = 4;
 const EXTRAS_PER_DAY = 3;
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -30,6 +33,7 @@ function pair(prefix, w, kind) {
   return r;
 }
 export const wordCard = (w) => pair('w', w, 'word');
+export const hasWord = (w) => !!S.cards[`w-${slug(w.en)}-r`];
 export const gramCard = (id) => make('g-' + id, { kind: 'gram', gid: id, say: GRAM[id]?.beispiel.en });
 
 const vocab = () => Object.values(S.cards).filter((c) => !isGrammar(c) && !c.suspended);
@@ -38,15 +42,17 @@ export const vocabDue = (now = Date.now()) =>
   vocab().filter((c) => c.state !== 'new' && c.due <= now).sort((a, b) => isLearning(b) - isLearning(a) || a.due - b.due);
 /** New cards of today, limited per day. */
 export function vocabNew(now = Date.now()) {
-  const left = Math.max(0, NEW_PER_DAY - (S.log.newIntroduced[dayKey()] ?? 0));
+  const left = Math.max(0, perDay() - (S.log.newIntroduced[dayKey()] ?? 0));
   return vocab().filter((c) => c.state === 'new' && c.due <= now).sort((a, b) => (a.kind === 'extra') - (b.kind === 'extra') || a.createdAt - b.createdAt).slice(0, left);
 }
-/** Three cards per day from the extra list (false friends, useful sentences). */
+/** Once a day: words of the personal lessons first; without any, three cards from the extra list (false friends, useful sentences). */
 export function addExtras() {
   const b = block(todayKey(), 'recall');
   if (b.extras) return;
   b.extras = true;
-  EXTRAS.filter((x) => !S.cards[`x-${slug(x.en)}-r`]).slice(0, EXTRAS_PER_DAY).forEach((x) => pair('x', x, 'extra'));
+  const own = openWords().slice(0, PERSONAL_PER_DAY);
+  own.forEach(wordCard);
+  if (!own.length) EXTRAS.filter((x) => !S.cards[`x-${slug(x.en)}-r`]).slice(0, EXTRAS_PER_DAY).forEach((x) => pair('x', x, 'extra'));
   save();
 }
 
