@@ -1,0 +1,1576 @@
+{
+ "patterns": [
+  {
+   "id": "praesens",
+   "nr": 1,
+   "level": "A2",
+   "name": "I work / I am working",
+   "kurz": "Gewohnheit oder gerade jetzt",
+   "beispiel": {
+    "en": "I usually drive, but today I am taking the bus.",
+    "de": "Normalerweise fahre ich mit dem Auto, aber heute nehme ich den Bus."
+   },
+   "erklaerung": "Englisch unterscheidet, was Deutsch nicht unterscheidet. Was immer oder regelmäßig so ist: I work. Was gerade jetzt oder nur vorübergehend passiert: I am working.\nSignalwörter: always, usually, every day / now, at the moment, today.",
+   "formen": "Regelmäßig: I work, he works (he/she/it mit -s)\nGerade: am/is/are + Verb mit -ing\nVerneinung: I don’t work, he doesn’t work / I am not working",
+   "beispiele": [
+    {
+     "en": "She works in a bank.",
+     "de": "Sie arbeitet in einer Bank."
+    },
+    {
+     "en": "She is working in the garden at the moment.",
+     "de": "Sie arbeitet gerade im Garten."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Look! It ___ again.",
+     "options": [
+      "is raining",
+      "rains"
+     ],
+     "answer": "is raining",
+     "de": "Schau! Es regnet schon wieder."
+    },
+    {
+     "type": "choice",
+     "en": "My son ___ in Munich. He has a flat there.",
+     "options": [
+      "lives",
+      "live"
+     ],
+     "answer": "lives",
+     "de": "Mein Sohn wohnt in München. Er hat dort eine Wohnung."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "He",
+      "does not",
+      "eat",
+      "meat."
+     ],
+     "de": "Er isst kein Fleisch."
+    }
+   ],
+   "hinweis": "Wissen, Mögen und Wollen stehen fast nie mit -ing: „I know“, „I want“, nicht „I am knowing“.",
+   "probe": "\\w+"
+  },
+  {
+   "id": "past-simple",
+   "nr": 2,
+   "level": "A2",
+   "name": "I went / I didn’t go",
+   "kurz": "Abgeschlossen in der Vergangenheit",
+   "beispiel": {
+    "en": "We visited Rome last year and stayed for a week.",
+    "de": "Letztes Jahr haben wir Rom besucht und sind eine Woche geblieben."
+   },
+   "erklaerung": "Für alles, was vorbei ist und einen Zeitpunkt hat: yesterday, last week, in 2010, two days ago. Im Deutschen sagst du oft „ich habe gemacht“, auf Englisch reicht hier ein Wort.",
+   "formen": "Regelmäßig: visit → visited\nUnregelmäßig: go → went, see → saw, buy → bought, have → had\nVerneinung: didn’t + Grundform (I didn’t go)",
+   "beispiele": [
+    {
+     "en": "I saw him two days ago.",
+     "de": "Ich habe ihn vor zwei Tagen gesehen."
+    },
+    {
+     "en": "We didn’t buy anything.",
+     "de": "Wir haben nichts gekauft."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I ___ him yesterday.",
+     "options": [
+      "saw",
+      "have seen"
+     ],
+     "answer": "saw",
+     "de": "Ich habe ihn gestern gesehen."
+    },
+    {
+     "type": "gap",
+     "en": "We ___ to Spain in 2015. (go)",
+     "answer": "went",
+     "de": "2015 sind wir nach Spanien gefahren.",
+     "loesung": "We went to Spain in 2015."
+    },
+    {
+     "type": "choice",
+     "en": "She didn’t ___ the door.",
+     "options": [
+      "close",
+      "closed"
+     ],
+     "answer": "close",
+     "de": "Sie hat die Tür nicht zugemacht."
+    }
+   ],
+   "hinweis": "Nach didn’t kommt die Grundform: „I didn’t see“, nicht „I didn’t saw“.",
+   "probe": "\\w+ed\\b|\\b(went|saw|bought|had|was|were|did|got|came|took|made|met|ate|drank|found|left|said|told|gave|thought|knew|ran|slept|wrote|read|drove|flew|spoke|won|lost|paid|sent|sat|began|felt|heard|kept|put|fell|broke|spent|brought|taught|caught|wore)\\b|didn't"
+  },
+  {
+   "id": "fragen",
+   "nr": 3,
+   "level": "A2",
+   "name": "Do you …? / Did you …?",
+   "kurz": "Fragen stellen",
+   "beispiel": {
+    "en": "Where did you learn English?",
+    "de": "Wo haben Sie Englisch gelernt?"
+   },
+   "erklaerung": "Fragen brauchen meistens ein Hilfswort: do, does oder did. Das Hauptverb steht dann in der Grundform. Mit be, can, will und have got tauschst du einfach die Plätze: Are you ready? Can you help?",
+   "formen": "(Fragewort) + do/does/did + Person + Grundform\nDo you live here? · Where does he work? · When did they arrive?",
+   "beispiele": [
+    {
+     "en": "Do you live here?",
+     "de": "Wohnen Sie hier?"
+    },
+    {
+     "en": "What time does the shop open?",
+     "de": "Um wie viel Uhr öffnet das Geschäft?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "order",
+     "parts": [
+      "What",
+      "did",
+      "you",
+      "do",
+      "yesterday?"
+     ],
+     "de": "Was hast du gestern gemacht?"
+    },
+    {
+     "type": "choice",
+     "en": "Where ___ your sister live?",
+     "options": [
+      "does",
+      "do"
+     ],
+     "answer": "does",
+     "de": "Wo wohnt deine Schwester?"
+    },
+    {
+     "type": "dialog",
+     "a": "Did you like the film?",
+     "options": [
+      "Yes, I did.",
+      "Yes, I liked.",
+      "Yes, I do like."
+     ],
+     "answer": "Yes, I did.",
+     "de": "Hat dir der Film gefallen? – Ja."
+    }
+   ],
+   "hinweis": "Nicht „Where work you?“ oder „Did you went?“, sondern „Where do you work?“ und „Did you go?“.",
+   "probe": "\\?"
+  },
+  {
+   "id": "wortstellung",
+   "nr": 4,
+   "level": "A2",
+   "name": "I often go there on Mondays",
+   "kurz": "Reihenfolge im Satz",
+   "beispiel": {
+    "en": "I met my friend in the park yesterday.",
+    "de": "Gestern habe ich meinen Freund im Park getroffen."
+   },
+   "erklaerung": "Im englischen Satz bleibt die Reihenfolge fest: Wer – tut – was – wo – wann. Auch wenn der Satz mit einer Zeit beginnt, steht die Person vor dem Verb: Yesterday I met … \nWörter wie always, often, never stehen vor dem Hauptverb.",
+   "formen": "Person + Verb + Objekt + Ort + Zeit\nPerson + always/often/never + Verb",
+   "beispiele": [
+    {
+     "en": "Tomorrow we are leaving early.",
+     "de": "Morgen fahren wir früh los."
+    },
+    {
+     "en": "I never drink coffee in the evening.",
+     "de": "Abends trinke ich nie Kaffee."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "order",
+     "parts": [
+      "I",
+      "always",
+      "read",
+      "the newspaper",
+      "in the morning."
+     ],
+     "de": "Ich lese morgens immer die Zeitung."
+    },
+    {
+     "type": "choice",
+     "en": "___ to London.",
+     "options": [
+      "Last year we went",
+      "Last year went we"
+     ],
+     "answer": "Last year we went",
+     "de": "Letztes Jahr sind wir nach London gefahren."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "She",
+      "speaks",
+      "English",
+      "very well."
+     ],
+     "de": "Sie spricht sehr gut Englisch."
+    }
+   ],
+   "hinweis": "Nichts zwischen Verb und Objekt: „I speak English well“, nicht „I speak well English“.",
+   "probe": "\\w+"
+  },
+  {
+   "id": "mengen",
+   "nr": 5,
+   "level": "A2",
+   "name": "much, many, some, any",
+   "kurz": "Mengen angeben",
+   "beispiel": {
+    "en": "We don’t have much time, but we have some good ideas.",
+    "de": "Wir haben nicht viel Zeit, aber wir haben ein paar gute Ideen."
+   },
+   "erklaerung": "Zählbares (apples, people): many, a few. Nicht Zählbares (time, money, water): much, a little. A lot of passt immer.\nSome steht in Aussagen und Angeboten, any in Verneinungen und den meisten Fragen.",
+   "formen": "many / a few + Mehrzahl\nmuch / a little + Unzählbares\nsome (+) · any (– und ?)",
+   "beispiele": [
+    {
+     "en": "How many people are coming?",
+     "de": "Wie viele Leute kommen?"
+    },
+    {
+     "en": "Would you like some tea?",
+     "de": "Möchten Sie Tee?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "How ___ money do we need?",
+     "options": [
+      "much",
+      "many"
+     ],
+     "answer": "much",
+     "de": "Wie viel Geld brauchen wir?"
+    },
+    {
+     "type": "choice",
+     "en": "There aren’t ___ eggs in the fridge.",
+     "options": [
+      "any",
+      "some"
+     ],
+     "answer": "any",
+     "de": "Es sind keine Eier im Kühlschrank."
+    },
+    {
+     "type": "choice",
+     "en": "I have ___ questions.",
+     "options": [
+      "a few",
+      "a little"
+     ],
+     "answer": "a few",
+     "de": "Ich habe ein paar Fragen."
+    }
+   ],
+   "hinweis": "Information, advice, furniture und news haben im Englischen keine Mehrzahl: „some information“, nicht „informations“.",
+   "probe": "\\b(much|many|some|any|few|little|lot)\\b"
+  },
+  {
+   "id": "zukunft",
+   "nr": 6,
+   "level": "A2",
+   "name": "I’ll … / I’m going to …",
+   "kurz": "Spontan entschieden oder schon geplant",
+   "beispiel": {
+    "en": "I’m going to visit my brother this weekend.",
+    "de": "Ich werde dieses Wochenende meinen Bruder besuchen."
+   },
+   "erklaerung": "Going to: Du hast es schon vor, oder man sieht es kommen. Will: Du entscheidest es gerade, bietest etwas an, versprichst etwas oder vermutest.\nDas Telefon klingelt: „I’ll get it!“",
+   "formen": "am/is/are going to + Grundform\nwill (’ll) + Grundform · Verneinung: won’t",
+   "beispiele": [
+    {
+     "en": "Don’t worry, I’ll help you.",
+     "de": "Keine Sorge, ich helfe dir."
+    },
+    {
+     "en": "Look at the clouds. It’s going to rain.",
+     "de": "Sieh dir die Wolken an. Es wird regnen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "dialog",
+     "a": "This bag is so heavy!",
+     "options": [
+      "I’ll carry it for you.",
+      "I carry it for you.",
+      "I’m carrying it every day."
+     ],
+     "answer": "I’ll carry it for you.",
+     "de": "Diese Tasche ist so schwer! – Ich trage sie dir."
+    },
+    {
+     "type": "choice",
+     "en": "We have decided: we ___ buy a new car.",
+     "options": [
+      "are going to",
+      "will to"
+     ],
+     "answer": "are going to",
+     "de": "Wir haben uns entschieden: Wir kaufen ein neues Auto."
+    },
+    {
+     "type": "gap",
+     "en": "I think she ___ like the present.",
+     "answer": "will",
+     "de": "Ich glaube, das Geschenk wird ihr gefallen.",
+     "loesung": "I think she will like the present."
+    }
+   ],
+   "hinweis": "„I will“ heißt nicht „ich will“. „Ich will“ ist „I want to“.",
+   "probe": "\\bwill\\b|'ll\\b|won't|going to"
+  },
+  {
+   "id": "termine",
+   "nr": 7,
+   "level": "A2",
+   "name": "We’re meeting at six",
+   "kurz": "Feste Verabredungen",
+   "beispiel": {
+    "en": "We are meeting Anna at six tonight.",
+    "de": "Wir treffen Anna heute Abend um sechs."
+   },
+   "erklaerung": "Im Deutschen reicht die Gegenwart: „Morgen fahre ich nach Köln.“ Englisch nimmt für feste Verabredungen die -ing-Form. Fahrpläne und Öffnungszeiten stehen in der einfachen Gegenwart: The train leaves at nine.",
+   "formen": "am/is/are + Verb mit -ing + Zeitangabe",
+   "beispiele": [
+    {
+     "en": "I’m seeing the doctor on Friday.",
+     "de": "Ich habe am Freitag einen Arzttermin."
+    },
+    {
+     "en": "What are you doing tomorrow?",
+     "de": "Was machst du morgen?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Tomorrow I ___ to Cologne. I have a ticket.",
+     "options": [
+      "am driving",
+      "drive"
+     ],
+     "answer": "am driving",
+     "de": "Morgen fahre ich nach Köln. Ich habe eine Karte."
+    },
+    {
+     "type": "choice",
+     "en": "The train ___ at 9.15.",
+     "options": [
+      "leaves",
+      "is leaving always"
+     ],
+     "answer": "leaves",
+     "de": "Der Zug fährt um 9.15 Uhr."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "We",
+      "are having",
+      "dinner",
+      "with friends",
+      "tonight."
+     ],
+     "de": "Heute Abend essen wir mit Freunden."
+    }
+   ],
+   "hinweis": "„I go to Berlin tomorrow“ klingt deutsch. Besser: „I’m going to Berlin tomorrow“.",
+   "probe": "(\\b(am|is|are)\\b|'(m|s|re)\\b).*\\w+ing\\b"
+  },
+  {
+   "id": "vergleiche",
+   "nr": 8,
+   "level": "A2",
+   "name": "bigger than / as big as",
+   "kurz": "Vergleichen",
+   "beispiel": {
+    "en": "The bus is cheaper than the train.",
+    "de": "Der Bus ist billiger als der Zug."
+   },
+   "erklaerung": "Kurze Wörter bekommen -er und -est, lange Wörter more und most. „Als“ heißt than, „so … wie“ heißt as … as.",
+   "formen": "cheap – cheaper – the cheapest\nexpensive – more expensive – the most expensive\ngood – better – best · bad – worse – worst",
+   "beispiele": [
+    {
+     "en": "This hotel is more comfortable than the last one.",
+     "de": "Dieses Hotel ist bequemer als das letzte."
+    },
+    {
+     "en": "It isn’t as cold as yesterday.",
+     "de": "Es ist nicht so kalt wie gestern."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "My brother is taller ___ me.",
+     "options": [
+      "than",
+      "as"
+     ],
+     "answer": "than",
+     "de": "Mein Bruder ist größer als ich."
+    },
+    {
+     "type": "gap",
+     "en": "This is the ___ restaurant in town. (good)",
+     "answer": "best",
+     "de": "Das ist das beste Restaurant der Stadt.",
+     "loesung": "This is the best restaurant in town."
+    },
+    {
+     "type": "choice",
+     "en": "The film was ___ than the book.",
+     "options": [
+      "more interesting",
+      "interestinger"
+     ],
+     "answer": "more interesting",
+     "de": "Der Film war interessanter als das Buch."
+    }
+   ],
+   "hinweis": "Than, nicht then oder as: „older than me“.",
+   "probe": "\\bthan\\b|\\bas \\w+ as\\b|\\bmost\\b|\\w+est\\b|\\b(best|worst)\\b"
+  },
+  {
+   "id": "ing-to",
+   "nr": 9,
+   "level": "A2",
+   "name": "enjoy doing / want to do",
+   "kurz": "Zwei Verben verbinden",
+   "beispiel": {
+    "en": "I enjoy cooking, but I want to learn more.",
+    "de": "Ich koche gern, aber ich möchte mehr lernen."
+   },
+   "erklaerung": "Nach manchen Verben steht -ing, nach anderen to. Am besten lernst du sie gleich zusammen. Nach Wörtern wie of, in, about, without steht immer -ing.",
+   "formen": "mit -ing: enjoy, finish, mind, stop, keep\nmit to: want, decide, hope, plan, would like, need\nbeides: like, love, start",
+   "beispiele": [
+    {
+     "en": "Would you mind opening the window?",
+     "de": "Würden Sie bitte das Fenster öffnen?"
+    },
+    {
+     "en": "We decided to stay.",
+     "de": "Wir haben beschlossen zu bleiben."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I would like ___ a table.",
+     "options": [
+      "to book",
+      "booking"
+     ],
+     "answer": "to book",
+     "de": "Ich möchte einen Tisch reservieren."
+    },
+    {
+     "type": "gap",
+     "en": "She enjoys ___ in the sea. (swim)",
+     "answer": "swimming",
+     "de": "Sie schwimmt gern im Meer.",
+     "loesung": "She enjoys swimming in the sea."
+    },
+    {
+     "type": "choice",
+     "en": "Thank you for ___ me.",
+     "options": [
+      "helping",
+      "to help"
+     ],
+     "answer": "helping",
+     "de": "Danke, dass Sie mir helfen."
+    }
+   ],
+   "hinweis": "„Ich möchte, dass du kommst“ = „I want you to come“, nicht „I want that you come“.",
+   "probe": "\\w+ing\\b|\\bto \\w+"
+  },
+  {
+   "id": "muessen",
+   "nr": 10,
+   "level": "A2",
+   "name": "have to, should, mustn’t",
+   "kurz": "Müssen, sollen, nicht dürfen",
+   "beispiel": {
+    "en": "You don’t have to book, but you should be early.",
+    "de": "Man muss nicht reservieren, aber man sollte früh da sein."
+   },
+   "erklaerung": "Have to = es ist nötig. Should = Rat. Mustn’t = verboten!\n„Du musst nicht“ ist don’t have to.",
+   "formen": "have to / has to · Vergangenheit: had to\nshould / shouldn’t + Grundform\nmustn’t + Grundform = nicht dürfen",
+   "beispiele": [
+    {
+     "en": "I had to wait for an hour.",
+     "de": "Ich musste eine Stunde warten."
+    },
+    {
+     "en": "You mustn’t smoke here.",
+     "de": "Hier dürfen Sie nicht rauchen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "It’s free. You ___ pay.",
+     "options": [
+      "don’t have to",
+      "mustn’t"
+     ],
+     "answer": "don’t have to",
+     "de": "Es ist kostenlos. Sie müssen nicht bezahlen."
+    },
+    {
+     "type": "dialog",
+     "a": "I have a headache.",
+     "options": [
+      "You should drink some water.",
+      "You mustn’t to drink water.",
+      "You had to drink water tomorrow."
+     ],
+     "answer": "You should drink some water.",
+     "de": "Ich habe Kopfschmerzen. – Du solltest etwas Wasser trinken."
+    },
+    {
+     "type": "gap",
+     "en": "He ___ to work last Saturday. (have)",
+     "answer": "had",
+     "de": "Er musste letzten Samstag arbeiten.",
+     "loesung": "He had to work last Saturday."
+    }
+   ],
+   "hinweis": "„You mustn’t“ heißt „du darfst nicht“, nicht „du musst nicht“.",
+   "probe": "\\b(have|has|had) to\\b|\\bshould|\\bmust"
+  },
+  {
+   "id": "zeit",
+   "nr": 11,
+   "level": "A2",
+   "name": "at, on, in / by, until",
+   "kurz": "Zeitangaben",
+   "beispiel": {
+    "en": "The museum is open until six on Sundays.",
+    "de": "Das Museum ist sonntags bis sechs geöffnet."
+   },
+   "erklaerung": "At für Uhrzeiten, on für Tage, in für Monate, Jahre und Tageszeiten.\n„Bis“ hat zwei Wörter: until, wenn etwas so lange andauert, und by, wenn etwas spätestens dann fertig ist.",
+   "formen": "at six, at night, at the weekend\non Monday, on 3 May\nin July, in 2020, in the morning\nuntil = so lange · by = spätestens",
+   "beispiele": [
+    {
+     "en": "I’ll stay until Friday.",
+     "de": "Ich bleibe bis Freitag."
+    },
+    {
+     "en": "Please pay by Friday.",
+     "de": "Bitte zahlen Sie bis Freitag."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "My birthday is ___ 12 June.",
+     "options": [
+      "on",
+      "in"
+     ],
+     "answer": "on",
+     "de": "Mein Geburtstag ist am 12. Juni."
+    },
+    {
+     "type": "choice",
+     "en": "Can you send it ___ tomorrow at the latest?",
+     "options": [
+      "by",
+      "until"
+     ],
+     "answer": "by",
+     "de": "Können Sie es bis spätestens morgen schicken?"
+    },
+    {
+     "type": "gap",
+     "en": "We always go on holiday ___ August.",
+     "answer": "in",
+     "de": "Wir fahren immer im August in Urlaub.",
+     "loesung": "We always go on holiday in August."
+    }
+   ],
+   "hinweis": "Morgens ist „in the morning“, aber nachts ist „at night“.",
+   "probe": "\\b(at|on|in|by|until|till)\\b"
+  },
+  {
+   "id": "perfekt",
+   "nr": 12,
+   "level": "A2",
+   "name": "I have been / I’ve lost",
+   "kurz": "Bis jetzt, ohne Zeitpunkt",
+   "beispiel": {
+    "en": "Have you ever been to Ireland?",
+    "de": "Waren Sie schon einmal in Irland?"
+   },
+   "erklaerung": "Für Erfahrungen (irgendwann bis heute) und für Dinge, deren Ergebnis jetzt zählt. Es steht kein genauer Zeitpunkt dabei.\nSignalwörter: ever, never, already, just, yet.",
+   "formen": "have/has + 3. Form\nI have seen · she has gone · Have you eaten?",
+   "beispiele": [
+    {
+     "en": "I’ve lost my key.",
+     "de": "Ich habe meinen Schlüssel verloren."
+    },
+    {
+     "en": "We haven’t eaten yet.",
+     "de": "Wir haben noch nicht gegessen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "She ___ never been to London.",
+     "options": [
+      "has",
+      "is"
+     ],
+     "answer": "has",
+     "de": "Sie war noch nie in London."
+    },
+    {
+     "type": "gap",
+     "en": "Have you ___ the new film? (see)",
+     "answer": "seen",
+     "de": "Hast du den neuen Film gesehen?",
+     "loesung": "Have you seen the new film?"
+    },
+    {
+     "type": "order",
+     "parts": [
+      "I",
+      "have",
+      "just",
+      "had",
+      "lunch."
+     ],
+     "de": "Ich habe gerade zu Mittag gegessen."
+    }
+   ],
+   "hinweis": "Immer mit have, auch bei Bewegung: „She has gone“, nicht „She is gone to London“.",
+   "probe": "\\b(have|has|haven't|hasn't)\\b|'ve\\b|'s\\b"
+  },
+  {
+   "id": "past-cont",
+   "nr": 13,
+   "level": "A2",
+   "name": "I was driving when …",
+   "kurz": "Was gerade im Gang war",
+   "beispiel": {
+    "en": "I was having breakfast when you called.",
+    "de": "Ich war gerade beim Frühstück, als du anriefst."
+   },
+   "erklaerung": "Eine längere Handlung lief gerade (was/were + -ing), da kam etwas Kurzes dazwischen (went, called, saw). Damit erzählst du Geschichten.",
+   "formen": "was/were + Verb mit -ing\nI was driving · they were waiting",
+   "beispiele": [
+    {
+     "en": "It was raining when we arrived.",
+     "de": "Es regnete, als wir ankamen."
+    },
+    {
+     "en": "What were you doing at eight?",
+     "de": "Was hast du um acht gerade gemacht?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I was ___ when the phone rang.",
+     "options": [
+      "sleeping",
+      "slept"
+     ],
+     "answer": "sleeping",
+     "de": "Ich schlief gerade, als das Telefon klingelte."
+    },
+    {
+     "type": "choice",
+     "en": "They were waiting when the bus ___.",
+     "options": [
+      "came",
+      "was come"
+     ],
+     "answer": "came",
+     "de": "Sie warteten gerade, als der Bus kam."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "We",
+      "were walking",
+      "home",
+      "when",
+      "it started",
+      "to rain."
+     ],
+     "de": "Wir waren auf dem Heimweg, als es anfing zu regnen."
+    }
+   ],
+   "hinweis": "„Als“ in der Vergangenheit ist when, nicht as oder if.",
+   "probe": "\\b(was|were|wasn't|weren't)\\b.*\\w+ing\\b"
+  },
+  {
+   "id": "if1",
+   "nr": 14,
+   "level": "A2",
+   "name": "If it rains, we’ll …",
+   "kurz": "Wenn … dann (gut möglich)",
+   "beispiel": {
+    "en": "If it rains, we’ll stay at home.",
+    "de": "Wenn es regnet, bleiben wir zu Hause."
+   },
+   "erklaerung": "Für Dinge, die gut passieren können. Im if-Teil steht die Gegenwart, im anderen Teil will. If und when: if = falls, when = sobald (es passiert sicher).",
+   "formen": "If + Gegenwart, … will + Grundform\nAuch umgekehrt: We’ll stay at home if it rains.",
+   "beispiele": [
+    {
+     "en": "If you need help, call me.",
+     "de": "Wenn du Hilfe brauchst, ruf mich an."
+    },
+    {
+     "en": "I’ll tell him when I see him.",
+     "de": "Ich sage es ihm, wenn ich ihn sehe."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "If we ___ now, we’ll catch the train.",
+     "options": [
+      "leave",
+      "will leave"
+     ],
+     "answer": "leave",
+     "de": "Wenn wir jetzt losgehen, bekommen wir den Zug."
+    },
+    {
+     "type": "choice",
+     "en": "I’ll call you ___ I get home.",
+     "options": [
+      "when",
+      "if ever"
+     ],
+     "answer": "when",
+     "de": "Ich rufe dich an, wenn ich zu Hause bin."
+    },
+    {
+     "type": "gap",
+     "en": "If you ask her, she ___ help you.",
+     "answer": "will",
+     "de": "Wenn du sie fragst, hilft sie dir.",
+     "loesung": "If you ask her, she will help you."
+    }
+   ],
+   "hinweis": "Kein will direkt nach if: „If it will rain“ ist falsch.",
+   "probe": "\\b(if|when)\\b"
+  },
+  {
+   "id": "perfekt-past",
+   "nr": 15,
+   "level": "B1",
+   "name": "I’ve seen it / I saw it yesterday",
+   "kurz": "Perfekt oder Vergangenheit",
+   "beispiel": {
+    "en": "I’ve been to Dublin. I went there in 2018.",
+    "de": "Ich war schon in Dublin. Ich war 2018 dort."
+   },
+   "erklaerung": "Die Frage ist: Ist die Zeit vorbei? Mit Zeitpunkt (yesterday, in 2018, when I was young) steht immer die einfache Vergangenheit. Ohne Zeitpunkt, mit Bezug zu heute, das Perfekt. Gespräche beginnen oft im Perfekt und gehen dann in die Vergangenheit.",
+   "formen": "Zeitpunkt genannt → went, saw, did\nirgendwann bis jetzt → have been, have seen, have done",
+   "beispiele": [
+    {
+     "en": "Have you met Tom? – Yes, I met him last week.",
+     "de": "Kennst du Tom? – Ja, ich habe ihn letzte Woche kennengelernt."
+    },
+    {
+     "en": "I haven’t seen her today.",
+     "de": "Ich habe sie heute noch nicht gesehen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "When ___ you arrive?",
+     "options": [
+      "did",
+      "have"
+     ],
+     "answer": "did",
+     "de": "Wann sind Sie angekommen?"
+    },
+    {
+     "type": "choice",
+     "en": "I ___ three books this month so far.",
+     "options": [
+      "have read",
+      "read yesterday"
+     ],
+     "answer": "have read",
+     "de": "Ich habe diesen Monat bisher drei Bücher gelesen."
+    },
+    {
+     "type": "choice",
+     "en": "We ___ our old teacher last Sunday.",
+     "options": [
+      "met",
+      "have met"
+     ],
+     "answer": "met",
+     "de": "Wir haben letzten Sonntag unseren alten Lehrer getroffen."
+    }
+   ],
+   "hinweis": "„I have seen him yesterday“ ist der häufigste deutsche Fehler. Mit yesterday immer „I saw“.",
+   "probe": "\\w+"
+  },
+  {
+   "id": "since-for",
+   "nr": 16,
+   "level": "B1",
+   "name": "I’ve lived here for ten years",
+   "kurz": "Seit wann, wie lange schon",
+   "beispiel": {
+    "en": "I have lived here since 2004.",
+    "de": "Ich wohne seit 2004 hier."
+   },
+   "erklaerung": "Etwas hat früher begonnen und dauert noch an: Deutsch nimmt die Gegenwart, Englisch das Perfekt. For steht vor einer Dauer, since vor einem Anfangspunkt. Bei Tätigkeiten nimmst du gern have been + -ing.",
+   "formen": "have/has + 3. Form oder have/has been + -ing\nfor ten years, for a long time\nsince 2004, since Monday",
+   "beispiele": [
+    {
+     "en": "She has been learning English for two years.",
+     "de": "Sie lernt seit zwei Jahren Englisch."
+    },
+    {
+     "en": "How long have you known him?",
+     "de": "Wie lange kennst du ihn schon?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "We have been married ___ thirty years.",
+     "options": [
+      "for",
+      "since"
+     ],
+     "answer": "for",
+     "de": "Wir sind seit dreißig Jahren verheiratet."
+    },
+    {
+     "type": "choice",
+     "en": "I ___ here since Monday.",
+     "options": [
+      "have been",
+      "am"
+     ],
+     "answer": "have been",
+     "de": "Ich bin seit Montag hier."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "How long",
+      "have",
+      "you",
+      "been waiting?"
+     ],
+     "de": "Wie lange warten Sie schon?"
+    }
+   ],
+   "hinweis": "„I live here since 2004“ ist falsch, auch wenn es im Deutschen so heißt.",
+   "probe": "\\b(for|since|how long)\\b"
+  },
+  {
+   "id": "too-enough",
+   "nr": 17,
+   "level": "B1",
+   "name": "too heavy / not strong enough",
+   "kurz": "Zu viel, nicht genug",
+   "beispiel": {
+    "en": "The soup is too hot to eat.",
+    "de": "Die Suppe ist zu heiß zum Essen."
+   },
+   "erklaerung": "Too steht vor dem Wort und heißt „zu“. Enough steht hinter einer Eigenschaft (old enough), aber vor einer Sache (enough money).",
+   "formen": "too + Eigenschaft (+ to …)\ntoo much / too many + Sache\nEigenschaft + enough · enough + Sache",
+   "beispiele": [
+    {
+     "en": "He isn’t old enough to drive.",
+     "de": "Er ist nicht alt genug zum Autofahren."
+    },
+    {
+     "en": "There are too many people here.",
+     "de": "Hier sind zu viele Leute."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "order",
+     "parts": [
+      "The room",
+      "is not",
+      "big enough",
+      "for us."
+     ],
+     "de": "Das Zimmer ist nicht groß genug für uns."
+    },
+    {
+     "type": "choice",
+     "en": "I have ___ work this week.",
+     "options": [
+      "too much",
+      "too many"
+     ],
+     "answer": "too much",
+     "de": "Ich habe diese Woche zu viel Arbeit."
+    },
+    {
+     "type": "choice",
+     "en": "Do we have ___ for everybody?",
+     "options": [
+      "enough chairs",
+      "chairs too enough"
+     ],
+     "answer": "enough chairs",
+     "de": "Haben wir genug Stühle für alle?"
+    }
+   ],
+   "hinweis": "Too ist negativ. „Too good“ heißt „zu gut“. Für „sehr gut“ nimm very oder really.",
+   "probe": "\\b(too|enough)\\b"
+  },
+  {
+   "id": "vermuten",
+   "nr": 18,
+   "level": "B1",
+   "name": "must be, might be, can’t be",
+   "kurz": "Vermuten und schließen",
+   "beispiel": {
+    "en": "He must be at work. His car isn’t here.",
+    "de": "Er ist bestimmt bei der Arbeit. Sein Auto ist nicht da."
+   },
+   "erklaerung": "So sagst du, wie sicher du dir bist. Must = ich bin fast sicher. Might oder may = vielleicht. Can’t = das kann nicht sein.",
+   "formen": "must / might / may / can’t + Grundform",
+   "beispiele": [
+    {
+     "en": "She might be ill.",
+     "de": "Vielleicht ist sie krank."
+    },
+    {
+     "en": "That can’t be true.",
+     "de": "Das kann nicht stimmen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "You’ve walked all day. You ___ be tired!",
+     "options": [
+      "must",
+      "can’t"
+     ],
+     "answer": "must",
+     "de": "Du bist den ganzen Tag gelaufen. Du musst müde sein!"
+    },
+    {
+     "type": "choice",
+     "en": "I’m not sure, but it ___ rain later.",
+     "options": [
+      "might",
+      "must"
+     ],
+     "answer": "might",
+     "de": "Ich bin nicht sicher, aber vielleicht regnet es später."
+    },
+    {
+     "type": "dialog",
+     "a": "Is that Peter over there?",
+     "options": [
+      "It can’t be. He’s in Italy.",
+      "It mustn’t be. He’s in Italy.",
+      "It might not to be."
+     ],
+     "answer": "It can’t be. He’s in Italy.",
+     "de": "Ist das Peter da drüben? – Das kann nicht sein. Er ist in Italien."
+    }
+   ],
+   "hinweis": "Das Gegenteil von „must be“ ist „can’t be“, nicht „mustn’t be“.",
+   "probe": "\\b(must|might|may|could|can't|cannot)\\b"
+  },
+  {
+   "id": "if2",
+   "nr": 19,
+   "level": "B1",
+   "name": "If I had time, I would …",
+   "kurz": "Was wäre, wenn",
+   "beispiel": {
+    "en": "If I had more time, I would travel more.",
+    "de": "Wenn ich mehr Zeit hätte, würde ich mehr reisen."
+   },
+   "erklaerung": "Für Vorgestelltes, das jetzt nicht so ist. Im if-Teil steht die Vergangenheitsform (sie meint aber die Gegenwart), im anderen Teil would. Damit gibst du auch Ratschläge: If I were you, I would …",
+   "formen": "If + Vergangenheit, … would (’d) + Grundform\nIf I were you, … = an deiner Stelle",
+   "beispiele": [
+    {
+     "en": "If I were you, I’d ask him.",
+     "de": "An deiner Stelle würde ich ihn fragen."
+    },
+    {
+     "en": "What would you do if you won the lottery?",
+     "de": "Was würdest du tun, wenn du im Lotto gewinnst?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "If I ___ the answer, I would tell you.",
+     "options": [
+      "knew",
+      "would know"
+     ],
+     "answer": "knew",
+     "de": "Wenn ich die Antwort wüsste, würde ich sie dir sagen."
+    },
+    {
+     "type": "gap",
+     "en": "If we lived by the sea, we ___ swim every day.",
+     "answer": "would",
+     "de": "Wenn wir am Meer wohnten, würden wir jeden Tag schwimmen.",
+     "loesung": "If we lived by the sea, we would swim every day."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "If",
+      "I",
+      "were",
+      "you,",
+      "I would",
+      "see a doctor."
+     ],
+     "de": "An deiner Stelle würde ich zum Arzt gehen."
+    }
+   ],
+   "hinweis": "Kein would direkt nach if: „If I had“, nicht „If I would have“.",
+   "probe": "\\bif\\b.*(\\bwould\\b|'d\\b|\\bcould\\b)|(\\bwould\\b|'d\\b|\\bcould\\b).*\\bif\\b"
+  },
+  {
+   "id": "passiv",
+   "nr": 20,
+   "level": "B1",
+   "name": "It was built in 1890",
+   "kurz": "Was gemacht wird (Passiv)",
+   "beispiel": {
+    "en": "The bridge was built in 1890.",
+    "de": "Die Brücke wurde 1890 gebaut."
+   },
+   "erklaerung": "Wenn unwichtig ist, wer es tut. „Werden“ ist hier be, nicht become. „Von“ heißt by.",
+   "formen": "am/is/are + 3. Form (wird gemacht)\nwas/were + 3. Form (wurde gemacht)\n… by = von",
+   "beispiele": [
+    {
+     "en": "Breakfast is served until ten.",
+     "de": "Frühstück wird bis zehn serviert."
+    },
+    {
+     "en": "The book was written by a doctor.",
+     "de": "Das Buch wurde von einem Arzt geschrieben."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "English ___ in many countries.",
+     "options": [
+      "is spoken",
+      "becomes spoken"
+     ],
+     "answer": "is spoken",
+     "de": "Englisch wird in vielen Ländern gesprochen."
+    },
+    {
+     "type": "choice",
+     "en": "My bag ___ yesterday.",
+     "options": [
+      "was stolen",
+      "has stolen"
+     ],
+     "answer": "was stolen",
+     "de": "Meine Tasche wurde gestern gestohlen."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Sag es ohne die Person: Es zählt nur, was passiert ist.",
+     "en": "They built this house in 1920.",
+     "loesung": "This house was built in 1920.",
+     "de": "Dieses Haus wurde 1920 gebaut."
+    }
+   ],
+   "hinweis": "Nicht „The house became built“. Become heißt „etwas werden“: He became a teacher.",
+   "probe": "\\b(am|is|are|was|were|be|been)\\b \\w+"
+  },
+  {
+   "id": "indirekt",
+   "nr": 21,
+   "level": "B1",
+   "name": "She said (that) she was …",
+   "kurz": "Erzählen, was jemand gesagt hat",
+   "beispiel": {
+    "en": "She said she was tired.",
+    "de": "Sie sagte, sie sei müde."
+   },
+   "erklaerung": "Wenn du weitererzählst, was jemand gesagt hat, rutscht die Zeit meist einen Schritt zurück: is → was, will → would, can → could. Tell braucht eine Person (he told me), say nicht.",
+   "formen": "say (that) … · tell somebody (that) …\nam/is → was · have → had · will → would · can → could",
+   "beispiele": [
+    {
+     "en": "He told me he could help.",
+     "de": "Er sagte mir, er könne helfen."
+    },
+    {
+     "en": "They said they would come.",
+     "de": "Sie sagten, sie würden kommen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "He ___ me that he was ill.",
+     "options": [
+      "told",
+      "said"
+     ],
+     "answer": "told",
+     "de": "Er sagte mir, dass er krank sei."
+    },
+    {
+     "type": "choice",
+     "en": "“I will call you.” – She said she ___ call me.",
+     "options": [
+      "would",
+      "will to"
+     ],
+     "answer": "would",
+     "de": "„Ich rufe dich an.“ – Sie sagte, sie würde mich anrufen."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Erzähl es weiter: He said …",
+     "en": "“I am in London.”",
+     "loesung": "He said he was in London.",
+     "de": "Er sagte, er sei in London."
+    }
+   ],
+   "hinweis": "„He said me“ ist falsch. Es heißt „he told me“ oder „he said to me“.",
+   "probe": "\\b(said|told|asked|says)\\b"
+  },
+  {
+   "id": "past-perfect",
+   "nr": 22,
+   "level": "B1",
+   "name": "I had already left",
+   "kurz": "Noch früher als die Vergangenheit",
+   "beispiel": {
+    "en": "When we arrived, the train had already left.",
+    "de": "Als wir ankamen, war der Zug schon abgefahren."
+   },
+   "erklaerung": "Du erzählst in der Vergangenheit und springst noch einen Schritt weiter zurück. Wie „hatte gemacht“ oder „war gegangen“, auf Englisch immer mit had.",
+   "formen": "had (’d) + 3. Form\nVerneinung: hadn’t + 3. Form",
+   "beispiele": [
+    {
+     "en": "I had never seen snow before.",
+     "de": "Ich hatte vorher noch nie Schnee gesehen."
+    },
+    {
+     "en": "She was sad because she had lost her ring.",
+     "de": "Sie war traurig, weil sie ihren Ring verloren hatte."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I couldn’t get in because I ___ my key.",
+     "options": [
+      "had forgotten",
+      "was forgotten"
+     ],
+     "answer": "had forgotten",
+     "de": "Ich kam nicht rein, weil ich meinen Schlüssel vergessen hatte."
+    },
+    {
+     "type": "gap",
+     "en": "The film ___ already started when we came in.",
+     "answer": "had",
+     "de": "Der Film hatte schon angefangen, als wir hereinkamen.",
+     "loesung": "The film had already started when we came in."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "He",
+      "had",
+      "never",
+      "been",
+      "abroad",
+      "before."
+     ],
+     "de": "Er war vorher noch nie im Ausland gewesen."
+    }
+   ],
+   "hinweis": "Auch bei „war gegangen“ steht had: „He had gone“, nicht „He was gone home“.",
+   "probe": "\\bhad\\b|hadn't|'d\\b"
+  },
+  {
+   "id": "used-to",
+   "nr": 23,
+   "level": "B1",
+   "name": "I used to smoke",
+   "kurz": "Früher immer, heute nicht mehr",
+   "beispiel": {
+    "en": "We used to live in a small village.",
+    "de": "Früher haben wir in einem kleinen Dorf gewohnt."
+   },
+   "erklaerung": "Für Gewohnheiten und Zustände von früher, die heute anders sind. Ein eigenes Wort für „früher“ brauchst du dann nicht.\nAchtung: be used to + -ing ist etwas anderes, nämlich „gewohnt sein“.",
+   "formen": "used to + Grundform\nFrage: Did you use to …?\nVerneinung: I didn’t use to …",
+   "beispiele": [
+    {
+     "en": "I used to play the piano.",
+     "de": "Früher habe ich Klavier gespielt."
+    },
+    {
+     "en": "I’m used to getting up early.",
+     "de": "Ich bin es gewohnt, früh aufzustehen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "He ___ smoke, but he stopped.",
+     "options": [
+      "used to",
+      "use to"
+     ],
+     "answer": "used to",
+     "de": "Er hat früher geraucht, aber er hat aufgehört."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "There",
+      "used to",
+      "be",
+      "a cinema",
+      "here."
+     ],
+     "de": "Hier war früher ein Kino."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Sag es mit used to.",
+     "en": "When I was young, I walked to school every day.",
+     "loesung": "I used to walk to school every day.",
+     "de": "Früher bin ich jeden Tag zu Fuß zur Schule gegangen."
+    }
+   ],
+   "hinweis": "Nur für früher. „Normalerweise“ in der Gegenwart ist usually: „I usually walk to work“.",
+   "probe": "\\bused? to\\b"
+  },
+  {
+   "id": "relativ",
+   "nr": 24,
+   "level": "B1",
+   "name": "the man who …, the book that …",
+   "kurz": "Genauer beschreiben",
+   "beispiel": {
+    "en": "The woman who lives next door is a nurse.",
+    "de": "Die Frau, die nebenan wohnt, ist Krankenschwester."
+   },
+   "erklaerung": "Who für Menschen, which für Dinge, that geht oft für beides, where für Orte. Mit that oder which umschreibst du auch Wörter, die dir fehlen: „the thing that you open bottles with“.\nVor nötigen Nebensätzen steht kein Komma.",
+   "formen": "Person + who/that · Sache + which/that · Ort + where\nWeglassen möglich, wenn eine neue Person folgt: the book (that) I bought",
+   "beispiele": [
+    {
+     "en": "This is the book that I bought yesterday.",
+     "de": "Das ist das Buch, das ich gestern gekauft habe."
+    },
+    {
+     "en": "That’s the café where we met.",
+     "de": "Das ist das Café, in dem wir uns kennengelernt haben."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "The man ___ helped us was very kind.",
+     "options": [
+      "who",
+      "which"
+     ],
+     "answer": "who",
+     "de": "Der Mann, der uns geholfen hat, war sehr nett."
+    },
+    {
+     "type": "choice",
+     "en": "Is this the hotel ___ you stayed?",
+     "options": [
+      "where",
+      "which"
+     ],
+     "answer": "where",
+     "de": "Ist das das Hotel, in dem Sie übernachtet haben?"
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Mach aus zwei Sätzen einen.",
+     "en": "I have a friend. He lives in Leeds.",
+     "loesung": "I have a friend who lives in Leeds.",
+     "de": "Ich habe einen Freund, der in Leeds wohnt."
+    }
+   ],
+   "hinweis": "„Alles, was“ ist „everything that“, nicht „everything what“.",
+   "probe": "\\b(who|which|that|where|whose)\\b"
+  },
+  {
+   "id": "verbinden",
+   "nr": 25,
+   "level": "B1",
+   "name": "although, because, so, however",
+   "kurz": "Sätze verbinden",
+   "beispiel": {
+    "en": "Although it was cold, we went for a walk.",
+    "de": "Obwohl es kalt war, sind wir spazieren gegangen."
+   },
+   "erklaerung": "Mit diesen Wörtern klingt dein Englisch gleich flüssiger. Because + Satz, because of + Sache. Although + Satz, in spite of + Sache. However beginnt meist einen neuen Satz.",
+   "formen": "Grund: because, because of, so\nGegensatz: but, although, however, in spite of\nZweck: to / in order to",
+   "beispiele": [
+    {
+     "en": "We stayed in because of the rain.",
+     "de": "Wegen des Regens sind wir drinnen geblieben."
+    },
+    {
+     "en": "I was tired, so I went to bed.",
+     "de": "Ich war müde, also bin ich ins Bett gegangen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "We arrived late ___ the traffic.",
+     "options": [
+      "because of",
+      "because"
+     ],
+     "answer": "because of",
+     "de": "Wegen des Verkehrs kamen wir zu spät."
+    },
+    {
+     "type": "choice",
+     "en": "___ he is eighty, he goes swimming every day.",
+     "options": [
+      "Although",
+      "However"
+     ],
+     "answer": "Although",
+     "de": "Obwohl er achtzig ist, geht er jeden Tag schwimmen."
+    },
+    {
+     "type": "dialog",
+     "a": "Why did you go to the station?",
+     "options": [
+      "To buy a ticket.",
+      "For buy a ticket.",
+      "That I buy a ticket."
+     ],
+     "answer": "To buy a ticket.",
+     "de": "Warum warst du am Bahnhof? – Um eine Fahrkarte zu kaufen."
+    }
+   ],
+   "hinweis": "„Um zu“ ist nur to: „I went there to help“, nicht „for to help“.",
+   "probe": "\\b(although|because|so|however|though|spite|but|in order to)\\b"
+  },
+  {
+   "id": "should-have",
+   "nr": 26,
+   "level": "B1",
+   "name": "I should have asked",
+   "kurz": "Was besser gewesen wäre",
+   "beispiel": {
+    "en": "We should have taken an umbrella.",
+    "de": "Wir hätten einen Schirm mitnehmen sollen."
+   },
+   "erklaerung": "Rückblick: Es ist nicht so gelaufen. Should have = hätte sollen. Could have = hätte können. Mit if beschreibst du, was dann passiert wäre: If I had known, I would have called.",
+   "formen": "should have / could have + 3. Form\nIf + had + 3. Form, … would have + 3. Form",
+   "beispiele": [
+    {
+     "en": "You could have called me.",
+     "de": "Du hättest mich anrufen können."
+    },
+    {
+     "en": "If I had known, I would have waited.",
+     "de": "Wenn ich das gewusst hätte, hätte ich gewartet."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I feel sick. I shouldn’t ___ so much.",
+     "options": [
+      "have eaten",
+      "had eat"
+     ],
+     "answer": "have eaten",
+     "de": "Mir ist schlecht. Ich hätte nicht so viel essen sollen."
+    },
+    {
+     "type": "gap",
+     "en": "If I ___ known, I would have helped.",
+     "answer": "had",
+     "de": "Wenn ich es gewusst hätte, hätte ich geholfen.",
+     "loesung": "If I had known, I would have helped."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "You",
+      "should",
+      "have",
+      "told",
+      "me",
+      "earlier."
+     ],
+     "de": "Du hättest es mir früher sagen sollen."
+    }
+   ],
+   "hinweis": "Im if-Teil steht had, nicht would have: „If I had known“.",
+   "probe": "\\b(should|shouldn't|could|would)( not)? have\\b|\\b(should|could|would)'ve\\b"
+  },
+  {
+   "id": "phrasal",
+   "nr": 27,
+   "level": "B1",
+   "name": "turn off, pick up, find out",
+   "kurz": "Verben mit Zusatz",
+   "beispiel": {
+    "en": "Can you pick me up at the station?",
+    "de": "Kannst du mich am Bahnhof abholen?"
+   },
+   "erklaerung": "Ein kleines Wort ändert die Bedeutung des Verbs, ähnlich wie bei „ab-holen“ und „aus-schalten“. Ist das Objekt ein kurzes Wort wie it oder me, steht es in der Mitte: turn it off.",
+   "formen": "turn on/off = ein-/ausschalten · pick up = abholen, aufheben\nfind out = herausfinden · give up = aufgeben · look after = sich kümmern um\nlook forward to + -ing = sich freuen auf",
+   "beispiele": [
+    {
+     "en": "Please turn it off.",
+     "de": "Bitte schalte es aus."
+    },
+    {
+     "en": "I’m looking forward to seeing you.",
+     "de": "Ich freue mich darauf, dich zu sehen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "order",
+     "parts": [
+      "Could",
+      "you",
+      "turn",
+      "it",
+      "down,",
+      "please?"
+     ],
+     "de": "Könnten Sie es bitte leiser machen?"
+    },
+    {
+     "type": "choice",
+     "en": "We need to find ___ when the shop opens.",
+     "options": [
+      "out",
+      "up"
+     ],
+     "answer": "out",
+     "de": "Wir müssen herausfinden, wann der Laden öffnet."
+    },
+    {
+     "type": "choice",
+     "en": "I’m looking forward to ___ you.",
+     "options": [
+      "meeting",
+      "meet"
+     ],
+     "answer": "meeting",
+     "de": "Ich freue mich darauf, Sie kennenzulernen."
+    }
+   ],
+   "hinweis": "„Turn off it“ ist falsch, „turn it off“ und „turn off the light“ sind richtig.",
+   "probe": "\\b(turn|pick|find|give|look|put|get|go|come|take|set|run|break|wake|fill|check|grow|throw|bring|call|carry|slow|switch|try)\\w*\\b.*\\b(on|off|up|out|after|forward|down|in|away|back|over)\\b"
+  },
+  {
+   "id": "hoeflich",
+   "nr": 28,
+   "level": "B1",
+   "name": "Could you tell me where …?",
+   "kurz": "Höflich fragen, nachhaken",
+   "beispiel": {
+    "en": "Could you tell me where the station is?",
+    "de": "Könnten Sie mir sagen, wo der Bahnhof ist?"
+   },
+   "erklaerung": "Nach „Could you tell me“ oder „Do you know“ folgt normale Satzstellung, ohne do oder did.\nMit einem kurzen Anhängsel holst du dir Zustimmung, wie „nicht wahr?“: It’s nice, isn’t it?",
+   "formen": "Could you tell me / Do you know + Fragewort + Person + Verb\nJa/Nein-Frage: … if …\nAnhängsel: positiver Satz → verneint, verneinter Satz → positiv",
+   "beispiele": [
+    {
+     "en": "Do you know if this seat is free?",
+     "de": "Wissen Sie, ob dieser Platz frei ist?"
+    },
+    {
+     "en": "You’re from Germany, aren’t you?",
+     "de": "Sie kommen aus Deutschland, oder?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Can you tell me what time ___?",
+     "options": [
+      "it is",
+      "is it"
+     ],
+     "answer": "it is",
+     "de": "Können Sie mir sagen, wie spät es ist?"
+    },
+    {
+     "type": "choice",
+     "en": "It’s a lovely day, ___ it?",
+     "options": [
+      "isn’t",
+      "doesn’t"
+     ],
+     "answer": "isn’t",
+     "de": "Ein schöner Tag, nicht wahr?"
+    },
+    {
+     "type": "order",
+     "parts": [
+      "Do you know",
+      "if",
+      "the museum",
+      "is open",
+      "today?"
+     ],
+     "de": "Wissen Sie, ob das Museum heute geöffnet hat?"
+    }
+   ],
+   "hinweis": "Nicht „Do you know where is the station?“, sondern „… where the station is?“.",
+   "probe": "\\b(could|can|do|would) you\\b.*\\b(where|when|what|how|if|who|why|which|whether)\\b|n't (you|it|he|she|we|they|i)\\?|\\b(is|are|do|does|did|was|were|have|has|can|will) (you|it|he|she|we|they)\\?"
+  }
+ ]
+}

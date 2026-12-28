@@ -1,0 +1,353 @@
+{
+ "nr": 1,
+ "level": "A2",
+ "name": "Menschen kennenlernen",
+ "en": "Ferry to Dover",
+ "cando": "Du stellst dich vor, erzählst von Familie und Wohnort und hältst ein kurzes Gespräch in Gang.",
+ "dialog": {
+  "title": "An Deck",
+  "lines": [
+   {
+    "who": "Margaret",
+    "en": "Excuse me, is this seat free?",
+    "de": "Entschuldigung, ist dieser Platz frei?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, please sit down.",
+    "de": "Ja, setzen Sie sich bitte."
+   },
+   {
+    "who": "Margaret",
+    "en": "Thank you. Are you on holiday?",
+    "de": "Danke. Machen Sie Urlaub?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, I'm travelling around Britain for a few weeks.",
+    "de": "Ja, ich reise ein paar Wochen durch Großbritannien."
+   },
+   {
+    "who": "Margaret",
+    "en": "How lovely! Where are you from?",
+    "de": "Wie schön! Woher kommen Sie?"
+   },
+   {
+    "who": "You",
+    "en": "I'm from Germany. I live in a small town near the border.",
+    "de": "Ich komme aus Deutschland. Ich wohne in einer kleinen Stadt nahe der Grenze."
+   },
+   {
+    "who": "Margaret",
+    "en": "I'm from Dover. I've just visited my daughter in France.",
+    "de": "Ich bin aus Dover. Ich habe gerade meine Tochter in Frankreich besucht."
+   },
+   {
+    "who": "You",
+    "en": "That sounds nice. I have grown-up children too.",
+    "de": "Das klingt schön. Ich habe auch erwachsene Kinder."
+   },
+   {
+    "who": "Margaret",
+    "en": "Do they live nearby?",
+    "de": "Wohnen sie in der Nähe?"
+   },
+   {
+    "who": "You",
+    "en": "Not all of them, but we talk on the phone every week.",
+    "de": "Nicht alle, aber wir telefonieren jede Woche."
+   }
+  ],
+  "glossary": {
+   "seat": "Sitzplatz",
+   "holiday": "Urlaub",
+   "travelling around": "herumreisen",
+   "lovely": "schön, reizend",
+   "border": "Grenze",
+   "visited": "besucht",
+   "grown-up": "erwachsen",
+   "nearby": "in der Nähe",
+   "just": "gerade eben"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "border",
+    "de": "Grenze",
+    "ex": "We live close to the French border.",
+    "exDe": "Wir wohnen nahe an der französischen Grenze.",
+    "gap": "border"
+   },
+   {
+    "en": "nearby",
+    "de": "in der Nähe",
+    "ex": "Is there a bakery nearby?",
+    "exDe": "Gibt es eine Bäckerei in der Nähe?",
+    "gap": "nearby"
+   },
+   {
+    "en": "grown-up",
+    "de": "erwachsen",
+    "ex": "They have two grown-up sons.",
+    "exDe": "Sie haben zwei erwachsene Söhne.",
+    "gap": "grown-up"
+   },
+   {
+    "en": "neighbour",
+    "de": "Nachbar, Nachbarin",
+    "ex": "Our neighbour looks after the cat.",
+    "exDe": "Unsere Nachbarin kümmert sich um die Katze.",
+    "gap": "neighbour"
+   },
+   {
+    "en": "to introduce",
+    "de": "vorstellen",
+    "ex": "May I introduce my wife?",
+    "exDe": "Darf ich meine Frau vorstellen?",
+    "gap": "introduce"
+   },
+   {
+    "en": "to look forward to",
+    "de": "sich freuen auf",
+    "ex": "I look forward to the trip.",
+    "exDe": "Ich freue mich auf die Reise.",
+    "gap": "look forward to"
+   }
+  ],
+  [
+   {
+    "en": "relative",
+    "de": "Verwandter, Verwandte",
+    "ex": "Most of my relatives live in the north.",
+    "exDe": "Die meisten meiner Verwandten leben im Norden.",
+    "gap": "relatives"
+   },
+   {
+    "en": "to grow up",
+    "de": "aufwachsen",
+    "ex": "I grew up in a village.",
+    "exDe": "Ich bin in einem Dorf aufgewachsen.",
+    "gap": "grew up"
+   },
+   {
+    "en": "to retire",
+    "de": "in Rente gehen",
+    "ex": "He wants to retire next year.",
+    "exDe": "Er will nächstes Jahr in Rente gehen.",
+    "gap": "retire"
+   },
+   {
+    "en": "to get to know",
+    "de": "kennenlernen",
+    "ex": "I got to know her at work.",
+    "exDe": "Ich habe sie bei der Arbeit kennengelernt.",
+    "gap": "got to know"
+   },
+   {
+    "en": "quiet",
+    "de": "ruhig, still",
+    "ex": "It is a quiet street with old trees.",
+    "exDe": "Es ist eine ruhige Straße mit alten Bäumen.",
+    "gap": "quiet"
+   },
+   {
+    "en": "to belong to",
+    "de": "gehören",
+    "ex": "This bag belongs to my friend.",
+    "exDe": "Diese Tasche gehört meinem Freund.",
+    "gap": "belongs to"
+   }
+  ],
+  [
+   {
+    "en": "to keep in touch",
+    "de": "in Kontakt bleiben",
+    "ex": "Let's keep in touch!",
+    "exDe": "Lass uns in Kontakt bleiben!",
+    "gap": "keep in touch"
+   },
+   {
+    "en": "to have in common",
+    "de": "gemeinsam haben",
+    "ex": "We have a lot in common.",
+    "exDe": "Wir haben viel gemeinsam.",
+    "gap": "in common"
+   },
+   {
+    "en": "to get married",
+    "de": "heiraten",
+    "ex": "They got married in May.",
+    "exDe": "Sie haben im Mai geheiratet.",
+    "gap": "got married"
+   },
+   {
+    "en": "polite",
+    "de": "höflich",
+    "ex": "The staff were very polite.",
+    "exDe": "Das Personal war sehr höflich.",
+    "gap": "polite"
+   },
+   {
+    "en": "to guess",
+    "de": "raten, vermuten",
+    "ex": "Can you guess my age?",
+    "exDe": "Kannst du mein Alter erraten?",
+    "gap": "guess"
+   },
+   {
+    "en": "a few",
+    "de": "ein paar, einige",
+    "ex": "I know a few words of French.",
+    "exDe": "Ich kann ein paar Wörter Französisch.",
+    "gap": "a few"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "An Deck",
+  "gaps": [
+   [
+    0,
+    "seat"
+   ],
+   [
+    2,
+    "holiday"
+   ],
+   [
+    3,
+    "travelling"
+   ],
+   [
+    5,
+    "near"
+   ],
+   [
+    6,
+    "visited"
+   ],
+   [
+    7,
+    "grown-up"
+   ],
+   [
+    8,
+    "nearby"
+   ],
+   [
+    9,
+    "phone"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I ___ in a small village.",
+   "options": [
+    "grew up",
+    "raised"
+   ],
+   "answer": "grew up",
+   "de": "Ich bin in einem kleinen Dorf aufgewachsen."
+  },
+  {
+   "en": "We both like walking. We have a lot in ___.",
+   "options": [
+    "common",
+    "together"
+   ],
+   "answer": "common",
+   "de": "Wir gehen beide gern wandern. Wir haben viel gemeinsam."
+  },
+  {
+   "en": "I got to ___ my wife at a party.",
+   "options": [
+    "know",
+    "learn"
+   ],
+   "answer": "know",
+   "de": "Ich habe meine Frau auf einer Feier kennengelernt."
+  },
+  {
+   "en": "This suitcase ___ to me.",
+   "options": [
+    "belongs",
+    "hears"
+   ],
+   "answer": "belongs",
+   "de": "Dieser Koffer gehört mir."
+  }
+ ],
+ "shadowing": [
+  3,
+  5,
+  9
+ ],
+ "talk": {
+  "de": "Stell dich vor: Woher kommst du, wer gehört zu deiner Familie, was machst du gern?",
+  "en": "Who are you? Where do you live? Tell me about your family and what you like doing."
+ },
+ "speak": {
+  "situation": "Auf der Fähre setzt sich Margaret neben dich und möchte ins Gespräch kommen.",
+  "situationEn": "You are Margaret from Dover, sitting next to me on the ferry. You want to have a friendly chat: where I am from, my family, my trip.",
+  "turns": [
+   {
+    "q": "Hello! Where are you from?",
+    "qDe": "Hallo! Woher kommen Sie?",
+    "hint": "Land und Wohnort, dazu ein Satz über den Ort",
+    "model": "I'm from Germany. I live in a small town in the west. It's quiet, but I like it."
+   },
+   {
+    "q": "Do you have any family?",
+    "qDe": "Haben Sie Familie?",
+    "hint": "Wer gehört dazu, wo leben sie?",
+    "model": "Yes, I do. I have grown-up children. One of them lives nearby."
+   },
+   {
+    "q": "Is this your first trip to Britain?",
+    "qDe": "Ist das Ihre erste Reise nach Großbritannien?",
+    "hint": "Ja oder nein, und worauf du dich freust",
+    "model": "No, I was in London many years ago. I look forward to seeing Scotland."
+   },
+   {
+    "q": "What do you like doing at home?",
+    "qDe": "Was machen Sie zu Hause gern?",
+    "hint": "Zwei Dinge, die du gern machst",
+    "model": "I like working in the garden, and I enjoy reading in the evening."
+   },
+   {
+    "q": "It was lovely to meet you!",
+    "qDe": "Es war schön, Sie kennenzulernen!",
+    "hint": "Freundlich verabschieden",
+    "model": "It was nice to meet you too. Have a good journey home!"
+   }
+  ],
+  "check": [
+   "Ich konnte sagen, woher ich komme.",
+   "Ich konnte von meiner Familie erzählen.",
+   "Ich habe die Fragen beim ersten oder zweiten Hören verstanden.",
+   "Ich konnte sagen, was ich gern mache.",
+   "Ich konnte mich freundlich verabschieden."
+  ]
+ },
+ "postcard": {
+  "place": "Dover",
+  "en": "Welcome to England! The white cliffs are even more beautiful in the morning. Take your time and enjoy the journey. Margaret",
+  "de": "Willkommen in England! Die weißen Klippen sind morgens noch schöner. Lassen Sie sich Zeit und genießen Sie die Reise. Margaret",
+  "words": [
+   {
+    "en": "cliff",
+    "de": "Klippe"
+   },
+   {
+    "en": "even more",
+    "de": "noch mehr"
+   },
+   {
+    "en": "take your time",
+    "de": "lass dir Zeit"
+   }
+  ]
+ }
+}

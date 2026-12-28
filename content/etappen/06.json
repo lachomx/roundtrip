@@ -1,0 +1,355 @@
+{
+ "nr": 6,
+ "level": "B1",
+ "name": "Einkaufen und umtauschen",
+ "en": "Newcastle",
+ "cando": "Du beschreibst, was du suchst, vergleichst Angebote und tauschst etwas um.",
+ "dialog": {
+  "title": "Der kaputte Reißverschluss",
+  "lines": [
+   {
+    "who": "Assistant",
+    "en": "Hello, can I help you at all?",
+    "de": "Hallo, kann ich Ihnen helfen?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, I bought this jacket yesterday, but the zip is broken.",
+    "de": "Ja, ich habe diese Jacke gestern gekauft, aber der Reißverschluss ist kaputt."
+   },
+   {
+    "who": "Assistant",
+    "en": "I'm sorry about that. Have you got the receipt?",
+    "de": "Das tut mir leid. Haben Sie den Kassenbon?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, here it is. I'd like to exchange it, if possible.",
+    "de": "Ja, hier ist er. Ich möchte sie umtauschen, wenn das geht."
+   },
+   {
+    "who": "Assistant",
+    "en": "I'm afraid we've sold out of this one in your size.",
+    "de": "Leider ist diese in Ihrer Größe ausverkauft."
+   },
+   {
+    "who": "You",
+    "en": "In that case, could I have my money back?",
+    "de": "Könnte ich in dem Fall mein Geld zurückbekommen?"
+   },
+   {
+    "who": "Assistant",
+    "en": "Of course. Or you could try this one. It's warmer and slightly cheaper.",
+    "de": "Natürlich. Oder Sie probieren diese an. Sie ist wärmer und etwas günstiger."
+   },
+   {
+    "who": "You",
+    "en": "It looks good. May I try it on?",
+    "de": "Sie sieht gut aus. Darf ich sie anprobieren?"
+   },
+   {
+    "who": "Assistant",
+    "en": "Sure, the changing rooms are over there.",
+    "de": "Klar, die Umkleidekabinen sind dort drüben."
+   },
+   {
+    "who": "You",
+    "en": "It fits perfectly. I'll take it.",
+    "de": "Sie passt perfekt. Ich nehme sie."
+   }
+  ],
+  "glossary": {
+   "zip": "Reißverschluss",
+   "broken": "kaputt",
+   "receipt": "Kassenbon",
+   "exchange": "umtauschen",
+   "sold out": "ausverkauft",
+   "size": "Größe",
+   "in that case": "in dem Fall",
+   "slightly": "etwas, leicht",
+   "try it on": "anprobieren",
+   "changing rooms": "Umkleidekabinen",
+   "fits": "passt"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to exchange",
+    "de": "umtauschen",
+    "ex": "I would like to exchange these shoes.",
+    "exDe": "Ich möchte diese Schuhe umtauschen.",
+    "gap": "exchange"
+   },
+   {
+    "en": "to try on",
+    "de": "anprobieren",
+    "ex": "Can I try on the blue one?",
+    "exDe": "Kann ich die blaue anprobieren?",
+    "gap": "try on"
+   },
+   {
+    "en": "to fit",
+    "de": "passen (Größe)",
+    "ex": "These trousers do not fit me.",
+    "exDe": "Diese Hose passt mir nicht.",
+    "gap": "fit"
+   },
+   {
+    "en": "to suit",
+    "de": "stehen, passen zu",
+    "ex": "That colour suits you.",
+    "exDe": "Die Farbe steht dir.",
+    "gap": "suits"
+   },
+   {
+    "en": "size",
+    "de": "Größe",
+    "ex": "Do you have this in a larger size?",
+    "exDe": "Haben Sie das in einer größeren Größe?",
+    "gap": "size"
+   },
+   {
+    "en": "sold out",
+    "de": "ausverkauft",
+    "ex": "The tickets are sold out.",
+    "exDe": "Die Karten sind ausverkauft.",
+    "gap": "sold out"
+   }
+  ],
+  [
+   {
+    "en": "to afford",
+    "de": "sich leisten",
+    "ex": "I cannot afford a new car.",
+    "exDe": "Ich kann mir kein neues Auto leisten.",
+    "gap": "afford"
+   },
+   {
+    "en": "bargain",
+    "de": "Schnäppchen",
+    "ex": "This coat was a real bargain.",
+    "exDe": "Dieser Mantel war ein echtes Schnäppchen.",
+    "gap": "bargain"
+   },
+   {
+    "en": "refund",
+    "de": "Rückerstattung",
+    "ex": "They gave me a full refund.",
+    "exDe": "Sie haben mir den vollen Preis erstattet.",
+    "gap": "refund"
+   },
+   {
+    "en": "quality",
+    "de": "Qualität",
+    "ex": "The quality is better than the price.",
+    "exDe": "Die Qualität ist besser als der Preis.",
+    "gap": "quality"
+   },
+   {
+    "en": "to spend",
+    "de": "ausgeben (Geld); verbringen",
+    "ex": "I spent too much money.",
+    "exDe": "Ich habe zu viel Geld ausgegeben.",
+    "gap": "spent"
+   },
+   {
+    "en": "discount",
+    "de": "Rabatt",
+    "ex": "Is there a discount for older people?",
+    "exDe": "Gibt es einen Rabatt für ältere Menschen?",
+    "gap": "discount"
+   }
+  ],
+  [
+   {
+    "en": "to return",
+    "de": "zurückgeben; zurückkehren",
+    "ex": "You can return it within thirty days.",
+    "exDe": "Sie können es innerhalb von dreißig Tagen zurückgeben.",
+    "gap": "return"
+   },
+   {
+    "en": "useful",
+    "de": "nützlich",
+    "ex": "A small knife is always useful.",
+    "exDe": "Ein kleines Messer ist immer nützlich.",
+    "gap": "useful"
+   },
+   {
+    "en": "to look for",
+    "de": "suchen",
+    "ex": "I am looking for a present.",
+    "exDe": "Ich suche ein Geschenk.",
+    "gap": "looking for"
+   },
+   {
+    "en": "present",
+    "de": "Geschenk",
+    "ex": "She wrapped the present in blue paper.",
+    "exDe": "Sie packte das Geschenk in blaues Papier ein.",
+    "gap": "present"
+   },
+   {
+    "en": "wool",
+    "de": "Wolle",
+    "ex": "Is this jumper made of wool?",
+    "exDe": "Ist dieser Pullover aus Wolle?",
+    "gap": "wool"
+   },
+   {
+    "en": "cash",
+    "de": "Bargeld",
+    "ex": "Do you take cash?",
+    "exDe": "Nehmen Sie Bargeld?",
+    "gap": "cash"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Der kaputte Reißverschluss",
+  "gaps": [
+   [
+    1,
+    "broken"
+   ],
+   [
+    2,
+    "receipt"
+   ],
+   [
+    3,
+    "exchange"
+   ],
+   [
+    4,
+    "sold out"
+   ],
+   [
+    5,
+    "money back"
+   ],
+   [
+    6,
+    "cheaper"
+   ],
+   [
+    7,
+    "try"
+   ],
+   [
+    9,
+    "fits"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "The jacket is too small. It does not ___.",
+   "options": [
+    "fit",
+    "suit"
+   ],
+   "answer": "fit",
+   "de": "Die Jacke ist zu klein. Sie passt nicht."
+  },
+  {
+   "en": "Blue is your colour. It really ___ you.",
+   "options": [
+    "suits",
+    "fits"
+   ],
+   "answer": "suits",
+   "de": "Blau ist deine Farbe. Es steht dir wirklich."
+  },
+  {
+   "en": "It is broken. I would like a ___.",
+   "options": [
+    "refund",
+    "receipt"
+   ],
+   "answer": "refund",
+   "de": "Es ist kaputt. Ich möchte mein Geld zurück."
+  },
+  {
+   "en": "We ___ fifty pounds on presents.",
+   "options": [
+    "spent",
+    "gave out"
+   ],
+   "answer": "spent",
+   "de": "Wir haben fünfzig Pfund für Geschenke ausgegeben."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  5
+ ],
+ "talk": {
+  "de": "Erzähl von etwas, das du gekauft hast und das nicht gehalten hat, was es versprach.",
+  "en": "Tell me about something you bought that was a disappointment."
+ },
+ "speak": {
+  "situation": "Der Reißverschluss deiner neuen Jacke ist kaputt. Du gehst zurück in den Laden.",
+  "situationEn": "You are a shop assistant in Newcastle. I bring back a jacket with a broken zip. First offer an exchange, then another jacket.",
+  "turns": [
+   {
+    "q": "Hello, how can I help you?",
+    "qDe": "Hallo, wie kann ich Ihnen helfen?",
+    "hint": "Sag, was du wann gekauft hast und was kaputt ist",
+    "model": "I bought this jacket here two days ago, but the zip is broken."
+   },
+   {
+    "q": "Oh dear. Do you have the receipt?",
+    "qDe": "Oje. Haben Sie den Kassenbon?",
+    "hint": "Du hast ihn. Sag, was du möchtest",
+    "model": "Yes, I have. I'd like to exchange it, please."
+   },
+   {
+    "q": "We don't have your size any more. What about this green one?",
+    "qDe": "Ihre Größe haben wir nicht mehr. Wie wäre es mit dieser grünen?",
+    "hint": "Vergleiche: Farbe, Preis oder Qualität",
+    "model": "It's nice, but it's more expensive than mine. Do you have a cheaper one?"
+   },
+   {
+    "q": "This one is on sale. Would you like to try it on?",
+    "qDe": "Diese ist im Angebot. Möchten Sie sie anprobieren?",
+    "hint": "Ja, und frag nach der Umkleide",
+    "model": "Yes, please. Where are the changing rooms?"
+   },
+   {
+    "q": "How does it fit?",
+    "qDe": "Wie passt sie?",
+    "hint": "Sag, ob sie passt, und entscheide dich",
+    "model": "It fits very well and it's warm. I'll take it."
+   }
+  ],
+  "check": [
+   "Ich konnte das Problem mit der Jacke erklären.",
+   "Ich konnte sagen, was ich möchte (umtauschen, Geld zurück).",
+   "Ich konnte zwei Dinge vergleichen.",
+   "Ich habe „fit“ und „suit“ richtig benutzt.",
+   "Ich konnte mich entscheiden (I’ll take it)."
+  ]
+ },
+ "postcard": {
+  "place": "Newcastle",
+  "en": "People here are friendly, but the accent is hard, even for us! If you do not understand somebody, just smile and ask again. Emma",
+  "de": "Die Leute hier sind freundlich, aber der Akzent ist schwer, sogar für uns! Wenn du jemanden nicht verstehst, lächle einfach und frag noch einmal. Emma",
+  "words": [
+   {
+    "en": "accent",
+    "de": "Akzent"
+   },
+   {
+    "en": "even for us",
+    "de": "sogar für uns"
+   },
+   {
+    "en": "to smile",
+    "de": "lächeln"
+   }
+  ]
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "nr": 10,
+ "level": "B1",
+ "name": "Meinungen und Nachrichten",
+ "en": "Belfast",
+ "cando": "Du sagst deine Meinung, begründest sie und widersprichst freundlich.",
+ "dialog": {
+  "title": "Zeitung beim Frühstück",
+  "lines": [
+   {
+    "who": "Declan",
+    "en": "Have you read this? They want to ban cars from the city centre.",
+    "de": "Haben Sie das gelesen? Sie wollen Autos aus der Innenstadt verbannen."
+   },
+   {
+    "who": "You",
+    "en": "Yes, I saw it on the news. I think it's a good idea.",
+    "de": "Ja, ich habe es in den Nachrichten gesehen. Ich halte das für eine gute Idee."
+   },
+   {
+    "who": "Declan",
+    "en": "Do you? I'm not so sure. What about older people?",
+    "de": "Ja? Ich bin nicht so sicher. Was ist mit älteren Leuten?"
+   },
+   {
+    "who": "You",
+    "en": "That's a good point. There should be more buses, though.",
+    "de": "Das ist ein gutes Argument. Aber dann sollte es mehr Busse geben."
+   },
+   {
+    "who": "Declan",
+    "en": "The buses are already full, and they're expensive.",
+    "de": "Die Busse sind schon voll, und sie sind teuer."
+   },
+   {
+    "who": "You",
+    "en": "I see what you mean. In my town, the bus is free on Saturdays.",
+    "de": "Ich verstehe, was Sie meinen. In meiner Stadt ist der Bus samstags kostenlos."
+   },
+   {
+    "who": "Declan",
+    "en": "Is that so? And does it work?",
+    "de": "Ach ja? Und funktioniert das?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, although some shopkeepers were against it at first.",
+    "de": "Ja, obwohl einige Ladenbesitzer anfangs dagegen waren."
+   },
+   {
+    "who": "Declan",
+    "en": "Well, maybe I should change my mind.",
+    "de": "Na ja, vielleicht sollte ich meine Meinung ändern."
+   }
+  ],
+  "glossary": {
+   "ban": "verbieten",
+   "city centre": "Innenstadt",
+   "news": "Nachrichten",
+   "sure": "sicher",
+   "point": "Argument, Punkt",
+   "though": "allerdings, aber",
+   "already": "schon",
+   "mean": "meinen",
+   "free": "kostenlos",
+   "although": "obwohl",
+   "shopkeepers": "Ladenbesitzer",
+   "against": "gegen",
+   "change my mind": "meine Meinung ändern"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "opinion",
+    "de": "Meinung",
+    "ex": "In my opinion, it is too expensive.",
+    "exDe": "Meiner Meinung nach ist es zu teuer.",
+    "gap": "opinion"
+   },
+   {
+    "en": "to agree",
+    "de": "zustimmen",
+    "ex": "I agree with you.",
+    "exDe": "Ich stimme Ihnen zu.",
+    "gap": "agree"
+   },
+   {
+    "en": "although",
+    "de": "obwohl",
+    "ex": "We went out although it was raining.",
+    "exDe": "Wir gingen raus, obwohl es regnete.",
+    "gap": "although"
+   },
+   {
+    "en": "to change your mind",
+    "de": "seine Meinung ändern",
+    "ex": "I have changed my mind.",
+    "exDe": "Ich habe meine Meinung geändert.",
+    "gap": "changed my mind"
+   },
+   {
+    "en": "to ban",
+    "de": "verbieten",
+    "ex": "They banned smoking in restaurants.",
+    "exDe": "Sie haben das Rauchen in Restaurants verboten.",
+    "gap": "banned"
+   },
+   {
+    "en": "news",
+    "de": "Nachrichten",
+    "ex": "The news is on at eight.",
+    "exDe": "Die Nachrichten kommen um acht.",
+    "gap": "news"
+   }
+  ],
+  [
+   {
+    "en": "environment",
+    "de": "Umwelt",
+    "ex": "We must protect the environment.",
+    "exDe": "Wir müssen die Umwelt schützen.",
+    "gap": "environment"
+   },
+   {
+    "en": "reason",
+    "de": "Grund",
+    "ex": "There are two reasons for that.",
+    "exDe": "Dafür gibt es zwei Gründe.",
+    "gap": "reasons"
+   },
+   {
+    "en": "advantage",
+    "de": "Vorteil",
+    "ex": "The big advantage is the price.",
+    "exDe": "Der große Vorteil ist der Preis.",
+    "gap": "advantage"
+   },
+   {
+    "en": "to increase",
+    "de": "steigen, erhöhen",
+    "ex": "Prices have increased again.",
+    "exDe": "Die Preise sind wieder gestiegen.",
+    "gap": "increased"
+   },
+   {
+    "en": "government",
+    "de": "Regierung",
+    "ex": "The government has a new plan.",
+    "exDe": "Die Regierung hat einen neuen Plan.",
+    "gap": "government"
+   },
+   {
+    "en": "to solve",
+    "de": "lösen",
+    "ex": "That does not solve the problem.",
+    "exDe": "Das löst das Problem nicht.",
+    "gap": "solve"
+   }
+  ],
+  [
+   {
+    "en": "however",
+    "de": "jedoch, aber",
+    "ex": "It is small. However, it is cheap.",
+    "exDe": "Es ist klein. Es ist jedoch günstig.",
+    "gap": "However"
+   },
+   {
+    "en": "to support",
+    "de": "unterstützen",
+    "ex": "I support the idea.",
+    "exDe": "Ich unterstütze die Idee.",
+    "gap": "support"
+   },
+   {
+    "en": "to argue",
+    "de": "streiten; argumentieren",
+    "ex": "They argue about money.",
+    "exDe": "Sie streiten über Geld.",
+    "gap": "argue"
+   },
+   {
+    "en": "fair",
+    "de": "gerecht",
+    "ex": "That is not fair.",
+    "exDe": "Das ist nicht gerecht.",
+    "gap": "fair"
+   },
+   {
+    "en": "to affect",
+    "de": "betreffen, sich auswirken auf",
+    "ex": "The strike affects many people.",
+    "exDe": "Der Streik betrifft viele Menschen.",
+    "gap": "affects"
+   },
+   {
+    "en": "society",
+    "de": "Gesellschaft",
+    "ex": "Our society is getting older.",
+    "exDe": "Unsere Gesellschaft wird älter.",
+    "gap": "society"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Zeitung beim Frühstück",
+  "gaps": [
+   [
+    0,
+    "ban"
+   ],
+   [
+    1,
+    "news"
+   ],
+   [
+    2,
+    "sure"
+   ],
+   [
+    3,
+    "point"
+   ],
+   [
+    3,
+    "though"
+   ],
+   [
+    5,
+    "mean"
+   ],
+   [
+    7,
+    "although"
+   ],
+   [
+    8,
+    "mind"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I ___ with you.",
+   "options": [
+    "agree",
+    "am agree"
+   ],
+   "answer": "agree",
+   "de": "Ich stimme dir zu."
+  },
+  {
+   "en": "In my ___, that is not fair.",
+   "options": [
+    "opinion",
+    "meaning"
+   ],
+   "answer": "opinion",
+   "de": "Meiner Meinung nach ist das nicht gerecht."
+  },
+  {
+   "en": "___ it was late, we stayed.",
+   "options": [
+    "Although",
+    "However"
+   ],
+   "answer": "Although",
+   "de": "Obwohl es spät war, sind wir geblieben."
+  },
+  {
+   "en": "The news ___ good today.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": "is",
+   "de": "Die Nachrichten sind heute gut."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  7
+ ],
+ "talk": {
+  "de": "Autofreie Innenstädte: Was spricht dafür, was dagegen? Was denkst du?",
+  "en": "City centres without cars: what are the advantages and disadvantages? What do you think?"
+ },
+ "speak": {
+  "situation": "Beim Frühstück in Belfast diskutierst du mit Declan über einen Zeitungsartikel.",
+  "situationEn": "You are Declan from Belfast. We are talking about a newspaper article: cars should be banned from the city centre. You disagree with me in a friendly way.",
+  "turns": [
+   {
+    "q": "What do you think about banning cars from the city centre?",
+    "qDe": "Was halten Sie davon, Autos aus der Innenstadt zu verbannen?",
+    "hint": "Meinung und ein Grund",
+    "model": "In my opinion, it's a good idea because the air would be cleaner."
+   },
+   {
+    "q": "But how will people do their shopping?",
+    "qDe": "Aber wie sollen die Leute einkaufen?",
+    "hint": "Verständnis zeigen und eine Lösung nennen",
+    "model": "I see what you mean. But they could take the bus if it were cheaper."
+   },
+   {
+    "q": "Is it different in your town?",
+    "qDe": "Ist das in Ihrer Stadt anders?",
+    "hint": "Wie ist es bei dir?",
+    "model": "There are still many cars, although we have good bus connections."
+   },
+   {
+    "q": "Do you follow the news every day?",
+    "qDe": "Verfolgen Sie jeden Tag die Nachrichten?",
+    "hint": "Wie informierst du dich?",
+    "model": "Yes, I read the newspaper in the morning, but I don't watch the news before bed."
+   },
+   {
+    "q": "So, have I changed your mind?",
+    "qDe": "Habe ich Sie also umgestimmt?",
+    "hint": "Freundlich antworten: ja, nein oder teilweise",
+    "model": "Not completely, but you made some good points."
+   }
+  ],
+  "check": [
+   "Ich konnte meine Meinung sagen.",
+   "Ich konnte sie begründen.",
+   "Ich konnte freundlich widersprechen.",
+   "Ich konnte von meiner Stadt erzählen.",
+   "Ich habe Declans Argumente verstanden."
+  ]
+ },
+ "postcard": {
+  "place": "Belfast",
+  "en": "Declan told everybody about your discussion! People here love a good argument, as long as there is tea afterwards. Emma",
+  "de": "Declan hat allen von eurer Diskussion erzählt! Die Leute hier lieben ein gutes Streitgespräch, solange es danach Tee gibt. Emma",
+  "words": [
+   {
+    "en": "everybody",
+    "de": "alle"
+   },
+   {
+    "en": "as long as",
+    "de": "solange"
+   },
+   {
+    "en": "afterwards",
+    "de": "danach"
+   }
+  ]
+ }
+}

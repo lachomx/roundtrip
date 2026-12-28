@@ -1,0 +1,350 @@
+{
+ "nr": 8,
+ "level": "B1",
+ "name": "Arbeit und Lebenslauf",
+ "en": "Glasgow",
+ "cando": "Du erzählst von deinem Beruf, von früher und von Veränderungen.",
+ "dialog": {
+  "title": "Im Zug nach Glasgow",
+  "lines": [
+   {
+    "who": "Callum",
+    "en": "So, what do you do for a living?",
+    "de": "Und was machen Sie beruflich?"
+   },
+   {
+    "who": "You",
+    "en": "I've worked in the same company for over twenty years.",
+    "de": "Ich arbeite seit über zwanzig Jahren in derselben Firma."
+   },
+   {
+    "who": "Callum",
+    "en": "Really? You must be very experienced. Do you still enjoy it?",
+    "de": "Wirklich? Dann müssen Sie sehr erfahren sein. Macht es Ihnen noch Spaß?"
+   },
+   {
+    "who": "You",
+    "en": "Most of the time. I like my colleagues, but the job has changed a lot.",
+    "de": "Meistens. Ich mag meine Kollegen, aber die Arbeit hat sich sehr verändert."
+   },
+   {
+    "who": "Callum",
+    "en": "In what way?",
+    "de": "Inwiefern?"
+   },
+   {
+    "who": "You",
+    "en": "We used to do everything on paper. Now it's all on the computer.",
+    "de": "Früher haben wir alles auf Papier gemacht. Jetzt läuft alles am Computer."
+   },
+   {
+    "who": "Callum",
+    "en": "Same here. I used to be a teacher, but I run a small café now.",
+    "de": "Bei mir auch. Ich war früher Lehrer, aber jetzt führe ich ein kleines Café."
+   },
+   {
+    "who": "You",
+    "en": "That's a big change! Why did you decide to do that?",
+    "de": "Das ist eine große Veränderung! Warum haben Sie sich dafür entschieden?"
+   },
+   {
+    "who": "Callum",
+    "en": "I wanted to be my own boss. It's hard work, but I've never regretted it.",
+    "de": "Ich wollte mein eigener Chef sein. Es ist harte Arbeit, aber ich habe es nie bereut."
+   }
+  ],
+  "glossary": {
+   "for a living": "beruflich",
+   "company": "Firma",
+   "experienced": "erfahren",
+   "enjoy": "genießen, Spaß haben an",
+   "colleagues": "Kollegen",
+   "changed": "verändert",
+   "used to": "früher (tat man)",
+   "run": "führen, betreiben",
+   "decide": "entscheiden",
+   "boss": "Chef",
+   "regretted": "bereut"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "colleague",
+    "de": "Kollege, Kollegin",
+    "ex": "My colleagues are helpful.",
+    "exDe": "Meine Kollegen sind hilfsbereit.",
+    "gap": "colleagues"
+   },
+   {
+    "en": "experienced",
+    "de": "erfahren",
+    "ex": "She is an experienced driver.",
+    "exDe": "Sie ist eine erfahrene Fahrerin.",
+    "gap": "experienced"
+   },
+   {
+    "en": "to decide",
+    "de": "entscheiden",
+    "ex": "We decided to stay longer.",
+    "exDe": "Wir haben beschlossen, länger zu bleiben.",
+    "gap": "decided"
+   },
+   {
+    "en": "company",
+    "de": "Firma",
+    "ex": "The company has two hundred workers.",
+    "exDe": "Die Firma hat zweihundert Beschäftigte.",
+    "gap": "company"
+   },
+   {
+    "en": "to earn",
+    "de": "verdienen",
+    "ex": "He earns more than before.",
+    "exDe": "Er verdient mehr als früher.",
+    "gap": "earns"
+   },
+   {
+    "en": "to regret",
+    "de": "bereuen",
+    "ex": "I have never regretted it.",
+    "exDe": "Ich habe es nie bereut.",
+    "gap": "regretted"
+   }
+  ],
+  [
+   {
+    "en": "to apply for",
+    "de": "sich bewerben um",
+    "ex": "She applied for a new job.",
+    "exDe": "Sie hat sich um eine neue Stelle beworben.",
+    "gap": "applied for"
+   },
+   {
+    "en": "skill",
+    "de": "Fähigkeit",
+    "ex": "Listening is an important skill.",
+    "exDe": "Zuhören ist eine wichtige Fähigkeit.",
+    "gap": "skill"
+   },
+   {
+    "en": "to be responsible for",
+    "de": "verantwortlich sein für",
+    "ex": "I was responsible for the accounts.",
+    "exDe": "Ich war für die Buchhaltung verantwortlich.",
+    "gap": "responsible for"
+   },
+   {
+    "en": "meeting",
+    "de": "Besprechung",
+    "ex": "The meeting lasted two hours.",
+    "exDe": "Die Besprechung dauerte zwei Stunden.",
+    "gap": "meeting"
+   },
+   {
+    "en": "to manage",
+    "de": "schaffen; leiten",
+    "ex": "How do you manage all that work?",
+    "exDe": "Wie schaffst du die ganze Arbeit?",
+    "gap": "manage"
+   },
+   {
+    "en": "part-time",
+    "de": "in Teilzeit",
+    "ex": "She works part-time in a shop.",
+    "exDe": "Sie arbeitet in Teilzeit in einem Laden.",
+    "gap": "part-time"
+   }
+  ],
+  [
+   {
+    "en": "to improve",
+    "de": "verbessern, besser werden",
+    "ex": "My English has improved.",
+    "exDe": "Mein Englisch ist besser geworden.",
+    "gap": "improved"
+   },
+   {
+    "en": "to get used to",
+    "de": "sich gewöhnen an",
+    "ex": "You get used to the noise.",
+    "exDe": "Man gewöhnt sich an den Lärm.",
+    "gap": "get used to"
+   },
+   {
+    "en": "training",
+    "de": "Ausbildung, Schulung",
+    "ex": "My training took three years.",
+    "exDe": "Meine Ausbildung dauerte drei Jahre.",
+    "gap": "training"
+   },
+   {
+    "en": "proud",
+    "de": "stolz",
+    "ex": "I am proud of my children.",
+    "exDe": "Ich bin stolz auf meine Kinder.",
+    "gap": "proud"
+   },
+   {
+    "en": "challenge",
+    "de": "Herausforderung",
+    "ex": "The new job was a challenge.",
+    "exDe": "Die neue Stelle war eine Herausforderung.",
+    "gap": "challenge"
+   },
+   {
+    "en": "to be in charge",
+    "de": "die Leitung haben",
+    "ex": "Who is in charge here?",
+    "exDe": "Wer hat hier die Leitung?",
+    "gap": "in charge"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Im Zug nach Glasgow",
+  "gaps": [
+   [
+    0,
+    "living"
+   ],
+   [
+    1,
+    "for"
+   ],
+   [
+    2,
+    "experienced"
+   ],
+   [
+    3,
+    "colleagues"
+   ],
+   [
+    5,
+    "used to"
+   ],
+   [
+    6,
+    "run"
+   ],
+   [
+    7,
+    "decide"
+   ],
+   [
+    8,
+    "regretted"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "She is the ___. She makes the decisions.",
+   "options": [
+    "boss",
+    "chef"
+   ],
+   "answer": "boss",
+   "de": "Sie ist die Chefin. Sie trifft die Entscheidungen."
+  },
+  {
+   "en": "He ___ for a job in Glasgow.",
+   "options": [
+    "applied",
+    "advertised"
+   ],
+   "answer": "applied",
+   "de": "Er hat sich um eine Stelle in Glasgow beworben."
+  },
+  {
+   "en": "It took time, but I got ___ to the new computer.",
+   "options": [
+    "used",
+    "usual"
+   ],
+   "answer": "used",
+   "de": "Es hat gedauert, aber ich habe mich an den neuen Computer gewöhnt."
+  },
+  {
+   "en": "I am ___ for the keys.",
+   "options": [
+    "responsible",
+    "answering"
+   ],
+   "answer": "responsible",
+   "de": "Ich bin für die Schlüssel verantwortlich."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  5
+ ],
+ "talk": {
+  "de": "Erzähl von deiner ersten Arbeitsstelle und was heute anders ist.",
+  "en": "Tell me about your first job and what is different today."
+ },
+ "speak": {
+  "situation": "Im Zug nach Glasgow fragt dich Callum nach deinem Beruf und deinem Leben.",
+  "situationEn": "You are Callum, a former teacher who runs a café in Glasgow. We are talking on the train about our jobs, how work has changed and what we want to do next.",
+  "turns": [
+   {
+    "q": "What do you do for a living?",
+    "qDe": "Was machen Sie beruflich?",
+    "hint": "Beruf (oder früherer Beruf) und wie lange schon",
+    "model": "I work for a small company. I've been there for more than twenty years."
+   },
+   {
+    "q": "What do you like about it?",
+    "qDe": "Was gefällt Ihnen daran?",
+    "hint": "Eine gute Seite und eine schlechte",
+    "model": "I like my colleagues, but sometimes there's too much paperwork."
+   },
+   {
+    "q": "How has your work changed over the years?",
+    "qDe": "Wie hat sich Ihre Arbeit über die Jahre verändert?",
+    "hint": "Früher … (used to), heute …",
+    "model": "We used to write letters. Now we write emails all day long."
+   },
+   {
+    "q": "If you could start again, would you choose the same job?",
+    "qDe": "Wenn Sie neu anfangen könnten, würden Sie denselben Beruf wählen?",
+    "hint": "I would … because …",
+    "model": "I think I would, because I've learnt a lot. But I would travel more."
+   },
+   {
+    "q": "What are your plans for the next few years?",
+    "qDe": "Was haben Sie in den nächsten Jahren vor?",
+    "hint": "Ein oder zwei Pläne",
+    "model": "I'm going to work a bit less, and I'd like to improve my English."
+   }
+  ],
+  "check": [
+   "Ich konnte meinen Beruf beschreiben.",
+   "Ich konnte sagen, wie lange ich etwas schon mache.",
+   "Ich konnte von früher erzählen (used to).",
+   "Ich konnte Vorteile und Nachteile nennen.",
+   "Ich konnte über Pläne sprechen."
+  ]
+ },
+ "postcard": {
+  "place": "Glasgow",
+  "en": "Did you visit Callum's café? He told me that you had a long chat about work. He is right: it is never too late to try something new! Emma",
+  "de": "Warst du in Callums Café? Er hat mir erzählt, dass ihr lange über die Arbeit geplaudert habt. Er hat recht: Es ist nie zu spät, etwas Neues auszuprobieren! Emma",
+  "words": [
+   {
+    "en": "chat",
+    "de": "Plauderei"
+   },
+   {
+    "en": "to be right",
+    "de": "recht haben"
+   },
+   {
+    "en": "never too late",
+    "de": "nie zu spät"
+   }
+  ]
+ }
+}

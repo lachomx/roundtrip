@@ -1,0 +1,352 @@
+{
+ "nr": 4,
+ "level": "A2",
+ "name": "Essen gehen",
+ "en": "Cambridge",
+ "cando": "Du bestellst im Pub oder Restaurant, fragst nach Zutaten und regelst das Bezahlen.",
+ "dialog": {
+  "title": "Im Pub am Fluss",
+  "lines": [
+   {
+    "who": "Waiter",
+    "en": "Hello. Are you ready to order?",
+    "de": "Hallo. Möchten Sie bestellen?"
+   },
+   {
+    "who": "You",
+    "en": "Almost. What do you recommend?",
+    "de": "Fast. Was empfehlen Sie?"
+   },
+   {
+    "who": "Waiter",
+    "en": "The fish pie is very popular. It comes with vegetables.",
+    "de": "Der Fischauflauf ist sehr beliebt. Dazu gibt es Gemüse."
+   },
+   {
+    "who": "You",
+    "en": "Does it contain any nuts? I'm allergic to them.",
+    "de": "Sind da Nüsse drin? Ich bin dagegen allergisch."
+   },
+   {
+    "who": "Waiter",
+    "en": "No, it doesn't. Would you like something to drink?",
+    "de": "Nein. Möchten Sie etwas trinken?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, I'll have half a pint of beer and some tap water.",
+    "de": "Ja, ich nehme ein kleines Bier und etwas Leitungswasser."
+   },
+   {
+    "who": "Waiter",
+    "en": "Certainly. Would you like a starter?",
+    "de": "Gern. Möchten Sie eine Vorspeise?"
+   },
+   {
+    "who": "You",
+    "en": "No, thanks. But I'd like to see the dessert menu later.",
+    "de": "Nein, danke. Aber ich würde später gern die Dessertkarte sehen."
+   },
+   {
+    "who": "Waiter",
+    "en": "Of course. Your food will be ready in fifteen minutes.",
+    "de": "Natürlich. Ihr Essen ist in fünfzehn Minuten fertig."
+   }
+  ],
+  "glossary": {
+   "order": "bestellen",
+   "almost": "fast",
+   "recommend": "empfehlen",
+   "pie": "Pastete, Auflauf",
+   "popular": "beliebt",
+   "contain": "enthalten",
+   "nuts": "Nüsse",
+   "allergic": "allergisch",
+   "half a pint": "kleines Bier (0,28 l)",
+   "tap water": "Leitungswasser",
+   "starter": "Vorspeise",
+   "dessert": "Nachtisch",
+   "ready": "fertig, bereit"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to order",
+    "de": "bestellen",
+    "ex": "Are you ready to order?",
+    "exDe": "Möchten Sie bestellen?",
+    "gap": "order"
+   },
+   {
+    "en": "starter",
+    "de": "Vorspeise",
+    "ex": "We shared a starter.",
+    "exDe": "Wir haben uns eine Vorspeise geteilt.",
+    "gap": "starter"
+   },
+   {
+    "en": "main course",
+    "de": "Hauptgericht",
+    "ex": "For the main course, I had fish.",
+    "exDe": "Als Hauptgericht hatte ich Fisch.",
+    "gap": "main course"
+   },
+   {
+    "en": "to contain",
+    "de": "enthalten",
+    "ex": "Does the soup contain milk?",
+    "exDe": "Enthält die Suppe Milch?",
+    "gap": "contain"
+   },
+   {
+    "en": "tap water",
+    "de": "Leitungswasser",
+    "ex": "Tap water is free here.",
+    "exDe": "Leitungswasser ist hier kostenlos.",
+    "gap": "Tap water"
+   },
+   {
+    "en": "popular",
+    "de": "beliebt",
+    "ex": "This dish is very popular.",
+    "exDe": "Dieses Gericht ist sehr beliebt.",
+    "gap": "popular"
+   }
+  ],
+  [
+   {
+    "en": "delicious",
+    "de": "köstlich",
+    "ex": "The cake was delicious.",
+    "exDe": "Der Kuchen war köstlich.",
+    "gap": "delicious"
+   },
+   {
+    "en": "spicy",
+    "de": "scharf",
+    "ex": "I do not like spicy food.",
+    "exDe": "Ich mag kein scharfes Essen.",
+    "gap": "spicy"
+   },
+   {
+    "en": "raw",
+    "de": "roh",
+    "ex": "The meat is still raw inside.",
+    "exDe": "Das Fleisch ist innen noch roh.",
+    "gap": "raw"
+   },
+   {
+    "en": "to share",
+    "de": "teilen",
+    "ex": "Shall we share a dessert?",
+    "exDe": "Sollen wir uns einen Nachtisch teilen?",
+    "gap": "share"
+   },
+   {
+    "en": "tip",
+    "de": "Trinkgeld; Tipp",
+    "ex": "We left a tip on the table.",
+    "exDe": "Wir haben Trinkgeld auf dem Tisch gelassen.",
+    "gap": "tip"
+   },
+   {
+    "en": "to pay separately",
+    "de": "getrennt zahlen",
+    "ex": "We would like to pay separately.",
+    "exDe": "Wir möchten getrennt zahlen.",
+    "gap": "pay separately"
+   }
+  ],
+  [
+   {
+    "en": "hungry",
+    "de": "hungrig",
+    "ex": "I am hungry after the walk.",
+    "exDe": "Nach dem Spaziergang bin ich hungrig.",
+    "gap": "hungry"
+   },
+   {
+    "en": "to taste",
+    "de": "schmecken, probieren",
+    "ex": "It tastes like lemon.",
+    "exDe": "Es schmeckt nach Zitrone.",
+    "gap": "tastes"
+   },
+   {
+    "en": "ingredient",
+    "de": "Zutat",
+    "ex": "What are the main ingredients?",
+    "exDe": "Was sind die wichtigsten Zutaten?",
+    "gap": "ingredients"
+   },
+   {
+    "en": "to avoid",
+    "de": "vermeiden, meiden",
+    "ex": "I try to avoid sugar.",
+    "exDe": "Ich versuche, Zucker zu meiden.",
+    "gap": "avoid"
+   },
+   {
+    "en": "instead",
+    "de": "stattdessen",
+    "ex": "Can I have rice instead?",
+    "exDe": "Kann ich stattdessen Reis haben?",
+    "gap": "instead"
+   },
+   {
+    "en": "to be full",
+    "de": "satt sein",
+    "ex": "No, thank you, I am full.",
+    "exDe": "Nein danke, ich bin satt.",
+    "gap": "full"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Im Pub am Fluss",
+  "gaps": [
+   [
+    0,
+    "order"
+   ],
+   [
+    1,
+    "recommend"
+   ],
+   [
+    2,
+    "popular"
+   ],
+   [
+    3,
+    "contain"
+   ],
+   [
+    5,
+    "pint"
+   ],
+   [
+    6,
+    "starter"
+   ],
+   [
+    7,
+    "dessert"
+   ],
+   [
+    8,
+    "ready"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I'll ___ the soup, please.",
+   "options": [
+    "have",
+    "become"
+   ],
+   "answer": "have",
+   "de": "Ich nehme die Suppe, bitte."
+  },
+  {
+   "en": "This curry is too ___ for me.",
+   "options": [
+    "spicy",
+    "sharp"
+   ],
+   "answer": "spicy",
+   "de": "Dieses Curry ist mir zu scharf."
+  },
+  {
+   "en": "Can I have salad ___ of chips?",
+   "options": [
+    "instead",
+    "except"
+   ],
+   "answer": "instead",
+   "de": "Kann ich Salat statt Pommes haben?"
+  },
+  {
+   "en": "The meal was ___. Thank you!",
+   "options": [
+    "delicious",
+    "tasteful"
+   ],
+   "answer": "delicious",
+   "de": "Das Essen war köstlich. Danke!"
+  }
+ ],
+ "shadowing": [
+  3,
+  5,
+  7
+ ],
+ "talk": {
+  "de": "Beschreib dein Lieblingsessen und wie man es macht.",
+  "en": "Describe your favourite meal and how to make it."
+ },
+ "speak": {
+  "situation": "Du sitzt in Cambridge im Pub und möchtest etwas essen.",
+  "situationEn": "You are a waiter in a pub in Cambridge. I order food, ask about ingredients and pay at the end.",
+  "turns": [
+   {
+    "q": "Hi there. Can I get you something to drink?",
+    "qDe": "Hallo. Kann ich Ihnen etwas zu trinken bringen?",
+    "hint": "Getränk bestellen",
+    "model": "Yes, please. I'll have half a pint of beer and some tap water."
+   },
+   {
+    "q": "What would you like to eat?",
+    "qDe": "Was möchten Sie essen?",
+    "hint": "Nach einer Empfehlung fragen",
+    "model": "I'm not sure yet. What do you recommend?"
+   },
+   {
+    "q": "Our fish pie is very good today.",
+    "qDe": "Unser Fischauflauf ist heute sehr gut.",
+    "hint": "Nach einer Zutat fragen und bestellen",
+    "model": "Does it contain any nuts? If not, I'll have the fish pie."
+   },
+   {
+    "q": "Is everything all right with your meal?",
+    "qDe": "Ist alles in Ordnung mit Ihrem Essen?",
+    "hint": "Sag, wie es schmeckt",
+    "model": "Yes, it's delicious, thank you."
+   },
+   {
+    "q": "Would you like a dessert?",
+    "qDe": "Möchten Sie einen Nachtisch?",
+    "hint": "Ablehnen und um die Rechnung bitten",
+    "model": "No, thank you, I'm full. Could I have the bill, please?"
+   }
+  ],
+  "check": [
+   "Ich konnte Essen und Getränk bestellen.",
+   "Ich konnte nach Zutaten fragen.",
+   "Ich konnte sagen, wie es schmeckt.",
+   "Ich konnte um die Rechnung bitten.",
+   "Ich habe „have“ statt „become“ benutzt."
+  ]
+ },
+ "postcard": {
+  "place": "Cambridge",
+  "en": "In most pubs you order at the bar, so do not wait too long at your table! And try the apple crumble. It is the best thing on the menu. Emma",
+  "de": "In den meisten Pubs bestellt man an der Theke, warte also nicht zu lange am Tisch! Und probier den Apfel-Crumble. Er ist das Beste auf der Karte. Emma",
+  "words": [
+   {
+    "en": "at the bar",
+    "de": "an der Theke"
+   },
+   {
+    "en": "to wait",
+    "de": "warten"
+   },
+   {
+    "en": "the best thing",
+    "de": "das Beste"
+   }
+  ]
+ }
+}

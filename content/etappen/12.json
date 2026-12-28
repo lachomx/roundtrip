@@ -1,0 +1,359 @@
+{
+ "nr": 12,
+ "level": "B1",
+ "name": "Geschichten erzählen und Abschied",
+ "en": "Dublin",
+ "cando": "Du erzählst zusammenhängend von deiner Reise, bedankst dich und verabschiedest dich.",
+ "dialog": {
+  "title": "Der letzte Abend",
+  "lines": [
+   {
+    "who": "Emma",
+    "en": "So this is your last evening. How was the whole trip?",
+    "de": "Das ist also dein letzter Abend. Wie war die ganze Reise?"
+   },
+   {
+    "who": "You",
+    "en": "Unforgettable. I've seen so much in such a short time.",
+    "de": "Unvergesslich. Ich habe in so kurzer Zeit so viel gesehen."
+   },
+   {
+    "who": "Emma",
+    "en": "What was the best moment?",
+    "de": "Was war der schönste Moment?"
+   },
+   {
+    "who": "You",
+    "en": "Probably the Highlands. I had never seen such a landscape before.",
+    "de": "Wahrscheinlich die Highlands. So eine Landschaft hatte ich vorher noch nie gesehen."
+   },
+   {
+    "who": "Emma",
+    "en": "And was there anything you didn't like?",
+    "de": "Und gab es etwas, das dir nicht gefallen hat?"
+   },
+   {
+    "who": "You",
+    "en": "The car trouble was annoying, but in the end we laughed about it.",
+    "de": "Die Autopanne war ärgerlich, aber am Ende haben wir darüber gelacht."
+   },
+   {
+    "who": "Emma",
+    "en": "Your English has improved a lot, you know.",
+    "de": "Dein Englisch ist viel besser geworden, weißt du."
+   },
+   {
+    "who": "You",
+    "en": "Thank you. I was nervous at first, but people were patient with me.",
+    "de": "Danke. Anfangs war ich nervös, aber die Leute hatten Geduld mit mir."
+   },
+   {
+    "who": "Emma",
+    "en": "Will you come back one day?",
+    "de": "Kommst du eines Tages wieder?"
+   },
+   {
+    "who": "You",
+    "en": "Definitely. And if you're ever in Germany, you must visit us.",
+    "de": "Auf jeden Fall. Und wenn du mal in Deutschland bist, musst du uns besuchen."
+   }
+  ],
+  "glossary": {
+   "whole": "ganz",
+   "unforgettable": "unvergesslich",
+   "such": "so (ein)",
+   "moment": "Moment",
+   "landscape": "Landschaft",
+   "before": "vorher",
+   "trouble": "Ärger, Probleme",
+   "annoying": "ärgerlich, nervig",
+   "in the end": "am Ende",
+   "laughed": "gelacht",
+   "improved": "verbessert",
+   "nervous": "nervös",
+   "patient": "geduldig",
+   "definitely": "auf jeden Fall",
+   "ever": "jemals"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "unforgettable",
+    "de": "unvergesslich",
+    "ex": "It was an unforgettable evening.",
+    "exDe": "Es war ein unvergesslicher Abend.",
+    "gap": "unforgettable"
+   },
+   {
+    "en": "annoying",
+    "de": "ärgerlich, nervig",
+    "ex": "The noise was really annoying.",
+    "exDe": "Der Lärm war wirklich nervig.",
+    "gap": "annoying"
+   },
+   {
+    "en": "in the end",
+    "de": "am Ende, schließlich",
+    "ex": "In the end, we took a taxi.",
+    "exDe": "Am Ende nahmen wir ein Taxi.",
+    "gap": "In the end"
+   },
+   {
+    "en": "to laugh",
+    "de": "lachen",
+    "ex": "We laughed all evening.",
+    "exDe": "Wir haben den ganzen Abend gelacht.",
+    "gap": "laughed"
+   },
+   {
+    "en": "patient",
+    "de": "geduldig",
+    "ex": "You have to be patient.",
+    "exDe": "Man muss geduldig sein.",
+    "gap": "patient"
+   },
+   {
+    "en": "definitely",
+    "de": "auf jeden Fall",
+    "ex": "I will definitely come back.",
+    "exDe": "Ich komme auf jeden Fall wieder.",
+    "gap": "definitely"
+   }
+  ],
+  [
+   {
+    "en": "suddenly",
+    "de": "plötzlich",
+    "ex": "Suddenly the lights went out.",
+    "exDe": "Plötzlich ging das Licht aus.",
+    "gap": "Suddenly"
+   },
+   {
+    "en": "to realise",
+    "de": "merken, erkennen",
+    "ex": "Then I realised my mistake.",
+    "exDe": "Dann merkte ich meinen Fehler.",
+    "gap": "realised"
+   },
+   {
+    "en": "surprised",
+    "de": "überrascht",
+    "ex": "I was surprised by the answer.",
+    "exDe": "Ich war von der Antwort überrascht.",
+    "gap": "surprised"
+   },
+   {
+    "en": "embarrassing",
+    "de": "peinlich",
+    "ex": "That was so embarrassing!",
+    "exDe": "Das war so peinlich!",
+    "gap": "embarrassing"
+   },
+   {
+    "en": "to turn out",
+    "de": "sich herausstellen",
+    "ex": "It turned out that he was right.",
+    "exDe": "Es stellte sich heraus, dass er recht hatte.",
+    "gap": "turned out"
+   },
+   {
+    "en": "luckily",
+    "de": "zum Glück",
+    "ex": "Luckily, nobody noticed.",
+    "exDe": "Zum Glück hat es niemand bemerkt.",
+    "gap": "Luckily"
+   }
+  ],
+  [
+   {
+    "en": "grateful",
+    "de": "dankbar",
+    "ex": "I am grateful for your help.",
+    "exDe": "Ich bin dankbar für deine Hilfe.",
+    "gap": "grateful"
+   },
+   {
+    "en": "to say goodbye",
+    "de": "sich verabschieden",
+    "ex": "It is hard to say goodbye.",
+    "exDe": "Es ist schwer, sich zu verabschieden.",
+    "gap": "say goodbye"
+   },
+   {
+    "en": "to remind of",
+    "de": "erinnern an",
+    "ex": "This song reminds me of Dublin.",
+    "exDe": "Dieses Lied erinnert mich an Dublin.",
+    "gap": "reminds"
+   },
+   {
+    "en": "to remember",
+    "de": "sich erinnern",
+    "ex": "I will always remember this day.",
+    "exDe": "Ich werde mich immer an diesen Tag erinnern.",
+    "gap": "remember"
+   },
+   {
+    "en": "invitation",
+    "de": "Einladung",
+    "ex": "Thank you for the invitation.",
+    "exDe": "Danke für die Einladung.",
+    "gap": "invitation"
+   },
+   {
+    "en": "to miss someone",
+    "de": "jemanden vermissen",
+    "ex": "I will miss you all.",
+    "exDe": "Ich werde euch alle vermissen.",
+    "gap": "miss"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Der letzte Abend",
+  "gaps": [
+   [
+    0,
+    "whole"
+   ],
+   [
+    1,
+    "such"
+   ],
+   [
+    3,
+    "never"
+   ],
+   [
+    5,
+    "annoying"
+   ],
+   [
+    5,
+    "end"
+   ],
+   [
+    6,
+    "improved"
+   ],
+   [
+    7,
+    "patient"
+   ],
+   [
+    9,
+    "Definitely"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "This photo ___ me of our holiday.",
+   "options": [
+    "reminds",
+    "remembers"
+   ],
+   "answer": "reminds",
+   "de": "Dieses Foto erinnert mich an unseren Urlaub."
+  },
+  {
+   "en": "I ___ that I had left my key inside.",
+   "options": [
+    "realised",
+    "realistic"
+   ],
+   "answer": "realised",
+   "de": "Ich merkte, dass ich meinen Schlüssel drinnen gelassen hatte."
+  },
+  {
+   "en": "I will ___ you when I am home.",
+   "options": [
+    "miss",
+    "lack"
+   ],
+   "answer": "miss",
+   "de": "Ich werde dich vermissen, wenn ich zu Hause bin."
+  },
+  {
+   "en": "___, it stopped raining before the concert.",
+   "options": [
+    "Luckily",
+    "Lucky"
+   ],
+   "answer": "Luckily",
+   "de": "Zum Glück hörte es vor dem Konzert auf zu regnen."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  9
+ ],
+ "talk": {
+  "de": "Erzähl die Geschichte deiner schönsten Reise: Anfang, Höhepunkt, Ende.",
+  "en": "Tell the story of your best trip: how it began, the best moment and how it ended."
+ },
+ "speak": {
+  "situation": "Am letzten Abend in Dublin sitzt du mit Emma zusammen und blickst auf die Reise zurück.",
+  "situationEn": "You are Emma, an old friend in Dublin. It is my last evening. Ask me to tell the story of my trip, react with interest and say goodbye.",
+  "turns": [
+   {
+    "q": "How was your trip? Tell me everything!",
+    "qDe": "Wie war deine Reise? Erzähl mir alles!",
+    "hint": "Überblick in zwei, drei Sätzen",
+    "model": "It was unforgettable. I started in Dover, then I travelled to Scotland, and I ended up here in Dublin."
+   },
+   {
+    "q": "What was the funniest thing that happened?",
+    "qDe": "Was war das Lustigste, was passiert ist?",
+    "hint": "Eine kleine Geschichte: first, then, in the end",
+    "model": "First I got lost in York. Then I asked a policeman, and it turned out that he was a tourist too!"
+   },
+   {
+    "q": "What will you remember most?",
+    "qDe": "Woran wirst du dich am meisten erinnern?",
+    "hint": "Ein Erlebnis und warum",
+    "model": "I'll always remember the walk around the lake, because it was so quiet there."
+   },
+   {
+    "q": "What did you learn on this trip?",
+    "qDe": "Was hast du auf dieser Reise gelernt?",
+    "hint": "Etwas über dich oder die Sprache",
+    "model": "I learnt that you don't have to speak perfectly. People are patient if you try."
+   },
+   {
+    "q": "I'll miss you! When will we see each other again?",
+    "qDe": "Ich werde dich vermissen! Wann sehen wir uns wieder?",
+    "hint": "Bedanken, einladen, verabschieden",
+    "model": "I'll miss you too. Thank you for everything. Come and visit us in the summer!"
+   }
+  ],
+  "check": [
+   "Ich konnte die Reise der Reihe nach erzählen.",
+   "Ich konnte eine kleine Geschichte erzählen.",
+   "Ich konnte sagen, was mir wichtig war und warum.",
+   "Ich konnte mich bedanken.",
+   "Ich konnte jemanden einladen und mich verabschieden."
+  ]
+ },
+ "postcard": {
+  "place": "Dublin",
+  "en": "You did it! From Dover to Dublin, all in English. Keep talking, keep making mistakes and come back soon. The kettle is always on. Emma",
+  "de": "Du hast es geschafft! Von Dover bis Dublin, alles auf Englisch. Sprich weiter, mach weiter Fehler und komm bald wieder. Der Wasserkocher ist immer an. Emma",
+  "words": [
+   {
+    "en": "to do it",
+    "de": "es schaffen"
+   },
+   {
+    "en": "to keep talking",
+    "de": "weiterreden"
+   },
+   {
+    "en": "kettle",
+    "de": "Wasserkocher"
+   }
+  ]
+ }
+}

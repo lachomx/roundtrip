@@ -1,0 +1,354 @@
+{
+ "nr": 2,
+ "level": "A2",
+ "name": "Mit Bus und Bahn",
+ "en": "London, St Pancras",
+ "cando": "Du kaufst eine Fahrkarte, fragst nach Gleis und Umstieg und verstehst einfache Durchsagen.",
+ "dialog": {
+  "title": "Am Fahrkartenschalter",
+  "lines": [
+   {
+    "who": "Clerk",
+    "en": "Good morning. How can I help?",
+    "de": "Guten Morgen. Wie kann ich helfen?"
+   },
+   {
+    "who": "You",
+    "en": "I'd like a ticket to Cambridge, please.",
+    "de": "Ich hätte gern eine Fahrkarte nach Cambridge, bitte."
+   },
+   {
+    "who": "Clerk",
+    "en": "Single or return?",
+    "de": "Einfach oder hin und zurück?"
+   },
+   {
+    "who": "You",
+    "en": "A return, please. I'm coming back tomorrow.",
+    "de": "Hin und zurück, bitte. Ich komme morgen zurück."
+   },
+   {
+    "who": "Clerk",
+    "en": "That's thirty-two pounds. The next train leaves at ten fifteen.",
+    "de": "Das macht zweiunddreißig Pfund. Der nächste Zug fährt um zehn Uhr fünfzehn."
+   },
+   {
+    "who": "You",
+    "en": "Do I have to change trains?",
+    "de": "Muss ich umsteigen?"
+   },
+   {
+    "who": "Clerk",
+    "en": "No, it's a direct train. It leaves from platform nine.",
+    "de": "Nein, das ist ein direkter Zug. Er fährt von Gleis neun."
+   },
+   {
+    "who": "You",
+    "en": "How long does the journey take?",
+    "de": "Wie lange dauert die Fahrt?"
+   },
+   {
+    "who": "Clerk",
+    "en": "About fifty minutes, if there are no delays.",
+    "de": "Etwa fünfzig Minuten, wenn es keine Verspätungen gibt."
+   },
+   {
+    "who": "You",
+    "en": "Great, thank you for your help.",
+    "de": "Prima, danke für Ihre Hilfe."
+   }
+  ],
+  "glossary": {
+   "single": "einfache Fahrt",
+   "return": "Hin- und Rückfahrkarte",
+   "pounds": "Pfund",
+   "leaves": "fährt ab",
+   "change trains": "umsteigen",
+   "direct": "direkt",
+   "platform": "Gleis",
+   "journey": "Fahrt, Reise",
+   "take": "dauern",
+   "delays": "Verspätungen"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "platform",
+    "de": "Gleis, Bahnsteig",
+    "ex": "The train leaves from platform four.",
+    "exDe": "Der Zug fährt von Gleis vier.",
+    "gap": "platform"
+   },
+   {
+    "en": "journey",
+    "de": "Fahrt, Reise",
+    "ex": "The journey takes two hours.",
+    "exDe": "Die Fahrt dauert zwei Stunden.",
+    "gap": "journey"
+   },
+   {
+    "en": "delay",
+    "de": "Verspätung",
+    "ex": "There is a delay of ten minutes.",
+    "exDe": "Es gibt eine Verspätung von zehn Minuten.",
+    "gap": "delay"
+   },
+   {
+    "en": "return ticket",
+    "de": "Hin- und Rückfahrkarte",
+    "ex": "A return ticket is cheaper.",
+    "exDe": "Eine Hin- und Rückfahrkarte ist günstiger.",
+    "gap": "return ticket"
+   },
+   {
+    "en": "to change trains",
+    "de": "umsteigen",
+    "ex": "You have to change trains in York.",
+    "exDe": "Sie müssen in York umsteigen.",
+    "gap": "change trains"
+   },
+   {
+    "en": "direct",
+    "de": "direkt",
+    "ex": "Is there a direct bus to the airport?",
+    "exDe": "Gibt es einen direkten Bus zum Flughafen?",
+    "gap": "direct"
+   }
+  ],
+  [
+   {
+    "en": "timetable",
+    "de": "Fahrplan",
+    "ex": "The timetable is on the wall.",
+    "exDe": "Der Fahrplan hängt an der Wand.",
+    "gap": "timetable"
+   },
+   {
+    "en": "to miss",
+    "de": "verpassen",
+    "ex": "Hurry up or we will miss the bus.",
+    "exDe": "Beeil dich, sonst verpassen wir den Bus.",
+    "gap": "miss"
+   },
+   {
+    "en": "to get off",
+    "de": "aussteigen",
+    "ex": "Where do I have to get off?",
+    "exDe": "Wo muss ich aussteigen?",
+    "gap": "get off"
+   },
+   {
+    "en": "to get on",
+    "de": "einsteigen",
+    "ex": "We got on the wrong train.",
+    "exDe": "Wir sind in den falschen Zug eingestiegen.",
+    "gap": "got on"
+   },
+   {
+    "en": "luggage",
+    "de": "Gepäck",
+    "ex": "You can leave your luggage here.",
+    "exDe": "Sie können Ihr Gepäck hier lassen.",
+    "gap": "luggage"
+   },
+   {
+    "en": "fare",
+    "de": "Fahrpreis",
+    "ex": "The bus fare is two pounds.",
+    "exDe": "Der Fahrpreis für den Bus beträgt zwei Pfund.",
+    "gap": "fare"
+   }
+  ],
+  [
+   {
+    "en": "departure",
+    "de": "Abfahrt",
+    "ex": "Please be here ten minutes before departure.",
+    "exDe": "Bitte seien Sie zehn Minuten vor der Abfahrt hier.",
+    "gap": "departure"
+   },
+   {
+    "en": "arrival",
+    "de": "Ankunft",
+    "ex": "Our arrival is at half past six.",
+    "exDe": "Unsere Ankunft ist um halb sieben.",
+    "gap": "arrival"
+   },
+   {
+    "en": "crowded",
+    "de": "überfüllt, voll",
+    "ex": "The underground is crowded in the morning.",
+    "exDe": "Die U-Bahn ist morgens überfüllt.",
+    "gap": "crowded"
+   },
+   {
+    "en": "to cancel",
+    "de": "streichen, absagen",
+    "ex": "They cancelled our train.",
+    "exDe": "Unser Zug ist ausgefallen.",
+    "gap": "cancelled"
+   },
+   {
+    "en": "announcement",
+    "de": "Durchsage",
+    "ex": "I did not understand the announcement.",
+    "exDe": "Ich habe die Durchsage nicht verstanden.",
+    "gap": "announcement"
+   },
+   {
+    "en": "on time",
+    "de": "pünktlich",
+    "ex": "The train arrived on time.",
+    "exDe": "Der Zug kam pünktlich an.",
+    "gap": "on time"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Am Fahrkartenschalter",
+  "gaps": [
+   [
+    1,
+    "ticket"
+   ],
+   [
+    2,
+    "return"
+   ],
+   [
+    3,
+    "back"
+   ],
+   [
+    4,
+    "leaves"
+   ],
+   [
+    5,
+    "change"
+   ],
+   [
+    6,
+    "platform"
+   ],
+   [
+    7,
+    "journey"
+   ],
+   [
+    8,
+    "delays"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "We have to ___ at the next stop.",
+   "options": [
+    "get off",
+    "get out of"
+   ],
+   "answer": "get off",
+   "de": "Wir müssen an der nächsten Haltestelle aussteigen."
+  },
+  {
+   "en": "I was late and ___ the train.",
+   "options": [
+    "missed",
+    "lost"
+   ],
+   "answer": "missed",
+   "de": "Ich war spät dran und habe den Zug verpasst."
+  },
+  {
+   "en": "The train is never late. It is always ___.",
+   "options": [
+    "on time",
+    "in the time"
+   ],
+   "answer": "on time",
+   "de": "Der Zug hat nie Verspätung. Er ist immer pünktlich."
+  },
+  {
+   "en": "How long does the ___ take?",
+   "options": [
+    "journey",
+    "drive way"
+   ],
+   "answer": "journey",
+   "de": "Wie lange dauert die Fahrt?"
+  }
+ ],
+ "shadowing": [
+  1,
+  5,
+  7
+ ],
+ "talk": {
+  "de": "Erzähl von einer Zugfahrt oder Busfahrt, die nicht nach Plan lief.",
+  "en": "Tell me about a journey by train or bus that went wrong."
+ },
+ "speak": {
+  "situation": "Du stehst in London am Schalter und möchtest nach Cambridge fahren.",
+  "situationEn": "You work at the ticket office at St Pancras station in London. I want to travel to Cambridge. Ask what I need and mention a delay.",
+  "turns": [
+   {
+    "q": "Good morning. Where would you like to go?",
+    "qDe": "Guten Morgen. Wohin möchten Sie fahren?",
+    "hint": "Ziel und wann du fahren willst",
+    "model": "I'd like to go to Cambridge this morning, please."
+   },
+   {
+    "q": "Would you like a single or a return?",
+    "qDe": "Möchten Sie eine einfache Fahrt oder hin und zurück?",
+    "hint": "Hin und zurück, und wann du zurückkommst",
+    "model": "A return, please. I'm coming back tomorrow evening."
+   },
+   {
+    "q": "The next train is in ten minutes. Is that all right?",
+    "qDe": "Der nächste Zug fährt in zehn Minuten. Ist das in Ordnung?",
+    "hint": "Zustimmen und nach dem Gleis fragen",
+    "model": "Yes, that's fine. Which platform does it leave from?"
+   },
+   {
+    "q": "Platform nine. But there is a delay of about twenty minutes.",
+    "qDe": "Gleis neun. Aber es gibt etwa zwanzig Minuten Verspätung.",
+    "hint": "Reagieren und fragen, ob du umsteigen musst",
+    "model": "Oh, I see. That's no problem. Do I have to change trains?"
+   },
+   {
+    "q": "No, it's direct. Is there anything else?",
+    "qDe": "Nein, er fährt direkt. Kann ich sonst noch etwas tun?",
+    "hint": "Preis erfragen und bedanken",
+    "model": "How much is it, please? Thank you very much for your help."
+   }
+  ],
+  "check": [
+   "Ich konnte sagen, wohin ich will.",
+   "Ich konnte nach Gleis und Umstieg fragen.",
+   "Ich habe die Uhrzeit und die Verspätung verstanden.",
+   "Ich konnte nach dem Preis fragen.",
+   "Ich habe höflich gefragt (I’d like, please)."
+  ]
+ },
+ "postcard": {
+  "place": "London",
+  "en": "You made it through London! Did you hear the announcement? Mind the gap! Next time, take the boat on the river, it is never crowded early in the morning. Emma",
+  "de": "Du hast London geschafft! Hast du die Durchsage gehört? Vorsicht am Spalt! Nimm nächstes Mal das Boot auf dem Fluss, frühmorgens ist es nie voll. Emma",
+  "words": [
+   {
+    "en": "mind the gap",
+    "de": "Vorsicht am Spalt"
+   },
+   {
+    "en": "to make it",
+    "de": "es schaffen"
+   },
+   {
+    "en": "river",
+    "de": "Fluss"
+   }
+  ]
+ }
+}

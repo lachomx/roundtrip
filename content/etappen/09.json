@@ -1,0 +1,350 @@
+{
+ "nr": 9,
+ "level": "B1",
+ "name": "Wetter, Natur und Freizeit",
+ "en": "Scottish Highlands",
+ "cando": "Du sprichst über Hobbys und Wetter, machst Vorschläge und verabredest dich.",
+ "dialog": {
+  "title": "Vor der Wanderung",
+  "lines": [
+   {
+    "who": "Fiona",
+    "en": "Morning! Are you going for a walk in this weather?",
+    "de": "Morgen! Wollen Sie bei diesem Wetter wandern gehen?"
+   },
+   {
+    "who": "You",
+    "en": "I'd like to. Do you think it's going to rain?",
+    "de": "Ich würde gern. Glauben Sie, dass es regnen wird?"
+   },
+   {
+    "who": "Fiona",
+    "en": "It might. The forecast says there'll be showers in the afternoon.",
+    "de": "Vielleicht. Laut Vorhersage gibt es nachmittags Schauer."
+   },
+   {
+    "who": "You",
+    "en": "Then I'd better leave soon. Which path would you suggest?",
+    "de": "Dann gehe ich besser bald los. Welchen Weg würden Sie vorschlagen?"
+   },
+   {
+    "who": "Fiona",
+    "en": "If I were you, I'd take the one around the lake. It isn't too steep.",
+    "de": "An Ihrer Stelle würde ich den um den See nehmen. Er ist nicht zu steil."
+   },
+   {
+    "who": "You",
+    "en": "Sounds perfect. How long does it take?",
+    "de": "Klingt perfekt. Wie lange braucht man?"
+   },
+   {
+    "who": "Fiona",
+    "en": "About three hours. You must be careful near the river, it's slippery.",
+    "de": "Etwa drei Stunden. Sie müssen am Fluss aufpassen, es ist rutschig."
+   },
+   {
+    "who": "You",
+    "en": "I will. Would you like to join me?",
+    "de": "Mache ich. Möchten Sie mitkommen?"
+   },
+   {
+    "who": "Fiona",
+    "en": "I'd love to, but I have to work. Let's have a cup of tea when you're back.",
+    "de": "Sehr gern, aber ich muss arbeiten. Trinken wir einen Tee, wenn Sie zurück sind."
+   }
+  ],
+  "glossary": {
+   "forecast": "Vorhersage",
+   "showers": "Schauer",
+   "i'd better": "ich sollte lieber",
+   "path": "Weg, Pfad",
+   "suggest": "vorschlagen",
+   "if i were you": "an Ihrer Stelle",
+   "lake": "See",
+   "steep": "steil",
+   "careful": "vorsichtig",
+   "slippery": "rutschig",
+   "join": "mitkommen, sich anschließen"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "forecast",
+    "de": "Vorhersage",
+    "ex": "The forecast was wrong again.",
+    "exDe": "Die Vorhersage war wieder falsch.",
+    "gap": "forecast"
+   },
+   {
+    "en": "path",
+    "de": "Weg, Pfad",
+    "ex": "The path goes through the forest.",
+    "exDe": "Der Weg führt durch den Wald.",
+    "gap": "path"
+   },
+   {
+    "en": "steep",
+    "de": "steil",
+    "ex": "The last part is very steep.",
+    "exDe": "Das letzte Stück ist sehr steil.",
+    "gap": "steep"
+   },
+   {
+    "en": "to suggest",
+    "de": "vorschlagen",
+    "ex": "What do you suggest?",
+    "exDe": "Was schlagen Sie vor?",
+    "gap": "suggest"
+   },
+   {
+    "en": "to join",
+    "de": "sich anschließen, mitmachen",
+    "ex": "Would you like to join us?",
+    "exDe": "Möchten Sie sich uns anschließen?",
+    "gap": "join"
+   },
+   {
+    "en": "careful",
+    "de": "vorsichtig",
+    "ex": "Be careful on the ice.",
+    "exDe": "Sei vorsichtig auf dem Eis.",
+    "gap": "careful"
+   }
+  ],
+  [
+   {
+    "en": "to hike",
+    "de": "wandern",
+    "ex": "We hiked for five hours.",
+    "exDe": "Wir sind fünf Stunden gewandert.",
+    "gap": "hiked"
+   },
+   {
+    "en": "scenery",
+    "de": "Landschaft",
+    "ex": "The scenery is breathtaking.",
+    "exDe": "Die Landschaft ist atemberaubend.",
+    "gap": "scenery"
+   },
+   {
+    "en": "to get wet",
+    "de": "nass werden",
+    "ex": "We got wet on the way back.",
+    "exDe": "Wir sind auf dem Rückweg nass geworden.",
+    "gap": "got wet"
+   },
+   {
+    "en": "mild",
+    "de": "mild",
+    "ex": "The winters are mild here.",
+    "exDe": "Die Winter sind hier mild.",
+    "gap": "mild"
+   },
+   {
+    "en": "to enjoy",
+    "de": "genießen",
+    "ex": "I enjoyed every minute.",
+    "exDe": "Ich habe jede Minute genossen.",
+    "gap": "enjoyed"
+   },
+   {
+    "en": "outdoors",
+    "de": "draußen, im Freien",
+    "ex": "I love being outdoors.",
+    "exDe": "Ich bin sehr gern draußen.",
+    "gap": "outdoors"
+   }
+  ],
+  [
+   {
+    "en": "to spend time",
+    "de": "Zeit verbringen",
+    "ex": "I spend a lot of time in the garden.",
+    "exDe": "Ich verbringe viel Zeit im Garten.",
+    "gap": "spend"
+   },
+   {
+    "en": "to be keen on",
+    "de": "begeistert sein von",
+    "ex": "She is keen on photography.",
+    "exDe": "Sie begeistert sich für Fotografie.",
+    "gap": "keen on"
+   },
+   {
+    "en": "to depend on",
+    "de": "abhängen von",
+    "ex": "It depends on the weather.",
+    "exDe": "Es hängt vom Wetter ab.",
+    "gap": "depends on"
+   },
+   {
+    "en": "wildlife",
+    "de": "Tierwelt",
+    "ex": "The wildlife here is amazing.",
+    "exDe": "Die Tierwelt hier ist erstaunlich.",
+    "gap": "wildlife"
+   },
+   {
+    "en": "to relax",
+    "de": "sich entspannen",
+    "ex": "I relax best by the sea.",
+    "exDe": "Am Meer entspanne ich mich am besten.",
+    "gap": "relax"
+   },
+   {
+    "en": "to arrange",
+    "de": "vereinbaren, organisieren",
+    "ex": "We arranged to meet at six.",
+    "exDe": "Wir haben uns für sechs verabredet.",
+    "gap": "arranged"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Vor der Wanderung",
+  "gaps": [
+   [
+    1,
+    "rain"
+   ],
+   [
+    2,
+    "forecast"
+   ],
+   [
+    3,
+    "better"
+   ],
+   [
+    3,
+    "suggest"
+   ],
+   [
+    4,
+    "were"
+   ],
+   [
+    4,
+    "steep"
+   ],
+   [
+    6,
+    "careful"
+   ],
+   [
+    7,
+    "join"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "It ___ on the weather.",
+   "options": [
+    "depends",
+    "hangs"
+   ],
+   "answer": "depends",
+   "de": "Es hängt vom Wetter ab."
+  },
+  {
+   "en": "If I ___ you, I would take an umbrella.",
+   "options": [
+    "were",
+    "am"
+   ],
+   "answer": "were",
+   "de": "An deiner Stelle würde ich einen Schirm mitnehmen."
+  },
+  {
+   "en": "The mountain ___ is beautiful.",
+   "options": [
+    "scenery",
+    "country side"
+   ],
+   "answer": "scenery",
+   "de": "Die Berglandschaft ist schön."
+  },
+  {
+   "en": "We ___ to meet at the bus stop.",
+   "options": [
+    "arranged",
+    "ordered"
+   ],
+   "answer": "arranged",
+   "de": "Wir haben uns an der Bushaltestelle verabredet."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  7
+ ],
+ "talk": {
+  "de": "Erzähl von einem Ausflug in die Natur, der dir gut gefallen hat.",
+  "en": "Tell me about a trip into nature that you enjoyed."
+ },
+ "speak": {
+  "situation": "In deiner Pension in den Highlands sprichst du mit der Wirtin Fiona über den Tag.",
+  "situationEn": "You are Fiona and run a guest house in the Scottish Highlands. We talk about the weather, my hobbies and a plan for today. Suggest something and let me react.",
+  "turns": [
+   {
+    "q": "Good morning! What are your plans for today?",
+    "qDe": "Guten Morgen! Was haben Sie heute vor?",
+    "hint": "Was du machen möchtest, und warum",
+    "model": "I'd like to go for a walk because the scenery is so beautiful."
+   },
+   {
+    "q": "They say it might rain this afternoon.",
+    "qDe": "Heute Nachmittag soll es vielleicht regnen.",
+    "hint": "Was machst du, wenn es regnet? (If it rains, I’ll …)",
+    "model": "If it rains, I'll go to the museum. If not, I'll walk around the lake."
+   },
+   {
+    "q": "What do you do in your free time at home?",
+    "qDe": "Was machen Sie zu Hause in Ihrer Freizeit?",
+    "hint": "Hobby, und wie oft",
+    "model": "I spend a lot of time outdoors. I go cycling at least twice a week."
+   },
+   {
+    "q": "There's live music in the pub tonight. Do you fancy it?",
+    "qDe": "Heute Abend gibt es Livemusik im Pub. Hätten Sie Lust?",
+    "hint": "Zusagen und eine Uhrzeit vorschlagen",
+    "model": "I'd love to. Shall we meet here at half past seven?"
+   },
+   {
+    "q": "Perfect. Should I book a table?",
+    "qDe": "Perfekt. Soll ich einen Tisch reservieren?",
+    "hint": "Antworten und dich bedanken",
+    "model": "That would be great. Thanks for arranging it."
+   }
+  ],
+  "check": [
+   "Ich konnte über meine Pläne sprechen.",
+   "Ich konnte sagen, was ich bei Regen mache (If …).",
+   "Ich konnte von meinen Hobbys erzählen.",
+   "Ich konnte einen Vorschlag annehmen.",
+   "Ich konnte Ort und Zeit ausmachen."
+  ]
+ },
+ "postcard": {
+  "place": "Highlands",
+  "en": "Fiona says you came back wet but happy. That is the Scottish way! There is no bad weather here, only the wrong clothes. Emma",
+  "de": "Fiona sagt, du bist nass, aber glücklich zurückgekommen. So macht man das in Schottland! Es gibt hier kein schlechtes Wetter, nur falsche Kleidung. Emma",
+  "words": [
+   {
+    "en": "to come back",
+    "de": "zurückkommen"
+   },
+   {
+    "en": "way",
+    "de": "Art, Weise"
+   },
+   {
+    "en": "clothes",
+    "de": "Kleidung"
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "etappen": [
+  {
+   "nr": 1,
+   "file": "etappen/01.json"
+  },
+  {
+   "nr": 2,
+   "file": "etappen/02.json"
+  },
+  {
+   "nr": 3,
+   "file": "etappen/03.json"
+  },
+  {
+   "nr": 4,
+   "file": "etappen/04.json"
+  },
+  {
+   "nr": 5,
+   "file": "etappen/05.json"
+  },
+  {
+   "nr": 6,
+   "file": "etappen/06.json"
+  },
+  {
+   "nr": 7,
+   "file": "etappen/07.json"
+  },
+  {
+   "nr": 8,
+   "file": "etappen/08.json"
+  },
+  {
+   "nr": 9,
+   "file": "etappen/09.json"
+  },
+  {
+   "nr": 10,
+   "file": "etappen/10.json"
+  },
+  {
+   "nr": 11,
+   "file": "etappen/11.json"
+  },
+  {
+   "nr": 12,
+   "file": "etappen/12.json"
+  }
+ ],
+ "route": [
+  {
+   "nr": 1,
+   "name": "Menschen kennenlernen",
+   "en": "Ferry to Dover"
+  },
+  {
+   "nr": 2,
+   "name": "Mit Bus und Bahn",
+   "en": "London, St Pancras"
+  },
+  {
+   "nr": 3,
+   "name": "Im Hotel",
+   "en": "London, Bloomsbury"
+  },
+  {
+   "nr": 4,
+   "name": "Essen gehen",
+   "en": "Cambridge"
+  },
+  {
+   "nr": 5,
+   "name": "Den Weg finden",
+   "en": "York"
+  },
+  {
+   "nr": 6,
+   "name": "Einkaufen und umtauschen",
+   "en": "Newcastle"
+  },
+  {
+   "nr": 7,
+   "name": "Beim Arzt und in der Apotheke",
+   "en": "Edinburgh"
+  },
+  {
+   "nr": 8,
+   "name": "Arbeit und Lebenslauf",
+   "en": "Glasgow"
+  },
+  {
+   "nr": 9,
+   "name": "Wetter, Natur und Freizeit",
+   "en": "Scottish Highlands"
+  },
+  {
+   "nr": 10,
+   "name": "Meinungen und Nachrichten",
+   "en": "Belfast"
+  },
+  {
+   "nr": 11,
+   "name": "Wenn etwas schiefgeht",
+   "en": "Galway"
+  },
+  {
+   "nr": 12,
+   "name": "Geschichten erzählen und Abschied",
+   "en": "Dublin"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "words": [
+  [
+   "early",
+   "weather",
+   "answer",
+   "remember",
+   "carry",
+   "enough",
+   "money",
+   "quiet"
+  ],
+  [
+   "borrow",
+   "invite",
+   "receipt",
+   "advice",
+   "neighbour",
+   "furniture",
+   "complain",
+   "improve"
+  ],
+  [
+   "reliable",
+   "delay",
+   "postpone",
+   "approve",
+   "rough",
+   "attempt",
+   "lack",
+   "purpose"
+  ],
+  [
+   "reluctant",
+   "vague",
+   "thorough",
+   "hesitate",
+   "burden",
+   "witness",
+   "temporary",
+   "rumour"
+  ],
+  [
+   "plausible",
+   "meticulous",
+   "obsolete",
+   "conceal",
+   "drought",
+   "negligible",
+   "tedious",
+   "shrewd"
+  ]
+ ],
+ "fake": [
+  "plindle",
+  "brenty",
+  "contrivial",
+  "mastle",
+  "dorrible",
+  "refumate",
+  "tasketry",
+  "overglance",
+  "nobbet",
+  "sarbling"
+ ],
+ "grammar": [
+  {
+   "level": "A2",
+   "gid": "praesens",
+   "en": "She ___ in a hospital. She is a nurse.",
+   "options": [
+    "works",
+    "is work",
+    "work"
+   ],
+   "answer": "works"
+  },
+  {
+   "level": "A2",
+   "gid": "past-simple",
+   "en": "We ___ a lovely film last night.",
+   "options": [
+    "saw",
+    "have seen",
+    "seen"
+   ],
+   "answer": "saw"
+  },
+  {
+   "level": "A2",
+   "gid": "fragen",
+   "en": "Where ___ you go on holiday last year?",
+   "options": [
+    "did",
+    "have",
+    "do"
+   ],
+   "answer": "did"
+  },
+  {
+   "level": "A2",
+   "gid": "mengen",
+   "en": "How ___ sugar do you take in your tea?",
+   "options": [
+    "much",
+    "many",
+    "few"
+   ],
+   "answer": "much"
+  },
+  {
+   "level": "A2",
+   "gid": "vergleiche",
+   "en": "This coat is ___ than the blue one.",
+   "options": [
+    "more expensive",
+    "expensiver",
+    "most expensive"
+   ],
+   "answer": "more expensive"
+  },
+  {
+   "level": "A2",
+   "gid": "muessen",
+   "en": "Entry is free, so you ___ buy a ticket.",
+   "options": [
+    "don’t have to",
+    "mustn’t",
+    "haven’t to"
+   ],
+   "answer": "don’t have to"
+  },
+  {
+   "level": "A2",
+   "gid": "zeit",
+   "en": "The meeting is ___ Monday morning.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "on"
+  },
+  {
+   "level": "A2",
+   "gid": "if1",
+   "en": "If it ___ tomorrow, we’ll stay at home.",
+   "options": [
+    "rains",
+    "will rain",
+    "would rain"
+   ],
+   "answer": "rains"
+  },
+  {
+   "level": "B1",
+   "gid": "since-for",
+   "en": "I ___ here since 2010.",
+   "options": [
+    "have lived",
+    "live",
+    "am living"
+   ],
+   "answer": "have lived"
+  },
+  {
+   "level": "B1",
+   "gid": "perfekt-past",
+   "en": "I ___ him two days ago.",
+   "options": [
+    "met",
+    "have met",
+    "had been meeting"
+   ],
+   "answer": "met"
+  },
+  {
+   "level": "B1",
+   "gid": "if2",
+   "en": "If I ___ more money, I would buy a boat.",
+   "options": [
+    "had",
+    "would have",
+    "have"
+   ],
+   "answer": "had"
+  },
+  {
+   "level": "B1",
+   "gid": "passiv",
+   "en": "This church ___ in 1750.",
+   "options": [
+    "was built",
+    "became built",
+    "has built"
+   ],
+   "answer": "was built"
+  },
+  {
+   "level": "B1",
+   "gid": "indirekt",
+   "en": "He ___ me that he was tired.",
+   "options": [
+    "told",
+    "said",
+    "spoke"
+   ],
+   "answer": "told"
+  },
+  {
+   "level": "B1",
+   "gid": "used-to",
+   "en": "We ___ have a dog, but he died years ago.",
+   "options": [
+    "used to",
+    "use to",
+    "were used to"
+   ],
+   "answer": "used to"
+  },
+  {
+   "level": "B1",
+   "gid": "relativ",
+   "en": "I know a man ___ has eleven cats.",
+   "options": [
+    "who",
+    "which",
+    "what"
+   ],
+   "answer": "who"
+  },
+  {
+   "level": "B1",
+   "gid": "vermuten",
+   "en": "That ___ be Tom. He’s in Spain this week.",
+   "options": [
+    "can’t",
+    "mustn’t",
+    "doesn’t"
+   ],
+   "answer": "can’t"
+  },
+  {
+   "level": "B1",
+   "gid": "verbinden",
+   "en": "___ it was late, nobody wanted to leave.",
+   "options": [
+    "Although",
+    "Despite",
+    "However"
+   ],
+   "answer": "Although"
+  },
+  {
+   "level": "B1",
+   "gid": "hoeflich",
+   "en": "Could you tell me where ___?",
+   "options": [
+    "the bank is",
+    "is the bank",
+    "does the bank be"
+   ],
+   "answer": "the bank is"
+  },
+  {
+   "level": "B2",
+   "gid": "should-have",
+   "en": "If you had told me, I ___ you.",
+   "options": [
+    "would have helped",
+    "would help",
+    "had helped"
+   ],
+   "answer": "would have helped"
+  },
+  {
+   "level": "B2",
+   "gid": "past-perfect",
+   "en": "By the time we got there, everyone ___.",
+   "options": [
+    "had left",
+    "has left",
+    "was leaving since"
+   ],
+   "answer": "had left"
+  },
+  {
+   "level": "B2",
+   "gid": "if2",
+   "en": "I wish I ___ more languages.",
+   "options": [
+    "spoke",
+    "speak",
+    "would have speak"
+   ],
+   "answer": "spoke"
+  },
+  {
+   "level": "B2",
+   "gid": "passiv",
+   "en": "The report ___ by the end of next week.",
+   "options": [
+    "will have been finished",
+    "will have finished",
+    "is been finished"
+   ],
+   "answer": "will have been finished"
+  },
+  {
+   "level": "B2",
+   "gid": "relativ",
+   "en": "She passed the exam, ___ surprised everybody.",
+   "options": [
+    "which",
+    "what",
+    "that"
+   ],
+   "answer": "which"
+  },
+  {
+   "level": "B2",
+   "gid": "should-have",
+   "en": "You ___ have seen Anna. She’s been abroad all month.",
+   "options": [
+    "can’t",
+    "mustn’t",
+    "shouldn’t to"
+   ],
+   "answer": "can’t"
+  }
+ ],
+ "listening": [
+  {
+   "level": "A2",
+   "text": "The next train to Oxford leaves from platform four at ten fifteen.",
+   "frage": "Wo fährt der Zug ab?",
+   "options": [
+    "Gleis 4",
+    "Gleis 14",
+    "Gleis 10"
+   ],
+   "answer": "Gleis 4"
+  },
+  {
+   "level": "A2",
+   "text": "I’m sorry, we’re closed on Mondays. But you can come tomorrow from nine to five.",
+   "frage": "Wann kann man kommen?",
+   "options": [
+    "Morgen",
+    "Am Montag",
+    "Heute ab neun"
+   ],
+   "answer": "Morgen"
+  },
+  {
+   "level": "B1",
+   "text": "I was going to drive, but my car wouldn’t start this morning, so my neighbour gave me a lift.",
+   "frage": "Wie kam die Person ans Ziel?",
+   "options": [
+    "Der Nachbar hat sie mitgenommen",
+    "Mit dem eigenen Auto",
+    "Zu Fuß"
+   ],
+   "answer": "Der Nachbar hat sie mitgenommen"
+  },
+  {
+   "level": "B1",
+   "text": "The food was better than I had expected, although we had to wait for ages before anyone took our order.",
+   "frage": "Was war nicht gut?",
+   "options": [
+    "Die Wartezeit",
+    "Das Essen",
+    "Der Preis"
+   ],
+   "answer": "Die Wartezeit"
+  },
+  {
+   "level": "B2",
+   "text": "If I’d known how crowded it would be, I’d have suggested meeting somewhere else.",
+   "frage": "Was meint die Person?",
+   "options": [
+    "Sie hätte lieber einen anderen Ort gewählt",
+    "Sie wusste, dass es voll wird",
+    "Sie schlägt vor, wiederzukommen"
+   ],
+   "answer": "Sie hätte lieber einen anderen Ort gewählt"
+  },
+  {
+   "level": "B2",
+   "text": "She’s hardly ever late, so something must have held her up.",
+   "frage": "Was vermutet die Person?",
+   "options": [
+    "Etwas hat sie aufgehalten",
+    "Sie kommt wie immer zu spät",
+    "Sie hat den Termin abgesagt"
+   ],
+   "answer": "Etwas hat sie aufgehalten"
+  }
+ ],
+ "self": [
+  {
+   "de": "Ich kann im Restaurant bestellen und nach der Rechnung fragen."
+  },
+  {
+   "de": "Ich kann erzählen, was ich am Wochenende gemacht habe."
+  },
+  {
+   "de": "Ich kann am Telefon ein Problem erklären."
+  },
+  {
+   "de": "Ich kann meine Meinung sagen und begründen."
+  },
+  {
+   "de": "Ich kann eine längere Geschichte erzählen, ohne oft stecken zu bleiben."
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "nr": 7,
+ "level": "B1",
+ "name": "Beim Arzt und in der Apotheke",
+ "en": "Edinburgh",
+ "cando": "Du beschreibst Beschwerden, sagst, seit wann du sie hast, und verstehst Ratschläge.",
+ "dialog": {
+  "title": "In der Apotheke",
+  "lines": [
+   {
+    "who": "Pharmacist",
+    "en": "Hello. What can I do for you?",
+    "de": "Hallo. Was kann ich für Sie tun?"
+   },
+   {
+    "who": "You",
+    "en": "I've had a sore throat for three days, and I've got a cough.",
+    "de": "Ich habe seit drei Tagen Halsschmerzen, und ich habe Husten."
+   },
+   {
+    "who": "Pharmacist",
+    "en": "Have you got a temperature?",
+    "de": "Haben Sie Fieber?"
+   },
+   {
+    "who": "You",
+    "en": "I don't think so, but I feel quite weak.",
+    "de": "Ich glaube nicht, aber ich fühle mich ziemlich schwach."
+   },
+   {
+    "who": "Pharmacist",
+    "en": "Are you taking any other medicine?",
+    "de": "Nehmen Sie noch andere Medikamente?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, I take tablets for my blood pressure.",
+    "de": "Ja, ich nehme Tabletten für meinen Blutdruck."
+   },
+   {
+    "who": "Pharmacist",
+    "en": "Then you shouldn't take this one. This syrup is safer for you.",
+    "de": "Dann sollten Sie dieses hier nicht nehmen. Dieser Saft ist sicherer für Sie."
+   },
+   {
+    "who": "You",
+    "en": "How often should I take it?",
+    "de": "Wie oft soll ich ihn nehmen?"
+   },
+   {
+    "who": "Pharmacist",
+    "en": "Twice a day after meals. If it doesn't get better, you should see a doctor.",
+    "de": "Zweimal am Tag nach dem Essen. Wenn es nicht besser wird, sollten Sie zum Arzt gehen."
+   },
+   {
+    "who": "You",
+    "en": "All right. Thank you for your advice.",
+    "de": "In Ordnung. Danke für Ihren Rat."
+   }
+  ],
+  "glossary": {
+   "sore throat": "Halsschmerzen",
+   "cough": "Husten",
+   "temperature": "Fieber; Temperatur",
+   "weak": "schwach",
+   "medicine": "Medikament",
+   "tablets": "Tabletten",
+   "blood pressure": "Blutdruck",
+   "syrup": "Saft, Sirup",
+   "safer": "sicherer",
+   "twice": "zweimal",
+   "meals": "Mahlzeiten",
+   "advice": "Rat"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "sore throat",
+    "de": "Halsschmerzen",
+    "ex": "Tea helps when you have a sore throat.",
+    "exDe": "Tee hilft bei Halsschmerzen.",
+    "gap": "sore throat"
+   },
+   {
+    "en": "cough",
+    "de": "Husten",
+    "ex": "I have a bad cough.",
+    "exDe": "Ich habe einen schlimmen Husten.",
+    "gap": "cough"
+   },
+   {
+    "en": "to hurt",
+    "de": "wehtun",
+    "ex": "My knee hurts when I walk.",
+    "exDe": "Mein Knie tut weh, wenn ich gehe.",
+    "gap": "hurts"
+   },
+   {
+    "en": "prescription",
+    "de": "Rezept (vom Arzt)",
+    "ex": "You need a prescription for this.",
+    "exDe": "Dafür brauchen Sie ein Rezept.",
+    "gap": "prescription"
+   },
+   {
+    "en": "advice",
+    "de": "Rat, Ratschlag",
+    "ex": "She gave me good advice.",
+    "exDe": "Sie gab mir einen guten Rat.",
+    "gap": "advice"
+   },
+   {
+    "en": "twice",
+    "de": "zweimal",
+    "ex": "Take one tablet twice a day.",
+    "exDe": "Nehmen Sie zweimal täglich eine Tablette.",
+    "gap": "twice"
+   }
+  ],
+  [
+   {
+    "en": "appointment",
+    "de": "Termin",
+    "ex": "I have an appointment at nine.",
+    "exDe": "Ich habe um neun einen Termin.",
+    "gap": "appointment"
+   },
+   {
+    "en": "to feel dizzy",
+    "de": "schwindlig sein",
+    "ex": "I feel dizzy when I stand up.",
+    "exDe": "Mir wird schwindlig, wenn ich aufstehe.",
+    "gap": "dizzy"
+   },
+   {
+    "en": "swollen",
+    "de": "geschwollen",
+    "ex": "My ankle is swollen.",
+    "exDe": "Mein Knöchel ist geschwollen.",
+    "gap": "swollen"
+   },
+   {
+    "en": "to breathe",
+    "de": "atmen",
+    "ex": "Please breathe slowly.",
+    "exDe": "Bitte atmen Sie langsam.",
+    "gap": "breathe"
+   },
+   {
+    "en": "insurance",
+    "de": "Versicherung",
+    "ex": "My insurance pays for it.",
+    "exDe": "Meine Versicherung zahlt das.",
+    "gap": "insurance"
+   },
+   {
+    "en": "injury",
+    "de": "Verletzung",
+    "ex": "It is not a serious injury.",
+    "exDe": "Es ist keine schwere Verletzung.",
+    "gap": "injury"
+   }
+  ],
+  [
+   {
+    "en": "to recover",
+    "de": "sich erholen",
+    "ex": "He recovered quickly after the operation.",
+    "exDe": "Er hat sich nach der Operation schnell erholt.",
+    "gap": "recovered"
+   },
+   {
+    "en": "to catch a cold",
+    "de": "sich erkälten",
+    "ex": "I caught a cold on the boat.",
+    "exDe": "Ich habe mich auf dem Boot erkältet.",
+    "gap": "caught a cold"
+   },
+   {
+    "en": "pain",
+    "de": "Schmerz",
+    "ex": "The pain is worse at night.",
+    "exDe": "Der Schmerz ist nachts schlimmer.",
+    "gap": "pain"
+   },
+   {
+    "en": "healthy",
+    "de": "gesund",
+    "ex": "Walking keeps you healthy.",
+    "exDe": "Spazierengehen hält gesund.",
+    "gap": "healthy"
+   },
+   {
+    "en": "to give up",
+    "de": "aufgeben, aufhören mit",
+    "ex": "He gave up smoking years ago.",
+    "exDe": "Er hat vor Jahren mit dem Rauchen aufgehört.",
+    "gap": "gave up"
+   },
+   {
+    "en": "emergency",
+    "de": "Notfall",
+    "ex": "Call this number in an emergency.",
+    "exDe": "Rufen Sie im Notfall diese Nummer an.",
+    "gap": "emergency"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "In der Apotheke",
+  "gaps": [
+   [
+    1,
+    "throat"
+   ],
+   [
+    1,
+    "cough"
+   ],
+   [
+    2,
+    "temperature"
+   ],
+   [
+    3,
+    "weak"
+   ],
+   [
+    5,
+    "pressure"
+   ],
+   [
+    6,
+    "shouldn't"
+   ],
+   [
+    8,
+    "Twice"
+   ],
+   [
+    9,
+    "advice"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "The doctor wrote me a ___ for tablets.",
+   "options": [
+    "prescription",
+    "receipt"
+   ],
+   "answer": "prescription",
+   "de": "Der Arzt hat mir ein Rezept für Tabletten geschrieben."
+  },
+  {
+   "en": "Can I make an ___ for Monday?",
+   "options": [
+    "appointment",
+    "date"
+   ],
+   "answer": "appointment",
+   "de": "Kann ich einen Termin für Montag machen?"
+  },
+  {
+   "en": "I have had this pain ___ two weeks.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "answer": "for",
+   "de": "Ich habe diesen Schmerz seit zwei Wochen."
+  },
+  {
+   "en": "She gave me some good ___.",
+   "options": [
+    "advice",
+    "advices"
+   ],
+   "answer": "advice",
+   "de": "Sie gab mir einen guten Rat."
+  }
+ ],
+ "shadowing": [
+  1,
+  5,
+  8
+ ],
+ "talk": {
+  "de": "Was tust du für deine Gesundheit? Was würdest du gern ändern?",
+  "en": "What do you do to stay healthy? What would you like to change?"
+ },
+ "speak": {
+  "situation": "Du bist in Edinburgh erkältet und gehst in die Apotheke.",
+  "situationEn": "You are a pharmacist in Edinburgh. I have a cold. Ask about my symptoms, how long I have had them and what medicine I take. Then give advice.",
+  "turns": [
+   {
+    "q": "Hello, what seems to be the problem?",
+    "qDe": "Hallo, was fehlt Ihnen?",
+    "hint": "Zwei Beschwerden nennen",
+    "model": "I've got a sore throat and a cough, and I don't feel well."
+   },
+   {
+    "q": "How long have you had it?",
+    "qDe": "Wie lange haben Sie das schon?",
+    "hint": "Seit wann? (for / since)",
+    "model": "I've had it for three days, since Sunday evening."
+   },
+   {
+    "q": "Do you take any medicine regularly?",
+    "qDe": "Nehmen Sie regelmäßig Medikamente?",
+    "hint": "Ja oder nein, und wofür",
+    "model": "Yes, I take a tablet for my blood pressure every morning."
+   },
+   {
+    "q": "I recommend this syrup. Take it three times a day.",
+    "qDe": "Ich empfehle diesen Saft. Nehmen Sie ihn dreimal täglich.",
+    "hint": "Nachfragen: vor oder nach dem Essen?",
+    "model": "Should I take it before or after meals?"
+   },
+   {
+    "q": "After meals. And you should rest for a day or two.",
+    "qDe": "Nach dem Essen. Und Sie sollten sich ein, zwei Tage ausruhen.",
+    "hint": "Reagieren: Was machst du jetzt?",
+    "model": "You're right. I'll go back to the hotel and stay in bed today."
+   }
+  ],
+  "check": [
+   "Ich konnte meine Beschwerden beschreiben.",
+   "Ich konnte sagen, seit wann ich sie habe.",
+   "Ich konnte sagen, welche Medikamente ich nehme.",
+   "Ich habe verstanden, wie oft ich das Mittel nehmen soll.",
+   "Ich konnte eine Nachfrage stellen."
+  ]
+ },
+ "postcard": {
+  "place": "Edinburgh",
+  "en": "I hope you have recovered! When you feel better, climb Arthur's Seat. It is not as high as it looks, and you can see the whole city. Emma",
+  "de": "Ich hoffe, du hast dich erholt! Wenn es dir besser geht, steig auf Arthur’s Seat. Er ist nicht so hoch, wie er aussieht, und man sieht die ganze Stadt. Emma",
+  "words": [
+   {
+    "en": "to climb",
+    "de": "besteigen"
+   },
+   {
+    "en": "as high as",
+    "de": "so hoch wie"
+   },
+   {
+    "en": "the whole city",
+    "de": "die ganze Stadt"
+   }
+  ]
+ }
+}

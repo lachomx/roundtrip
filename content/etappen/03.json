@@ -1,0 +1,352 @@
+{
+ "nr": 3,
+ "level": "A2",
+ "name": "Im Hotel",
+ "en": "London, Bloomsbury",
+ "cando": "Du checkst ein, fragst nach Leistungen und meldest freundlich ein Problem mit dem Zimmer.",
+ "dialog": {
+  "title": "An der Rezeption",
+  "lines": [
+   {
+    "who": "Receptionist",
+    "en": "Good evening. Do you have a reservation?",
+    "de": "Guten Abend. Haben Sie reserviert?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, I booked a single room for two nights.",
+    "de": "Ja, ich habe ein Einzelzimmer für zwei Nächte gebucht."
+   },
+   {
+    "who": "Receptionist",
+    "en": "Could you fill in this form, please?",
+    "de": "Könnten Sie bitte dieses Formular ausfüllen?"
+   },
+   {
+    "who": "You",
+    "en": "Of course. Is breakfast included?",
+    "de": "Natürlich. Ist das Frühstück inbegriffen?"
+   },
+   {
+    "who": "Receptionist",
+    "en": "Yes, it is. We serve it from seven until ten.",
+    "de": "Ja. Wir servieren es von sieben bis zehn."
+   },
+   {
+    "who": "You",
+    "en": "Is there a lift? My suitcase is quite heavy.",
+    "de": "Gibt es einen Aufzug? Mein Koffer ist ziemlich schwer."
+   },
+   {
+    "who": "Receptionist",
+    "en": "Yes, it's on the left. Your room is on the third floor.",
+    "de": "Ja, links. Ihr Zimmer ist im dritten Stock."
+   },
+   {
+    "who": "You",
+    "en": "Thank you. What time do I have to check out?",
+    "de": "Danke. Bis wann muss ich auschecken?"
+   },
+   {
+    "who": "Receptionist",
+    "en": "By eleven o'clock. Enjoy your stay!",
+    "de": "Bis elf Uhr. Einen schönen Aufenthalt!"
+   }
+  ],
+  "glossary": {
+   "reservation": "Reservierung",
+   "booked": "gebucht",
+   "single room": "Einzelzimmer",
+   "fill in": "ausfüllen",
+   "form": "Formular",
+   "included": "inbegriffen",
+   "serve": "servieren",
+   "lift": "Aufzug",
+   "suitcase": "Koffer",
+   "quite": "ziemlich",
+   "heavy": "schwer",
+   "floor": "Stockwerk",
+   "stay": "Aufenthalt"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to book",
+    "de": "buchen",
+    "ex": "We booked a room with a view.",
+    "exDe": "Wir haben ein Zimmer mit Aussicht gebucht.",
+    "gap": "booked"
+   },
+   {
+    "en": "to fill in",
+    "de": "ausfüllen",
+    "ex": "Please fill in this form.",
+    "exDe": "Bitte füllen Sie dieses Formular aus.",
+    "gap": "fill in"
+   },
+   {
+    "en": "included",
+    "de": "inbegriffen",
+    "ex": "Is breakfast included?",
+    "exDe": "Ist das Frühstück inbegriffen?",
+    "gap": "included"
+   },
+   {
+    "en": "floor",
+    "de": "Stockwerk; Boden",
+    "ex": "The room is on the second floor.",
+    "exDe": "Das Zimmer ist im zweiten Stock.",
+    "gap": "floor"
+   },
+   {
+    "en": "lift",
+    "de": "Aufzug",
+    "ex": "The lift is out of order.",
+    "exDe": "Der Aufzug ist außer Betrieb.",
+    "gap": "lift"
+   },
+   {
+    "en": "stay",
+    "de": "Aufenthalt",
+    "ex": "Did you enjoy your stay?",
+    "exDe": "Hat Ihnen Ihr Aufenthalt gefallen?",
+    "gap": "stay"
+   }
+  ],
+  [
+   {
+    "en": "towel",
+    "de": "Handtuch",
+    "ex": "Could I have another towel, please?",
+    "exDe": "Könnte ich bitte noch ein Handtuch bekommen?",
+    "gap": "towel"
+   },
+   {
+    "en": "heating",
+    "de": "Heizung",
+    "ex": "The heating does not work.",
+    "exDe": "Die Heizung funktioniert nicht.",
+    "gap": "heating"
+   },
+   {
+    "en": "blanket",
+    "de": "Decke",
+    "ex": "I need an extra blanket.",
+    "exDe": "Ich brauche eine zusätzliche Decke.",
+    "gap": "blanket"
+   },
+   {
+    "en": "noisy",
+    "de": "laut",
+    "ex": "The room was noisy at night.",
+    "exDe": "Das Zimmer war nachts laut.",
+    "gap": "noisy"
+   },
+   {
+    "en": "available",
+    "de": "verfügbar, frei",
+    "ex": "Is there another room available?",
+    "exDe": "Ist noch ein anderes Zimmer frei?",
+    "gap": "available"
+   },
+   {
+    "en": "to repair",
+    "de": "reparieren",
+    "ex": "Someone will repair it today.",
+    "exDe": "Jemand wird es heute reparieren.",
+    "gap": "repair"
+   }
+  ],
+  [
+   {
+    "en": "to complain",
+    "de": "sich beschweren",
+    "ex": "I do not like to complain.",
+    "exDe": "Ich beschwere mich nicht gern.",
+    "gap": "complain"
+   },
+   {
+    "en": "comfortable",
+    "de": "bequem, gemütlich",
+    "ex": "The bed is very comfortable.",
+    "exDe": "Das Bett ist sehr bequem.",
+    "gap": "comfortable"
+   },
+   {
+    "en": "to recommend",
+    "de": "empfehlen",
+    "ex": "Can you recommend a restaurant?",
+    "exDe": "Können Sie ein Restaurant empfehlen?",
+    "gap": "recommend"
+   },
+   {
+    "en": "to wake up",
+    "de": "aufwachen, wecken",
+    "ex": "I woke up at six.",
+    "exDe": "Ich bin um sechs aufgewacht.",
+    "gap": "woke up"
+   },
+   {
+    "en": "bill",
+    "de": "Rechnung",
+    "ex": "Could I have the bill, please?",
+    "exDe": "Könnte ich bitte die Rechnung bekommen?",
+    "gap": "bill"
+   },
+   {
+    "en": "receipt",
+    "de": "Quittung, Beleg",
+    "ex": "Do you need a receipt?",
+    "exDe": "Brauchen Sie einen Beleg?",
+    "gap": "receipt"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "An der Rezeption",
+  "gaps": [
+   [
+    0,
+    "reservation"
+   ],
+   [
+    1,
+    "booked"
+   ],
+   [
+    2,
+    "fill in"
+   ],
+   [
+    3,
+    "included"
+   ],
+   [
+    4,
+    "until"
+   ],
+   [
+    5,
+    "lift"
+   ],
+   [
+    6,
+    "floor"
+   ],
+   [
+    8,
+    "stay"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "Could I have the ___, please? I would like to pay.",
+   "options": [
+    "bill",
+    "calculation"
+   ],
+   "answer": "bill",
+   "de": "Könnte ich bitte die Rechnung bekommen? Ich möchte zahlen."
+  },
+  {
+   "en": "It is cold. The ___ does not work.",
+   "options": [
+    "heating",
+    "hating"
+   ],
+   "answer": "heating",
+   "de": "Es ist kalt. Die Heizung funktioniert nicht."
+  },
+  {
+   "en": "Please ___ in this form.",
+   "options": [
+    "fill",
+    "full"
+   ],
+   "answer": "fill",
+   "de": "Bitte füllen Sie dieses Formular aus."
+  },
+  {
+   "en": "I could not sleep. The street was too ___.",
+   "options": [
+    "noisy",
+    "loudly"
+   ],
+   "answer": "noisy",
+   "de": "Ich konnte nicht schlafen. Die Straße war zu laut."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  7
+ ],
+ "talk": {
+  "de": "Beschreib ein Hotel oder eine Ferienwohnung, an die du dich gut erinnerst.",
+  "en": "Describe a hotel or holiday flat you remember well."
+ },
+ "speak": {
+  "situation": "Du bist im Hotel angekommen. Im Zimmer ist es kalt, und du gehst zur Rezeption.",
+  "situationEn": "You are the receptionist of a small hotel in London. I check in, and then I come back because the heating does not work.",
+  "turns": [
+   {
+    "q": "Good evening. What name is the booking under?",
+    "qDe": "Guten Abend. Auf welchen Namen läuft die Buchung?",
+    "hint": "Name und wie viele Nächte",
+    "model": "The name is Weber. I booked a single room for two nights."
+   },
+   {
+    "q": "Is everything all right with your room?",
+    "qDe": "Ist mit Ihrem Zimmer alles in Ordnung?",
+    "hint": "Freundlich sagen, dass die Heizung nicht geht",
+    "model": "I'm afraid there's a problem. The heating doesn't work, and it's quite cold."
+   },
+   {
+    "q": "I'm so sorry. We can repair it, or you can have another room.",
+    "qDe": "Das tut mir sehr leid. Wir können sie reparieren, oder Sie bekommen ein anderes Zimmer.",
+    "hint": "Sag, was dir lieber ist",
+    "model": "I'd prefer another room, please. A quiet one, if possible."
+   },
+   {
+    "q": "Of course. Do you need anything else tonight?",
+    "qDe": "Natürlich. Brauchen Sie heute Abend noch etwas?",
+    "hint": "Um etwas bitten, zum Beispiel ein Handtuch",
+    "model": "Could I have another towel, please? And what time is breakfast?"
+   },
+   {
+    "q": "Breakfast is from seven. Would you like a wake-up call?",
+    "qDe": "Frühstück gibt es ab sieben. Möchten Sie geweckt werden?",
+    "hint": "Annehmen oder ablehnen",
+    "model": "No, thank you. I usually wake up early."
+   }
+  ],
+  "check": [
+   "Ich konnte sagen, was ich gebucht habe.",
+   "Ich konnte das Problem höflich beschreiben.",
+   "Ich habe die beiden Vorschläge verstanden.",
+   "Ich konnte um etwas bitten (Could I have …?).",
+   "Ich konnte ein Angebot annehmen oder ablehnen."
+  ]
+ },
+ "postcard": {
+  "place": "Bloomsbury",
+  "en": "I hope the new room was warm! Did you try the breakfast? Beans in the morning are strange at first, but you get used to them. Emma",
+  "de": "Ich hoffe, das neue Zimmer war warm! Hast du das Frühstück probiert? Bohnen am Morgen sind erst seltsam, aber man gewöhnt sich daran. Emma",
+  "words": [
+   {
+    "en": "strange",
+    "de": "seltsam"
+   },
+   {
+    "en": "at first",
+    "de": "am Anfang"
+   },
+   {
+    "en": "to get used to",
+    "de": "sich gewöhnen an"
+   }
+  ]
+ }
+}

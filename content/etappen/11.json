@@ -1,0 +1,363 @@
+{
+ "nr": 11,
+ "level": "B1",
+ "name": "Wenn etwas schiefgeht",
+ "en": "Galway",
+ "cando": "Du meldest eine Panne oder einen Verlust, beschreibst genau und bittest um Hilfe.",
+ "dialog": {
+  "title": "Panne mit dem Mietwagen",
+  "lines": [
+   {
+    "who": "Agent",
+    "en": "Emerald Car Hire, how can I help you?",
+    "de": "Emerald Autovermietung, wie kann ich helfen?"
+   },
+   {
+    "who": "You",
+    "en": "Hello, our car has broken down on the way to Galway.",
+    "de": "Hallo, unser Auto ist auf dem Weg nach Galway liegen geblieben."
+   },
+   {
+    "who": "Agent",
+    "en": "I'm sorry to hear that. What exactly happened?",
+    "de": "Das tut mir leid. Was genau ist passiert?"
+   },
+   {
+    "who": "You",
+    "en": "I was driving along the coast when a red light came on. Then the engine stopped.",
+    "de": "Ich fuhr gerade an der Küste entlang, als eine rote Lampe anging. Dann ging der Motor aus."
+   },
+   {
+    "who": "Agent",
+    "en": "Are you in a safe place?",
+    "de": "Stehen Sie an einem sicheren Ort?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, we managed to park next to a petrol station.",
+    "de": "Ja, wir konnten neben einer Tankstelle parken."
+   },
+   {
+    "who": "Agent",
+    "en": "Good. Can you tell me the number on the key?",
+    "de": "Gut. Können Sie mir die Nummer auf dem Schlüssel sagen?"
+   },
+   {
+    "who": "You",
+    "en": "Just a moment. It's four seven two nine.",
+    "de": "Einen Moment. Es ist vier sieben zwei neun."
+   },
+   {
+    "who": "Agent",
+    "en": "Thank you. A mechanic will be with you within an hour.",
+    "de": "Danke. Ein Mechaniker ist innerhalb einer Stunde bei Ihnen."
+   },
+   {
+    "who": "You",
+    "en": "What should we do if he can't fix it?",
+    "de": "Was sollen wir tun, wenn er es nicht reparieren kann?"
+   },
+   {
+    "who": "Agent",
+    "en": "Then you'll be given another car, free of charge.",
+    "de": "Dann bekommen Sie kostenlos ein anderes Auto."
+   }
+  ],
+  "glossary": {
+   "car hire": "Autovermietung",
+   "broken down": "liegen geblieben",
+   "happened": "passiert",
+   "coast": "Küste",
+   "came on": "ging an",
+   "engine": "Motor",
+   "safe": "sicher",
+   "managed to": "geschafft zu",
+   "petrol station": "Tankstelle",
+   "key": "Schlüssel",
+   "mechanic": "Mechaniker",
+   "within": "innerhalb",
+   "fix": "reparieren",
+   "free of charge": "kostenlos"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to break down",
+    "de": "eine Panne haben, liegen bleiben",
+    "ex": "Our car broke down near Galway.",
+    "exDe": "Unser Auto blieb bei Galway liegen.",
+    "gap": "broke down"
+   },
+   {
+    "en": "engine",
+    "de": "Motor",
+    "ex": "The engine makes a strange noise.",
+    "exDe": "Der Motor macht ein seltsames Geräusch.",
+    "gap": "engine"
+   },
+   {
+    "en": "petrol station",
+    "de": "Tankstelle",
+    "ex": "Is there a petrol station near here?",
+    "exDe": "Gibt es hier in der Nähe eine Tankstelle?",
+    "gap": "petrol station"
+   },
+   {
+    "en": "to happen",
+    "de": "passieren",
+    "ex": "What happened to your arm?",
+    "exDe": "Was ist mit deinem Arm passiert?",
+    "gap": "happened"
+   },
+   {
+    "en": "to fix",
+    "de": "reparieren",
+    "ex": "He fixed it in ten minutes.",
+    "exDe": "Er hat es in zehn Minuten repariert.",
+    "gap": "fixed"
+   },
+   {
+    "en": "safe",
+    "de": "sicher",
+    "ex": "Keep your passport in a safe place.",
+    "exDe": "Bewahren Sie Ihren Pass an einem sicheren Ort auf.",
+    "gap": "safe"
+   }
+  ],
+  [
+   {
+    "en": "to steal",
+    "de": "stehlen",
+    "ex": "Someone has stolen my bag.",
+    "exDe": "Jemand hat meine Tasche gestohlen.",
+    "gap": "stolen"
+   },
+   {
+    "en": "wallet",
+    "de": "Brieftasche, Geldbeutel",
+    "ex": "I left my wallet in the taxi.",
+    "exDe": "Ich habe meinen Geldbeutel im Taxi liegen lassen.",
+    "gap": "wallet"
+   },
+   {
+    "en": "to report",
+    "de": "melden",
+    "ex": "I want to report an accident.",
+    "exDe": "Ich möchte einen Unfall melden.",
+    "gap": "report"
+   },
+   {
+    "en": "accident",
+    "de": "Unfall",
+    "ex": "Nobody was hurt in the accident.",
+    "exDe": "Bei dem Unfall wurde niemand verletzt.",
+    "gap": "accident"
+   },
+   {
+    "en": "to forget",
+    "de": "vergessen",
+    "ex": "I forgot my umbrella.",
+    "exDe": "Ich habe meinen Schirm vergessen.",
+    "gap": "forgot"
+   },
+   {
+    "en": "witness",
+    "de": "Zeuge, Zeugin",
+    "ex": "Were there any witnesses?",
+    "exDe": "Gab es Zeugen?",
+    "gap": "witnesses"
+   }
+  ],
+  [
+   {
+    "en": "to run out of",
+    "de": "ausgehen, nicht mehr haben",
+    "ex": "We ran out of petrol.",
+    "exDe": "Uns ist das Benzin ausgegangen.",
+    "gap": "ran out of"
+   },
+   {
+    "en": "driving licence",
+    "de": "Führerschein",
+    "ex": "Can I see your driving licence?",
+    "exDe": "Kann ich Ihren Führerschein sehen?",
+    "gap": "driving licence"
+   },
+   {
+    "en": "to borrow",
+    "de": "sich leihen",
+    "ex": "Can I borrow your phone?",
+    "exDe": "Kann ich mir dein Telefon leihen?",
+    "gap": "borrow"
+   },
+   {
+    "en": "to lend",
+    "de": "verleihen",
+    "ex": "He lent me his map.",
+    "exDe": "Er hat mir seine Karte geliehen.",
+    "gap": "lent"
+   },
+   {
+    "en": "damage",
+    "de": "Schaden",
+    "ex": "The damage is not serious.",
+    "exDe": "Der Schaden ist nicht schlimm.",
+    "gap": "damage"
+   },
+   {
+    "en": "fault",
+    "de": "Schuld; Fehler",
+    "ex": "It was not my fault.",
+    "exDe": "Es war nicht meine Schuld.",
+    "gap": "fault"
+   }
+  ]
+ ],
+ "cloze": {
+  "title": "Panne mit dem Mietwagen",
+  "gaps": [
+   [
+    1,
+    "broken down"
+   ],
+   [
+    2,
+    "happened"
+   ],
+   [
+    3,
+    "driving"
+   ],
+   [
+    3,
+    "engine"
+   ],
+   [
+    5,
+    "petrol"
+   ],
+   [
+    6,
+    "key"
+   ],
+   [
+    8,
+    "within"
+   ],
+   [
+    9,
+    "fix"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "Can I ___ your phone for a minute?",
+   "options": [
+    "borrow",
+    "lend"
+   ],
+   "answer": "borrow",
+   "de": "Kann ich mir kurz dein Telefon leihen?"
+  },
+  {
+   "en": "It was not my ___.",
+   "options": [
+    "fault",
+    "guilt"
+   ],
+   "answer": "fault",
+   "de": "Es war nicht meine Schuld."
+  },
+  {
+   "en": "We have ___ out of petrol.",
+   "options": [
+    "run",
+    "gone"
+   ],
+   "answer": "run",
+   "de": "Uns ist das Benzin ausgegangen."
+  },
+  {
+   "en": "I would like to ___ a theft.",
+   "options": [
+    "report",
+    "announce"
+   ],
+   "answer": "report",
+   "de": "Ich möchte einen Diebstahl melden."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  5
+ ],
+ "talk": {
+  "de": "Erzähl von einer Panne oder einem Missgeschick auf einer Reise.",
+  "en": "Tell me about something that went wrong on a trip."
+ },
+ "speak": {
+  "situation": "Dein Mietwagen ist an der irischen Küste liegen geblieben. Du rufst die Vermietung an.",
+  "situationEn": "You work for a car hire company in Ireland. I call because my car has broken down. Ask what happened, where I am and what I need. Then offer a solution.",
+  "turns": [
+   {
+    "q": "Emerald Car Hire. What's the problem?",
+    "qDe": "Emerald Autovermietung. Was ist das Problem?",
+    "hint": "Sag, was los ist und wo ungefähr",
+    "model": "Hello. Our car has broken down on the coast road to Galway."
+   },
+   {
+    "q": "What were you doing when it happened?",
+    "qDe": "Was haben Sie gerade gemacht, als es passierte?",
+    "hint": "I was …ing when …",
+    "model": "I was driving quite slowly when a red light came on and the engine stopped."
+   },
+   {
+    "q": "Where exactly are you now?",
+    "qDe": "Wo genau sind Sie jetzt?",
+    "hint": "Ort beschreiben",
+    "model": "We're next to a petrol station, opposite a small white church."
+   },
+   {
+    "q": "Is anybody hurt?",
+    "qDe": "Ist jemand verletzt?",
+    "hint": "Nein, und frag, wie lange es dauert",
+    "model": "No, we're all fine. How long will it take until someone comes?"
+   },
+   {
+    "q": "About an hour. Can I do anything else for you?",
+    "qDe": "Etwa eine Stunde. Kann ich sonst noch etwas tun?",
+    "hint": "Um etwas bitten oder nachfragen",
+    "model": "Could you call me when the mechanic is on his way, please?"
+   }
+  ],
+  "check": [
+   "Ich konnte das Problem am Telefon schildern.",
+   "Ich konnte erzählen, was gerade passierte (was …ing when).",
+   "Ich konnte den Ort beschreiben.",
+   "Ich habe die Zusagen verstanden.",
+   "Ich konnte um etwas bitten."
+  ]
+ },
+ "postcard": {
+  "place": "Galway",
+  "en": "What an adventure! In Ireland, a broken car is just the start of a good story. I heard the mechanic showed you the best beach. Emma",
+  "de": "Was für ein Abenteuer! In Irland ist ein kaputtes Auto nur der Anfang einer guten Geschichte. Ich habe gehört, der Mechaniker hat dir den besten Strand gezeigt. Emma",
+  "words": [
+   {
+    "en": "adventure",
+    "de": "Abenteuer"
+   },
+   {
+    "en": "just the start",
+    "de": "nur der Anfang"
+   },
+   {
+    "en": "beach",
+    "de": "Strand"
+   }
+  ]
+ }
+}
