@@ -203,6 +203,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "to disagree",
+   "de": "anderer Meinung sein",
+   "ex": "I’m sorry, but I disagree.",
+   "exDe": "Tut mir leid, da bin ich anderer Meinung.",
+   "gap": "disagree"
+  },
+  {
+   "en": "point of view",
+   "de": "Standpunkt",
+   "ex": "I understand your point of view.",
+   "exDe": "Ich verstehe deinen Standpunkt.",
+   "gap": "point of view"
+  },
+  {
+   "en": "to convince",
+   "de": "überzeugen",
+   "ex": "You can’t convince me.",
+   "exDe": "Du kannst mich nicht überzeugen.",
+   "gap": "convince"
+  },
+  {
+   "en": "doubt",
+   "de": "Zweifel",
+   "ex": "I have no doubt about it.",
+   "exDe": "Daran habe ich keinen Zweifel.",
+   "gap": "doubt"
+  },
+  {
+   "en": "to doubt",
+   "de": "bezweifeln",
+   "ex": "I doubt that it is true.",
+   "exDe": "Ich bezweifle, dass das stimmt.",
+   "gap": "doubt"
+  },
+  {
+   "en": "headline",
+   "de": "Schlagzeile",
+   "ex": "Did you read the headline?",
+   "exDe": "Hast du die Schlagzeile gelesen?",
+   "gap": "headline"
+  },
+  {
+   "en": "article",
+   "de": "Artikel",
+   "ex": "I read an article about owls.",
+   "exDe": "Ich habe einen Artikel über Eulen gelesen.",
+   "gap": "article"
+  },
+  {
+   "en": "source",
+   "de": "Quelle",
+   "ex": "What is the source of this story?",
+   "exDe": "Was ist die Quelle dieser Geschichte?",
+   "gap": "source"
+  },
+  {
+   "en": "election",
+   "de": "Wahl",
+   "ex": "The election is in May.",
+   "exDe": "Die Wahl ist im Mai.",
+   "gap": "election"
+  },
+  {
+   "en": "to vote",
+   "de": "wählen, abstimmen",
+   "ex": "I always vote.",
+   "exDe": "Ich gehe immer wählen.",
+   "gap": "vote"
+  },
+  {
+   "en": "law",
+   "de": "Gesetz",
+   "ex": "The new law starts in June.",
+   "exDe": "Das neue Gesetz gilt ab Juni.",
+   "gap": "law"
+  },
+  {
+   "en": "tax",
+   "de": "Steuer",
+   "ex": "Taxes will go up again.",
+   "exDe": "Die Steuern steigen wieder.",
+   "gap": "Taxes"
+  },
+  {
+   "en": "to pollute",
+   "de": "verschmutzen",
+   "ex": "Old cars pollute the air.",
+   "exDe": "Alte Autos verschmutzen die Luft.",
+   "gap": "pollute"
+  },
+  {
+   "en": "climate",
+   "de": "Klima",
+   "ex": "The climate is changing.",
+   "exDe": "Das Klima verändert sich.",
+   "gap": "climate"
+  },
+  {
+   "en": "waste",
+   "de": "Müll, Verschwendung",
+   "ex": "It’s a waste of time.",
+   "exDe": "Das ist Zeitverschwendung.",
+   "gap": "waste"
+  },
+  {
+   "en": "to protect",
+   "de": "schützen",
+   "ex": "We must protect the forest.",
+   "exDe": "Wir müssen den Wald schützen.",
+   "gap": "protect"
+  },
+  {
+   "en": "to decrease",
+   "de": "abnehmen, sinken",
+   "ex": "Prices rarely decrease.",
+   "exDe": "Preise sinken selten.",
+   "gap": "decrease"
+  },
+  {
+   "en": "disadvantage",
+   "de": "Nachteil",
+   "ex": "The only disadvantage is the noise.",
+   "exDe": "Der einzige Nachteil ist der Lärm.",
+   "gap": "disadvantage"
+  },
+  {
+   "en": "to compare",
+   "de": "vergleichen",
+   "ex": "Compare the prices first.",
+   "exDe": "Vergleich zuerst die Preise.",
+   "gap": "Compare"
+  },
+  {
+   "en": "to consider",
+   "de": "in Betracht ziehen, überlegen",
+   "ex": "We are considering a new car.",
+   "exDe": "Wir überlegen, ein neues Auto zu kaufen.",
+   "gap": "considering"
+  },
+  {
+   "en": "on the one hand",
+   "de": "einerseits",
+   "ex": "On the one hand, it is cheap.",
+   "exDe": "Einerseits ist es billig.",
+   "gap": "On the one hand"
+  },
+  {
+   "en": "on the other hand",
+   "de": "andererseits",
+   "ex": "On the other hand, it is far away.",
+   "exDe": "Andererseits ist es weit weg.",
+   "gap": "On the other hand"
+  },
+  {
+   "en": "therefore",
+   "de": "deshalb",
+   "ex": "It was late and therefore dark.",
+   "exDe": "Es war spät und deshalb dunkel.",
+   "gap": "therefore"
+  },
+  {
+   "en": "whether",
+   "de": "ob",
+   "ex": "I don’t know whether he agrees.",
+   "exDe": "Ich weiß nicht, ob er zustimmt.",
+   "gap": "whether"
+  }
+ ],
  "cloze": {
   "title": "Zeitung beim Frühstück",
   "gaps": [

@@ -89,8 +89,6 @@ export async function renderReise(root, arg) {
 
   const w = week();
   const n = weekCount();
-  const myCards = Object.values(S.cards).filter((c) => c.kind === 'word');
-  const solid = myCards.filter((c) => c.state === 'review' && (c.ivl ?? 0) >= 7).length;
   const weeks = [0, 1, 2, 3].map((i) => weekKey(new Date(addDays(today().getTime(), -7 * i))));
   const goalWeek = (wk) => weekCount(new Date(wk + 'T12:00'));
   const fri = today().getDay() >= 5 || today().getDay() === 0;
@@ -118,9 +116,9 @@ export async function renderReise(root, arg) {
         <p class="eyebrow">Fortschritt</p>
         <ul class="plain">
           <li>Stempel: <b>${Object.keys(st).length}</b> von ${route.length}</li>
-          <li>Karten sicher (Abstand ≥ 7 Tage): <b>${solid}</b> von ${myCards.length}</li>
           <li>Aktive Tage der letzten vier Wochen: ${weeks.map((wk) => `<b>${goalWeek(wk)}</b>`).join(', ')}</li>
         </ul>
+        <a class="btn ghost wide" href="#/statistik">Mehr in der Statistik</a>
       </section>
 
       ${reviewList()}

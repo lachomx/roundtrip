@@ -201,6 +201,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "drizzle",
+   "de": "Nieselregen",
+   "ex": "It was only a light drizzle.",
+   "exDe": "Es war nur leichter Nieselregen.",
+   "gap": "drizzle"
+  },
+  {
+   "en": "breeze",
+   "de": "leichter Wind",
+   "ex": "A cool breeze came from the sea.",
+   "exDe": "Vom Meer kam ein kühler Wind.",
+   "gap": "breeze"
+  },
+  {
+   "en": "thunderstorm",
+   "de": "Gewitter",
+   "ex": "The thunderstorm lasted an hour.",
+   "exDe": "Das Gewitter dauerte eine Stunde.",
+   "gap": "thunderstorm"
+  },
+  {
+   "en": "lightning",
+   "de": "Blitz",
+   "ex": "Lightning hit the old tree.",
+   "exDe": "Ein Blitz traf den alten Baum.",
+   "gap": "Lightning"
+  },
+  {
+   "en": "fog",
+   "de": "Nebel",
+   "ex": "We couldn’t see much in the fog.",
+   "exDe": "Im Nebel konnten wir nicht viel sehen.",
+   "gap": "fog"
+  },
+  {
+   "en": "to freeze",
+   "de": "frieren, gefrieren",
+   "ex": "The lake freezes in winter.",
+   "exDe": "Der See friert im Winter zu.",
+   "gap": "freezes"
+  },
+  {
+   "en": "to melt",
+   "de": "schmelzen",
+   "ex": "The snow melted overnight.",
+   "exDe": "Der Schnee ist über Nacht geschmolzen.",
+   "gap": "melted"
+  },
+  {
+   "en": "shade",
+   "de": "Schatten",
+   "ex": "Let’s sit in the shade.",
+   "exDe": "Setzen wir uns in den Schatten.",
+   "gap": "shade"
+  },
+  {
+   "en": "owl",
+   "de": "Eule",
+   "ex": "We heard an owl at night.",
+   "exDe": "Nachts hörten wir eine Eule.",
+   "gap": "owl"
+  },
+  {
+   "en": "feather",
+   "de": "Feder",
+   "ex": "I found a white feather.",
+   "exDe": "Ich habe eine weiße Feder gefunden.",
+   "gap": "feather"
+  },
+  {
+   "en": "nest",
+   "de": "Nest",
+   "ex": "The birds built a nest in the roof.",
+   "exDe": "Die Vögel haben im Dach ein Nest gebaut.",
+   "gap": "nest"
+  },
+  {
+   "en": "branch",
+   "de": "Ast",
+   "ex": "A branch fell on the path.",
+   "exDe": "Ein Ast fiel auf den Weg.",
+   "gap": "branch"
+  },
+  {
+   "en": "meadow",
+   "de": "Wiese",
+   "ex": "Sheep were standing in the meadow.",
+   "exDe": "Auf der Wiese standen Schafe.",
+   "gap": "meadow"
+  },
+  {
+   "en": "cliff",
+   "de": "Klippe",
+   "ex": "Stay away from the cliff.",
+   "exDe": "Bleib von der Klippe weg.",
+   "gap": "cliff"
+  },
+  {
+   "en": "shore",
+   "de": "Ufer",
+   "ex": "We walked along the shore.",
+   "exDe": "Wir gingen am Ufer entlang.",
+   "gap": "shore"
+  },
+  {
+   "en": "tide",
+   "de": "Gezeiten, Flut",
+   "ex": "The tide comes in quickly here.",
+   "exDe": "Die Flut kommt hier schnell.",
+   "gap": "tide"
+  },
+  {
+   "en": "peaceful",
+   "de": "friedlich",
+   "ex": "It is so peaceful up here.",
+   "exDe": "Hier oben ist es so friedlich.",
+   "gap": "peaceful"
+  },
+  {
+   "en": "to camp",
+   "de": "zelten",
+   "ex": "We camped near a stream.",
+   "exDe": "Wir haben an einem Bach gezeltet.",
+   "gap": "camped"
+  },
+  {
+   "en": "tent",
+   "de": "Zelt",
+   "ex": "The tent was wet inside.",
+   "exDe": "Das Zelt war innen nass.",
+   "gap": "tent"
+  },
+  {
+   "en": "to go fishing",
+   "de": "angeln gehen",
+   "ex": "I go fishing on Sundays.",
+   "exDe": "Sonntags gehe ich angeln.",
+   "gap": "go fishing"
+  },
+  {
+   "en": "gardening",
+   "de": "Gartenarbeit",
+   "ex": "Gardening keeps me fit.",
+   "exDe": "Gartenarbeit hält mich fit.",
+   "gap": "Gardening"
+  },
+  {
+   "en": "to plant",
+   "de": "pflanzen",
+   "ex": "We planted three apple trees.",
+   "exDe": "Wir haben drei Apfelbäume gepflanzt.",
+   "gap": "planted"
+  },
+  {
+   "en": "to water",
+   "de": "gießen",
+   "ex": "Who waters the flowers?",
+   "exDe": "Wer gießt die Blumen?",
+   "gap": "waters"
+  },
+  {
+   "en": "binoculars",
+   "de": "Fernglas",
+   "ex": "Take your binoculars with you.",
+   "exDe": "Nimm dein Fernglas mit.",
+   "gap": "binoculars"
+  }
+ ],
  "cloze": {
   "title": "Vor der Wanderung",
   "gaps": [

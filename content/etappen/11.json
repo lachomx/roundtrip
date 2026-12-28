@@ -214,6 +214,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "flat tyre",
+   "de": "Reifenpanne, Platten",
+   "ex": "We had a flat tyre in Wales.",
+   "exDe": "In Wales hatten wir einen Platten.",
+   "gap": "flat tyre"
+  },
+  {
+   "en": "brake",
+   "de": "Bremse",
+   "ex": "The brakes make a strange noise.",
+   "exDe": "Die Bremsen machen ein komisches Geräusch.",
+   "gap": "brakes"
+  },
+  {
+   "en": "boot",
+   "de": "Kofferraum",
+   "ex": "The bags are in the boot.",
+   "exDe": "Die Taschen sind im Kofferraum.",
+   "gap": "boot"
+  },
+  {
+   "en": "to tow",
+   "de": "abschleppen",
+   "ex": "They had to tow the car.",
+   "exDe": "Sie mussten das Auto abschleppen.",
+   "gap": "tow"
+  },
+  {
+   "en": "to crash",
+   "de": "einen Unfall bauen, zusammenstoßen",
+   "ex": "He crashed into a wall.",
+   "exDe": "Er ist gegen eine Mauer gefahren.",
+   "gap": "crashed"
+  },
+  {
+   "en": "ambulance",
+   "de": "Krankenwagen",
+   "ex": "Someone called an ambulance.",
+   "exDe": "Jemand rief einen Krankenwagen.",
+   "gap": "ambulance"
+  },
+  {
+   "en": "fire brigade",
+   "de": "Feuerwehr",
+   "ex": "The fire brigade came quickly.",
+   "exDe": "Die Feuerwehr kam schnell.",
+   "gap": "fire brigade"
+  },
+  {
+   "en": "thief",
+   "de": "Dieb",
+   "ex": "The thief ran away.",
+   "exDe": "Der Dieb rannte weg.",
+   "gap": "thief"
+  },
+  {
+   "en": "to lose",
+   "de": "verlieren",
+   "ex": "Don’t lose the ticket.",
+   "exDe": "Verlier die Fahrkarte nicht.",
+   "gap": "lose"
+  },
+  {
+   "en": "to drop",
+   "de": "fallen lassen",
+   "ex": "I dropped my phone.",
+   "exDe": "Ich habe mein Handy fallen lassen.",
+   "gap": "dropped"
+  },
+  {
+   "en": "to slip",
+   "de": "ausrutschen",
+   "ex": "She slipped on the ice.",
+   "exDe": "Sie ist auf dem Eis ausgerutscht.",
+   "gap": "slipped"
+  },
+  {
+   "en": "to leak",
+   "de": "undicht sein, auslaufen",
+   "ex": "The roof leaks when it rains.",
+   "exDe": "Das Dach ist undicht, wenn es regnet.",
+   "gap": "leaks"
+  },
+  {
+   "en": "power cut",
+   "de": "Stromausfall",
+   "ex": "There was a power cut last night.",
+   "exDe": "Gestern Abend gab es einen Stromausfall.",
+   "gap": "power cut"
+  },
+  {
+   "en": "to charge",
+   "de": "aufladen",
+   "ex": "I need to charge my phone.",
+   "exDe": "Ich muss mein Handy aufladen.",
+   "gap": "charge"
+  },
+  {
+   "en": "battery",
+   "de": "Akku, Batterie",
+   "ex": "The battery is empty.",
+   "exDe": "Der Akku ist leer.",
+   "gap": "battery"
+  },
+  {
+   "en": "out of order",
+   "de": "außer Betrieb",
+   "ex": "The lift is out of order.",
+   "exDe": "Der Aufzug ist außer Betrieb.",
+   "gap": "out of order"
+  },
+  {
+   "en": "to blame",
+   "de": "die Schuld geben",
+   "ex": "Don’t blame me!",
+   "exDe": "Gib nicht mir die Schuld!",
+   "gap": "blame"
+  },
+  {
+   "en": "to apologise",
+   "de": "sich entschuldigen",
+   "ex": "He apologised for the noise.",
+   "exDe": "Er entschuldigte sich für den Lärm.",
+   "gap": "apologised"
+  },
+  {
+   "en": "mess",
+   "de": "Durcheinander, Unordnung",
+   "ex": "What a mess!",
+   "exDe": "Was für ein Durcheinander!",
+   "gap": "mess"
+  },
+  {
+   "en": "to sort out",
+   "de": "klären, regeln",
+   "ex": "We’ll sort it out tomorrow.",
+   "exDe": "Wir klären das morgen.",
+   "gap": "sort it out"
+  },
+  {
+   "en": "to cope with",
+   "de": "zurechtkommen mit",
+   "ex": "I can cope with the noise.",
+   "exDe": "Ich komme mit dem Lärm zurecht.",
+   "gap": "cope with"
+  },
+  {
+   "en": "to panic",
+   "de": "in Panik geraten",
+   "ex": "Please don’t panic.",
+   "exDe": "Bitte keine Panik.",
+   "gap": "panic"
+  },
+  {
+   "en": "to call back",
+   "de": "zurückrufen",
+   "ex": "Can I call you back later?",
+   "exDe": "Kann ich dich später zurückrufen?",
+   "gap": "call you back"
+  },
+  {
+   "en": "nightmare",
+   "de": "Albtraum",
+   "ex": "The journey was a nightmare.",
+   "exDe": "Die Fahrt war ein Albtraum.",
+   "gap": "nightmare"
+  }
+ ],
  "cloze": {
   "title": "Panne mit dem Mietwagen",
   "gaps": [

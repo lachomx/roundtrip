@@ -206,6 +206,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "customer",
+   "de": "Kunde, Kundin",
+   "ex": "The shop was full of customers.",
+   "exDe": "Der Laden war voller Kunden.",
+   "gap": "customers"
+  },
+  {
+   "en": "till",
+   "de": "Kasse",
+   "ex": "Please pay at the till.",
+   "exDe": "Bitte zahlen Sie an der Kasse.",
+   "gap": "till"
+  },
+  {
+   "en": "price tag",
+   "de": "Preisschild",
+   "ex": "There is no price tag on this shirt.",
+   "exDe": "An diesem Hemd ist kein Preisschild.",
+   "gap": "price tag"
+  },
+  {
+   "en": "sleeve",
+   "de": "Ärmel",
+   "ex": "The sleeves are too long.",
+   "exDe": "Die Ärmel sind zu lang.",
+   "gap": "sleeves"
+  },
+  {
+   "en": "loose",
+   "de": "weit, locker",
+   "ex": "These trousers are a bit loose.",
+   "exDe": "Diese Hose ist etwas weit.",
+   "gap": "loose"
+  },
+  {
+   "en": "tight",
+   "de": "eng",
+   "ex": "My shoes are too tight.",
+   "exDe": "Meine Schuhe sind zu eng.",
+   "gap": "tight"
+  },
+  {
+   "en": "cotton",
+   "de": "Baumwolle",
+   "ex": "This shirt is made of cotton.",
+   "exDe": "Dieses Hemd ist aus Baumwolle.",
+   "gap": "cotton"
+  },
+  {
+   "en": "leather",
+   "de": "Leder",
+   "ex": "He bought a leather belt.",
+   "exDe": "Er hat einen Ledergürtel gekauft.",
+   "gap": "leather"
+  },
+  {
+   "en": "striped",
+   "de": "gestreift",
+   "ex": "She wore a striped dress.",
+   "exDe": "Sie trug ein gestreiftes Kleid.",
+   "gap": "striped"
+  },
+  {
+   "en": "changing room",
+   "de": "Umkleidekabine",
+   "ex": "Where is the changing room?",
+   "exDe": "Wo ist die Umkleidekabine?",
+   "gap": "changing room"
+  },
+  {
+   "en": "to queue",
+   "de": "anstehen",
+   "ex": "We queued for twenty minutes.",
+   "exDe": "Wir standen zwanzig Minuten an.",
+   "gap": "queued"
+  },
+  {
+   "en": "second-hand",
+   "de": "gebraucht",
+   "ex": "I like second-hand books.",
+   "exDe": "Ich mag gebrauchte Bücher.",
+   "gap": "second-hand"
+  },
+  {
+   "en": "brand",
+   "de": "Marke",
+   "ex": "I don’t know this brand.",
+   "exDe": "Diese Marke kenne ich nicht.",
+   "gap": "brand"
+  },
+  {
+   "en": "to deliver",
+   "de": "liefern",
+   "ex": "They deliver on Saturdays.",
+   "exDe": "Sie liefern samstags.",
+   "gap": "deliver"
+  },
+  {
+   "en": "parcel",
+   "de": "Paket",
+   "ex": "A parcel arrived for you.",
+   "exDe": "Für dich ist ein Paket angekommen.",
+   "gap": "parcel"
+  },
+  {
+   "en": "to complain about",
+   "de": "sich beschweren über",
+   "ex": "She complained about the service.",
+   "exDe": "Sie beschwerte sich über den Service.",
+   "gap": "complained about"
+  },
+  {
+   "en": "faulty",
+   "de": "defekt",
+   "ex": "The new lamp is faulty.",
+   "exDe": "Die neue Lampe ist defekt.",
+   "gap": "faulty"
+  },
+  {
+   "en": "guarantee",
+   "de": "Garantie",
+   "ex": "It comes with a two-year guarantee.",
+   "exDe": "Darauf gibt es zwei Jahre Garantie.",
+   "gap": "guarantee"
+  },
+  {
+   "en": "to wrap",
+   "de": "einpacken",
+   "ex": "Could you wrap it, please?",
+   "exDe": "Könnten Sie es bitte einpacken?",
+   "gap": "wrap"
+  },
+  {
+   "en": "to choose",
+   "de": "auswählen",
+   "ex": "I can’t choose between them.",
+   "exDe": "Ich kann mich nicht zwischen ihnen entscheiden.",
+   "gap": "choose"
+  },
+  {
+   "en": "worth",
+   "de": "wert",
+   "ex": "This watch is worth a lot.",
+   "exDe": "Diese Uhr ist viel wert.",
+   "gap": "worth"
+  },
+  {
+   "en": "to owe",
+   "de": "schulden",
+   "ex": "How much do I owe you?",
+   "exDe": "Wie viel schulde ich Ihnen?",
+   "gap": "owe"
+  },
+  {
+   "en": "change",
+   "de": "Wechselgeld",
+   "ex": "Keep the change.",
+   "exDe": "Das Wechselgeld ist für Sie.",
+   "gap": "change"
+  },
+  {
+   "en": "to cost a fortune",
+   "de": "ein Vermögen kosten",
+   "ex": "The jacket cost a fortune.",
+   "exDe": "Die Jacke hat ein Vermögen gekostet.",
+   "gap": "cost a fortune"
+  }
+ ],
  "cloze": {
   "title": "Der kaputte Reißverschluss",
   "gaps": [

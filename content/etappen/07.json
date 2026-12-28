@@ -207,6 +207,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "chest",
+   "de": "Brust",
+   "ex": "He felt a pain in his chest.",
+   "exDe": "Er spürte einen Schmerz in der Brust.",
+   "gap": "chest"
+  },
+  {
+   "en": "knee",
+   "de": "Knie",
+   "ex": "My knee hurts on the stairs.",
+   "exDe": "Auf der Treppe tut mir das Knie weh.",
+   "gap": "knee"
+  },
+  {
+   "en": "shoulder",
+   "de": "Schulter",
+   "ex": "I can’t lift my shoulder.",
+   "exDe": "Ich kann die Schulter nicht heben.",
+   "gap": "shoulder"
+  },
+  {
+   "en": "stomach",
+   "de": "Magen, Bauch",
+   "ex": "Don’t take it on an empty stomach.",
+   "exDe": "Nehmen Sie es nicht auf leeren Magen.",
+   "gap": "stomach"
+  },
+  {
+   "en": "fever",
+   "de": "Fieber",
+   "ex": "She has had a fever since Monday.",
+   "exDe": "Sie hat seit Montag Fieber.",
+   "gap": "fever"
+  },
+  {
+   "en": "flu",
+   "de": "Grippe",
+   "ex": "I was in bed with the flu.",
+   "exDe": "Ich lag mit Grippe im Bett.",
+   "gap": "flu"
+  },
+  {
+   "en": "to sneeze",
+   "de": "niesen",
+   "ex": "The dust makes me sneeze.",
+   "exDe": "Von dem Staub muss ich niesen.",
+   "gap": "sneeze"
+  },
+  {
+   "en": "pill",
+   "de": "Tablette",
+   "ex": "Take one pill after dinner.",
+   "exDe": "Nehmen Sie nach dem Abendessen eine Tablette.",
+   "gap": "pill"
+  },
+  {
+   "en": "ointment",
+   "de": "Salbe",
+   "ex": "Put the ointment on twice a day.",
+   "exDe": "Tragen Sie die Salbe zweimal täglich auf.",
+   "gap": "ointment"
+  },
+  {
+   "en": "plaster",
+   "de": "Pflaster",
+   "ex": "Do you have a plaster for my finger?",
+   "exDe": "Hast du ein Pflaster für meinen Finger?",
+   "gap": "plaster"
+  },
+  {
+   "en": "bandage",
+   "de": "Verband",
+   "ex": "The nurse changed the bandage.",
+   "exDe": "Die Pflegerin wechselte den Verband.",
+   "gap": "bandage"
+  },
+  {
+   "en": "bruise",
+   "de": "blauer Fleck",
+   "ex": "I have a big bruise on my leg.",
+   "exDe": "Ich habe einen großen blauen Fleck am Bein.",
+   "gap": "bruise"
+  },
+  {
+   "en": "to bleed",
+   "de": "bluten",
+   "ex": "Your nose is bleeding.",
+   "exDe": "Deine Nase blutet.",
+   "gap": "bleeding"
+  },
+  {
+   "en": "blood pressure",
+   "de": "Blutdruck",
+   "ex": "My blood pressure is too high.",
+   "exDe": "Mein Blutdruck ist zu hoch.",
+   "gap": "blood pressure"
+  },
+  {
+   "en": "side effect",
+   "de": "Nebenwirkung",
+   "ex": "Are there any side effects?",
+   "exDe": "Gibt es Nebenwirkungen?",
+   "gap": "side effects"
+  },
+  {
+   "en": "to swallow",
+   "de": "schlucken",
+   "ex": "It hurts when I swallow.",
+   "exDe": "Es tut weh, wenn ich schlucke.",
+   "gap": "swallow"
+  },
+  {
+   "en": "to faint",
+   "de": "ohnmächtig werden",
+   "ex": "She almost fainted in the heat.",
+   "exDe": "Sie wäre in der Hitze fast ohnmächtig geworden.",
+   "gap": "fainted"
+  },
+  {
+   "en": "itchy",
+   "de": "juckend",
+   "ex": "My skin is red and itchy.",
+   "exDe": "Meine Haut ist rot und juckt.",
+   "gap": "itchy"
+  },
+  {
+   "en": "surgery",
+   "de": "Operation",
+   "ex": "He needs surgery on his hip.",
+   "exDe": "Er muss an der Hüfte operiert werden.",
+   "gap": "surgery"
+  },
+  {
+   "en": "painkiller",
+   "de": "Schmerzmittel",
+   "ex": "I took a painkiller before bed.",
+   "exDe": "Vor dem Schlafengehen habe ich ein Schmerzmittel genommen.",
+   "gap": "painkiller"
+  },
+  {
+   "en": "to treat",
+   "de": "behandeln",
+   "ex": "They treated him at once.",
+   "exDe": "Sie behandelten ihn sofort.",
+   "gap": "treated"
+  },
+  {
+   "en": "to rest",
+   "de": "sich ausruhen",
+   "ex": "You should rest for a few days.",
+   "exDe": "Sie sollten sich ein paar Tage ausruhen.",
+   "gap": "rest"
+  },
+  {
+   "en": "to get better",
+   "de": "gesund werden, besser werden",
+   "ex": "I hope you get better soon.",
+   "exDe": "Ich hoffe, du wirst bald gesund.",
+   "gap": "get better"
+  },
+  {
+   "en": "exhausted",
+   "de": "erschöpft",
+   "ex": "After the walk I was exhausted.",
+   "exDe": "Nach der Wanderung war ich erschöpft.",
+   "gap": "exhausted"
+  }
+ ],
  "cloze": {
   "title": "In der Apotheke",
   "gaps": [

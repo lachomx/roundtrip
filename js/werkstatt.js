@@ -4,7 +4,7 @@
 import { mountCheer } from './eule.js';
 import { S, save, recordReview, block } from './store.js';
 import { schedule, MIN } from './scheduler.js';
-import { checkAnswer, wordCard } from './cards.js';
+import { checkAnswer, wordCard, wordsOfToday } from './cards.js';
 import { markChanged, markMeta } from './sync.js';
 import { textUrl, play, stop, playSequence } from './audio.js';
 import { canRecord, startRecording } from './recorder.js';
@@ -19,8 +19,9 @@ let cleanup = () => {};
 export async function startWerkstatt(only) {
   const stage = await currentStage();
   if (!stage) return;
-  const steps = only ? [only] : stepsFor();
-  ses = { stage, steps, i: -1, start: Date.now(), results: [], ended: false };
+  const today = await wordsOfToday(stage, dayIndex());
+  const steps = only ? [only] : stepsFor().filter(([n]) => n !== 'words' || today.length);
+  ses = { today, stage, steps, i: -1, start: Date.now(), results: [], ended: false };
   go('#/werkstatt');
 }
 
@@ -64,7 +65,7 @@ export function renderWerkstatt(root) {
 // ---------- Overview ----------
 function overview(root) {
   const st = ses.stage;
-  const plan = ses.steps.map(([n, a]) => `<li>${EXERCISES[n]}${n === 'words' ? ` · Block ${a + 1}` : ''}</li>`).join('');
+  const plan = ses.steps.map(([n, a]) => `<li>${EXERCISES[n]}${n === 'words' ? `, ${ses.today.length} Stück` : ''}</li>`).join('');
   const all = Object.entries(EXERCISES)
     .map(([k, v]) => `<button class="chip" data-only="${k}">${v}</button>`)
     .join('');
@@ -74,7 +75,7 @@ function overview(root) {
       <p class="eyebrow">Etappe ${st.nr}, Lerntag ${dayIndex() + 1}</p>
       <h2>${esc(st.name)}</h2>
       <p class="cando">Ziel der Etappe: ${esc(st.cando)}</p>
-      <div class="panel"><p class="small">Heute in der Werkstatt, etwa 10 Minuten:</p><ol class="steps">${plan}</ol></div>
+      <div class="panel"><p class="small">Heute in der Werkstatt, etwa 15 Minuten:</p><ol class="steps">${plan}</ol></div>
       <button class="btn primary wide" id="go">Los geht's</button>
       <details class="more"><summary>Andere Übung wählen</summary><div class="chips">${all}</div></details>
     </main>`;
@@ -151,7 +152,7 @@ const EX = {};
 
 // ---------- New words: show → gap at once → second round at the end ----------
 EX.words = (root, st, idx = 0, done, frame) => {
-  const words = st.words[idx] ?? [];
+  const words = (ses.today?.length ? ses.today : st.words[Math.min(idx, 2)]) ?? [];
   const queue = words.map((w, i) => ({ w, i, phase: 'show' }));
   const round2 = [];
   const result = { right1: 0, right2: 0, n: words.length };

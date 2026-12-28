@@ -161,6 +161,7 @@ function rate(r, root) {
   recordReview(c, wasNew, plan.state === 'review', r);
   const b = block(todayKey(), 'recall'); // same day key as Werkstatt/Sprechen (matters only with ?datum=)
   b.reviews += 1;
+  if (r >= 3) b.right = (b.right ?? 0) + 1;
   markChanged(c.id);
   ses.ratings[r] += 1;
   ses.done += 1;

@@ -94,6 +94,7 @@ export function recordReview(card, wasNew, finished, rating) {
   const L = S.log;
   L.days[k] = (L.days[k] ?? 0) + 1;
   (L.ratings[k] ??= {})[rating] = (L.ratings[k][rating] ?? 0) + 1;
+  if (wasNew) card.firstAt ??= Date.now(); // day of the first answer, for the statistics
   if (wasNew) L.newIntroduced[k] = (L.newIntroduced[k] ?? 0) + 1;
 }
 

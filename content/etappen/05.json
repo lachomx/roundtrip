@@ -202,6 +202,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "corner",
+   "de": "Ecke",
+   "ex": "The bakery is on the corner.",
+   "exDe": "Die Bäckerei ist an der Ecke.",
+   "gap": "corner"
+  },
+  {
+   "en": "crossroads",
+   "de": "Kreuzung",
+   "ex": "Stop at the crossroads.",
+   "exDe": "Halten Sie an der Kreuzung.",
+   "gap": "crossroads"
+  },
+  {
+   "en": "bridge",
+   "de": "Brücke",
+   "ex": "Walk over the old bridge.",
+   "exDe": "Gehen Sie über die alte Brücke.",
+   "gap": "bridge"
+  },
+  {
+   "en": "square",
+   "de": "Platz",
+   "ex": "The market is on the main square.",
+   "exDe": "Der Markt ist auf dem Hauptplatz.",
+   "gap": "square"
+  },
+  {
+   "en": "footpath",
+   "de": "Fußweg",
+   "ex": "This footpath leads to the river.",
+   "exDe": "Dieser Fußweg führt zum Fluss.",
+   "gap": "footpath"
+  },
+  {
+   "en": "to follow",
+   "de": "folgen",
+   "ex": "Just follow the signs.",
+   "exDe": "Folgen Sie einfach den Schildern.",
+   "gap": "follow"
+  },
+  {
+   "en": "to pass",
+   "de": "vorbeigehen an",
+   "ex": "You will pass a small church.",
+   "exDe": "Sie kommen an einer kleinen Kirche vorbei.",
+   "gap": "pass"
+  },
+  {
+   "en": "to head for",
+   "de": "zusteuern auf, gehen nach",
+   "ex": "We are heading for the castle.",
+   "exDe": "Wir sind auf dem Weg zum Schloss.",
+   "gap": "heading for"
+  },
+  {
+   "en": "distance",
+   "de": "Entfernung",
+   "ex": "What is the distance to the coast?",
+   "exDe": "Wie weit ist es bis zur Küste?",
+   "gap": "distance"
+  },
+  {
+   "en": "ahead",
+   "de": "voraus, vor uns",
+   "ex": "There is a car park ahead.",
+   "exDe": "Vor uns ist ein Parkplatz.",
+   "gap": "ahead"
+  },
+  {
+   "en": "beyond",
+   "de": "jenseits, hinter",
+   "ex": "The beach is just beyond the hill.",
+   "exDe": "Der Strand liegt gleich hinter dem Hügel.",
+   "gap": "beyond"
+  },
+  {
+   "en": "towards",
+   "de": "in Richtung",
+   "ex": "Walk towards the station.",
+   "exDe": "Gehen Sie in Richtung Bahnhof.",
+   "gap": "towards"
+  },
+  {
+   "en": "landmark",
+   "de": "Wahrzeichen, Orientierungspunkt",
+   "ex": "The tower is a famous landmark.",
+   "exDe": "Der Turm ist ein berühmtes Wahrzeichen.",
+   "gap": "landmark"
+  },
+  {
+   "en": "local",
+   "de": "Einheimischer, Einheimische",
+   "ex": "A local showed us the way.",
+   "exDe": "Ein Einheimischer zeigte uns den Weg.",
+   "gap": "local"
+  },
+  {
+   "en": "narrow",
+   "de": "eng, schmal",
+   "ex": "The street is too narrow for buses.",
+   "exDe": "Die Straße ist zu eng für Busse.",
+   "gap": "narrow"
+  },
+  {
+   "en": "wide",
+   "de": "breit",
+   "ex": "The river is very wide here.",
+   "exDe": "Der Fluss ist hier sehr breit.",
+   "gap": "wide"
+  },
+  {
+   "en": "dead end",
+   "de": "Sackgasse",
+   "ex": "This road is a dead end.",
+   "exDe": "Diese Straße ist eine Sackgasse.",
+   "gap": "dead end"
+  },
+  {
+   "en": "shortcut",
+   "de": "Abkürzung",
+   "ex": "I know a shortcut through the park.",
+   "exDe": "Ich kenne eine Abkürzung durch den Park.",
+   "gap": "shortcut"
+  },
+  {
+   "en": "to park",
+   "de": "parken",
+   "ex": "You can’t park here.",
+   "exDe": "Hier dürfen Sie nicht parken.",
+   "gap": "park"
+  },
+  {
+   "en": "to recognise",
+   "de": "wiedererkennen",
+   "ex": "I didn’t recognise the street.",
+   "exDe": "Ich habe die Straße nicht wiedererkannt.",
+   "gap": "recognise"
+  },
+  {
+   "en": "to wander",
+   "de": "umherschlendern",
+   "ex": "We wandered through the old town.",
+   "exDe": "Wir schlenderten durch die Altstadt.",
+   "gap": "wandered"
+  },
+  {
+   "en": "nowhere",
+   "de": "nirgendwo",
+   "ex": "There was nowhere to sit.",
+   "exDe": "Man konnte sich nirgendwo hinsetzen.",
+   "gap": "nowhere"
+  },
+  {
+   "en": "halfway",
+   "de": "auf halbem Weg",
+   "ex": "We stopped halfway for lunch.",
+   "exDe": "Auf halbem Weg machten wir Mittagspause.",
+   "gap": "halfway"
+  },
+  {
+   "en": "to point",
+   "de": "zeigen, deuten",
+   "ex": "He pointed to the church.",
+   "exDe": "Er zeigte auf die Kirche.",
+   "gap": "pointed"
+  }
+ ],
  "cloze": {
   "title": "Vor der Stadtmauer",
   "gaps": [

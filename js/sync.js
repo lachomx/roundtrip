@@ -75,6 +75,8 @@ export async function initSync(onRemote) {
   }
 }
 let remoteChanged = () => {};
+/** Client and signed-in user, for the reminder (erinnerung.js). */
+export const account = async () => ({ client: await sb(), user });
 
 export async function signIn(email, password) {
   if (isTest) throw new Error('Im Testmodus (?db=…) gibt es keine Anmeldung.');
@@ -286,7 +288,7 @@ function mergeBlocks(r) {
     for (const [name, x] of Object.entries(blocks ?? {})) {
       const mine = ((S.blocks[day] ??= {})[name] ??= { done: false, minutes: 0, reviews: 0 });
       for (const [k, v] of Object.entries(x ?? {})) {
-        const nv = k === 'done' ? mine.done || !!v : k === 'minutes' || k === 'reviews' ? Math.max(mine[k] ?? 0, v ?? 0) : mine[k] ?? v;
+        const nv = k === 'done' ? mine.done || !!v : k === 'minutes' || k === 'reviews' || k === 'right' ? Math.max(mine[k] ?? 0, v ?? 0) : mine[k] ?? v;
         if (nv !== mine[k]) {
           mine[k] = nv;
           changed = true;

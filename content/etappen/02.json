@@ -205,6 +205,120 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "passenger",
+   "de": "Fahrgast, Passagier",
+   "ex": "All passengers must leave the train.",
+   "exDe": "Alle Fahrgäste müssen den Zug verlassen.",
+   "gap": "passengers"
+  },
+  {
+   "en": "driver",
+   "de": "Fahrer, Fahrerin",
+   "ex": "Ask the driver for help.",
+   "exDe": "Frag den Fahrer um Hilfe.",
+   "gap": "driver"
+  },
+  {
+   "en": "seat",
+   "de": "Sitzplatz",
+   "ex": "I would like a window seat.",
+   "exDe": "Ich hätte gern einen Fensterplatz.",
+   "gap": "seat"
+  },
+  {
+   "en": "aisle",
+   "de": "Gang",
+   "ex": "Do you prefer the aisle or the window?",
+   "exDe": "Möchten Sie lieber am Gang oder am Fenster sitzen?",
+   "gap": "aisle"
+  },
+  {
+   "en": "to board",
+   "de": "einsteigen",
+   "ex": "Please board the train now.",
+   "exDe": "Bitte steigen Sie jetzt in den Zug ein.",
+   "gap": "board"
+  },
+  {
+   "en": "connection",
+   "de": "Anschluss, Verbindung",
+   "ex": "We missed our connection in York.",
+   "exDe": "Wir haben unseren Anschluss in York verpasst.",
+   "gap": "connection"
+  },
+  {
+   "en": "to reserve",
+   "de": "reservieren",
+   "ex": "I reserved two seats.",
+   "exDe": "Ich habe zwei Plätze reserviert.",
+   "gap": "reserved"
+  },
+  {
+   "en": "to pack",
+   "de": "packen",
+   "ex": "I still have to pack my bag.",
+   "exDe": "Ich muss noch meine Tasche packen.",
+   "gap": "pack"
+  },
+  {
+   "en": "suitcase",
+   "de": "Koffer",
+   "ex": "This suitcase is too heavy.",
+   "exDe": "Dieser Koffer ist zu schwer.",
+   "gap": "suitcase"
+  },
+  {
+   "en": "passport",
+   "de": "Reisepass",
+   "ex": "Don’t forget your passport.",
+   "exDe": "Vergiss deinen Reisepass nicht.",
+   "gap": "passport"
+  },
+  {
+   "en": "queue",
+   "de": "Warteschlange",
+   "ex": "There was a long queue at the ticket office.",
+   "exDe": "Am Schalter war eine lange Schlange.",
+   "gap": "queue"
+  },
+  {
+   "en": "rush hour",
+   "de": "Hauptverkehrszeit",
+   "ex": "The bus is full in the rush hour.",
+   "exDe": "In der Hauptverkehrszeit ist der Bus voll.",
+   "gap": "rush hour"
+  },
+  {
+   "en": "to hurry up",
+   "de": "sich beeilen",
+   "ex": "Hurry up or we’ll be late!",
+   "exDe": "Beeil dich, sonst kommen wir zu spät!",
+   "gap": "Hurry up"
+  },
+  {
+   "en": "to catch",
+   "de": "erreichen, erwischen",
+   "ex": "We can still catch the last bus.",
+   "exDe": "Wir können den letzten Bus noch erreichen.",
+   "gap": "catch"
+  },
+  {
+   "en": "one-way",
+   "de": "einfach, nur hin",
+   "ex": "A one-way ticket to Bath, please.",
+   "exDe": "Eine einfache Fahrt nach Bath, bitte.",
+   "gap": "one-way"
+  },
+  {
+   "en": "to pick up",
+   "de": "abholen",
+   "ex": "Can you pick me up at six?",
+   "exDe": "Kannst du mich um sechs abholen?",
+   "gap": "pick me up"
+  }
+ ],
  "cloze": {
   "title": "Am Fahrkartenschalter",
   "gaps": [

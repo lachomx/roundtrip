@@ -203,6 +203,120 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "dessert",
+   "de": "Nachtisch",
+   "ex": "What would you like for dessert?",
+   "exDe": "Was möchten Sie zum Nachtisch?",
+   "gap": "dessert"
+  },
+  {
+   "en": "fork",
+   "de": "Gabel",
+   "ex": "I need a clean fork.",
+   "exDe": "Ich brauche eine saubere Gabel.",
+   "gap": "fork"
+  },
+  {
+   "en": "knife",
+   "de": "Messer",
+   "ex": "Be careful, the knife is sharp.",
+   "exDe": "Vorsicht, das Messer ist scharf.",
+   "gap": "knife"
+  },
+  {
+   "en": "spoon",
+   "de": "Löffel",
+   "ex": "Could I have a spoon for the soup?",
+   "exDe": "Könnte ich einen Löffel für die Suppe haben?",
+   "gap": "spoon"
+  },
+  {
+   "en": "sour",
+   "de": "sauer",
+   "ex": "These apples are quite sour.",
+   "exDe": "Diese Äpfel sind ziemlich sauer.",
+   "gap": "sour"
+  },
+  {
+   "en": "sweet",
+   "de": "süß",
+   "ex": "The cake is too sweet for me.",
+   "exDe": "Der Kuchen ist mir zu süß.",
+   "gap": "sweet"
+  },
+  {
+   "en": "fried",
+   "de": "gebraten, frittiert",
+   "ex": "I had fried fish with chips.",
+   "exDe": "Ich hatte gebratenen Fisch mit Pommes.",
+   "gap": "fried"
+  },
+  {
+   "en": "boiled",
+   "de": "gekocht",
+   "ex": "He has a boiled egg every morning.",
+   "exDe": "Er isst jeden Morgen ein gekochtes Ei.",
+   "gap": "boiled"
+  },
+  {
+   "en": "bean",
+   "de": "Bohne",
+   "ex": "Beans on toast is a quick meal.",
+   "exDe": "Bohnen auf Toast sind ein schnelles Essen.",
+   "gap": "Beans"
+  },
+  {
+   "en": "mushroom",
+   "de": "Pilz",
+   "ex": "I don’t eat mushrooms.",
+   "exDe": "Ich esse keine Pilze.",
+   "gap": "mushrooms"
+  },
+  {
+   "en": "thirsty",
+   "de": "durstig",
+   "ex": "Walking makes me thirsty.",
+   "exDe": "Laufen macht mich durstig.",
+   "gap": "thirsty"
+  },
+  {
+   "en": "tasty",
+   "de": "lecker",
+   "ex": "The soup was really tasty.",
+   "exDe": "Die Suppe war wirklich lecker.",
+   "gap": "tasty"
+  },
+  {
+   "en": "to cut",
+   "de": "schneiden",
+   "ex": "Can you cut the bread, please?",
+   "exDe": "Kannst du bitte das Brot schneiden?",
+   "gap": "cut"
+  },
+  {
+   "en": "to pour",
+   "de": "einschenken",
+   "ex": "Shall I pour the tea?",
+   "exDe": "Soll ich den Tee einschenken?",
+   "gap": "pour"
+  },
+  {
+   "en": "leftovers",
+   "de": "Reste",
+   "ex": "We ate the leftovers the next day.",
+   "exDe": "Wir haben die Reste am nächsten Tag gegessen.",
+   "gap": "leftovers"
+  },
+  {
+   "en": "to be allergic to",
+   "de": "allergisch sein gegen",
+   "ex": "I am allergic to nuts.",
+   "exDe": "Ich bin allergisch gegen Nüsse.",
+   "gap": "am allergic to"
+  }
+ ],
  "cloze": {
   "title": "Im Pub am Fluss",
   "gaps": [

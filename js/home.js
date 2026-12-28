@@ -17,7 +17,9 @@ const DAYS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
 const dateTxt = (key) => { const d = new Date(key + 'T12:00'); return `${DAYS[d.getDay()]} ${d.getDate()}.${d.getMonth() + 1}.`; };
 const FOCUS = ['Die Etappe beginnt', 'Neue Wörter und eigene Sätze', 'Neue Wörter und Wortwahl', 'Üben, was noch hakt', 'Etappen-Check'];
 const KIND = { recall: 'Abrufen', grammatik: 'Grammatik', werkstatt: 'Werkstatt', sprechen: 'Sprechen' };
-const MINUTES = { recall: 10, grammatik: 10, werkstatt: 10, sprechen: 5 };
+/** Many cards due (ten new words a day add up after about two weeks): five minutes more. */
+const minutesFor = (kind, due) => MINUTES[kind] + (kind === 'recall' && due > 50 ? 5 : 0);
+const MINUTES = { recall: 10, grammatik: 10, werkstatt: 15, sprechen: 5 };
 const BLOCKS = ['recall', 'grammatik', 'werkstatt', 'sprechen'];
 
 export const ICON = {
@@ -374,10 +376,10 @@ function openPop(box, stage, nodes, pos, i, info) {
       : `<p class="pop-eyebrow">Station</p><h3>${esc(stage.name)}</h3><p>Nach dem Etappen-Check an Tag 5 gibt es hier den Stempel.</p>`;
   } else {
     const title = `<h3>${n.exam ? 'Etappen-Check' : KIND[n.kind]}</h3>`;
-    const eyebrow = `<p class="pop-eyebrow">Tag ${n.i + 1}${n.isToday ? ', heute' : ''}, etwa ${MINUTES[n.kind]} Minuten</p>`;
+    const eyebrow = `<p class="pop-eyebrow">Tag ${n.i + 1}${n.isToday ? ', heute' : ''}, etwa ${minutesFor(n.kind, n.isToday ? info.nDue : 0)} Minuten</p>`;
     const rest = info.nDue - info.nNew;
     const sub = {
-      recall: info.nDue ? [rest ? `${rest} fällig` : '', info.nNew ? `${info.nNew} neu` : ''].filter(Boolean).join(', ') : 'Drei neue Karten warten',
+      recall: info.nDue ? [rest ? `${rest} fällig` : '', info.nNew ? `${info.nNew} neu` : ''].filter(Boolean).join(', ') : 'Neue Karten warten',
       werkstatt: stepsFor(n.i).map(([x]) => EXERCISES[x]).join(', '),
       grammatik: n.isToday ? grammatikSub() : 'Neues Thema, Wiederholung, eigener Satz',
       sprechen: n.exam ? 'Gespräch ohne Hilfe, danach schätzt du dich selbst ein' : 'Ein Gespräch laut mitspielen oder mit ChatGPT sprechen',
@@ -401,7 +403,7 @@ function openPop(box, stage, nodes, pos, i, info) {
   pop.querySelector('.pop-arrow').style.left = `${p.x - left - 9}px`;
   pop.classList.remove('hidden');
   pop.onclick = (e) => e.stopPropagation();
-  pop.querySelector('#go')?.addEventListener('click', () => start(n.kind, 10));
+  pop.querySelector('#go')?.addEventListener('click', () => start(n.kind, minutesFor('recall', info.nDue)));
   pop.querySelector('#go5')?.addEventListener('click', () => start('recall', 5));
   const r = pop.getBoundingClientRect();
   if (r.bottom > innerHeight - 90) window.scrollBy({ top: r.bottom - innerHeight + 110, behavior: 'smooth' });

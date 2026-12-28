@@ -201,6 +201,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "employee",
+   "de": "Angestellter, Angestellte",
+   "ex": "The firm has fifty employees.",
+   "exDe": "Die Firma hat fünfzig Angestellte.",
+   "gap": "employees"
+  },
+  {
+   "en": "employer",
+   "de": "Arbeitgeber",
+   "ex": "My employer pays for the course.",
+   "exDe": "Mein Arbeitgeber bezahlt den Kurs.",
+   "gap": "employer"
+  },
+  {
+   "en": "salary",
+   "de": "Gehalt",
+   "ex": "The salary is paid monthly.",
+   "exDe": "Das Gehalt wird monatlich gezahlt.",
+   "gap": "salary"
+  },
+  {
+   "en": "to hire",
+   "de": "einstellen",
+   "ex": "They want to hire two people.",
+   "exDe": "Sie wollen zwei Leute einstellen.",
+   "gap": "hire"
+  },
+  {
+   "en": "to quit",
+   "de": "kündigen, aufhören",
+   "ex": "He quit his job in spring.",
+   "exDe": "Er hat im Frühling gekündigt.",
+   "gap": "quit"
+  },
+  {
+   "en": "to be made redundant",
+   "de": "betriebsbedingt entlassen werden",
+   "ex": "She was made redundant last year.",
+   "exDe": "Ihr wurde letztes Jahr betriebsbedingt gekündigt.",
+   "gap": "was made redundant"
+  },
+  {
+   "en": "pension",
+   "de": "Rente",
+   "ex": "He gets a small pension.",
+   "exDe": "Er bekommt eine kleine Rente.",
+   "gap": "pension"
+  },
+  {
+   "en": "workshop",
+   "de": "Werkstatt",
+   "ex": "The old workshop is still there.",
+   "exDe": "Die alte Werkstatt gibt es noch.",
+   "gap": "workshop"
+  },
+  {
+   "en": "tool",
+   "de": "Werkzeug",
+   "ex": "I need the right tools.",
+   "exDe": "Ich brauche das richtige Werkzeug.",
+   "gap": "tools"
+  },
+  {
+   "en": "shift",
+   "de": "Schicht",
+   "ex": "I used to work the night shift.",
+   "exDe": "Früher habe ich in der Nachtschicht gearbeitet.",
+   "gap": "shift"
+  },
+  {
+   "en": "overtime",
+   "de": "Überstunden",
+   "ex": "We had to do overtime.",
+   "exDe": "Wir mussten Überstunden machen.",
+   "gap": "overtime"
+  },
+  {
+   "en": "deadline",
+   "de": "Frist, Abgabetermin",
+   "ex": "The deadline is on Friday.",
+   "exDe": "Die Frist endet am Freitag.",
+   "gap": "deadline"
+  },
+  {
+   "en": "to be self-employed",
+   "de": "selbstständig sein",
+   "ex": "My wife is self-employed.",
+   "exDe": "Meine Frau ist selbstständig.",
+   "gap": "is self-employed"
+  },
+  {
+   "en": "degree",
+   "de": "Studienabschluss",
+   "ex": "She has a degree in history.",
+   "exDe": "Sie hat einen Abschluss in Geschichte.",
+   "gap": "degree"
+  },
+  {
+   "en": "apprenticeship",
+   "de": "Lehre, Ausbildung",
+   "ex": "I did an apprenticeship at sixteen.",
+   "exDe": "Mit sechzehn habe ich eine Lehre gemacht.",
+   "gap": "apprenticeship"
+  },
+  {
+   "en": "to be promoted",
+   "de": "befördert werden",
+   "ex": "He was promoted after two years.",
+   "exDe": "Er wurde nach zwei Jahren befördert.",
+   "gap": "was promoted"
+  },
+  {
+   "en": "teamwork",
+   "de": "Teamarbeit",
+   "ex": "Good teamwork is important here.",
+   "exDe": "Gute Teamarbeit ist hier wichtig.",
+   "gap": "teamwork"
+  },
+  {
+   "en": "reliable",
+   "de": "zuverlässig",
+   "ex": "She is a very reliable person.",
+   "exDe": "Sie ist ein sehr zuverlässiger Mensch.",
+   "gap": "reliable"
+  },
+  {
+   "en": "hard-working",
+   "de": "fleißig",
+   "ex": "Our neighbours are hard-working people.",
+   "exDe": "Unsere Nachbarn sind fleißige Leute.",
+   "gap": "hard-working"
+  },
+  {
+   "en": "demanding",
+   "de": "anstrengend, anspruchsvoll",
+   "ex": "It was a demanding job.",
+   "exDe": "Es war eine anspruchsvolle Arbeit.",
+   "gap": "demanding"
+  },
+  {
+   "en": "rewarding",
+   "de": "lohnend, erfüllend",
+   "ex": "Teaching can be very rewarding.",
+   "exDe": "Unterrichten kann sehr erfüllend sein.",
+   "gap": "rewarding"
+  },
+  {
+   "en": "to deal with",
+   "de": "sich kümmern um, umgehen mit",
+   "ex": "I dealt with angry customers.",
+   "exDe": "Ich hatte mit verärgerten Kunden zu tun.",
+   "gap": "dealt with"
+  },
+  {
+   "en": "to run a business",
+   "de": "ein Geschäft führen",
+   "ex": "They run a business together.",
+   "exDe": "Sie führen zusammen ein Geschäft.",
+   "gap": "run a business"
+  },
+  {
+   "en": "career",
+   "de": "Laufbahn, Karriere",
+   "ex": "She had a long career as a nurse.",
+   "exDe": "Sie hatte eine lange Laufbahn als Krankenschwester.",
+   "gap": "career"
+  }
+ ],
  "cloze": {
   "title": "Im Zug nach Glasgow",
   "gaps": [

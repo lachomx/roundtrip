@@ -203,6 +203,120 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "guest",
+   "de": "Gast",
+   "ex": "Breakfast is free for guests.",
+   "exDe": "Für Gäste ist das Frühstück kostenlos.",
+   "gap": "guests"
+  },
+  {
+   "en": "key",
+   "de": "Schlüssel",
+   "ex": "I left my key in the room.",
+   "exDe": "Ich habe meinen Schlüssel im Zimmer gelassen.",
+   "gap": "key"
+  },
+  {
+   "en": "pillow",
+   "de": "Kopfkissen",
+   "ex": "Could I have another pillow?",
+   "exDe": "Könnte ich noch ein Kopfkissen haben?",
+   "gap": "pillow"
+  },
+  {
+   "en": "soap",
+   "de": "Seife",
+   "ex": "There is no soap in the bathroom.",
+   "exDe": "Im Bad ist keine Seife.",
+   "gap": "soap"
+  },
+  {
+   "en": "shower",
+   "de": "Dusche",
+   "ex": "The shower is only lukewarm.",
+   "exDe": "Die Dusche ist nur lauwarm.",
+   "gap": "shower"
+  },
+  {
+   "en": "light bulb",
+   "de": "Glühbirne",
+   "ex": "The light bulb needs changing.",
+   "exDe": "Die Glühbirne muss gewechselt werden.",
+   "gap": "light bulb"
+  },
+  {
+   "en": "stairs",
+   "de": "Treppe",
+   "ex": "The stairs are very narrow.",
+   "exDe": "Die Treppe ist sehr eng.",
+   "gap": "stairs"
+  },
+  {
+   "en": "upstairs",
+   "de": "oben, nach oben",
+   "ex": "Our room is upstairs.",
+   "exDe": "Unser Zimmer ist oben.",
+   "gap": "upstairs"
+  },
+  {
+   "en": "downstairs",
+   "de": "unten, nach unten",
+   "ex": "Breakfast is served downstairs.",
+   "exDe": "Frühstück gibt es unten.",
+   "gap": "downstairs"
+  },
+  {
+   "en": "to switch off",
+   "de": "ausschalten",
+   "ex": "Please switch off the light.",
+   "exDe": "Bitte schalten Sie das Licht aus.",
+   "gap": "switch off"
+  },
+  {
+   "en": "to switch on",
+   "de": "einschalten",
+   "ex": "How do I switch on the TV?",
+   "exDe": "Wie schalte ich den Fernseher ein?",
+   "gap": "switch on"
+  },
+  {
+   "en": "dirty",
+   "de": "schmutzig",
+   "ex": "This cup is dirty.",
+   "exDe": "Diese Tasse ist schmutzig.",
+   "gap": "dirty"
+  },
+  {
+   "en": "to lock",
+   "de": "abschließen",
+   "ex": "Did you lock the door?",
+   "exDe": "Hast du die Tür abgeschlossen?",
+   "gap": "lock"
+  },
+  {
+   "en": "to check out",
+   "de": "auschecken",
+   "ex": "We have to check out by ten.",
+   "exDe": "Wir müssen bis zehn auschecken.",
+   "gap": "check out"
+  },
+  {
+   "en": "deposit",
+   "de": "Anzahlung",
+   "ex": "We paid a small deposit.",
+   "exDe": "Wir haben eine kleine Anzahlung geleistet.",
+   "gap": "deposit"
+  },
+  {
+   "en": "double room",
+   "de": "Doppelzimmer",
+   "ex": "We booked a double room.",
+   "exDe": "Wir haben ein Doppelzimmer gebucht.",
+   "gap": "double room"
+  }
+ ],
  "cloze": {
   "title": "An der Rezeption",
   "gaps": [

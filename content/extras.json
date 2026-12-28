@@ -3,360 +3,420 @@
   "en": "to become",
   "de": "werden (nicht: bekommen)",
   "ex": "She wants to become a doctor.",
-  "exDe": "Sie möchte Ärztin werden."
+  "exDe": "Sie möchte Ärztin werden.",
+  "gap": "become"
  },
  {
   "en": "could you say that again",
   "de": "könnten Sie das noch einmal sagen",
   "ex": "Sorry, could you say that again?",
-  "exDe": "Entschuldigung, könnten Sie das noch einmal sagen?"
+  "exDe": "Entschuldigung, könnten Sie das noch einmal sagen?",
+  "gap": "could you say that again"
  },
  {
   "en": "to get",
   "de": "bekommen",
   "ex": "Did you get my email?",
-  "exDe": "Hast du meine E-Mail bekommen?"
+  "exDe": "Hast du meine E-Mail bekommen?",
+  "gap": "get"
  },
  {
   "en": "to speak more slowly",
   "de": "langsamer sprechen",
   "ex": "Could you speak more slowly, please?",
-  "exDe": "Könnten Sie bitte langsamer sprechen?"
+  "exDe": "Könnten Sie bitte langsamer sprechen?",
+  "gap": "speak more slowly"
  },
  {
   "en": "actually",
   "de": "eigentlich, tatsächlich (nicht: aktuell)",
   "ex": "Actually, I prefer tea.",
-  "exDe": "Eigentlich trinke ich lieber Tee."
+  "exDe": "Eigentlich trinke ich lieber Tee.",
+  "gap": "Actually"
  },
  {
   "en": "what does it mean",
   "de": "was bedeutet das",
   "ex": "What does this word mean?",
-  "exDe": "Was bedeutet dieses Wort?"
+  "exDe": "Was bedeutet dieses Wort?",
+  "gap": "mean"
  },
  {
   "en": "eventually",
   "de": "schließlich, irgendwann (nicht: eventuell)",
   "ex": "Eventually, we found the hotel.",
-  "exDe": "Schließlich haben wir das Hotel gefunden."
+  "exDe": "Schließlich haben wir das Hotel gefunden.",
+  "gap": "Eventually"
  },
  {
   "en": "how do you say",
   "de": "wie sagt man",
   "ex": "How do you say this in English?",
-  "exDe": "Wie sagt man das auf Englisch?"
+  "exDe": "Wie sagt man das auf Englisch?",
+  "gap": "How do you say"
  },
  {
   "en": "sensible",
   "de": "vernünftig (nicht: sensibel)",
   "ex": "That is a sensible idea.",
-  "exDe": "Das ist eine vernünftige Idee."
+  "exDe": "Das ist eine vernünftige Idee.",
+  "gap": "sensible"
  },
  {
   "en": "let me think",
   "de": "lassen Sie mich überlegen",
   "ex": "Let me think for a moment.",
-  "exDe": "Lassen Sie mich kurz überlegen."
+  "exDe": "Lassen Sie mich kurz überlegen.",
+  "gap": "Let me think"
  },
  {
   "en": "sensitive",
   "de": "empfindlich, sensibel",
   "ex": "I have sensitive skin.",
-  "exDe": "Ich habe empfindliche Haut."
+  "exDe": "Ich habe empfindliche Haut.",
+  "gap": "sensitive"
  },
  {
   "en": "it doesn’t matter",
   "de": "das macht nichts",
   "ex": "It doesn’t matter, we have time.",
-  "exDe": "Das macht nichts, wir haben Zeit."
+  "exDe": "Das macht nichts, wir haben Zeit.",
+  "gap": "It doesn’t matter"
  },
  {
   "en": "gift",
   "de": "Geschenk (nicht: Gift)",
   "ex": "Thank you for the gift.",
-  "exDe": "Danke für das Geschenk."
+  "exDe": "Danke für das Geschenk.",
+  "gap": "gift"
  },
  {
   "en": "that sounds good",
   "de": "das klingt gut",
   "ex": "That sounds good to me.",
-  "exDe": "Das klingt gut für mich."
+  "exDe": "Das klingt gut für mich.",
+  "gap": "That sounds good"
  },
  {
   "en": "poison",
   "de": "Gift",
   "ex": "Be careful, it is poison.",
-  "exDe": "Vorsicht, das ist Gift."
+  "exDe": "Vorsicht, das ist Gift.",
+  "gap": "poison"
  },
  {
   "en": "to be looking for",
   "de": "suchen",
   "ex": "I’m looking for a present for my wife.",
-  "exDe": "Ich suche ein Geschenk für meine Frau."
+  "exDe": "Ich suche ein Geschenk für meine Frau.",
+  "gap": "looking for"
  },
  {
   "en": "chef",
   "de": "Koch (nicht: Chef)",
   "ex": "The chef makes his own bread.",
-  "exDe": "Der Koch backt sein eigenes Brot."
+  "exDe": "Der Koch backt sein eigenes Brot.",
+  "gap": "chef"
  },
  {
   "en": "I’m just looking",
   "de": "ich schaue mich nur um",
   "ex": "I’m just looking, thanks.",
-  "exDe": "Ich schaue mich nur um, danke."
+  "exDe": "Ich schaue mich nur um, danke.",
+  "gap": "I’m just looking"
  },
  {
   "en": "brave",
   "de": "mutig (nicht: brav)",
   "ex": "That was very brave of you.",
-  "exDe": "Das war sehr mutig von dir."
+  "exDe": "Das war sehr mutig von dir.",
+  "gap": "brave"
  },
  {
   "en": "to be on the safe side",
   "de": "sicherheitshalber",
   "ex": "Take a jacket, just to be on the safe side.",
-  "exDe": "Nimm sicherheitshalber eine Jacke mit."
+  "exDe": "Nimm sicherheitshalber eine Jacke mit.",
+  "gap": "be on the safe side"
  },
  {
   "en": "handy",
   "de": "praktisch (nicht: Handy)",
   "ex": "This little bag is handy.",
-  "exDe": "Diese kleine Tasche ist praktisch."
+  "exDe": "Diese kleine Tasche ist praktisch.",
+  "gap": "handy"
  },
  {
   "en": "it’s up to you",
   "de": "das entscheidest du",
   "ex": "We can walk or take the bus. It’s up to you.",
-  "exDe": "Wir können laufen oder den Bus nehmen. Das entscheidest du."
+  "exDe": "Wir können laufen oder den Bus nehmen. Das entscheidest du.",
+  "gap": "It’s up to you"
  },
  {
   "en": "mobile phone",
   "de": "Handy",
   "ex": "My mobile phone is broken.",
-  "exDe": "Mein Handy ist kaputt."
+  "exDe": "Mein Handy ist kaputt.",
+  "gap": "mobile phone"
  },
  {
   "en": "as far as I know",
   "de": "soweit ich weiß",
   "ex": "As far as I know, it opens at ten.",
-  "exDe": "Soweit ich weiß, öffnet es um zehn."
+  "exDe": "Soweit ich weiß, öffnet es um zehn.",
+  "gap": "As far as I know"
  },
  {
   "en": "self-confident",
   "de": "selbstbewusst",
   "ex": "He is a self-confident man.",
-  "exDe": "Er ist ein selbstbewusster Mann."
+  "exDe": "Er ist ein selbstbewusster Mann.",
+  "gap": "self-confident"
  },
  {
   "en": "by the way",
   "de": "übrigens",
   "ex": "By the way, I met your brother.",
-  "exDe": "Übrigens, ich habe deinen Bruder getroffen."
+  "exDe": "Übrigens, ich habe deinen Bruder getroffen.",
+  "gap": "By the way"
  },
  {
   "en": "self-conscious",
   "de": "gehemmt, befangen (nicht: selbstbewusst)",
   "ex": "I feel self-conscious when I sing.",
-  "exDe": "Ich fühle mich gehemmt, wenn ich singe."
+  "exDe": "Ich fühle mich gehemmt, wenn ich singe.",
+  "gap": "self-conscious"
  },
  {
   "en": "I’m afraid",
   "de": "leider",
   "ex": "I’m afraid I can’t come.",
-  "exDe": "Ich kann leider nicht kommen."
+  "exDe": "Ich kann leider nicht kommen.",
+  "gap": "I’m afraid"
  },
  {
   "en": "spare",
   "de": "übrig, Ersatz-",
   "ex": "Do you have a spare key?",
-  "exDe": "Haben Sie einen Ersatzschlüssel?"
+  "exDe": "Haben Sie einen Ersatzschlüssel?",
+  "gap": "spare"
  },
  {
   "en": "no worries",
   "de": "kein Problem",
   "ex": "No worries, take your time.",
-  "exDe": "Kein Problem, lassen Sie sich Zeit."
+  "exDe": "Kein Problem, lassen Sie sich Zeit.",
+  "gap": "No worries"
  },
  {
   "en": "to save money",
   "de": "Geld sparen",
   "ex": "We want to save money this year.",
-  "exDe": "Wir wollen dieses Jahr Geld sparen."
+  "exDe": "Wir wollen dieses Jahr Geld sparen.",
+  "gap": "save money"
  },
  {
   "en": "to look forward to",
   "de": "sich freuen auf",
   "ex": "I’m looking forward to the weekend.",
-  "exDe": "Ich freue mich auf das Wochenende."
+  "exDe": "Ich freue mich auf das Wochenende.",
+  "gap": "looking forward to"
  },
  {
   "en": "to spend",
   "de": "ausgeben; verbringen (nicht: spenden)",
   "ex": "We spent too much money.",
-  "exDe": "Wir haben zu viel Geld ausgegeben."
+  "exDe": "Wir haben zu viel Geld ausgegeben.",
+  "gap": "spent"
  },
  {
   "en": "it depends",
   "de": "es kommt darauf an",
   "ex": "It depends on the price.",
-  "exDe": "Es kommt auf den Preis an."
+  "exDe": "Es kommt auf den Preis an.",
+  "gap": "It depends"
  },
  {
   "en": "to donate",
   "de": "spenden",
   "ex": "They donate clothes every year.",
-  "exDe": "Sie spenden jedes Jahr Kleidung."
+  "exDe": "Sie spenden jedes Jahr Kleidung.",
+  "gap": "donate"
  },
  {
   "en": "I don’t mind",
   "de": "es macht mir nichts aus",
   "ex": "I don’t mind waiting.",
-  "exDe": "Es macht mir nichts aus zu warten."
+  "exDe": "Es macht mir nichts aus zu warten.",
+  "gap": "I don’t mind"
  },
  {
   "en": "map",
   "de": "Karte, Stadtplan (nicht: Mappe)",
   "ex": "Can you show me on the map?",
-  "exDe": "Können Sie es mir auf der Karte zeigen?"
+  "exDe": "Können Sie es mir auf der Karte zeigen?",
+  "gap": "map"
  },
  {
   "en": "to be about to",
   "de": "gerade dabei sein, etwas zu tun",
   "ex": "I was about to call you.",
-  "exDe": "Ich wollte dich gerade anrufen."
+  "exDe": "Ich wollte dich gerade anrufen.",
+  "gap": "was about to"
  },
  {
   "en": "menu",
   "de": "Speisekarte (nicht: Menü)",
   "ex": "Could we see the menu, please?",
-  "exDe": "Könnten wir bitte die Speisekarte sehen?"
+  "exDe": "Könnten wir bitte die Speisekarte sehen?",
+  "gap": "menu"
  },
  {
   "en": "how about",
   "de": "wie wäre es mit",
   "ex": "How about a cup of tea?",
-  "exDe": "Wie wäre es mit einer Tasse Tee?"
+  "exDe": "Wie wäre es mit einer Tasse Tee?",
+  "gap": "How about"
  },
  {
   "en": "billion",
   "de": "Milliarde (nicht: Billion)",
   "ex": "The project cost a billion pounds.",
-  "exDe": "Das Projekt hat eine Milliarde Pfund gekostet."
+  "exDe": "Das Projekt hat eine Milliarde Pfund gekostet.",
+  "gap": "billion"
  },
  {
   "en": "to be in a hurry",
   "de": "es eilig haben",
   "ex": "Sorry, I’m in a hurry.",
-  "exDe": "Entschuldigung, ich habe es eilig."
+  "exDe": "Entschuldigung, ich habe es eilig.",
+  "gap": "in a hurry"
  },
  {
   "en": "warehouse",
   "de": "Lagerhaus (nicht: Warenhaus)",
   "ex": "The parcel is still in the warehouse.",
-  "exDe": "Das Paket ist noch im Lager."
+  "exDe": "Das Paket ist noch im Lager.",
+  "gap": "warehouse"
  },
  {
   "en": "help yourself",
   "de": "bedienen Sie sich",
   "ex": "Please help yourself to some cake.",
-  "exDe": "Bitte nehmen Sie sich Kuchen."
+  "exDe": "Bitte nehmen Sie sich Kuchen.",
+  "gap": "help yourself"
  },
  {
   "en": "department store",
   "de": "Kaufhaus",
   "ex": "There is a big department store in the centre.",
-  "exDe": "In der Innenstadt gibt es ein großes Kaufhaus."
+  "exDe": "In der Innenstadt gibt es ein großes Kaufhaus.",
+  "gap": "department store"
  },
  {
   "en": "to make a mistake",
   "de": "einen Fehler machen",
   "ex": "Everybody makes mistakes.",
-  "exDe": "Jeder macht Fehler."
+  "exDe": "Jeder macht Fehler.",
+  "gap": "makes mistakes"
  },
  {
   "en": "recipe",
   "de": "Kochrezept",
   "ex": "Can I have the recipe for this cake?",
-  "exDe": "Kann ich das Rezept für diesen Kuchen haben?"
+  "exDe": "Kann ich das Rezept für diesen Kuchen haben?",
+  "gap": "recipe"
  },
  {
   "en": "take care",
   "de": "pass auf dich auf",
   "ex": "Take care and see you soon.",
-  "exDe": "Pass auf dich auf und bis bald."
+  "exDe": "Pass auf dich auf und bis bald.",
+  "gap": "Take care"
  },
  {
   "en": "to overhear",
   "de": "zufällig mithören (nicht: überhören)",
   "ex": "I overheard their conversation.",
-  "exDe": "Ich habe ihr Gespräch zufällig mitgehört."
+  "exDe": "Ich habe ihr Gespräch zufällig mitgehört.",
+  "gap": "overheard"
  },
  {
   "en": "it’s worth it",
   "de": "es lohnt sich",
   "ex": "It’s expensive, but it’s worth it.",
-  "exDe": "Es ist teuer, aber es lohnt sich."
+  "exDe": "Es ist teuer, aber es lohnt sich.",
+  "gap": "it’s worth it"
  },
  {
   "en": "to wonder",
   "de": "sich fragen (nicht: sich wundern)",
   "ex": "I wonder where she is.",
-  "exDe": "Ich frage mich, wo sie ist."
+  "exDe": "Ich frage mich, wo sie ist.",
+  "gap": "wonder"
  },
  {
   "en": "on purpose",
   "de": "absichtlich",
   "ex": "I didn’t do it on purpose.",
-  "exDe": "Ich habe es nicht absichtlich getan."
+  "exDe": "Ich habe es nicht absichtlich getan.",
+  "gap": "on purpose"
  },
  {
   "en": "formula",
   "de": "Formel (nicht: Formular)",
   "ex": "I never understood that formula.",
-  "exDe": "Ich habe diese Formel nie verstanden."
+  "exDe": "Ich habe diese Formel nie verstanden.",
+  "gap": "formula"
  },
  {
   "en": "to be fed up with",
   "de": "die Nase voll haben von",
   "ex": "I’m fed up with the rain.",
-  "exDe": "Ich habe die Nase voll vom Regen."
+  "exDe": "Ich habe die Nase voll vom Regen.",
+  "gap": "fed up with"
  },
  {
   "en": "form",
   "de": "Formular",
   "ex": "Please fill in this form.",
-  "exDe": "Bitte füllen Sie dieses Formular aus."
+  "exDe": "Bitte füllen Sie dieses Formular aus.",
+  "gap": "form"
  },
  {
   "en": "to keep in touch",
   "de": "in Kontakt bleiben",
   "ex": "Let’s keep in touch.",
-  "exDe": "Lass uns in Kontakt bleiben."
+  "exDe": "Lass uns in Kontakt bleiben.",
+  "gap": "keep in touch"
  },
  {
   "en": "fabric",
   "de": "Stoff (nicht: Fabrik)",
   "ex": "This fabric is very soft.",
-  "exDe": "Dieser Stoff ist sehr weich."
+  "exDe": "Dieser Stoff ist sehr weich.",
+  "gap": "fabric"
  },
  {
   "en": "instead of",
   "de": "statt",
   "ex": "I had tea instead of coffee.",
-  "exDe": "Ich habe Tee statt Kaffee getrunken."
+  "exDe": "Ich habe Tee statt Kaffee getrunken.",
+  "gap": "instead of"
  },
  {
   "en": "factory",
   "de": "Fabrik",
   "ex": "He worked in a factory.",
-  "exDe": "Er hat in einer Fabrik gearbeitet."
+  "exDe": "Er hat in einer Fabrik gearbeitet.",
+  "gap": "factory"
  },
  {
   "en": "at least",
   "de": "wenigstens, mindestens",
   "ex": "At least it isn’t raining.",
-  "exDe": "Wenigstens regnet es nicht."
+  "exDe": "Wenigstens regnet es nicht.",
+  "gap": "At least"
  }
 ]

@@ -210,6 +210,176 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "once",
+   "de": "einmal, einst",
+   "ex": "I once met a famous singer.",
+   "exDe": "Ich habe einmal eine berühmte Sängerin getroffen.",
+   "gap": "once"
+  },
+  {
+   "en": "at first",
+   "de": "zuerst, anfangs",
+   "ex": "At first I was nervous.",
+   "exDe": "Anfangs war ich nervös.",
+   "gap": "At first"
+  },
+  {
+   "en": "meanwhile",
+   "de": "inzwischen",
+   "ex": "Meanwhile, the others made tea.",
+   "exDe": "Inzwischen kochten die anderen Tee.",
+   "gap": "Meanwhile"
+  },
+  {
+   "en": "as soon as",
+   "de": "sobald",
+   "ex": "Call me as soon as you arrive.",
+   "exDe": "Ruf mich an, sobald du da bist.",
+   "gap": "as soon as"
+  },
+  {
+   "en": "until",
+   "de": "bis",
+   "ex": "We talked until midnight.",
+   "exDe": "Wir haben bis Mitternacht geredet.",
+   "gap": "until"
+  },
+  {
+   "en": "while",
+   "de": "während",
+   "ex": "She read while I cooked.",
+   "exDe": "Sie las, während ich kochte.",
+   "gap": "while"
+  },
+  {
+   "en": "to whisper",
+   "de": "flüstern",
+   "ex": "He whispered something in my ear.",
+   "exDe": "Er flüsterte mir etwas ins Ohr.",
+   "gap": "whispered"
+  },
+  {
+   "en": "to shout",
+   "de": "rufen, schreien",
+   "ex": "You don’t have to shout.",
+   "exDe": "Du musst nicht schreien.",
+   "gap": "shout"
+  },
+  {
+   "en": "to smile",
+   "de": "lächeln",
+   "ex": "The old man smiled at us.",
+   "exDe": "Der alte Mann lächelte uns an.",
+   "gap": "smiled"
+  },
+  {
+   "en": "to cry",
+   "de": "weinen",
+   "ex": "I cried at the end of the film.",
+   "exDe": "Am Ende des Films habe ich geweint.",
+   "gap": "cried"
+  },
+  {
+   "en": "to notice",
+   "de": "bemerken",
+   "ex": "I didn’t notice the sign.",
+   "exDe": "Ich habe das Schild nicht bemerkt.",
+   "gap": "notice"
+  },
+  {
+   "en": "to pretend",
+   "de": "so tun, als ob",
+   "ex": "He pretended to be asleep.",
+   "exDe": "Er tat so, als ob er schliefe.",
+   "gap": "pretended"
+  },
+  {
+   "en": "to promise",
+   "de": "versprechen",
+   "ex": "I promise to write soon.",
+   "exDe": "Ich verspreche, bald zu schreiben.",
+   "gap": "promise"
+  },
+  {
+   "en": "to hug",
+   "de": "umarmen",
+   "ex": "We hugged at the station.",
+   "exDe": "Am Bahnhof umarmten wir uns.",
+   "gap": "hugged"
+  },
+  {
+   "en": "to wave",
+   "de": "winken",
+   "ex": "They waved from the ferry.",
+   "exDe": "Sie winkten von der Fähre.",
+   "gap": "waved"
+  },
+  {
+   "en": "disappointed",
+   "de": "enttäuscht",
+   "ex": "I was a little disappointed.",
+   "exDe": "Ich war ein wenig enttäuscht.",
+   "gap": "disappointed"
+  },
+  {
+   "en": "lonely",
+   "de": "einsam",
+   "ex": "He felt lonely in the big city.",
+   "exDe": "In der großen Stadt fühlte er sich einsam.",
+   "gap": "lonely"
+  },
+  {
+   "en": "excited",
+   "de": "aufgeregt",
+   "ex": "The children were so excited.",
+   "exDe": "Die Kinder waren so aufgeregt.",
+   "gap": "excited"
+  },
+  {
+   "en": "curious",
+   "de": "neugierig",
+   "ex": "I’m curious about your plans.",
+   "exDe": "Ich bin neugierig auf deine Pläne.",
+   "gap": "curious"
+  },
+  {
+   "en": "memory",
+   "de": "Erinnerung",
+   "ex": "I have good memories of that summer.",
+   "exDe": "Ich habe gute Erinnerungen an diesen Sommer.",
+   "gap": "memories"
+  },
+  {
+   "en": "childhood",
+   "de": "Kindheit",
+   "ex": "She told us about her childhood.",
+   "exDe": "Sie erzählte uns von ihrer Kindheit.",
+   "gap": "childhood"
+  },
+  {
+   "en": "souvenir",
+   "de": "Andenken",
+   "ex": "I bought a souvenir for my wife.",
+   "exDe": "Ich habe ein Andenken für meine Frau gekauft.",
+   "gap": "souvenir"
+  },
+  {
+   "en": "farewell",
+   "de": "Abschied",
+   "ex": "It was a quiet farewell.",
+   "exDe": "Es war ein stiller Abschied.",
+   "gap": "farewell"
+  },
+  {
+   "en": "to come true",
+   "de": "wahr werden",
+   "ex": "My dream came true.",
+   "exDe": "Mein Traum ist wahr geworden.",
+   "gap": "came true"
+  }
+ ],
  "cloze": {
   "title": "Der letzte Abend",
   "gaps": [

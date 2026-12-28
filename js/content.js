@@ -39,6 +39,7 @@ export async function loadStage(nr) {
 // ---------- Learning days instead of weekdays ----------
 // A stage has five learning days. A day counts from the first finished block; whoever pauses goes on with the next one.
 export const DAYS_PER_STAGE = 5;
+export const STAGES = () => index.etappen.map((e) => e.nr);
 const hasStage = (nr) => index.etappen.some((e) => e.nr === nr);
 const bumpCourse = () => {
   S.course.updatedAt = Date.now();
@@ -91,14 +92,14 @@ export const EXERCISES = {
   shadow: 'Nachsprechen',
   talk: 'Frei erzählen',
 };
-/** Workshop steps of a learning day (order and amounts are a proposal, not evidence). */
+/** Workshop steps of a learning day, new words every day (cards.js, wordsOfToday) (order and amounts are a proposal, not evidence). */
 export function stepsFor(i = dayIndex()) {
   return [
     [['words', 0], ['dialog']],
     [['words', 1], ['cloze'], ['workshop', 1]],
     [['words', 2], ['choice'], ['workshop', 2]],
-    [['cloze', 'fehler'], ['talk']],
-    [['dialog'], ['shadow']],
+    [['words', 3], ['cloze', 'fehler'], ['talk']],
+    [['words', 4], ['dialog'], ['shadow']],
   ][i];
 }
 export { addDays };

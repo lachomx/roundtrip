@@ -3,11 +3,12 @@
 import { S, save, block } from './store.js';
 import { newCardFields, addDays, dayKey } from './scheduler.js';
 import { markChanged } from './sync.js';
-import { GRAM, EXTRAS, todayKey } from './content.js';
+import { GRAM, EXTRAS, todayKey, loadStage, STAGES } from './content.js';
 import { openWords, plan } from './lektionen.js';
 
-const NEW_PER_DAY = 12; // cards, not words (proposal); a personal lesson may change it
-const perDay = () => Math.min(20, Math.max(4, Number(plan().newCards) || NEW_PER_DAY));
+const NEW_WORDS = 10; // new words a day (decided 28.12.2026); a personal lesson may change it
+export const wordGoal = () => Math.min(14, Math.max(4, Number(plan().newWords) || NEW_WORDS));
+const perDay = () => 2 * wordGoal(); // cards: every word gives one card today and one from tomorrow on
 const PERSONAL_PER_DAY = 4;
 const EXTRAS_PER_DAY = 3;
 
@@ -33,7 +34,7 @@ function pair(prefix, w, kind) {
   return r;
 }
 export const wordCard = (w) => pair('w', w, 'word');
-export const hasWord = (w) => !!S.cards[`w-${slug(w.en)}-r`];
+export const hasWord = (w) => ['w', 'x'].some((k) => S.cards[`${k}-${slug(w.en)}-r`]);
 export const gramCard = (id) => make('g-' + id, { kind: 'gram', gid: id, say: GRAM[id]?.beispiel.en });
 
 const vocab = () => Object.values(S.cards).filter((c) => !isGrammar(c) && !c.suspended);
@@ -45,14 +46,45 @@ export function vocabNew(now = Date.now()) {
   const left = Math.max(0, perDay() - (S.log.newIntroduced[dayKey()] ?? 0));
   return vocab().filter((c) => c.state === 'new' && c.due <= now).sort((a, b) => (a.kind === 'extra') - (b.kind === 'extra') || a.createdAt - b.createdAt).slice(0, left);
 }
+
+// ---------- About ten new words a day ----------
+/** One entry per word: the „understand“ card, which is always the first one. */
+export const words = () => vocab().filter((c) => c.id.endsWith('-r'));
+export const learnedOn = (c) => (c.state === 'new' ? null : dayKey(c.firstAt ?? c.createdAt));
+export const reverse = (c) => S.cards[c.id.replace(/-r$/, '-p')];
+/** Words still free today: the goal minus words learned today, begun cards that wait, and the open rest of today's list. */
+export function wordsLeft() {
+  const t = dayKey();
+  const used = words().filter((c) => c.state === 'new' || learnedOn(c) === t).length;
+  const open = S.dayWords?.day === todayKey() ? S.dayWords.list.filter((w) => !hasWord(w)).length : 0;
+  return Math.max(0, wordGoal() - used - open);
+}
+/** Words for the workshop of today: words of the stage first, then its further words, then those of the other stages. Same list all day. */
+export async function wordsOfToday(stage, idx) {
+  const d = S.dayWords;
+  if (d?.day === todayKey() && d.stage === stage.nr && d.list.length) return d.list;
+  if (d?.day === todayKey()) S.dayWords = null; // stage changed today: the open rest of the old list is free again
+  const n = wordsLeft();
+  const list = [];
+  const take = (ws) => { for (const w of ws ?? []) if (list.length < n && !hasWord(w) && !list.some((x) => x.en === w.en)) list.push(w); };
+  take(stage.words.slice(0, idx + 1).flat());
+  take(stage.more);
+  const later = STAGES().filter((x) => x > stage.nr), before = STAGES().filter((x) => x < stage.nr).reverse();
+  for (const nr of [...later, ...before]) if (list.length < n) take((await loadStage(nr))?.more);
+  if (list.length < n) take(EXTRAS);
+  S.dayWords = { day: todayKey(), stage: stage.nr, list };
+  save();
+  return list;
+}
+
 /** Once a day: words of the personal lessons first; without any, three cards from the extra list (false friends, useful sentences). */
 export function addExtras() {
   const b = block(todayKey(), 'recall');
   if (b.extras) return;
   b.extras = true;
-  const own = openWords().slice(0, PERSONAL_PER_DAY);
+  const own = openWords().slice(0, Math.min(PERSONAL_PER_DAY, wordsLeft()));
   own.forEach(wordCard);
-  if (!own.length) EXTRAS.filter((x) => !S.cards[`x-${slug(x.en)}-r`]).slice(0, EXTRAS_PER_DAY).forEach((x) => pair('x', x, 'extra'));
+  if (!own.length) EXTRAS.filter((x) => !hasWord(x)).slice(0, Math.min(EXTRAS_PER_DAY, wordsLeft())).forEach((x) => pair('x', x, 'extra'));
   save();
 }
 

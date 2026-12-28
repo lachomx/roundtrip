@@ -204,6 +204,120 @@
    }
   ]
  ],
+ "more": [
+  {
+   "en": "cousin",
+   "de": "Cousin, Cousine",
+   "ex": "My cousin lives in Leeds.",
+   "exDe": "Meine Cousine lebt in Leeds.",
+   "gap": "cousin"
+  },
+  {
+   "en": "nephew",
+   "de": "Neffe",
+   "ex": "Our nephew plays football.",
+   "exDe": "Unser Neffe spielt Fußball.",
+   "gap": "nephew"
+  },
+  {
+   "en": "niece",
+   "de": "Nichte",
+   "ex": "My niece starts school in August.",
+   "exDe": "Meine Nichte kommt im August in die Schule.",
+   "gap": "niece"
+  },
+  {
+   "en": "divorced",
+   "de": "geschieden",
+   "ex": "My brother is divorced.",
+   "exDe": "Mein Bruder ist geschieden.",
+   "gap": "divorced"
+  },
+  {
+   "en": "single",
+   "de": "ledig, Single",
+   "ex": "Is he married or single?",
+   "exDe": "Ist er verheiratet oder ledig?",
+   "gap": "single"
+  },
+  {
+   "en": "kind",
+   "de": "nett, freundlich",
+   "ex": "That is very kind of you.",
+   "exDe": "Das ist sehr nett von Ihnen.",
+   "gap": "kind"
+  },
+  {
+   "en": "funny",
+   "de": "lustig",
+   "ex": "She told us a funny story.",
+   "exDe": "Sie erzählte uns eine lustige Geschichte.",
+   "gap": "funny"
+  },
+  {
+   "en": "shy",
+   "de": "schüchtern",
+   "ex": "I was shy as a child.",
+   "exDe": "Als Kind war ich schüchtern.",
+   "gap": "shy"
+  },
+  {
+   "en": "to chat",
+   "de": "plaudern",
+   "ex": "We chatted for an hour.",
+   "exDe": "Wir haben eine Stunde geplaudert.",
+   "gap": "chatted"
+  },
+  {
+   "en": "to move house",
+   "de": "umziehen",
+   "ex": "They moved house last year.",
+   "exDe": "Sie sind letztes Jahr umgezogen.",
+   "gap": "moved house"
+  },
+  {
+   "en": "village",
+   "de": "Dorf",
+   "ex": "The village has one shop.",
+   "exDe": "Das Dorf hat einen Laden.",
+   "gap": "village"
+  },
+  {
+   "en": "abroad",
+   "de": "im Ausland",
+   "ex": "Our son works abroad.",
+   "exDe": "Unser Sohn arbeitet im Ausland.",
+   "gap": "abroad"
+  },
+  {
+   "en": "stranger",
+   "de": "Fremder, Fremde",
+   "ex": "A stranger helped me.",
+   "exDe": "Ein Fremder hat mir geholfen.",
+   "gap": "stranger"
+  },
+  {
+   "en": "to shake hands",
+   "de": "sich die Hand geben",
+   "ex": "They shook hands and smiled.",
+   "exDe": "Sie gaben sich die Hand und lächelten.",
+   "gap": "shook hands"
+  },
+  {
+   "en": "hometown",
+   "de": "Heimatstadt",
+   "ex": "My hometown is quite small.",
+   "exDe": "Meine Heimatstadt ist ziemlich klein.",
+   "gap": "hometown"
+  },
+  {
+   "en": "nickname",
+   "de": "Spitzname",
+   "ex": "What was your nickname at school?",
+   "exDe": "Was war dein Spitzname in der Schule?",
+   "gap": "nickname"
+  }
+ ],
  "cloze": {
   "title": "An Deck",
   "gaps": [
