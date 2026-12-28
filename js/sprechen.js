@@ -9,7 +9,7 @@ import { textUrl, play, stop, playSequence } from './audio.js';
 import { canRecord, startRecording, abortRecording } from './recorder.js';
 import { giveStamp } from './reise.js';
 import { esc } from './ui.js';
-import { mountCheer } from './pip.js';
+import { mountCheer } from './eule.js';
 
 const MODES = [
   { title: 'Rolle übernehmen', intro: 'Du spielst eine Rolle im Dialog. Lies, was du auf Deutsch sagen willst, sprich es laut auf Englisch und vergleiche dann.', src: 'dialog', text: true },
@@ -136,7 +136,7 @@ function run(root, stage, mode) {
 
 function done(root, mode) {
   finish();
-  root.innerHTML = `${head()}<main class="ws center"><div class="pip-slot"></div><p class="big">Gespräch geschafft</p><p class="small">${esc(mode.title)}</p><a class="btn primary" href="#/">Zurück zu Heute</a></main>`;
+  root.innerHTML = `${head()}<main class="ws center"><div class="owl-slot"></div><p class="big">Gespräch geschafft</p><p class="small">${esc(mode.title)}</p><a class="btn primary" href="#/">Zurück zu Heute</a></main>`;
   mountCheer(root);
 }
 

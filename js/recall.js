@@ -7,7 +7,7 @@ import { markChanged } from './sync.js';
 import { audioUrl, play, stop } from './audio.js';
 import { esc, focusTop } from './ui.js';
 import { todayKey, commitDay } from './content.js';
-import { mountCheer } from './pip.js';
+import { mountCheer } from './eule.js';
 
 let ses = null;
 let waitTimer = null;
@@ -200,7 +200,7 @@ function renderSummary(root) {
   root.innerHTML = `
     <header class="bar"><a class="back" href="#/" aria-label="Zurück">‹</a><div class="bar-title">Abrufen</div><div class="bar-meta"></div></header>
     <main class="recall center">
-      ${b.done ? '<div class="pip-slot"></div>' : '<div class="stamp">…</div>'}
+      ${b.done ? '<div class="owl-slot"></div>' : '<div class="stamp">…</div>'}
       <p class="big">${ses.done} Karten in ${mins} Min</p>
       <p class="small">Schlecht ${rt[1]} · Geht so ${rt[2]} · Gut ${rt[3]} · Sehr gut ${rt[4]}</p>
       <p class="small">${left ? `Noch ${left} fällig. Die laufen nicht weg.` : 'Alles Fällige ist erledigt.'}</p>

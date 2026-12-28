@@ -234,7 +234,7 @@ a.block { text-decoration: none; }
 .pc-en { font-size: 21px; line-height: 34px; margin: 0; background-image: repeating-linear-gradient(transparent 0 33px, var(--line) 33px 34px); }
 .pc-link { display: block; padding: 14px 16px; background: var(--paper); border: 0; box-shadow: var(--shadow); border-radius: 16px; margin-top: 8px; text-decoration: none; color: var(--ink); }
 
-/* ===================== Home: path with Pip (since 11.12.2026) ===================== */
+/* ===================== Home: path with the owl (since 11.12.2026) ===================== */
 body.has-tabs { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
 body.has-tabs #app { min-height: calc(100vh - 84px - env(safe-area-inset-bottom)); }
 .topbar {
@@ -283,15 +283,15 @@ body.has-tabs #app { min-height: calc(100vh - 84px - env(safe-area-inset-bottom)
 
 .path { position: relative; margin: 0 -18px; min-height: 420px; }
 .path-loading { display: grid; place-items: center; padding-top: 120px; }
-.path-loading .pip-flat { width: 90px; opacity: 0.5; }
+.path-loading .owl-still { height: 112px; opacity: 0.5; }
 .trail { position: absolute; inset: 0; pointer-events: none; }
 .trail-base { fill: none; stroke: var(--line); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 0.1 13; }
 .trail-done { display: none; }
-/* walked part: a sandy footpath with Pip's prints */
+/* walked part: a sandy footpath with the owl's tracks */
 .sand-edge { fill: none; stroke: var(--sand-edge); stroke-width: 38; stroke-linecap: round; stroke-linejoin: round; }
 .sand { fill: none; stroke: var(--sand); stroke-width: 33; stroke-linecap: round; stroke-linejoin: round; }
 .sand-grain { fill: none; stroke: url(#grain); stroke-width: 31; stroke-linecap: round; stroke-linejoin: round; opacity: 0.45; }
-.print { fill: var(--print); opacity: 0.62; }
+.print { opacity: 0.62; }
 .print.hidden-print { opacity: 0; }
 .print.fresh { opacity: 0; animation: print-in 0.35s var(--ease-out) forwards; }
 @keyframes print-in { from { opacity: 0; transform-box: fill-box; } 40% { opacity: 0.9; } to { opacity: 0.62; } }
@@ -345,12 +345,7 @@ body.has-tabs #app { min-height: calc(100vh - 84px - env(safe-area-inset-bottom)
   pointer-events: none; 
 }
 @keyframes bob { 50% { transform: translate(-50%, 4px); } }
-.pip-stage { position: absolute; left: 0; top: 0; z-index: 4; width: 100px; height: 125px; will-change: transform; pointer-events: none; /* the field under the figure stays tappable */ }
-.pip-stage canvas { display: block; }
-.pip-flat { width: 100%; height: 100%; }
-.pip-flat.hop { animation: flat-hop 0.52s ease; }
-.pip-flat.cheer { animation: flat-hop 0.45s ease 2; }
-.pip-flat.wiggle { animation: flat-wiggle 0.5s ease; }
+.owl-stage { position: absolute; left: 0; top: 0; z-index: 4; width: 100px; height: 125px; will-change: transform; pointer-events: none; /* the field under the owl stays tappable */ }
 @keyframes flat-hop { 40% { transform: translateY(-30px) scaleY(1.05); } 80% { transform: translateY(0) scaleY(0.9); } }
 @keyframes flat-wiggle { 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
 .spark {
@@ -379,8 +374,8 @@ body.has-tabs #app { min-height: calc(100vh - 84px - env(safe-area-inset-bottom)
 .pop .btn { padding: 13px 16px; font-size: 18px; margin-top: 2px; }
 .foot { margin-top: 8px; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 
-/* Pip on end screens */
-.pip-slot { width: 150px; height: 180px; margin: -10px auto -6px; }
+/* the owl on end screens */
+.owl-slot { position: relative; width: 170px; height: 200px; margin: 56px auto 4px; cursor: pointer; }
 
 /* Bottom tab bar */
 .tabbar {
@@ -437,3 +432,13 @@ summary { padding: 8px 0; }
 a.btn { text-align: center; text-decoration: none; }
 .stat { min-height: 44px; }
 #toast { pointer-events: none; } /* also while invisible it must not catch taps */
+
+/* the snowy owl: feet stand 28 px above the lower edge of the stage */
+.path { overflow-x: clip; } /* spread wings near the edge must not widen the page */
+.owl { --h: 116px; position: absolute; left: 50%; bottom: 26px; width: 0; height: var(--h); }
+.owl-slot .owl { --h: 184px; bottom: 4px; }
+.owl-body { position: absolute; inset: 0; transform-origin: 50% 98%; }
+.owl-body img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; max-width: none; transform: translateX(-50%); opacity: 0; }
+.owl-body img.on { opacity: 1; }
+.owl-body img[data-pose=flug] { height: 122.3%; bottom: -1.3%; }
+.owl-shadow { position: absolute; left: calc(var(--h) * -.24); bottom: -1px; width: calc(var(--h) * .48); height: calc(var(--h) * .07); border-radius: 50%; background: radial-gradient(closest-side, rgba(21, 32, 28, .3), transparent); }

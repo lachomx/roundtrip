@@ -1,5 +1,5 @@
 // Start page: the five learning days of the current stage as a path, four blocks a day, the stage check on day 5
-// leads to the station with the stamp. The figure (js/pip.js) stands on the last finished field and hops on.
+// leads to the station with the stamp. The figure (js/owl.js) stands on the last finished field and hops on.
 import { S, block, isTest } from './store.js';
 import { vocabDue as dueCards, vocabNew as newToday } from './cards.js';
 import { startGrammatik, dueGrammar, newGrammarToday } from './grammatik.js';
@@ -8,7 +8,7 @@ import { startWerkstatt } from './werkstatt.js';
 import { currentStage, stepsFor, dayIndex, DAYS_PER_STAGE, EXERCISES, GRAM, todayKey, today } from './content.js';
 import { getStatus, syncNow } from './sync.js';
 import { weekCount, GOAL, anchors, reviewDone, stamps } from './reise.js';
-import { createPip, flatPip } from './pip.js';
+import { createOwl, owlStill } from './eule.js';
 import { newLesson } from './lektionen.js';
 import { esc, toast } from './ui.js';
 
@@ -31,12 +31,12 @@ export const ICON = {
   info: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></svg>',
 };
 
-const PIP_KEY = isTest ? 'roundtrip-pip-test' : 'roundtrip-pip';
-const readPip = () => { try { return JSON.parse(localStorage.getItem(PIP_KEY)) ?? null; } catch { return null; } };
-const writePip = (v) => { try { localStorage.setItem(PIP_KEY, JSON.stringify(v)); } catch {} };
+const OWL_KEY = isTest ? 'roundtrip-owl-test' : 'roundtrip-owl';
+const readOwl = () => { try { return JSON.parse(localStorage.getItem(OWL_KEY)) ?? null; } catch { return null; } };
+const writeOwl = (v) => { try { localStorage.setItem(OWL_KEY, JSON.stringify(v)); } catch {} };
 
-let pip = null; // live Pip of the home page
-let pipEl = null;
+let owl = null; // live the owl of the home page
+let owlEl = null;
 
 /** Fields of the stage in path order: five learning days. Finished days keep their date, coming days have none. */
 function buildNodes(stage) {
@@ -62,8 +62,8 @@ function buildNodes(stage) {
 }
 
 export function renderHome(root) {
-  pip?.destroy();
-  pip = null;
+  owl?.destroy();
+  owl = null;
   const now = today();
   const tKey = todayKey();
   const st = getStatus();
@@ -98,7 +98,7 @@ export function renderHome(root) {
       ${lesson ? `<a class="nudge" href="#/lektionen/${encodeURIComponent(lesson.id)}">Neu für dich: ${esc(lesson.title)} ›</a>` : ''}
       ${reviewDue ? '<a class="nudge" href="#/reise">Wochenrückblick ist offen, 2 Minuten ›</a>' : ''}
       ${Object.values(an).some(Boolean) ? '' : '<a class="nudge soft" href="#/anker">Wann übst du am liebsten? Feste Momente festlegen ›</a>'}
-      <div class="path" id="path"><div class="path-loading">${flatPip()}</div></div>
+      <div class="path" id="path"><div class="path-loading">${owlStill()}</div></div>
       <footer class="foot">${isTest ? '<span class="pill">Testmodus, keine echten Daten</span>' : syncLine(st)}</footer>
     </main>`;
   root.querySelector('#sync')?.addEventListener('click', () => syncNow());
@@ -137,13 +137,13 @@ function drawPath(root, stage, nodes, groups, info) {
   const A = Math.min(96, W * 0.26);
   const pos = [];
   const labels = [];
-  const pipAtStart = nodes.every((n, i) => i === 0 || !n.done);
-  let y = pipAtStart ? 140 : 50; // room for Pip above the first field only while he stands there
+  const owlAtStart = nodes.every((n, i) => i === 0 || !n.done);
+  let y = owlAtStart ? 140 : 50; // room for the owl above the first field only while he stands there
   nodes.forEach((n, i) => {
     const g = groups.find((x) => x.at === i);
     if (g) {
       y += 76;
-      labels.push({ g, y: y - 142 }); // above Pip's head when he stands on the first field of the day
+      labels.push({ g, y: y - 142 }); // above the owl's head when he stands on the first field of the day
     }
     const size = n.kind === 'start' ? SIZE.start : n.kind === 'station' ? SIZE.station : n.bonus ? SIZE.bonus : SIZE.block;
     if (n.kind === 'station') y += 40;
@@ -152,7 +152,7 @@ function drawPath(root, stage, nodes, groups, info) {
     y += n.kind === 'station' ? 160 : 102;
   });
   const H = y + 10;
-  const pipIdx = nodes.reduce((m, n, i) => (n.done ? i : m), 0);
+  const owlIdx = nodes.reduce((m, n, i) => (n.done ? i : m), 0);
   const nextIdx = nodes.findIndex((n) => n.state === 'today' && !n.done);
 
   const curve = (pts) => {
@@ -187,79 +187,78 @@ function drawPath(root, stage, nodes, groups, info) {
         ${PRINT_DEFS}
       </defs>
       <path class="trail-base" d="${curve(pos)}"/>
-      <path class="sand-edge" d="${curve(pos.slice(0, pipIdx + 1))}"/>
-      <path class="sand" id="sand" d="${curve(pos.slice(0, pipIdx + 1))}"/>
-      <path class="sand-grain" d="${curve(pos.slice(0, pipIdx + 1))}"/>
+      <path class="sand-edge" d="${curve(pos.slice(0, owlIdx + 1))}"/>
+      <path class="sand" id="sand" d="${curve(pos.slice(0, owlIdx + 1))}"/>
+      <path class="sand-grain" d="${curve(pos.slice(0, owlIdx + 1))}"/>
       <g id="prints"></g>
     </svg>
     ${labels.map(({ g, y: ly }) => `<div class="day-label ${g.today ? 'now' : ''}" style="top:${ly}px"><span class="dl-txt">Tag ${g.nr}${g.today ? ', heute' : g.key ? `, ${dateTxt(g.key)}` : ''}</span></div>`).join('')}
     ${nodes.map(nodeHtml).join('')}
     ${nextIdx >= 0 ? `<div class="go-chip" style="left:${pos[nextIdx].x}px;top:${pos[nextIdx].y + pos[nextIdx].size / 2 + 8}px">Los</div>` : ''}
-    <div class="pip-stage" id="pip"></div>
+    <div class="owl-stage" id="owl"></div>
     <div class="pop hidden" id="pop"></div>`;
   box.style.height = H + 'px';
 
-  const freshFrom = stampPrints(box, pos, nodes, pipIdx);
+  const freshFrom = stampPrints(box, pos, nodes, owlIdx);
 
   box.querySelectorAll('.node').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); openPop(box, stage, nodes, pos, Number(b.dataset.i), info); }));
   box.addEventListener('click', () => box.querySelector('#pop').classList.add('hidden'));
 
-  // Pip: from where he stood last time, hop field by field to the newest one
-  pipEl = box.querySelector('#pip');
-  const saved = readPip();
-  const fromIdx = saved && saved.stage === stage.nr && saved.idx <= pipIdx ? saved.idx : pipIdx;
-  placePip(pos[fromIdx]);
-  // prints Pip has not walked yet stay hidden until he lands on them
+  // the owl: from where he stood last time, hop field by field to the newest one
+  owlEl = box.querySelector('#owl');
+  const saved = readOwl();
+  const fromIdx = saved && saved.stage === stage.nr && saved.idx <= owlIdx ? saved.idx : owlIdx;
+  placeOwl(pos[fromIdx]);
+  // prints the owl has not walked yet stay hidden until he lands on them
   const hidden = [...box.querySelectorAll('.print')].filter((el) => Number(el.dataset.l) > freshFrom(fromIdx));
   hidden.forEach((el) => el.classList.add('hidden-print'));
-  const focusIdx = nextIdx >= 0 ? nextIdx : pipIdx;
+  const focusIdx = nextIdx >= 0 ? nextIdx : owlIdx;
   const scrollTo = (i, smooth) => window.scrollTo({ top: Math.max(0, box.getBoundingClientRect().top + scrollY + pos[i].y - innerHeight * 0.5), behavior: smooth ? 'smooth' : 'auto' });
-  // start with Pip and today's next field both in view where possible
+  // start with the owl and today's next field both in view where possible
   const focusY = box.getBoundingClientRect().top + scrollY + pos[focusIdx].y;
   if (focusY < innerHeight - 130) window.scrollTo({ top: 0 }); // first station fits on the screen: keep the stage card visible
   else window.scrollTo({ top: Math.max(0, box.getBoundingClientRect().top + scrollY + (pos[fromIdx].y + pos[focusIdx].y) / 2 - innerHeight * 0.5) });
-  createPip(pipEl).then(async (p) => {
-    if (!pipEl?.isConnected) return p.destroy();
-    pip = p;
+  createOwl(owlEl).then(async (p) => {
+    if (!owlEl?.isConnected) return p.destroy();
+    owl = p;
     if (!saved) await p.drop();
-    if (fromIdx < pipIdx) {
+    if (fromIdx < owlIdx) {
       await wait(350);
       const sand = box.querySelector('#sand');
-      for (let i = fromIdx + 1; i <= pipIdx; i++) {
-        if (!pipEl?.isConnected) return;
+      for (let i = fromIdx + 1; i <= owlIdx; i++) {
+        if (!owlEl?.isConnected) return;
         await walk(p, sand, freshFrom(i - 1), freshFrom(i), pos[i - 1], pos[i], hidden, box);
         p.face(0);
         await wait(420); // short stop on every field
       }
-      burst(box, pos[pipIdx]);
-      const n = nodes[pipIdx];
-      const hops = pipIdx - fromIdx;
+      burst(box, pos[owlIdx]);
+      const n = nodes[owlIdx];
+      const hops = owlIdx - fromIdx;
       toast(n.kind === 'station' ? `Stempel für Etappe ${stage.nr}!` : hops === 1 ? 'Geschafft, ein Feld weiter' : `Geschafft, ${hops} Felder weiter`);
       await p.cheer();
       scrollTo(focusIdx, true);
     }
-    writePip({ stage: stage.nr, idx: pipIdx });
+    writeOwl({ stage: stage.nr, idx: owlIdx });
   });
 }
 
-// ---------------- Major's prints in the sand ----------------
-// One bun print per hop (symbol from the Major package, 23.12.2026; before: hamster paws). File and function names still say Pip.
+// ---------------- owl tracks along the path ----------------
+// One pair of feet per hop. Owls stand with two toes to the front, one to the side and one to the back.
 const PRINT_DEFS = `
-  <symbol id="bun-print" viewBox="-10 -10 20 20" overflow="visible">
-    <path fill-rule="evenodd" d="M0.0 7.4L0.8 8.0L1.6 8.0L2.3 7.3L2.7 6.5L3.3 6.0L4.1 6.1L5.2 6.3L6.1 6.2L6.5 5.6L6.5 4.7L6.4 3.8L6.8 3.4L7.7 3.1L8.7 2.7L9.1 2.1L8.8 1.3L8.1 0.6L7.7 0.0L8.1 -0.6L8.8 -1.3L9.1 -2.1L8.7 -2.7L7.7 -3.1L6.8 -3.4L6.4 -3.8L6.5 -4.7L6.5 -5.6L6.1 -6.2L5.2 -6.3L4.1 -6.1L3.3 -6.0L2.7 -6.5L2.3 -7.3L1.6 -8.0L0.8 -8.0L0.0 -7.4L-0.7 -6.7L-1.3 -6.6L-2.2 -7.0L-3.1 -7.4L-4.0 -7.4L-4.5 -6.7L-4.7 -5.8L-5.0 -5.1L-5.6 -4.8L-6.7 -4.8L-7.7 -4.6L-8.1 -4.0L-7.9 -3.2L-7.4 -2.3L-7.5 -1.7L-8.2 -1.2L-9.1 -0.7L-9.5 -0.0L-9.1 0.7L-8.2 1.2L-7.5 1.7L-7.4 2.3L-7.9 3.2L-8.1 4.0L-7.7 4.6L-6.7 4.8L-5.6 4.8L-5.0 5.1L-4.7 5.8L-4.5 6.7L-4.0 7.4L-3.1 7.4L-2.2 7.0L-1.3 6.6L-0.7 6.7L-0.0 7.4ZM-6.6 0a6.6 5.6 0 1 0 13.2 0a6.6 5.6 0 1 0 -13.2 0z"/>
-    <ellipse rx="4.6" ry="3.8"/>
+  <symbol id="owl-foot" viewBox="-10 -10 20 20" overflow="visible">
+    <path d="M0 1.5L-2.6 -6.6M0 1.5L2.9 -6.2M0 1.5L6.4 1.2M0 1.5L-.8 7.4" fill="none" stroke="var(--print)" stroke-width="3" stroke-linecap="round"/>
   </symbol>`;
 const STRIDE = 50; // px between two bounds
 
 /** Draws the print groups along the sand path. Returns fn(idx) → path length at field idx (fresh prints start there). */
-function stampPrints(box, pos, nodes, pipIdx) {
+function stampPrints(box, pos, nodes, owlIdx) {
   const sand = box.querySelector('#sand');
   const g = box.querySelector('#prints');
   const total = sand?.getTotalLength?.() ?? 0;
   // path length at each field: walk the path and note where it passes closest to the field
   const lenAt = [0];
   let probe = 0;
-  for (let i = 1; i <= pipIdx; i++) {
+  for (let i = 1; i <= owlIdx; i++) {
     let best = probe, bestD = Infinity;
     for (let l = probe; l <= total; l += 3) {
       const p = sand.getPointAtLength(l);
@@ -272,12 +271,12 @@ function stampPrints(box, pos, nodes, pipIdx) {
   let html = '';
   for (let l = STRIDE * 0.8; l < total - 18; l += STRIDE) {
     // keep the field circles clear
-    if (pos.some((p, i) => i <= pipIdx && Math.abs(lenAt[i] - l) < p.size / 2 + 4)) continue;
+    if (pos.some((p, i) => i <= owlIdx && Math.abs(lenAt[i] - l) < p.size / 2 + 4)) continue;
     const a = sand.getPointAtLength(l), b = sand.getPointAtLength(Math.min(total, l + 1));
     const deg = (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI + 90;
     const wob = (Math.sin(l * 0.37) * 6).toFixed(1); // not ruler-straight
     html += `<g class="print" data-l="${l.toFixed(0)}" transform="translate(${a.x.toFixed(1)} ${a.y.toFixed(1)}) rotate(${(deg + Number(wob)).toFixed(1)})">
-      <use href="#bun-print" x="-11" y="-11" width="22" height="22"/></g>`;
+      <use href="#owl-foot" x="1.5" y="-8" width="17" height="17"/><use href="#owl-foot" x="1.5" y="-8" width="17" height="17" transform="scale(-1 1)"/></g>`;
   }
   g.innerHTML = html;
   return (idx) => lenAt[idx] ?? 0;
@@ -288,7 +287,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const easeInOut = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 
 /**
- * Pip walks from field a to field b along the sand path in small hops (about one print stride each),
+ * the owl walks from field a to field b along the sand path in small hops (about one print stride each),
  * with a breath between hops. He moves only while airborne, turns towards where he is going, and the prints
  * of each hop appear when he lands. Feet start on the top edge of field a and end on the top edge of field b.
  */
@@ -297,14 +296,14 @@ async function walk(p, sand, l0, l1, a, b, hidden, box) {
   const steps = Math.max(2, Math.round(dist / STRIDE));
   const HOP = 640;
   for (let k = 0; k < steps; k++) {
-    if (!pipEl?.isConnected) return;
+    if (!owlEl?.isConnected) return;
     const from = l0 + (dist * k) / steps, to = l0 + (dist * (k + 1)) / steps;
     const lift0 = k === 0 ? a.size / 2 : 0, lift1 = k === steps - 1 ? b.size / 2 : 0;
     const pa = sand.getPointAtLength(from), pb = sand.getPointAtLength(to);
     const dx = pb.x - pa.x;
     if (Math.abs(dx) > 4) p.face(Math.sign(dx) * Math.min(1, Math.abs(dx) / 30));
     const r = box.getBoundingClientRect().top + pb.y;
-    if (r < 150 || r > innerHeight - 170) window.scrollBy({ top: r - innerHeight * 0.5, behavior: 'smooth' }); // follow Pip
+    if (r < 150 || r > innerHeight - 170) window.scrollBy({ top: r - innerHeight * 0.5, behavior: 'smooth' }); // follow the owl
     const t0 = performance.now();
     const hop = p.hop(HOP, 0.7);
     await new Promise((res) => {
@@ -313,29 +312,29 @@ async function walk(p, sand, l0, l1, a, b, hidden, box) {
         const m = easeInOut(Math.min(1, Math.max(0, (q - 0.2) / 0.62))); // travel during the airborne part
         const pt = sand.getPointAtLength(from + (to - from) * m);
         const lift = lift0 + (lift1 - lift0) * m;
-        pipEl.style.transition = 'none';
-        pipEl.style.transform = `translate(${pt.x - PIP_W / 2}px, ${pt.y - lift - PIP_H + 28}px)`;
-        if (q < 1 && pipEl?.isConnected) requestAnimationFrame(tick);
+        owlEl.style.transition = 'none';
+        owlEl.style.transform = `translate(${pt.x - OWL_W / 2}px, ${pt.y - lift - OWL_H + 28}px)`;
+        if (q < 1 && owlEl?.isConnected) requestAnimationFrame(tick);
         else res();
       };
       requestAnimationFrame(tick);
       setTimeout(res, HOP + 120); // hidden tab: no frames
     });
     await hop;
-    pipEl.style.transform = `translate(${pb.x - PIP_W / 2}px, ${pb.y - lift1 - PIP_H + 28}px)`; // land exactly, even without frames
+    owlEl.style.transform = `translate(${pb.x - OWL_W / 2}px, ${pb.y - lift1 - OWL_H + 28}px)`; // land exactly, even without frames
     hidden.filter((el) => Number(el.dataset.l) <= to + 4).forEach((el) => {
       if (el.classList.contains('hidden-print')) { el.classList.remove('hidden-print'); el.classList.add('fresh'); }
     });
     await wait(150 + Math.random() * 120); // little breath, a bit irregular
   }
 }
-const PIP_W = 100, PIP_H = 125;
-function placePip(p) {
-  pipEl.style.transition = 'none';
-  pipEl.style.transform = pipXY(p);
+const OWL_W = 100, OWL_H = 125;
+function placeOwl(p) {
+  owlEl.style.transition = 'none';
+  owlEl.style.transform = owlXY(p);
 }
-// Pip's feet stand on the top edge of the field
-const pipXY = (p) => `translate(${p.x - PIP_W / 2}px, ${p.y - p.size / 2 - PIP_H + 28}px)`;
+// the owl's feet stand on the top edge of the field
+const owlXY = (p) => `translate(${p.x - OWL_W / 2}px, ${p.y - p.size / 2 - OWL_H + 28}px)`;
 
 function burst(box, p) {
   const colors = ['#3B5BDB', '#F0C983', '#E8594A', '#15171C', '#9DB2FF'];

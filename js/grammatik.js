@@ -7,7 +7,7 @@ import { markChanged, markMeta } from './sync.js';
 import { audioUrl, play, stop, textUrl } from './audio.js';
 import { esc, focusTop } from './ui.js';
 import { todayKey, commitDay, GRAM } from './content.js';
-import { mountCheer } from './pip.js';
+import { mountCheer } from './eule.js';
 import { plan } from './lektionen.js';
 
 const WS_ROW = 'en-werkstatt';
@@ -374,7 +374,7 @@ function summary(root) {
   const left = dueGrammar().length;
   root.innerHTML = `${header('')}
     <main class="recall center">
-      <div class="pip-slot"></div>
+      <div class="owl-slot"></div>
       <p class="big">Grammatik geschafft</p>
       <p class="small">${[ses.nNew ? `${ses.nNew} neues Thema` : '', ses.done - ses.nNew > 0 ? `${ses.done - ses.nNew} wiederholt` : '', ses.written ? 'ein eigener Satz' : ''].filter(Boolean).join(' · ') || 'Für heute erledigt'}</p>
       ${left ? `<p class="small">Noch ${left} fällig, die kommen morgen dran.</p>` : ''}
