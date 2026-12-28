@@ -26,6 +26,10 @@ onSave(() => {
 });
 
 let client = null;
+let recovery = false; // came back from the „forgotten password“ mail: the account page opens the form at once
+let linkNote = '';
+export const isRecovery = () => recovery;
+export const getLinkNote = () => linkNote; // stays until the next try
 let user = null;
 let running = null;
 let again = false;
@@ -48,12 +52,24 @@ export async function initSync(onRemote) {
   if (isTest) return setStatus({ state: 'test' });
   window.addEventListener('online', () => user && later(500));
   document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && user && later(500));
-  if (!localStorage.getItem(AUTH_KEY)) return;
+  // links from e-mails (confirm address, forgotten password) come back with the login or an error behind the #
+  const link = new URLSearchParams(location.hash.slice(1));
+  if (link.has('error_code')) {
+    linkNote = /expired|denied/.test(link.get('error_code') + link.get('error')) ? 'Der Link ist abgelaufen oder wurde schon benutzt. Bitte fordere einen neuen an.' : 'Der Link hat nicht funktioniert. Bitte fordere einen neuen an.';
+    location.hash = '#/konto';
+  }
+  const fromMail = link.has('access_token');
+  if (!fromMail && !localStorage.getItem(AUTH_KEY)) return;
   try {
     const { data } = await (await sb()).auth.getSession();
     user = data.session?.user ?? null;
+    if (fromMail) {
+      if (user && link.get('type') === 'recovery') recovery = true;
+      location.hash = recovery || !user ? '#/konto' : '#/';
+    }
     setStatus({ state: user ? 'idle' : 'signedOut' });
-    if (user) later(0);
+    if (user && fromMail) syncNow(true).catch(() => {});
+    else if (user) later(0);
   } catch {
     setStatus({ state: 'offline', error: 'Keine Verbindung zum Sync-Server' });
   }
@@ -62,6 +78,7 @@ let remoteChanged = () => {};
 
 export async function signIn(email, password) {
   if (isTest) throw new Error('Im Testmodus (?db=…) gibt es keine Anmeldung.');
+  linkNote = '';
   const { data, error } = await (await sb()).auth.signInWithPassword({ email, password });
   if (error) throw new Error(translate(error.message));
   user = data.user;
@@ -81,6 +98,20 @@ export async function signUp(email, password) {
   return 'signedIn';
 }
 
+/** Sends the mail with the link for a new password. The server gives the same answer whether or not the account exists. */
+export async function forgotPassword(email) {
+  if (isTest) throw new Error('Im Testmodus (?db=…) gibt es keine Anmeldung.');
+  linkNote = '';
+  const { error } = await (await sb()).auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+  if (error) throw new Error(translate(error.message));
+}
+/** Sets a new password for the account that is signed in. */
+export async function newPassword(password) {
+  const { error } = await (await sb()).auth.updateUser({ password });
+  if (error) throw new Error(translate(error.message));
+  recovery = false;
+}
+
 export async function signOut() {
   await (await sb()).auth.signOut();
   user = null;
@@ -91,6 +122,10 @@ function translate(msg) {
   if (/invalid login/i.test(msg)) return 'E-Mail oder Passwort ist falsch.';
   if (/not confirmed/i.test(msg)) return 'Bitte bestätige zuerst deine E-Mail-Adresse. Der Link steht in der Mail.';
   if (/already registered/i.test(msg)) return 'Für diese E-Mail gibt es schon ein Konto. Bitte anmelden.';
+  if (/different from the old/i.test(msg)) return 'Das ist schon dein jetziges Passwort. Es gilt also bereits.';
+  if (/reauthentication|session.*missing/i.test(msg)) return 'Bitte melde dich ab und nutze „Passwort vergessen“.';
+  if (/not authorized|sending .*mail/i.test(msg)) return 'Die E-Mail konnte nicht verschickt werden. Bitte sag Bescheid, das liegt nicht an dir.';
+  if (/security purposes/i.test(msg)) return 'Gerade wurde schon eine E-Mail verschickt. Bitte eine Minute warten.';
   if (/at least/i.test(msg)) return 'Das Passwort muss mindestens 6 Zeichen lang sein.';
   if (/rate limit/i.test(msg)) return 'Zu viele Versuche. Bitte kurz warten.';
   if (/fetch|network/i.test(msg)) return 'Keine Internetverbindung.';

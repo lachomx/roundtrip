@@ -1,6 +1,6 @@
 // Round Trip – entry point and router.
 import { load, S, isTest, resetTo, save } from './store.js';
-import { initSync, onStatus, signIn, signUp, signOut, getStatus } from './sync.js';
+import { initSync, onStatus, signIn, signUp, signOut, getStatus, forgotPassword, newPassword, isRecovery, getLinkNote } from './sync.js';
 import { loadContent } from './content.js';
 import { renderHome } from './home.js';
 import { renderRecall } from './recall.js';
@@ -77,19 +77,28 @@ function tabbar(r) {
 function renderAccount() {
   const st = getStatus();
   const p = S.profile;
+  const note = getLinkNote();
   root.innerHTML = `
     <header class="bar"><a class="back" href="#/" aria-label="Zurück">‹</a><div class="bar-title">Konto</div><div class="bar-meta"></div></header>
     <main class="account">
       ${isTest ? '<p>Im Testmodus gibt es keine Anmeldung.</p><button class="btn ghost" id="reset">Testdaten löschen</button>' : st.email ? `
         <p>Angemeldet als <b>${esc(st.email)}</b>. Dein Lernstand wird auf allen Geräten abgeglichen.</p>
-        <button class="btn ghost" id="out">Abmelden</button>` : `
+        <form id="newpw" class="stack${isRecovery() ? '' : ' hidden'}">
+          <label for="np">Neues Passwort, mindestens 6 Zeichen</label><input class="input" id="np" type="text" autocomplete="new-password" autocapitalize="off" autocorrect="off" spellcheck="false" minlength="6" required />
+          <button class="btn primary" type="submit">Neues Passwort speichern</button>
+          <p class="msg" id="npmsg" role="status"></p>
+        </form>
+        <button class="btn ghost wide${isRecovery() ? ' hidden' : ''}" id="chpw">Neues Passwort festlegen</button>
+        <button class="btn ghost wide" id="out">Abmelden</button>` : `
         <p>Mit einem Konto ist dein Lernstand gesichert und auf Handy, Tablet und Computer gleich.</p>
         <form id="login" class="stack">
           <label for="em">E-Mail</label><input class="input" id="em" name="email" type="email" autocomplete="username" required />
           <label for="pw">Passwort, mindestens 6 Zeichen</label><input class="input" id="pw" name="pw" type="password" autocomplete="current-password" minlength="6" required />
+          <label class="showpw"><input type="checkbox" id="see" /> Passwort anzeigen</label>
           <button class="btn primary" type="submit" data-mode="in">Anmelden</button>
           <button class="btn ghost" type="submit" data-mode="up">Neues Konto erstellen</button>
-          <p class="msg" id="msg" role="status"></p>
+          <button class="btn ghost" type="button" id="forgot">Passwort vergessen</button>
+          <p class="msg${note ? ' err' : ''}" id="msg" role="status">${esc(note)}</p>
         </form>`}
       ${p ? `<section class="panel"><p><b>${p.name ? esc(p.name) + ', ' : ''}Niveau ${esc(p.level)}</b></p>${p.result ? `<p class="small">Einstufung vom ${p.result.day.split('-').reverse().join('.')}</p>` : ''}<button class="btn ghost wide" id="again">Einstufungstest ${S.test ? 'fortsetzen' : p.result ? 'wiederholen' : 'machen'}</button></section><a class="btn ghost wide" href="#/lektionen">Deine Lektionen</a>` : ''}
     </main>`;
@@ -117,6 +126,27 @@ function renderAccount() {
       msg.textContent = err.message;
     }
     btns.forEach((b) => (b.disabled = false));
+  });
+  root.querySelector('#see')?.addEventListener('change', (e) => (root.querySelector('#pw').type = e.target.checked ? 'text' : 'password'));
+  root.querySelector('#forgot')?.addEventListener('click', async (e) => {
+    const em = root.querySelector('#em'), msg = root.querySelector('#msg'), b = e.currentTarget;
+    if (!em.value.trim() || !em.checkValidity()) { msg.className = 'msg err'; msg.textContent = 'Bitte gib oben zuerst deine E-Mail-Adresse ein.'; return em.focus(); }
+    b.disabled = true; msg.className = 'msg'; msg.textContent = 'E-Mail wird verschickt …';
+    try {
+      await forgotPassword(em.value.trim());
+      msg.className = 'msg ok'; msg.textContent = 'Wenn es zu dieser Adresse ein Konto gibt, kommt gleich eine E-Mail. Tipp dort auf den Link, dann kannst du hier ein neues Passwort festlegen. Schau auch im Spam-Ordner nach.';
+    } catch (err) { msg.className = 'msg err'; msg.textContent = err.message; }
+    b.disabled = false;
+    msg.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+  root.querySelector('#chpw')?.addEventListener('click', (e) => { e.currentTarget.classList.add('hidden'); root.querySelector('#newpw').classList.remove('hidden'); root.querySelector('#np').focus(); });
+  root.querySelector('#newpw')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const msg = root.querySelector('#npmsg'), b = e.target.querySelector('button');
+    b.disabled = true; msg.className = 'msg'; msg.textContent = 'Wird gespeichert …';
+    try { await newPassword(root.querySelector('#np').value); msg.className = 'msg ok'; msg.textContent = 'Gespeichert. Ab jetzt gilt das neue Passwort. Schreib es dir am besten auf.'; }
+    catch (err) { msg.className = 'msg err'; msg.textContent = err.message; }
+    b.disabled = false;
   });
   root.querySelector('#out')?.addEventListener('click', async () => (await signOut(), route()));
   root.querySelector('#again')?.addEventListener('click', () => (location.hash = '#/test'));
