@@ -9,6 +9,7 @@ import { currentStage, stepsFor, dayIndex, DAYS_PER_STAGE, EXERCISES, GRAM, toda
 import { getStatus, syncNow } from './sync.js';
 import { weekCount, GOAL, anchors, reviewDone, stamps } from './reise.js';
 import { createOwl, owlStill } from './eule.js';
+import { season, groundDefs, groundPaths, decorate } from './weg.js';
 import { newLesson } from './lektionen.js';
 import { esc, toast } from './ui.js';
 
@@ -85,7 +86,7 @@ export function renderHome(root) {
         <span class="stat" aria-label="Fällige Karten">${ICON.cards}<b>${nDue + nNew}</b></span>
       </div>
     </div>
-    <main class="home">
+    <main class="home in-${season()}">
       <section class="stage-card" id="stage">
         <div class="sc-eyebrow">Etappe …</div>
         <div class="sc-title">&nbsp;</div>
@@ -177,19 +178,18 @@ function drawPath(root, stage, nodes, groups, info) {
     return `<button class="${cls}" data-i="${i}" style="left:${p.x - p.size / 2}px;top:${p.y - p.size / 2}px;width:${p.size}px;height:${p.size}px" aria-label="${esc(label(n, stage))}">${inner}</button>`;
   };
 
+  const when = season();
   box.innerHTML = `
-    <svg class="trail" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+    <svg class="trail s-${when}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
       <defs>
-        <pattern id="grain" width="9" height="9" patternUnits="userSpaceOnUse">
-          <circle cx="1.5" cy="2" r="0.7" fill="#c9ad7c"/><circle cx="6" cy="5.5" r="0.55" fill="#fffaf0"/>
-          <circle cx="3.5" cy="7.5" r="0.5" fill="#bfa06c"/><circle cx="7.5" cy="1" r="0.45" fill="#d8bf92"/>
-        </pattern>
+        ${groundDefs(when)}
         ${PRINT_DEFS}
       </defs>
-      <path class="trail-base" d="${curve(pos)}"/>
-      <path class="sand-edge" d="${curve(pos.slice(0, owlIdx + 1))}"/>
-      <path class="sand" id="sand" d="${curve(pos.slice(0, owlIdx + 1))}"/>
-      <path class="sand-grain" d="${curve(pos.slice(0, owlIdx + 1))}"/>
+      <g id="banks"></g>
+      ${groundPaths(curve(pos), true)}
+      ${groundPaths(curve(pos.slice(0, owlIdx + 1)))}
+      <path id="line" d="${curve(pos)}" fill="none"/><path id="walked" d="${curve(pos.slice(0, owlIdx + 1))}" fill="none"/>
+      <g id="deco"></g>
       <g id="prints"></g>
     </svg>
     ${labels.map(({ g, y: ly }) => `<div class="day-label ${g.today ? 'now' : ''}" style="top:${ly}px"><span class="dl-txt">Tag ${g.nr}${g.today ? ', heute' : g.key ? `, ${dateTxt(g.key)}` : ''}</span></div>`).join('')}
@@ -198,6 +198,10 @@ function drawPath(root, stage, nodes, groups, info) {
     <div class="owl-stage" id="owl"></div>
     <div class="pop hidden" id="pop"></div>`;
   box.style.height = H + 'px';
+
+  const free = (x, y, room) => x > room && x < W - room && y > 12 && y < H - 12 && !pos.some((p) => Math.hypot(p.x - x, p.y - y) < p.size / 2 + room + 4)
+    && !labels.some((l) => Math.abs(l.y + 14 - y) < 14 + room) && !(nextIdx >= 0 && Math.abs(pos[nextIdx].x - x) < 34 + room && Math.abs(pos[nextIdx].y + pos[nextIdx].size / 2 + 22 - y) < 16 + room);
+  decorate(when, box.querySelector('#line'), box.querySelector('#banks'), box.querySelector('#deco'), free, stage.nr);
 
   const freshFrom = stampPrints(box, pos, nodes, owlIdx);
 
@@ -224,10 +228,10 @@ function drawPath(root, stage, nodes, groups, info) {
     if (!saved) await p.drop();
     if (fromIdx < owlIdx) {
       await wait(350);
-      const sand = box.querySelector('#sand');
+      const way = box.querySelector('#walked');
       for (let i = fromIdx + 1; i <= owlIdx; i++) {
         if (!owlEl?.isConnected) return;
-        await walk(p, sand, freshFrom(i - 1), freshFrom(i), pos[i - 1], pos[i], hidden, box);
+        await walk(p, way, freshFrom(i - 1), freshFrom(i), pos[i - 1], pos[i], hidden, box);
         p.face(0);
         await wait(420); // short stop on every field
       }
@@ -250,18 +254,18 @@ const PRINT_DEFS = `
   </symbol>`;
 const STRIDE = 50; // px between two bounds
 
-/** Draws the print groups along the sand path. Returns fn(idx) → path length at field idx (fresh prints start there). */
+/** Draws the print groups along the path. Returns fn(idx) → path length at field idx (fresh prints start there). */
 function stampPrints(box, pos, nodes, owlIdx) {
-  const sand = box.querySelector('#sand');
+  const way = box.querySelector('#walked');
   const g = box.querySelector('#prints');
-  const total = sand?.getTotalLength?.() ?? 0;
+  const total = way?.getTotalLength?.() ?? 0;
   // path length at each field: walk the path and note where it passes closest to the field
   const lenAt = [0];
   let probe = 0;
   for (let i = 1; i <= owlIdx; i++) {
     let best = probe, bestD = Infinity;
     for (let l = probe; l <= total; l += 3) {
-      const p = sand.getPointAtLength(l);
+      const p = way.getPointAtLength(l);
       const d = Math.hypot(p.x - pos[i].x, p.y - pos[i].y);
       if (d < bestD) { bestD = d; best = l; }
       else if (d > bestD + 40) break;
@@ -272,7 +276,7 @@ function stampPrints(box, pos, nodes, owlIdx) {
   for (let l = STRIDE * 0.8; l < total - 18; l += STRIDE) {
     // keep the field circles clear
     if (pos.some((p, i) => i <= owlIdx && Math.abs(lenAt[i] - l) < p.size / 2 + 4)) continue;
-    const a = sand.getPointAtLength(l), b = sand.getPointAtLength(Math.min(total, l + 1));
+    const a = way.getPointAtLength(l), b = way.getPointAtLength(Math.min(total, l + 1));
     const deg = (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI + 90;
     const wob = (Math.sin(l * 0.37) * 6).toFixed(1); // not ruler-straight
     html += `<g class="print" data-l="${l.toFixed(0)}" transform="translate(${a.x.toFixed(1)} ${a.y.toFixed(1)}) rotate(${(deg + Number(wob)).toFixed(1)})">
@@ -287,11 +291,11 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const easeInOut = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 
 /**
- * the owl walks from field a to field b along the sand path in small hops (about one print stride each),
+ * the owl walks from field a to field b along the path in small hops (about one print stride each),
  * with a breath between hops. He moves only while airborne, turns towards where he is going, and the prints
  * of each hop appear when he lands. Feet start on the top edge of field a and end on the top edge of field b.
  */
-async function walk(p, sand, l0, l1, a, b, hidden, box) {
+async function walk(p, way, l0, l1, a, b, hidden, box) {
   const dist = Math.max(1, l1 - l0);
   const steps = Math.max(2, Math.round(dist / STRIDE));
   const HOP = 640;
@@ -299,7 +303,7 @@ async function walk(p, sand, l0, l1, a, b, hidden, box) {
     if (!owlEl?.isConnected) return;
     const from = l0 + (dist * k) / steps, to = l0 + (dist * (k + 1)) / steps;
     const lift0 = k === 0 ? a.size / 2 : 0, lift1 = k === steps - 1 ? b.size / 2 : 0;
-    const pa = sand.getPointAtLength(from), pb = sand.getPointAtLength(to);
+    const pa = way.getPointAtLength(from), pb = way.getPointAtLength(to);
     const dx = pb.x - pa.x;
     if (Math.abs(dx) > 4) p.face(Math.sign(dx) * Math.min(1, Math.abs(dx) / 30));
     const r = box.getBoundingClientRect().top + pb.y;
@@ -310,7 +314,7 @@ async function walk(p, sand, l0, l1, a, b, hidden, box) {
       const tick = (now) => {
         const q = Math.min(1, (now - t0) / HOP);
         const m = easeInOut(Math.min(1, Math.max(0, (q - 0.2) / 0.62))); // travel during the airborne part
-        const pt = sand.getPointAtLength(from + (to - from) * m);
+        const pt = way.getPointAtLength(from + (to - from) * m);
         const lift = lift0 + (lift1 - lift0) * m;
         owlEl.style.transition = 'none';
         owlEl.style.transform = `translate(${pt.x - OWL_W / 2}px, ${pt.y - lift - OWL_H + 28}px)`;

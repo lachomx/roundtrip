@@ -13,9 +13,6 @@
   --red-soft: #f9e9e6;
   --honey-ink: #5e430d;
   --ok: #1f7a4f;
-  --sand-edge: #dcc496;
-  --sand: #efe0bf;
-  --print: #9c7a45;
   --near: #8a5f0c;
   --radius: 22px;
   --shadow: 0 1px 2px rgba(21, 23, 28, 0.04), 0 8px 24px -12px rgba(21, 23, 28, 0.18);
@@ -285,12 +282,21 @@ body.has-tabs #app { min-height: calc(100vh - 84px - env(safe-area-inset-bottom)
 .path-loading { display: grid; place-items: center; padding-top: 120px; }
 .path-loading .owl-still { height: 112px; opacity: 0.5; }
 .trail { position: absolute; inset: 0; pointer-events: none; }
-.trail-base { fill: none; stroke: var(--line); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 0.1 13; }
-.trail-done { display: none; }
-/* walked part: a sandy footpath with the owl's tracks */
-.sand-edge { fill: none; stroke: var(--sand-edge); stroke-width: 38; stroke-linecap: round; stroke-linejoin: round; }
-.sand { fill: none; stroke: var(--sand); stroke-width: 33; stroke-linecap: round; stroke-linejoin: round; }
-.sand-grain { fill: none; stroke: url(#grain); stroke-width: 31; stroke-linecap: round; stroke-linejoin: round; opacity: 0.45; }
+/* the path in the colours of the season (js/weg.js) */
+.s-winter { --g-edge: #c6d5e0; --g-top: #ffffff; --print: #6f8aa0; }
+.s-fruehling { --g-edge: #b7cda5; --g-top: #ebe5d8; --print: #8b7a58; }
+.s-sommer { --g-edge: #dcc496; --g-top: #efe0bf; --print: #9c7a45; }
+.s-herbst { --g-edge: #c2a584; --g-top: #dfceb8; --print: #7c5c3f; }
+.ground path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.g-edge { stroke: var(--g-edge); stroke-width: 38; }
+.g-top { stroke: var(--g-top); stroke-width: 34; }
+.g-grain { stroke: url(#grain); stroke-width: 31; opacity: 0.5; }
+.s-winter .g-grain { opacity: 0.9; }
+.ground.ahead { opacity: 0.6; }
+:root:has(.in-winter) { --bg: #e7eef4; --line: #cfdbe5; --faint: #5f6d75; } /* cool snow light, so that the white path stands out */
+.s-winter .g-edge { display: none; }
+.s-winter .ground.ahead { opacity: 1; }
+.s-winter .g-top { stroke-width: 30; }
 .print { opacity: 0.62; }
 .print.hidden-print { opacity: 0; }
 .print.fresh { opacity: 0; animation: print-in 0.35s var(--ease-out) forwards; }
