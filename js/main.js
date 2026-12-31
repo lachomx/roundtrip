@@ -14,6 +14,8 @@ import { renderStart, renderLevel } from './start.js';
 import { renderTest } from './test.js';
 import { renderGespraeche } from './gespraeche.js';
 import { renderLektionen, registerLessons } from './lektionen.js';
+import { renderStapel } from './stapel.js';
+import { renderNeues, newsWaiting } from './neues.js';
 import { stop, audioReady, loadClips } from './audio.js';
 import { abortRecording } from './recorder.js';
 import { esc, toast } from './ui.js';
@@ -54,6 +56,9 @@ async function show() {
   else if (r === '/gespraeche' || r.startsWith('/gespraeche/')) page = renderGespraeche(root, r.slice(12));
   else if (r === '/lektionen' || r.startsWith('/lektionen/')) page = renderLektionen(root, r.slice(11));
   else if (r === '/reise' || r.startsWith('/reise/')) page = renderReise(root, r.slice(7));
+  else if (r === '/woerter' || r.startsWith('/woerter/')) page = renderStapel(root, r.slice(9));
+  else if (r === '/neu') renderNeues(root);
+  else if (r === '/' && newsWaiting()) return void (location.hash = '#/neu');
   else if (r === '/statistik') renderStatistik(root);
   else if (r === '/anker') renderAnker(root);
   else renderHome(root);
@@ -64,13 +69,14 @@ async function show() {
 const BUSY = ['/abrufen', '/werkstatt', '/grammatik', '/sprechen']; // exercises use the whole screen
 const TABS = [
   ['/', 'Heute', '<svg viewBox="0 0 24 24"><path d="M6 19c0-4 3-4 3-8s-3-4-3-6"/><circle cx="6" cy="19.5" r="1.5"/><circle cx="18" cy="5" r="2.5"/><path d="M9 11c3 0 9 0 9-6"/></svg>'],
+  ['/woerter', 'Wörter', '<svg viewBox="0 0 24 24"><rect x="3.5" y="7" width="13" height="13" rx="3"/><path d="M8 4h9.5A3 3 0 0 1 20.5 7v9.5"/><path d="M7.5 13.5h5M10 11v5"/></svg>'],
   ['/reise', 'Reise', '<svg viewBox="0 0 24 24"><path d="M9 4.5l-5 2v13l5-2 6 2 5-2v-13l-5 2z"/><path d="M9 4.5v13M15 6.5v13"/></svg>'],
   ['/gespraeche', 'Gespräche', '<svg viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 9.5h7M8.5 12.5h4"/></svg>'],
   ['/statistik', 'Statistik', '<svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16v-4M12 16V5M17 16V9" stroke-width="2.6"/></svg>'],
   ['/konto', 'Konto', '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1-3.5 3.8-5 7-5s6 1.5 7 5"/></svg>'],
 ];
 function tabbar(r) {
-  const cur = r.startsWith('/reise') || r === '/anker' ? '/reise' : r.startsWith('/gespraeche') ? '/gespraeche' : r === '/statistik' ? r : r === '/konto' || r.startsWith('/lektionen') ? '/konto' : '/';
+  const cur = r.startsWith('/woerter') ? '/woerter' : r.startsWith('/reise') || r === '/anker' ? '/reise' : r.startsWith('/gespraeche') ? '/gespraeche' : r === '/statistik' ? r : r === '/konto' || r === '/neu' || r.startsWith('/lektionen') ? '/konto' : '/';
   const nav = document.createElement('nav');
   nav.className = 'tabbar';
   nav.innerHTML = TABS.map(([h, t, ic]) => `<a class="tab ${h === cur ? 'on' : ''}" href="#${h}" ${h === cur ? 'aria-current="page"' : ''}>${ic}<span>${t}</span></a>`).join('');
@@ -104,7 +110,7 @@ function renderAccount() {
           <button class="btn ghost" type="button" id="forgot">Passwort vergessen</button>
           <p class="msg${note ? ' err' : ''}" id="msg" role="status">${esc(note)}</p>
         </form>`}
-      ${p ? `<section class="panel"><p><b>${p.name ? esc(p.name) + ', ' : ''}Niveau ${esc(p.level)}</b></p>${p.result ? `<p class="small">Einstufung vom ${p.result.day.split('-').reverse().join('.')}</p>` : ''}<button class="btn ghost wide" id="again">Einstufungstest ${S.test ? 'fortsetzen' : p.result ? 'wiederholen' : 'machen'}</button></section><a class="btn ghost wide" href="#/lektionen">Deine Lektionen</a>` : ''}
+      ${p ? `<section class="panel"><p><b>${p.name ? esc(p.name) + ', ' : ''}Niveau ${esc(p.level)}</b></p>${p.result ? `<p class="small">Einstufung vom ${p.result.day.split('-').reverse().join('.')}</p>` : ''}<button class="btn ghost wide" id="again">Einstufungstest ${S.test ? 'fortsetzen' : p.result ? 'wiederholen' : 'machen'}</button></section><a class="btn ghost wide" href="#/lektionen">Deine Lektionen</a><a class="btn ghost wide" href="#/neu">Neu in der App</a>` : ''}
       ${p ? '<section class="panel stack" id="reminder"></section>' : ''}
     </main>`;
   mountReminder(root.querySelector('#reminder'), !!st.email);

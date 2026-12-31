@@ -7,6 +7,9 @@ import { mergeReise } from './reise.js';
 import { TALK, mergeTalk } from './gespraeche.js';
 import { LESSON, mergeLesson, mergeSeen } from './lektionen.js';
 import { storeClips } from './audio.js';
+import { mergeGram } from './gramrunde.js';
+import { mergeDecks } from './stapel.js';
+import { mergeNews } from './neues.js';
 
 const SUPABASE_URL = 'https://pjearscszkvvbxipgrkm.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_KcXfeuzOgTd4HpSuHsF5EA_QgDJMV8H';
@@ -141,6 +144,9 @@ function markAll() {
   if (S.profile) m[PROFILE_ROW] = true;
   if (S.reise) m['en-reise'] = true;
   if (S.sentences || S.mistakes) m['en-werkstatt'] = true;
+  if (S.gram) m['en-gram'] = true;
+  if (S.decks) m['en-decks'] = true;
+  if (S.newsSeen) m['en-neu'] = true;
   if (S.lessonSeen) m['en-lektion-status'] = true;
   for (const id of Object.keys(S.talks ?? {})) m[TALK + id] = true;
 }
@@ -230,6 +236,9 @@ function apply(row) {
   if (row.id.startsWith(LESSON)) return mergeLesson(d);
   if (row.id === 'en-lektion-status') return mergeSeen(d);
   if (row.id === 'en-reise') return mergeReise(d);
+  if (row.id === 'en-gram') return mergeGram(d);
+  if (row.id === 'en-decks') return mergeDecks(d);
+  if (row.id === 'en-neu') return mergeNews(d);
   if (row.id === 'en-werkstatt') return mergeWerkstatt(d);
   if (row.id === BLOCKS_ROW) return mergeBlocks(d);
   return false;
@@ -273,6 +282,9 @@ const metaData = (id) => (id.startsWith(TALK) ? S.talks?.[id.slice(TALK.length)]
   [PROFILE_ROW]: () => (S.profile ? { profile: S.profile, course: S.course } : null),
   'en-werkstatt': () => ({ sentences: S.sentences ?? [], mistakes: S.mistakes ?? [] }),
   'en-reise': () => S.reise ?? null,
+  'en-gram': () => S.gram ?? null,
+  'en-decks': () => S.decks ?? null,
+  'en-neu': () => S.newsSeen ?? null,
 })[id]?.() ?? null);
 
 export function markMeta(id) {

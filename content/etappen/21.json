@@ -1,0 +1,499 @@
+{
+ "nr": 21,
+ "level": "C1",
+ "name": "Natur und Verantwortung",
+ "en": "The Lake District",
+ "cando": "Du wägst Interessen gegeneinander ab und formulierst vorsichtig, was wahrscheinlich ist.",
+ "dialog": {
+  "title": "Zu schön für seinen eigenen Frieden",
+  "lines": [
+   {
+    "who": "Graham",
+    "en": "Twenty years ago you’d have had this path to yourself.",
+    "de": "Vor zwanzig Jahren hättest du diesen Weg für dich allein gehabt."
+   },
+   {
+    "who": "You",
+    "en": "And now it’s worn down to bare rock. It’s a shame, really.",
+    "de": "Und jetzt ist er bis auf den nackten Fels abgetreten. Eigentlich ein Jammer."
+   },
+   {
+    "who": "Graham",
+    "en": "It is, and yet the valley would struggle to survive without visitors.",
+    "de": "Ja, und trotzdem könnte das Tal ohne Besucher kaum überleben."
+   },
+   {
+    "who": "You",
+    "en": "I suppose we’re part of the problem ourselves.",
+    "de": "Wahrscheinlich sind wir selbst Teil des Problems."
+   },
+   {
+    "who": "Graham",
+    "en": "To some extent, yes. Had anyone foreseen this, they might have limited the parking.",
+    "de": "Bis zu einem gewissen Grad schon. Hätte das jemand vorausgesehen, hätte man vielleicht die Parkplätze begrenzt."
+   },
+   {
+    "who": "You",
+    "en": "Would a charge put people off, do you think?",
+    "de": "Meinst du, eine Gebühr würde die Leute abschrecken?"
+   },
+   {
+    "who": "Graham",
+    "en": "It’s likely to put off those who can least afford it, which hardly seems fair.",
+    "de": "Sie schreckt wahrscheinlich die ab, die es sich am wenigsten leisten können, und das ist wohl kaum gerecht."
+   },
+   {
+    "who": "You",
+    "en": "Whereas a decent bus service would benefit everyone.",
+    "de": "Während von einer ordentlichen Busverbindung alle profitieren würden."
+   },
+   {
+    "who": "Graham",
+    "en": "Now you’re talking. Not that anybody’s willing to pay for it.",
+    "de": "Das ist ein Wort. Nur will das natürlich niemand bezahlen."
+   },
+   {
+    "who": "You",
+    "en": "There’s always a catch, isn’t there?",
+    "de": "Irgendeinen Haken gibt es immer, oder?"
+   }
+  ],
+  "glossary": {
+   "worn down": "abgetreten, abgenutzt",
+   "bare": "nackt, kahl",
+   "a shame": "schade, ein Jammer",
+   "to some extent": "bis zu einem gewissen Grad",
+   "foreseen": "vorausgesehen",
+   "charge": "Gebühr",
+   "put people off": "Leute abschrecken",
+   "hardly": "kaum",
+   "whereas": "während, wohingegen",
+   "decent": "ordentlich, anständig",
+   "benefit": "zugutekommen",
+   "now you’re talking": "das ist ein Wort",
+   "catch": "Haken"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to some extent",
+    "de": "bis zu einem gewissen Grad",
+    "ex": "I agree with you to some extent.",
+    "exDe": "Bis zu einem gewissen Grad stimme ich dir zu.",
+    "gap": "to some extent"
+   },
+   {
+    "en": "to foresee",
+    "de": "vorhersehen",
+    "ex": "Nobody could have foreseen the flood.",
+    "exDe": "Niemand hätte das Hochwasser vorhersehen können.",
+    "gap": "foreseen"
+   },
+   {
+    "en": "to put off",
+    "de": "abschrecken",
+    "ex": "Don’t let the weather put you off.",
+    "exDe": "Lass dich vom Wetter nicht abschrecken.",
+    "gap": "put you off"
+   },
+   {
+    "en": "to benefit",
+    "de": "zugutekommen, profitieren",
+    "ex": "The new path benefits everybody.",
+    "exDe": "Der neue Weg kommt allen zugute.",
+    "gap": "benefits"
+   },
+   {
+    "en": "catch",
+    "de": "Haken (an der Sache)",
+    "ex": "It’s free, but there’s a catch.",
+    "exDe": "Es ist kostenlos, aber die Sache hat einen Haken.",
+    "gap": "catch"
+   },
+   {
+    "en": "decent",
+    "de": "anständig, ordentlich",
+    "ex": "You can get a decent meal there.",
+    "exDe": "Dort bekommt man ein ordentliches Essen.",
+    "gap": "decent"
+   }
+  ],
+  [
+   {
+    "en": "sustainable",
+    "de": "nachhaltig",
+    "ex": "This way of farming is not sustainable.",
+    "exDe": "Diese Art der Landwirtschaft ist nicht nachhaltig.",
+    "gap": "sustainable"
+   },
+   {
+    "en": "to erode",
+    "de": "abtragen, aushöhlen",
+    "ex": "The river has eroded the bank.",
+    "exDe": "Der Fluss hat das Ufer abgetragen.",
+    "gap": "eroded"
+   },
+   {
+    "en": "drought",
+    "de": "Dürre",
+    "ex": "The drought lasted all summer.",
+    "exDe": "Die Dürre dauerte den ganzen Sommer.",
+    "gap": "drought"
+   },
+   {
+    "en": "endangered",
+    "de": "vom Aussterben bedroht",
+    "ex": "The red squirrel is endangered here.",
+    "exDe": "Das rote Eichhörnchen ist hier bedroht.",
+    "gap": "endangered"
+   },
+   {
+    "en": "consequence",
+    "de": "Folge",
+    "ex": "We have to live with the consequences.",
+    "exDe": "Wir müssen mit den Folgen leben.",
+    "gap": "consequences"
+   },
+   {
+    "en": "to strike a balance",
+    "de": "ein Gleichgewicht finden",
+    "ex": "It’s hard to strike a balance.",
+    "exDe": "Es ist schwer, ein Gleichgewicht zu finden.",
+    "gap": "strike a balance"
+   }
+  ],
+  [
+   {
+    "en": "at the expense of",
+    "de": "auf Kosten von",
+    "ex": "Profit came at the expense of nature.",
+    "exDe": "Der Gewinn ging auf Kosten der Natur.",
+    "gap": "at the expense of"
+   },
+   {
+    "en": "irreversible",
+    "de": "unumkehrbar",
+    "ex": "Some of the damage is irreversible.",
+    "exDe": "Ein Teil des Schadens ist unumkehrbar.",
+    "gap": "irreversible"
+   },
+   {
+    "en": "short-sighted",
+    "de": "kurzsichtig",
+    "ex": "It was a short-sighted decision.",
+    "exDe": "Es war eine kurzsichtige Entscheidung.",
+    "gap": "short-sighted"
+   },
+   {
+    "en": "to dwindle",
+    "de": "schwinden, schrumpfen",
+    "ex": "The number of bees is dwindling.",
+    "exDe": "Die Zahl der Bienen schwindet.",
+    "gap": "dwindling"
+   },
+   {
+    "en": "to thrive",
+    "de": "gedeihen",
+    "ex": "Wild flowers thrive on this soil.",
+    "exDe": "Wildblumen gedeihen auf diesem Boden.",
+    "gap": "thrive"
+   },
+   {
+    "en": "to turn a blind eye to",
+    "de": "die Augen verschließen vor",
+    "ex": "They turned a blind eye to it.",
+    "exDe": "Sie verschlossen die Augen davor.",
+    "gap": "turned a blind eye to"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "habitat",
+   "de": "Lebensraum",
+   "ex": "The wetland is a habitat for birds.",
+   "exDe": "Das Feuchtgebiet ist ein Lebensraum für Vögel.",
+   "gap": "habitat"
+  },
+  {
+   "en": "biodiversity",
+   "de": "Artenvielfalt",
+   "ex": "Biodiversity is declining worldwide.",
+   "exDe": "Die Artenvielfalt nimmt weltweit ab.",
+   "gap": "Biodiversity"
+  },
+  {
+   "en": "to preserve",
+   "de": "bewahren, erhalten",
+   "ex": "We must preserve these woods.",
+   "exDe": "Wir müssen diese Wälder erhalten.",
+   "gap": "preserve"
+  },
+  {
+   "en": "fertile",
+   "de": "fruchtbar",
+   "ex": "The valley has fertile soil.",
+   "exDe": "Das Tal hat fruchtbaren Boden.",
+   "gap": "fertile"
+  },
+  {
+   "en": "to graze",
+   "de": "grasen, weiden",
+   "ex": "Sheep graze on the hills.",
+   "exDe": "Auf den Hügeln weiden Schafe.",
+   "gap": "graze"
+  },
+  {
+   "en": "barren",
+   "de": "karg, unfruchtbar",
+   "ex": "The hills look barren in winter.",
+   "exDe": "Die Hügel wirken im Winter karg.",
+   "gap": "barren"
+  },
+  {
+   "en": "tranquil",
+   "de": "ruhig, friedlich",
+   "ex": "The lake was tranquil at dawn.",
+   "exDe": "Bei Tagesanbruch lag der See ruhig da.",
+   "gap": "tranquil"
+  },
+  {
+   "en": "dawn",
+   "de": "Morgendämmerung",
+   "ex": "We set off at dawn.",
+   "exDe": "Wir brachen in der Morgendämmerung auf.",
+   "gap": "dawn"
+  },
+  {
+   "en": "dusk",
+   "de": "Abenddämmerung",
+   "ex": "Bats come out at dusk.",
+   "exDe": "In der Abenddämmerung kommen Fledermäuse heraus.",
+   "gap": "dusk"
+  },
+  {
+   "en": "to litter",
+   "de": "Müll wegwerfen, verschmutzen",
+   "ex": "Tourists littered the beach.",
+   "exDe": "Touristen haben den Strand vermüllt.",
+   "gap": "littered"
+  },
+  {
+   "en": "renewable",
+   "de": "erneuerbar",
+   "ex": "We use renewable energy at home.",
+   "exDe": "Zu Hause nutzen wir erneuerbare Energie.",
+   "gap": "renewable"
+  },
+  {
+   "en": "scarce",
+   "de": "knapp",
+   "ex": "Water is scarce in August.",
+   "exDe": "Im August ist Wasser knapp.",
+   "gap": "scarce"
+  },
+  {
+   "en": "to exploit",
+   "de": "ausbeuten",
+   "ex": "The company exploited the forest.",
+   "exDe": "Die Firma beutete den Wald aus.",
+   "gap": "exploited"
+  },
+  {
+   "en": "stewardship",
+   "de": "verantwortungsvolle Pflege",
+   "ex": "Good stewardship takes patience.",
+   "exDe": "Verantwortungsvolle Pflege braucht Geduld.",
+   "gap": "stewardship"
+  },
+  {
+   "en": "incentive",
+   "de": "Anreiz",
+   "ex": "Farmers need an incentive to change.",
+   "exDe": "Bauern brauchen einen Anreiz zur Veränderung.",
+   "gap": "incentive"
+  },
+  {
+   "en": "to curb",
+   "de": "eindämmen",
+   "ex": "We have to curb emissions.",
+   "exDe": "Wir müssen die Emissionen eindämmen.",
+   "gap": "curb"
+  },
+  {
+   "en": "to have one’s doubts",
+   "de": "seine Zweifel haben",
+   "ex": "I have my doubts about that.",
+   "exDe": "Daran habe ich meine Zweifel.",
+   "gap": "have my doubts"
+  },
+  {
+   "en": "in the long run",
+   "de": "auf lange Sicht",
+   "ex": "It will save money in the long run.",
+   "exDe": "Auf lange Sicht spart es Geld.",
+   "gap": "in the long run"
+  },
+  {
+   "en": "to take its toll",
+   "de": "seinen Tribut fordern",
+   "ex": "The heat is taking its toll.",
+   "exDe": "Die Hitze fordert ihren Tribut.",
+   "gap": "taking its toll"
+  },
+  {
+   "en": "unspoilt",
+   "de": "unberührt",
+   "ex": "It is one of the last unspoilt valleys.",
+   "exDe": "Es ist eines der letzten unberührten Täler.",
+   "gap": "unspoilt"
+  }
+ ],
+ "cloze": {
+  "title": "Zu schön für seinen eigenen Frieden",
+  "gaps": [
+   [
+    1,
+    "bare"
+   ],
+   [
+    2,
+    "survive"
+   ],
+   [
+    4,
+    "extent"
+   ],
+   [
+    4,
+    "foreseen"
+   ],
+   [
+    6,
+    "likely"
+   ],
+   [
+    7,
+    "Whereas"
+   ],
+   [
+    7,
+    "benefit"
+   ],
+   [
+    9,
+    "catch"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "Don’t let the price put you ___.",
+   "options": [
+    "off",
+    "away"
+   ],
+   "answer": "off",
+   "de": "Lass dich vom Preis nicht abschrecken."
+  },
+  {
+   "en": "It sounds too good. There must be a ___.",
+   "options": [
+    "catch",
+    "hook"
+   ],
+   "answer": "catch",
+   "de": "Es klingt zu gut. Es muss einen Haken geben."
+  },
+  {
+   "en": "The old forest was cut down at the ___ of the birds.",
+   "options": [
+    "expense",
+    "costs"
+   ],
+   "answer": "expense",
+   "de": "Der alte Wald wurde auf Kosten der Vögel gefällt."
+  },
+  {
+   "en": "No plants survived the long ___.",
+   "options": [
+    "drought",
+    "draught"
+   ],
+   "answer": "drought",
+   "de": "Keine Pflanze überstand die lange Dürre."
+  }
+ ],
+ "shadowing": [
+  1,
+  5,
+  7
+ ],
+ "talk": {
+  "de": "Wie viel Tourismus verträgt ein schöner Ort? Wäge beide Seiten ab.",
+  "en": "How much tourism can a beautiful place take? Weigh up both sides."
+ },
+ "speak": {
+  "situation": "Bei einer Wanderung im Lake District sprichst du mit Graham, der dort lebt, über Fluch und Segen des Tourismus.",
+  "situationEn": "You are Graham, a sheep farmer in the Lake District. We talk about tourism on a walk. You have mixed feelings. Ask for my view, challenge it once and use natural, slightly dry humour.",
+  "turns": [
+   {
+    "q": "Beautiful, isn’t it? Shame about the crowds.",
+    "qDe": "Schön, oder? Schade nur, dass hier so viele Leute sind.",
+    "hint": "Zustimmen und dich selbst einbeziehen",
+    "model": "It is. I suppose we’re part of the problem ourselves, to some extent."
+   },
+   {
+    "q": "Would you limit the number of visitors?",
+    "qDe": "Würdest du die Zahl der Besucher begrenzen?",
+    "hint": "Abwägen mit whereas oder although",
+    "model": "Possibly, although the village shop would struggle without them."
+   },
+   {
+    "q": "They want to charge ten pounds for parking. Good idea?",
+    "qDe": "Sie wollen zehn Pfund fürs Parken nehmen. Gute Idee?",
+    "hint": "Vorsichtig urteilen mit likely",
+    "model": "I’m not sure. It’s likely to put off people who can’t afford it."
+   },
+   {
+    "q": "What would you do instead?",
+    "qDe": "Was würdest du stattdessen tun?",
+    "hint": "Eigener Vorschlag",
+    "model": "I’d invest in a decent bus service. It would benefit everyone."
+   },
+   {
+    "q": "And who’s going to pay for that?",
+    "qDe": "Und wer soll das bezahlen?",
+    "hint": "Humorvoll oder konkret",
+    "model": "There’s always a catch, isn’t there? A small hotel tax might help."
+   }
+  ],
+  "check": [
+   "Ich konnte beide Seiten sehen.",
+   "Ich konnte vorsichtig formulieren.",
+   "Ich konnte eine Folge abschätzen.",
+   "Ich konnte einen eigenen Vorschlag machen.",
+   "Ich konnte auf eine kritische Frage reagieren."
+  ]
+ },
+ "postcard": {
+  "place": "The Lake District",
+  "en": "Not a cloud in sight, which is practically illegal round here. Leave nothing but footprints. Emma",
+  "de": "Keine Wolke in Sicht, was hier praktisch verboten ist. Hinterlass nichts als Fußspuren. Emma",
+  "words": [
+   {
+    "en": "in sight",
+    "de": "in Sicht"
+   },
+   {
+    "en": "practically",
+    "de": "praktisch, so gut wie"
+   },
+   {
+    "en": "footprint",
+    "de": "Fußabdruck"
+   }
+  ]
+ }
+}

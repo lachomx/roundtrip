@@ -10,7 +10,7 @@
     "en": "I am from Germany and my wife is from Austria.",
     "de": "Ich komme aus Deutschland, und meine Frau kommt aus Österreich."
    },
-   "erklaerung": "Das Verb „sein“ hat im Englischen drei Formen: am, is und are. Gesprochen werden sie meistens verkürzt: I’m, he’s, we’re.",
+   "erklaerung": "Das Verb „sein“ hat in der Gegenwart drei Formen: am, is und are. Gesprochen werden sie meistens verkürzt: I’m, he’s, we’re.",
    "formen": "I am · you are · he/she/it is · we/you/they are\nVerneinung: I’m not, he isn’t, they aren’t\nFrage: Plätze tauschen, Are you tired?",
    "beispiele": [
     {
@@ -148,10 +148,10 @@
     },
     {
      "type": "gap",
-     "en": "He ___ to work by bus. (go)",
+     "en": "He ___ to work by bus every day. (go)",
      "answer": "goes",
-     "de": "Er fährt mit dem Bus zur Arbeit.",
-     "loesung": "He goes to work by bus."
+     "de": "Er fährt jeden Tag mit dem Bus zur Arbeit.",
+     "loesung": "He goes to work by bus every day."
     },
     {
      "type": "choice",
@@ -177,8 +177,8 @@
     "en": "I don’t drink coffee and he doesn’t eat fish.",
     "de": "Ich trinke keinen Kaffee, und er isst keinen Fisch."
    },
-   "erklaerung": "Um einen Satz zu verneinen, brauchst du don’t oder bei he, she, it doesn’t. Danach steht das Verb in der Grundform.",
-   "formen": "I/you/we/they don’t + Verb\nhe/she/it doesn’t + Verb\nMit be ohne do: I’m not, she isn’t",
+   "erklaerung": "Um einen Satz in der Gegenwart zu verneinen, brauchst du meistens don’t oder bei he, she, it doesn’t. Danach steht das Verb in der Grundform.",
+   "formen": "I/you/we/they don’t + Verb\nhe/she/it doesn’t + Verb\nMit be und can ohne do: I’m not, she isn’t, I can’t",
    "beispiele": [
     {
      "en": "We don’t live here.",
@@ -277,7 +277,7 @@
      "de": "Gibt es hier in der Nähe eine Bushaltestelle?"
     }
    ],
-   "hinweis": "„Es gibt“ heißt nie „it gives“, sondern immer „there is“ oder „there are“.",
+   "hinweis": "„Es gibt“ heißt nie „it gives“, sondern meistens „there is“ oder „there are“.",
    "probe": "\\bthere('s| is| are|)\\b|\\b(is|are) there\\b"
   },
   {
@@ -449,7 +449,7 @@
      "de": "Kannst du mich hören? – Ja."
     }
    ],
-   "hinweis": "Ohne to: „I can swim“, nicht „I can to swim“. Und Sprachen immer mit speak: „I can speak English“.",
+   "hinweis": "Ohne to: „I can swim“, nicht „I can to swim“. Bei Sprachen nimmst du speak: „I can speak English“.",
    "probe": "\\b(can|can't|cannot)\\b"
   },
   {
@@ -632,8 +632,8 @@
     "en": "I met my friend in the park yesterday.",
     "de": "Gestern habe ich meinen Freund im Park getroffen."
    },
-   "erklaerung": "Im englischen Satz bleibt die Reihenfolge fest: Wer – tut – was – wo – wann. Auch wenn der Satz mit einer Zeit beginnt, steht die Person vor dem Verb: Yesterday I met … \nWörter wie always, often, never stehen vor dem Hauptverb.",
-   "formen": "Person + Verb + Objekt + Ort + Zeit\nPerson + always/often/never + Verb",
+   "erklaerung": "Im englischen Satz bleibt die Reihenfolge fest: Wer – tut – was – wo – wann. Auch wenn der Satz mit einer Zeit beginnt, steht die Person vor dem Verb: Yesterday I met … \nWörter wie always, often, never stehen vor dem Hauptverb, aber nach am/is/are: I am always tired.",
+   "formen": "Person + Verb + Objekt + Ort + Zeit\nPerson + always/often/never + Verb\nPerson + am/is/are + always/often/never",
    "beispiele": [
     {
      "en": "Tomorrow we are leaving early.",
@@ -690,7 +690,7 @@
     "en": "We don’t have much time, but we have some good ideas.",
     "de": "Wir haben nicht viel Zeit, aber wir haben ein paar gute Ideen."
    },
-   "erklaerung": "Zählbares (apples, people): many, a few. Nicht Zählbares (time, money, water): much, a little. A lot of passt immer.\nSome steht in Aussagen und Angeboten, any in Verneinungen und den meisten Fragen.",
+   "erklaerung": "Zählbares (apples, people): many, a few. Nicht Zählbares (time, money, water): much, a little. A lot of passt zu beidem.\nSome steht in Aussagen und Angeboten, any in Verneinungen und den meisten Fragen.",
    "formen": "many / a few + Mehrzahl\nmuch / a little + Unzählbares\nsome (+) · any (– und ?)",
    "beispiele": [
     {
@@ -792,8 +792,8 @@
       "might",
       "may",
       "is going to",
-      "'s going to",
-      "'ll"
+      "’s going to",
+      "’ll"
      ]
     }
    ],
@@ -831,7 +831,7 @@
       "go"
      ],
      "answer": "am going",
-     "de": "Morgen fahre ich nach Köln. Ich habe eine Karte."
+     "de": "Morgen fahre ich nach Köln. Ich habe eine Fahrkarte."
     },
     {
      "type": "choice",
@@ -1069,7 +1069,10 @@
      "en": "We always go on holiday ___ August.",
      "answer": "in",
      "de": "Wir fahren immer im August in Urlaub.",
-     "loesung": "We always go on holiday in August."
+     "loesung": "We always go on holiday in August.",
+     "auch": [
+      "during"
+     ]
     }
    ],
    "hinweis": "Morgens ist „in the morning“, aber nachts ist „at night“.",
@@ -1186,7 +1189,7 @@
      "de": "Wir waren auf dem Heimweg, als es anfing zu regnen."
     }
    ],
-   "hinweis": "„Als“ in der Vergangenheit ist when, nicht as oder if.",
+   "hinweis": "„Als“ heißt in Geschichten meistens when, nie if: „when you called“. If heißt „falls“ oder „ob“.",
    "probe": "\\b(was|were|wasn't|weren't)\\b.*\\w+ing\\b"
   },
   {
@@ -1199,7 +1202,7 @@
     "en": "If it rains, we’ll stay at home.",
     "de": "Wenn es regnet, bleiben wir zu Hause."
    },
-   "erklaerung": "Für Dinge, die gut passieren können. Im if-Teil steht die Gegenwart, im anderen Teil will. If und when: if = falls, when = sobald (es passiert sicher).",
+   "erklaerung": "Für Dinge, die gut passieren können. Im if-Teil steht die Gegenwart, im anderen Teil meistens will, manchmal auch can oder eine Aufforderung. If und when: if = falls, when = sobald (es passiert sicher).",
    "formen": "If + Gegenwart, … will + Grundform\nAuch umgekehrt: We’ll stay at home if it rains.",
    "beispiele": [
     {
@@ -1227,7 +1230,7 @@
      "en": "I’ll call you ___ I get home.",
      "options": [
       "when",
-      "if ever"
+      "then"
      ],
      "answer": "when",
      "de": "Ich rufe dich an, wenn ich zu Hause bin."
@@ -1243,8 +1246,8 @@
       "may",
       "can",
       "is going to",
-      "'s going to",
-      "'ll",
+      "’s going to",
+      "’ll",
       "could"
      ]
     }
@@ -1262,7 +1265,7 @@
     "en": "I’ve been to Dublin. I went there in 2018.",
     "de": "Ich war schon in Dublin. Ich war 2018 dort."
    },
-   "erklaerung": "Die Frage ist: Ist die Zeit vorbei? Mit Zeitpunkt (yesterday, in 2018, when I was young) steht immer die einfache Vergangenheit. Ohne Zeitpunkt, mit Bezug zu heute, das Perfekt. Gespräche beginnen oft im Perfekt und gehen dann in die Vergangenheit.",
+   "erklaerung": "Die Frage ist: Ist die Zeit vorbei? Mit Zeitpunkt (yesterday, in 2018, when I was young) steht nie das Perfekt, sondern meistens die einfache Vergangenheit. Ohne Zeitpunkt, mit Bezug zu heute, das Perfekt. Gespräche beginnen oft im Perfekt und gehen dann in die Vergangenheit.",
    "formen": "Zeitpunkt genannt → went, saw, did\nirgendwann bis jetzt → have been, have seen, have done",
    "beispiele": [
     {
@@ -1306,7 +1309,7 @@
      "de": "Wir haben letzten Sonntag unseren alten Lehrer getroffen."
     }
    ],
-   "hinweis": "„I have seen him yesterday“ ist der häufigste deutsche Fehler. Mit yesterday immer „I saw“.",
+   "hinweis": "„I have seen him yesterday“ ist ein typischer deutscher Fehler. Richtig: „I saw him yesterday“.",
    "probe": "\\w+"
   },
   {
@@ -1491,7 +1494,7 @@
     "en": "If I had more time, I would travel more.",
     "de": "Wenn ich mehr Zeit hätte, würde ich mehr reisen."
    },
-   "erklaerung": "Für Vorgestelltes, das jetzt nicht so ist. Im if-Teil steht die Vergangenheitsform (sie meint aber die Gegenwart), im anderen Teil would. Damit gibst du auch Ratschläge: If I were you, I would …",
+   "erklaerung": "Für Vorgestelltes, das jetzt nicht so ist oder unwahrscheinlich ist. Im if-Teil steht die Vergangenheitsform (sie meint aber die Gegenwart), im anderen Teil would. Damit gibst du auch Ratschläge: If I were you, I would …",
    "formen": "If + Vergangenheit, … would (’d) + Grundform\nIf I were you, … = an deiner Stelle",
    "beispiele": [
     {
@@ -1523,7 +1526,7 @@
      "auch": [
       "could",
       "might",
-      "'d"
+      "’d"
      ]
     },
     {
@@ -1690,7 +1693,7 @@
      "de": "Der Film hatte schon angefangen, als wir hereinkamen.",
      "loesung": "The film had already started when we came in.",
      "auch": [
-      "'d"
+      "’d"
      ]
     },
     {
@@ -1873,7 +1876,7 @@
      "de": "Warum warst du am Bahnhof? – Um eine Fahrkarte zu kaufen."
     }
    ],
-   "hinweis": "„Um zu“ ist nur to: „I went there to help“, nicht „for to help“.",
+   "hinweis": "„Um zu“ ist to oder in order to: „I went there to help“, nicht „for to help“.",
    "probe": "\\b(although|because|so|however|though|spite|but|in order to)\\b"
   },
   {
@@ -1916,7 +1919,7 @@
      "de": "Wenn ich es gewusst hätte, hätte ich geholfen.",
      "loesung": "If I had known, I would have helped.",
      "auch": [
-      "'d"
+      "’d"
      ]
     },
     {
@@ -1945,7 +1948,7 @@
     "en": "Can you pick me up at the station?",
     "de": "Kannst du mich am Bahnhof abholen?"
    },
-   "erklaerung": "Ein kleines Wort ändert die Bedeutung des Verbs, ähnlich wie bei „ab-holen“ und „aus-schalten“. Ist das Objekt ein kurzes Wort wie it oder me, steht es in der Mitte: turn it off.",
+   "erklaerung": "Ein kleines Wort ändert die Bedeutung des Verbs, ähnlich wie bei „ab-holen“ und „aus-schalten“. Bei turn on/off, pick up, find out und give up steht ein kurzes Wort wie it oder me in der Mitte: turn it off. Bei look after und look forward to steht es am Ende: look after her.",
    "formen": "turn on/off = ein-/ausschalten · pick up = abholen, aufheben\nfind out = herausfinden · give up = aufgeben · look after = sich kümmern um\nlook forward to + -ing = sich freuen auf",
    "beispiele": [
     {
@@ -2051,6 +2054,1999 @@
    ],
    "hinweis": "Nicht „Do you know where is the station?“, sondern „… where the station is?“.",
    "probe": "\\b(could|can|do|would) you\\b.*\\b(where|when|what|how|if|who|why|which|whether)\\b|n't (you|it|he|she|we|they|i)\\?|\\b(is|are|do|does|did|was|were|have|has|can|will) (you|it|he|she|we|they)\\?"
+  },
+  {
+   "id": "tags",
+   "nr": 37,
+   "level": "B1",
+   "name": "You live here, don’t you?",
+   "kurz": "Nachfragen mit „oder?“ und „nicht wahr?“",
+   "beispiel": {
+    "en": "It’s cold today, isn’t it?",
+    "de": "Es ist kalt heute, nicht wahr?"
+   },
+   "erklaerung": "Mit einer kurzen Frage am Ende holst du dir Zustimmung oder prüfst, ob etwas stimmt. Sie wiederholt das Hilfsverb des Satzes. Ist der Satz bejaht, wird die Frage verneint und umgekehrt.",
+   "formen": "bejahter Satz, verneinte Frage: You’re tired, aren’t you?\nverneinter Satz, bejahte Frage: You’re not tired, are you?\nohne Hilfsverb mit do/does/did: She works here, doesn’t she?",
+   "beispiele": [
+    {
+     "en": "You haven’t seen my glasses, have you?",
+     "de": "Du hast nicht zufällig meine Brille gesehen, oder?"
+    },
+    {
+     "en": "They went by train, didn’t they?",
+     "de": "Sie sind mit dem Zug gefahren, oder?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "You can swim, ___?",
+     "options": [
+      "can’t you",
+      "aren’t you",
+      "don’t you"
+     ],
+     "answer": "can’t you",
+     "de": "Du kannst doch schwimmen, oder?"
+    },
+    {
+     "type": "choice",
+     "en": "She doesn’t eat meat, ___?",
+     "options": [
+      "does she",
+      "doesn’t she",
+      "is she"
+     ],
+     "answer": "does she",
+     "de": "Sie isst kein Fleisch, oder?"
+    },
+    {
+     "type": "gap",
+     "en": "They moved here last year, ___ they?",
+     "answer": "didn’t",
+     "de": "Sie sind letztes Jahr hergezogen, nicht wahr?",
+     "loesung": "They moved here last year, didn’t they?",
+     "auch": [
+      "did not"
+     ]
+    },
+    {
+     "type": "gap",
+     "en": "We’re late, ___ we?",
+     "answer": "aren’t",
+     "de": "Wir sind spät dran, oder?",
+     "loesung": "We’re late, aren’t we?"
+    }
+   ],
+   "hinweis": "Ein einziges „isn’t it?“ für alles klingt falsch: „You like tea, don’t you?“, nicht „isn’t it?“. Sonderfall: „I’m late, aren’t I?“",
+   "probe": "\\b(n't|not)? ?(I|you|he|she|it|we|they)\\?"
+  },
+  {
+   "id": "perfekt-cont",
+   "nr": 38,
+   "level": "B1",
+   "name": "I’ve been waiting for an hour",
+   "kurz": "Etwas läuft schon eine Weile",
+   "beispiel": {
+    "en": "I’ve been learning English since the spring.",
+    "de": "Ich lerne seit dem Frühling Englisch."
+   },
+   "erklaerung": "Damit sagst du, dass eine Tätigkeit in der Vergangenheit begonnen hat und bis jetzt dauert oder gerade erst aufgehört hat. Die Dauer steht im Vordergrund. Zählst du ein Ergebnis, nimmst du die einfache Form: I’ve read three chapters.",
+   "formen": "have/has been + Verb mit -ing\nDauer: I’ve been reading all morning.\nErgebnis: I’ve read fifty pages.",
+   "beispiele": [
+    {
+     "en": "It has been raining all day.",
+     "de": "Es regnet schon den ganzen Tag."
+    },
+    {
+     "en": "How long have you been waiting?",
+     "de": "Wie lange wartest du schon?"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Sorry I’m late. ___ long?",
+     "options": [
+      "Have you been waiting",
+      "Are you waiting",
+      "Do you wait"
+     ],
+     "answer": "Have you been waiting",
+     "de": "Entschuldige die Verspätung. Wartest du schon lange?"
+    },
+    {
+     "type": "choice",
+     "en": "I’ve ___ three letters this morning.",
+     "options": [
+      "written",
+      "been writing"
+     ],
+     "answer": "written",
+     "de": "Ich habe heute Morgen drei Briefe geschrieben."
+    },
+    {
+     "type": "gap",
+     "en": "Her eyes are red. She has been ___. (cry)",
+     "answer": "crying",
+     "de": "Ihre Augen sind rot. Sie hat geweint.",
+     "loesung": "Her eyes are red. She has been crying."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "We",
+      "have been",
+      "looking for",
+      "a flat",
+      "since May."
+     ],
+     "de": "Wir suchen seit Mai eine Wohnung."
+    }
+   ],
+   "hinweis": "Verben wie know, like, own und be stehen hier normalerweise nicht in der ing-Form: „I’ve known her for years“, nicht „I’ve been knowing her“.",
+   "probe": "(have|has|'ve|'s)( \\w+)? been \\w+ing\\b"
+  },
+  {
+   "id": "wish",
+   "nr": 39,
+   "level": "B2",
+   "name": "I wish I had more time",
+   "kurz": "Wünsche, die nicht wahr sind",
+   "beispiel": {
+    "en": "I wish I lived closer to the sea.",
+    "de": "Ich wünschte, ich würde näher am Meer wohnen."
+   },
+   "erklaerung": "Du wünschst dir etwas, das jetzt nicht so ist: wish + Vergangenheitsform. Bedauerst du etwas von früher: wish + had + Partizip. Stört dich das Verhalten von jemandem: wish + would. „If only“ drückt dasselbe stärker aus.",
+   "formen": "jetzt: I wish I knew.\nfrüher: I wish I had known.\nÄrger: I wish he would listen.",
+   "beispiele": [
+    {
+     "en": "I wish I had asked her name.",
+     "de": "Ich wünschte, ich hätte nach ihrem Namen gefragt."
+    },
+    {
+     "en": "If only it would stop raining!",
+     "de": "Wenn es doch nur aufhören würde zu regnen!"
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I wish I ___ the answer, but I don’t.",
+     "options": [
+      "knew",
+      "know",
+      "would know"
+     ],
+     "answer": "knew",
+     "de": "Ich wünschte, ich wüsste die Antwort, aber ich weiß sie nicht."
+    },
+    {
+     "type": "choice",
+     "en": "I wish I ___ that cake. I feel sick.",
+     "options": [
+      "hadn’t eaten",
+      "didn’t eat",
+      "wouldn’t eat"
+     ],
+     "answer": "hadn’t eaten",
+     "de": "Hätte ich nur den Kuchen nicht gegessen. Mir ist schlecht."
+    },
+    {
+     "type": "gap",
+     "en": "I wish my neighbours ___ be quieter at night.",
+     "answer": "would",
+     "de": "Ich wünschte, meine Nachbarn wären nachts leiser.",
+     "loesung": "I wish my neighbours would be quieter at night.",
+     "auch": [
+      "could"
+     ]
+    },
+    {
+     "type": "gap",
+     "en": "If only we ___ a bigger kitchen! (have)",
+     "answer": "had",
+     "de": "Wenn wir doch nur eine größere Küche hätten!",
+     "loesung": "If only we had a bigger kitchen!",
+     "auch": [
+      "could have"
+     ]
+    }
+   ],
+   "hinweis": "Für echte Hoffnungen nimmst du hope: „I hope you pass the exam“, nicht „I wish you pass the exam“.",
+   "probe": "\\b(wish|wishes|wished|if only)\\b"
+  },
+  {
+   "id": "if3",
+   "nr": 40,
+   "level": "B2",
+   "name": "If I had known, I would have come",
+   "kurz": "Was gewesen wäre, wenn",
+   "beispiel": {
+    "en": "If we had left earlier, we would have caught the train.",
+    "de": "Wenn wir früher losgegangen wären, hätten wir den Zug erreicht."
+   },
+   "erklaerung": "Du stellst dir eine andere Vergangenheit vor. Es ist vorbei und lässt sich nicht mehr ändern, deshalb passt die Form gut zu Bedauern, Erleichterung und Vorwürfen.",
+   "formen": "If + had + Partizip, would have + Partizip\nauch: could have (hätte können), might have (hätte vielleicht)",
+   "beispiele": [
+    {
+     "en": "I would have called if I’d had your number.",
+     "de": "Ich hätte angerufen, wenn ich deine Nummer gehabt hätte."
+    },
+    {
+     "en": "If you hadn’t helped me, I might have given up.",
+     "de": "Wenn du mir nicht geholfen hättest, hätte ich vielleicht aufgegeben."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "If I ___ it was your birthday, I’d have brought a cake.",
+     "options": [
+      "had known",
+      "would have known",
+      "knew"
+     ],
+     "answer": "had known",
+     "de": "Wenn ich gewusst hätte, dass du Geburtstag hast, hätte ich einen Kuchen mitgebracht."
+    },
+    {
+     "type": "choice",
+     "en": "She ___ the job if she had applied.",
+     "options": [
+      "would have got",
+      "would get",
+      "had got"
+     ],
+     "answer": "would have got",
+     "de": "Sie hätte die Stelle bekommen, wenn sie sich beworben hätte."
+    },
+    {
+     "type": "gap",
+     "en": "If you had asked me, I would have ___ you. (tell)",
+     "answer": "told",
+     "de": "Wenn du mich gefragt hättest, hätte ich es dir gesagt.",
+     "loesung": "If you had asked me, I would have told you."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "We",
+      "would have stayed",
+      "if",
+      "the weather",
+      "had been",
+      "better."
+     ],
+     "de": "Wir wären geblieben, wenn das Wetter besser gewesen wäre."
+    }
+   ],
+   "hinweis": "Im if-Teil steht kein would: „If I had known“, nicht „If I would have known“.",
+   "probe": "(\\bhad\\b|'d|hadn't).*(would|could|might|'d)( not|n't)? have|(would|could|might|'d)( not|n't)? have.*(\\bhad\\b|'d|hadn't)"
+  },
+  {
+   "id": "future-perfect",
+   "nr": 41,
+   "level": "B2",
+   "name": "I’ll be working / I’ll have finished",
+   "kurz": "Mitten in etwas sein oder damit fertig sein",
+   "beispiel": {
+    "en": "By Friday I’ll have finished the book.",
+    "de": "Bis Freitag werde ich das Buch fertig gelesen haben."
+   },
+   "erklaerung": "Du schaust auf einen Zeitpunkt in der Zukunft. Läuft dann gerade etwas: will be + ing. Ist es dann schon erledigt: will have + Partizip, meistens mit by (bis spätestens).",
+   "formen": "will be + Verb mit -ing: This time tomorrow I’ll be sitting on the beach.\nwill have + Partizip: By then they’ll have left.",
+   "beispiele": [
+    {
+     "en": "This time tomorrow we’ll be flying over the Alps.",
+     "de": "Morgen um diese Zeit fliegen wir gerade über die Alpen."
+    },
+    {
+     "en": "The shop will have closed by the time we get there.",
+     "de": "Bis wir dort sind, wird der Laden schon zugemacht haben."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Don’t ring at eight. We’ll ___ dinner then.",
+     "options": [
+      "be having",
+      "have had",
+      "having"
+     ],
+     "answer": "be having",
+     "de": "Ruf nicht um acht an. Da sind wir gerade beim Abendessen."
+    },
+    {
+     "type": "choice",
+     "en": "By 2030 they will ___ the bridge.",
+     "options": [
+      "have built",
+      "be build",
+      "built"
+     ],
+     "answer": "have built",
+     "de": "Bis 2030 werden sie die Brücke gebaut haben."
+    },
+    {
+     "type": "gap",
+     "en": "In June we’ll have ___ married for forty years. (be)",
+     "answer": "been",
+     "de": "Im Juni sind wir vierzig Jahre verheiratet.",
+     "loesung": "In June we’ll have been married for forty years.",
+     "auch": []
+    },
+    {
+     "type": "order",
+     "parts": [
+      "I’ll",
+      "have finished",
+      "by",
+      "the end of",
+      "the week."
+     ],
+     "de": "Bis Ende der Woche bin ich fertig."
+    }
+   ],
+   "hinweis": "„Bis“ mit einem Endpunkt für etwas Erledigtes heißt by, nicht until: „by Friday“.",
+   "probe": "\\b(will|'ll|won't)( not)? (be \\w+ing|have \\w+)"
+  },
+  {
+   "id": "vermuten-past",
+   "nr": 42,
+   "level": "B2",
+   "name": "He must have forgotten",
+   "kurz": "Vermutungen über früher",
+   "beispiel": {
+    "en": "She must have missed the bus.",
+    "de": "Sie muss den Bus verpasst haben."
+   },
+   "erklaerung": "Du ziehst Schlüsse über etwas, das schon passiert ist. Fast sicher: must have. Möglich: might have, could have, may have. Fast sicher nicht: can’t have.",
+   "formen": "must / might / could / may / can’t + have + Partizip",
+   "beispiele": [
+    {
+     "en": "They might have taken the wrong road.",
+     "de": "Vielleicht haben sie die falsche Straße genommen."
+    },
+    {
+     "en": "You can’t have seen him. He’s in Canada.",
+     "de": "Du kannst ihn nicht gesehen haben. Er ist in Kanada."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "The street is wet. It ___ in the night.",
+     "options": [
+      "must have rained",
+      "must rain",
+      "should have rained"
+     ],
+     "answer": "must have rained",
+     "de": "Die Straße ist nass. Es muss in der Nacht geregnet haben."
+    },
+    {
+     "type": "choice",
+     "en": "He ___ the letter. I only posted it an hour ago.",
+     "options": [
+      "can’t have read",
+      "mustn’t have read",
+      "can’t reading"
+     ],
+     "answer": "can’t have read",
+     "de": "Er kann den Brief nicht gelesen haben. Ich habe ihn erst vor einer Stunde eingeworfen."
+    },
+    {
+     "type": "gap",
+     "en": "I’m not sure where my umbrella is. I might have ___ it on the train. (leave)",
+     "answer": "left",
+     "de": "Ich weiß nicht genau, wo mein Schirm ist. Vielleicht habe ich ihn im Zug liegen lassen.",
+     "loesung": "I’m not sure where my umbrella is. I might have left it on the train.",
+     "auch": []
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Sag es als sichere Vermutung mit must have.",
+     "en": "I’m sure they forgot.",
+     "loesung": "They must have forgotten.",
+     "de": "Sie müssen es vergessen haben."
+    }
+   ],
+   "hinweis": "Das Gegenteil von must have ist can’t have, nicht „mustn’t have“.",
+   "probe": "\\b(must|might|could|may|can't|couldn't|cannot)( not)? have \\w+"
+  },
+  {
+   "id": "relativ-komma",
+   "nr": 43,
+   "level": "B2",
+   "name": "…, which surprised me",
+   "kurz": "Zusatzinformation nach einem Komma",
+   "beispiel": {
+    "en": "My sister, who lives in York, is a vet.",
+    "de": "Meine Schwester, die in York wohnt, ist Tierärztin."
+   },
+   "erklaerung": "Der Einschub gibt nur zusätzliche Information. Ohne ihn weiß man trotzdem, wer gemeint ist. Which nach dem Komma kann sich auch auf den ganzen Satz davor beziehen: „was mich gefreut hat“.",
+   "formen": "Person: …, who … · Sache: …, which … · Besitz: …, whose …\nganzer Satz: He called, which was nice.",
+   "beispiele": [
+    {
+     "en": "The hotel, which was built in 1900, has no lift.",
+     "de": "Das Hotel, das 1900 gebaut wurde, hat keinen Aufzug."
+    },
+    {
+     "en": "He apologised, which I hadn’t expected.",
+     "de": "Er entschuldigte sich, was ich nicht erwartet hatte."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "The train was early, ___ never happens.",
+     "options": [
+      "which",
+      "what",
+      "that"
+     ],
+     "answer": "which",
+     "de": "Der Zug kam zu früh, was sonst nie passiert."
+    },
+    {
+     "type": "choice",
+     "en": "Mr Lee, ___ shop is next door, brought us flowers.",
+     "options": [
+      "whose",
+      "who",
+      "who’s"
+     ],
+     "answer": "whose",
+     "de": "Herr Lee, dessen Laden nebenan ist, brachte uns Blumen."
+    },
+    {
+     "type": "gap",
+     "en": "My uncle, ___ is eighty, still swims every day.",
+     "answer": "who",
+     "de": "Mein Onkel, der achtzig ist, schwimmt immer noch jeden Tag.",
+     "loesung": "My uncle, who is eighty, still swims every day.",
+     "auch": []
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Verbinde beide Sätze mit which.",
+     "en": "She passed her test. This made us all happy.",
+     "loesung": "She passed her test, which made us all happy.",
+     "de": "Sie hat ihre Prüfung bestanden, was uns alle gefreut hat."
+    }
+   ],
+   "hinweis": "Nach dem Komma steht nie that, und „was“ heißt hier which, nicht what.",
+   "probe": ", ?(who|which|whose|whom|where)\\b"
+  },
+  {
+   "id": "have-done",
+   "nr": 44,
+   "level": "B2",
+   "name": "I had my hair cut",
+   "kurz": "Etwas machen lassen",
+   "beispiel": {
+    "en": "We had the kitchen painted last month.",
+    "de": "Wir haben letzten Monat die Küche streichen lassen."
+   },
+   "erklaerung": "Jemand anderes erledigt etwas für dich, meistens gegen Bezahlung. Wer es macht, ist unwichtig. Umgangssprachlich geht auch get: I got my hair cut.",
+   "formen": "have/get + Sache + Partizip\nI have my car checked every year. · We’re having the roof repaired.",
+   "beispiele": [
+    {
+     "en": "I need to have my eyes tested.",
+     "de": "Ich muss meine Augen prüfen lassen."
+    },
+    {
+     "en": "She got her bike repaired.",
+     "de": "Sie hat ihr Fahrrad reparieren lassen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I’m going to ___ on Friday.",
+     "options": [
+      "have my hair cut",
+      "cut my hair by someone",
+      "let my hair cut"
+     ],
+     "answer": "have my hair cut",
+     "de": "Ich lasse mir am Freitag die Haare schneiden."
+    },
+    {
+     "type": "gap",
+     "en": "We had a new lock ___. (fit)",
+     "answer": "fitted",
+     "de": "Wir haben ein neues Schloss einbauen lassen.",
+     "loesung": "We had a new lock fitted.",
+     "auch": [
+      "fit",
+      "installed",
+      "put in"
+     ]
+    },
+    {
+     "type": "order",
+     "parts": [
+      "Where",
+      "did you",
+      "have",
+      "your suit",
+      "made?"
+     ],
+     "de": "Wo haben Sie Ihren Anzug machen lassen?"
+    },
+    {
+     "type": "choice",
+     "en": "He ___ his car washed every week.",
+     "options": [
+      "has",
+      "lets",
+      "makes"
+     ],
+     "answer": "has",
+     "de": "Er lässt sein Auto jede Woche waschen."
+    }
+   ],
+   "hinweis": "„Lassen“ ist hier nicht let. „Let“ heißt erlauben: „I let my son drive“ (Ich lasse meinen Sohn fahren).",
+   "probe": "\\b(have|has|had|having|get|gets|got|getting)\\b.+"
+  },
+  {
+   "id": "gewohnt",
+   "nr": 45,
+   "level": "B2",
+   "name": "I’m used to getting up early",
+   "kurz": "Etwas gewohnt sein",
+   "beispiel": {
+    "en": "I’m used to driving on the left now.",
+    "de": "Ich bin es jetzt gewohnt, links zu fahren."
+   },
+   "erklaerung": "Drei ähnliche Formen mit verschiedener Bedeutung. be used to: gewohnt sein. get used to: sich gewöhnen. used to + Grundform: früher regelmäßig, heute nicht mehr.",
+   "formen": "be used to + Nomen oder ing: I’m used to the noise.\nget used to + Nomen oder ing: You’ll get used to it.\nused to + Grundform: I used to smoke.",
+   "beispiele": [
+    {
+     "en": "She isn’t used to living alone.",
+     "de": "Sie ist es nicht gewohnt, allein zu leben."
+    },
+    {
+     "en": "We soon got used to the cold.",
+     "de": "Wir haben uns bald an die Kälte gewöhnt."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I’m not used to ___ so much coffee.",
+     "options": [
+      "drinking",
+      "drink",
+      "drunk"
+     ],
+     "answer": "drinking",
+     "de": "Ich bin es nicht gewohnt, so viel Kaffee zu trinken."
+    },
+    {
+     "type": "choice",
+     "en": "It took me weeks to ___ the new job.",
+     "options": [
+      "get used to",
+      "be used",
+      "used to"
+     ],
+     "answer": "get used to",
+     "de": "Ich habe Wochen gebraucht, um mich an die neue Stelle zu gewöhnen."
+    },
+    {
+     "type": "gap",
+     "en": "We used to ___ in a village before we moved here. (live)",
+     "answer": "live",
+     "de": "Wir haben früher in einem Dorf gewohnt, bevor wir hierhergezogen sind.",
+     "loesung": "We used to live in a village before we moved here."
+    },
+    {
+     "type": "gap",
+     "en": "You’ll soon get used to ___ at night. (work)",
+     "answer": "working",
+     "de": "Du wirst dich bald daran gewöhnen, nachts zu arbeiten.",
+     "loesung": "You’ll soon get used to working at night."
+    }
+   ],
+   "hinweis": "To ist hier eine Präposition, deshalb folgt die ing-Form: „used to living“, nicht „I am used to live“.",
+   "probe": "\\bused to\\b"
+  },
+  {
+   "id": "kontrast",
+   "nr": 46,
+   "level": "B2",
+   "name": "despite the rain, although it rained",
+   "kurz": "Trotz, obwohl, während",
+   "beispiel": {
+    "en": "Despite the rain, we had a lovely day.",
+    "de": "Trotz des Regens hatten wir einen schönen Tag."
+   },
+   "erklaerung": "Alle drücken einen Gegensatz aus, stehen aber vor verschiedenen Satzteilen. Vor einem ganzen Satz: although, even though, while, whereas. Vor einem Nomen oder einer ing-Form: despite, in spite of.",
+   "formen": "although / even though + Satz\ndespite / in spite of + Nomen oder ing\ndespite the fact that + Satz",
+   "beispiele": [
+    {
+     "en": "Although it was late, nobody was tired.",
+     "de": "Obwohl es spät war, war niemand müde."
+    },
+    {
+     "en": "In spite of feeling ill, she went to work.",
+     "de": "Obwohl sie sich krank fühlte, ging sie zur Arbeit."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "___ the traffic, we arrived on time.",
+     "options": [
+      "Despite",
+      "Although",
+      "Despite of"
+     ],
+     "answer": "Despite",
+     "de": "Trotz des Verkehrs kamen wir pünktlich an."
+    },
+    {
+     "type": "choice",
+     "en": "___ he is rich, he lives simply.",
+     "options": [
+      "Although",
+      "Despite",
+      "In spite"
+     ],
+     "answer": "Although",
+     "de": "Obwohl er reich ist, lebt er bescheiden."
+    },
+    {
+     "type": "gap",
+     "en": "In spite ___ the noise, I slept well.",
+     "answer": "of",
+     "de": "Trotz des Lärms habe ich gut geschlafen.",
+     "loesung": "In spite of the noise, I slept well."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Sag es mit despite + ing.",
+     "en": "Although he was tired, he drove home.",
+     "loesung": "Despite being tired, he drove home.",
+     "de": "Obwohl er müde war, fuhr er nach Hause."
+    }
+   ],
+   "hinweis": "Es heißt „despite the rain“ oder „in spite of the rain“, nie „despite of“.",
+   "probe": "\\b(despite|in spite of|although|though|whereas|while)\\b"
+  },
+  {
+   "id": "berichtsverben",
+   "nr": 47,
+   "level": "B2",
+   "name": "She suggested going by bus",
+   "kurz": "Kurz wiedergeben, was jemand gesagt hat",
+   "beispiel": {
+    "en": "He advised me to see a doctor.",
+    "de": "Er riet mir, zum Arzt zu gehen."
+   },
+   "erklaerung": "Statt „he said that …“ kannst du mit einem genauen Verb berichten: vorschlagen, raten, warnen, sich weigern. Jedes Verb hat sein eigenes Muster, das du am besten mitlernst.",
+   "formen": "Verb + ing: suggest, admit, deny, recommend\nVerb + to: agree, refuse, offer, promise\nVerb + Person + to: advise, warn, remind, invite, encourage",
+   "beispiele": [
+    {
+     "en": "She suggested meeting at six.",
+     "de": "Sie schlug vor, sich um sechs zu treffen."
+    },
+    {
+     "en": "They refused to pay.",
+     "de": "Sie weigerten sich zu zahlen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "She suggested ___ a taxi.",
+     "options": [
+      "taking",
+      "to take",
+      "me to take"
+     ],
+     "answer": "taking",
+     "de": "Sie schlug vor, ein Taxi zu nehmen."
+    },
+    {
+     "type": "choice",
+     "en": "He reminded ___ the door.",
+     "options": [
+      "me to lock",
+      "to lock",
+      "me locking"
+     ],
+     "answer": "me to lock",
+     "de": "Er erinnerte mich daran, die Tür abzuschließen."
+    },
+    {
+     "type": "gap",
+     "en": "He admitted ___ the window. (break)",
+     "answer": "breaking",
+     "de": "Er gab zu, das Fenster zerbrochen zu haben.",
+     "loesung": "He admitted breaking the window.",
+     "auch": [
+      "having broken",
+      "to breaking"
+     ]
+    },
+    {
+     "type": "choice",
+     "en": "They offered ___ us with the bags.",
+     "options": [
+      "to help",
+      "helping",
+      "help"
+     ],
+     "answer": "to help",
+     "de": "Sie boten an, uns mit den Taschen zu helfen."
+    }
+   ],
+   "hinweis": "Nicht „She suggested me to go“. Richtig ist „She suggested going“ oder „She suggested that I go“.",
+   "probe": "\\b(suggest|admit|den(y|ied)|recommend|agree|refuse|offer|promis|advise|warn|remind|invite|encourage)\\w*"
+  },
+  {
+   "id": "ing-bedeutung",
+   "nr": 48,
+   "level": "B2",
+   "name": "stop talking / stop to talk",
+   "kurz": "Gleiches Verb, andere Bedeutung",
+   "beispiel": {
+    "en": "I remember locking the door.",
+    "de": "Ich erinnere mich, dass ich die Tür abgeschlossen habe."
+   },
+   "erklaerung": "Bei einigen Verben ändert sich der Sinn. Bei remember, forget und regret schaut ing zurück und to nach vorn. Stop und try lernst du am besten einzeln.",
+   "formen": "remember doing: sich erinnern · remember to do: daran denken\nstop doing: aufhören · stop to do: anhalten, um zu\ntry doing: ausprobieren · try to do: sich bemühen\nregret doing: bereuen · regret to say: leider sagen müssen",
+   "beispiele": [
+    {
+     "en": "Please remember to lock the door.",
+     "de": "Bitte denk daran, die Tür abzuschließen."
+    },
+    {
+     "en": "We stopped to buy some water.",
+     "de": "Wir hielten an, um Wasser zu kaufen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "He stopped ___ years ago and feels much better.",
+     "options": [
+      "smoking",
+      "to smoke"
+     ],
+     "answer": "smoking",
+     "de": "Er hat vor Jahren aufgehört zu rauchen und fühlt sich viel besser."
+    },
+    {
+     "type": "choice",
+     "en": "Don’t forget ___ me when you arrive.",
+     "options": [
+      "to call",
+      "calling"
+     ],
+     "answer": "to call",
+     "de": "Vergiss nicht, mich anzurufen, wenn du ankommst."
+    },
+    {
+     "type": "choice",
+     "en": "I’ll never forget ___ the sea for the first time.",
+     "options": [
+      "seeing",
+      "to see"
+     ],
+     "answer": "seeing",
+     "de": "Ich werde nie vergessen, wie ich zum ersten Mal das Meer gesehen habe."
+    },
+    {
+     "type": "gap",
+     "en": "I regret ___ him my car. He crashed it. (lend)",
+     "answer": "lending",
+     "de": "Ich bereue, dass ich ihm mein Auto geliehen habe. Er hat damit einen Unfall gebaut.",
+     "loesung": "I regret lending him my car. He crashed it.",
+     "auch": [
+      "having lent"
+     ]
+    }
+   ],
+   "hinweis": "„I stopped to smoke“ heißt: Ich blieb stehen, um zu rauchen. Wer aufgehört hat, sagt „I stopped smoking“.",
+   "probe": "\\b(remember|forget|forgot|stop|stopp|try|tri|regret)\\w* (to \\w+|\\w+ing)\\b"
+  },
+  {
+   "id": "passiv-adv",
+   "nr": 49,
+   "level": "B2",
+   "name": "is being built / has been sold",
+   "kurz": "Passiv in allen Zeiten",
+   "beispiel": {
+    "en": "Our street is being repaired at the moment.",
+    "de": "Unsere Straße wird gerade repariert."
+   },
+   "erklaerung": "Das Passiv gibt es in fast jeder Zeit und nach Modalverben. Nur be ändert sich, das Partizip bleibt. In Nachrichten und bei der Arbeit ist es sehr häufig, weil wichtig ist, was passiert, und nicht, wer es tut.",
+   "formen": "gerade: is/are being done\nschon: has/have been done\nModalverb: can/must/should be done",
+   "beispiele": [
+    {
+     "en": "The house has already been sold.",
+     "de": "Das Haus ist schon verkauft worden."
+    },
+    {
+     "en": "This form must be signed by both of you.",
+     "de": "Dieses Formular muss von Ihnen beiden unterschrieben werden."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "You can’t use the lift. It ___.",
+     "options": [
+      "is being repaired",
+      "is repairing",
+      "has repaired"
+     ],
+     "answer": "is being repaired",
+     "de": "Sie können den Aufzug nicht benutzen. Er wird gerade repariert."
+    },
+    {
+     "type": "choice",
+     "en": "Three people ___ so far.",
+     "options": [
+      "have been arrested",
+      "have arrested",
+      "are been arrested"
+     ],
+     "answer": "have been arrested",
+     "de": "Bis jetzt sind drei Personen festgenommen worden."
+    },
+    {
+     "type": "gap",
+     "en": "The tickets must ___ paid for in advance.",
+     "answer": "be",
+     "de": "Die Karten müssen im Voraus bezahlt werden.",
+     "loesung": "The tickets must be paid for in advance."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Sag es im Passiv, ohne „they“.",
+     "en": "They have cancelled the concert.",
+     "loesung": "The concert has been cancelled.",
+     "de": "Das Konzert ist abgesagt worden."
+    }
+   ],
+   "hinweis": "Is/are being heißt: Es läuft gerade. Für etwas Fertiges heißt es been: „has been sold“.",
+   "probe": "\\b(being|been|be) \\w+"
+  },
+  {
+   "id": "artikel-b2",
+   "nr": 50,
+   "level": "B2",
+   "name": "life / the life of a farmer",
+   "kurz": "Wann „the“ wegbleibt",
+   "beispiel": {
+    "en": "Life is short, but nature is patient.",
+    "de": "Das Leben ist kurz, aber die Natur ist geduldig."
+   },
+   "erklaerung": "Sprichst du allgemein über Unzählbares oder eine Mehrzahl, steht im Englischen meistens kein Artikel, wo Deutsch „das“, „die“ oder „der“ hat. Meinst du etwas Bestimmtes, kommt the dazu.",
+   "formen": "allgemein: Nature is beautiful. · Children need sleep.\nbestimmt: the children next door · the life of a farmer\nOrte mit Zweck: in hospital (britisch), at school, in prison",
+   "beispiele": [
+    {
+     "en": "People are friendlier in small towns.",
+     "de": "Die Leute sind in kleinen Städten freundlicher."
+    },
+    {
+     "en": "The people next door are Scottish.",
+     "de": "Die Leute nebenan sind Schotten."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "___ is more important than money.",
+     "options": [
+      "Health",
+      "The health",
+      "A health"
+     ],
+     "answer": "Health",
+     "de": "Gesundheit ist wichtiger als Geld."
+    },
+    {
+     "type": "choice",
+     "en": "He wrote a book about ___ of bees.",
+     "options": [
+      "the life",
+      "life",
+      "a life"
+     ],
+     "answer": "the life",
+     "de": "Er hat ein Buch über das Leben der Bienen geschrieben."
+    },
+    {
+     "type": "choice",
+     "en": "My grandmother has been in ___ for a week.",
+     "options": [
+      "hospital",
+      "the hospitals",
+      "a hospitals"
+     ],
+     "answer": "hospital",
+     "de": "Meine Großmutter ist seit einer Woche im Krankenhaus."
+    },
+    {
+     "type": "choice",
+     "en": "I’m interested in ___.",
+     "options": [
+      "modern art",
+      "the modern art",
+      "a modern art"
+     ],
+     "answer": "modern art",
+     "de": "Ich interessiere mich für moderne Kunst."
+    }
+   ],
+   "hinweis": "Typisch deutsch ist „The life is hard“. Richtig: „Life is hard“.",
+   "probe": "\\w+"
+  },
+  {
+   "id": "praep-ing",
+   "nr": 51,
+   "level": "B2",
+   "name": "good at cooking, instead of waiting",
+   "kurz": "Nach Präpositionen steht die ing-Form",
+   "beispiel": {
+    "en": "She left without saying goodbye.",
+    "de": "Sie ging, ohne sich zu verabschieden."
+   },
+   "erklaerung": "Folgt auf in, at, of, for, without, before, after oder instead of ein Verb, bekommt es -ing. Viele Verben und Adjektive haben ihre feste Präposition: depend on, be interested in, be good at.",
+   "formen": "Präposition + ing\ninterested in, good at, tired of, afraid of, responsible for\nthank someone for, apologise for, succeed in, insist on",
+   "beispiele": [
+    {
+     "en": "Thank you for helping me.",
+     "de": "Danke, dass du mir geholfen hast."
+    },
+    {
+     "en": "He insisted on paying.",
+     "de": "Er bestand darauf zu bezahlen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "I’m tired of ___ the same thing every day.",
+     "options": [
+      "eating",
+      "eat",
+      "to eat"
+     ],
+     "answer": "eating",
+     "de": "Ich habe es satt, jeden Tag dasselbe zu essen."
+    },
+    {
+     "type": "gap",
+     "en": "Are you interested ___ joining our choir?",
+     "answer": "in",
+     "de": "Hast du Interesse, in unserem Chor mitzumachen?",
+     "loesung": "Are you interested in joining our choir?"
+    },
+    {
+     "type": "gap",
+     "en": "He apologised for ___ late. (be)",
+     "answer": "being",
+     "de": "Er entschuldigte sich dafür, dass er zu spät kam.",
+     "loesung": "He apologised for being late.",
+     "auch": [
+      "having been"
+     ]
+    },
+    {
+     "type": "choice",
+     "en": "She succeeded ___ finding a new job.",
+     "options": [
+      "in",
+      "on",
+      "to"
+     ],
+     "answer": "in",
+     "de": "Es gelang ihr, eine neue Stelle zu finden."
+    }
+   ],
+   "hinweis": "Nicht „without to say“, sondern „without saying“.",
+   "probe": "\\b(in|at|of|for|without|before|after|on|from|by|about|to) \\w+ing\\b"
+  },
+  {
+   "id": "steigern",
+   "nr": 52,
+   "level": "B2",
+   "name": "far better, slightly cheaper, the more … the better",
+   "kurz": "Unterschiede genau angeben",
+   "beispiel": {
+    "en": "This route is much longer but far more beautiful.",
+    "de": "Diese Strecke ist viel länger, aber weitaus schöner."
+   },
+   "erklaerung": "Mit einem kleinen Wort vor dem Vergleich zeigst du, wie groß der Unterschied ist. Groß: much, far, a lot. Klein: slightly, a bit. „Je …, desto …“ bildest du mit zweimal the.",
+   "formen": "much / far / a lot + Komparativ\nslightly / a bit + Komparativ\nThe + Komparativ …, the + Komparativ …",
+   "beispiele": [
+    {
+     "en": "The blue one is slightly cheaper.",
+     "de": "Das blaue ist etwas billiger."
+    },
+    {
+     "en": "The more you read, the easier it gets.",
+     "de": "Je mehr man liest, desto leichter wird es."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Your English is ___ better than mine.",
+     "options": [
+      "far",
+      "very",
+      "more"
+     ],
+     "answer": "far",
+     "de": "Dein Englisch ist weitaus besser als meins."
+    },
+    {
+     "type": "gap",
+     "en": "The older I get, ___ less I worry.",
+     "answer": "the",
+     "de": "Je älter ich werde, desto weniger mache ich mir Sorgen.",
+     "loesung": "The older I get, the less I worry."
+    },
+    {
+     "type": "order",
+     "parts": [
+      "The sooner",
+      "we leave,",
+      "the sooner",
+      "we’ll arrive."
+     ],
+     "de": "Je früher wir losfahren, desto früher kommen wir an."
+    },
+    {
+     "type": "choice",
+     "en": "It’s ___ nicest beach I’ve ever seen.",
+     "options": [
+      "by far the",
+      "far the",
+      "much"
+     ],
+     "answer": "by far the",
+     "de": "Es ist der mit Abstand schönste Strand, den ich je gesehen habe."
+    }
+   ],
+   "hinweis": "Vor einem Vergleich steht nie very: „much better“, nicht „very better“.",
+   "probe": "\\b(much|far|slightly|a bit|a lot|the (more|less|\\w+er))\\b"
+  },
+  {
+   "id": "inversion",
+   "nr": 53,
+   "level": "C1",
+   "name": "Never have I seen …",
+   "kurz": "Betonen durch Umstellen",
+   "beispiel": {
+    "en": "Never have I seen such a clear sky.",
+    "de": "Noch nie habe ich einen so klaren Himmel gesehen."
+   },
+   "erklaerung": "Steht ein verneinender oder einschränkender Ausdruck am Satzanfang, tauschen Hilfsverb und Person den Platz wie in einer Frage. Das klingt formell oder nachdrücklich und kommt vor allem in Texten und Reden vor.",
+   "formen": "Never / Rarely / Not only / Under no circumstances + Hilfsverb + Person\nohne Hilfsverb mit do/does/did: Rarely does he complain.\nNo sooner … than …, Hardly … when …",
+   "beispiele": [
+    {
+     "en": "Not only did he forget, he didn’t even apologise.",
+     "de": "Er hat es nicht nur vergessen, er hat sich nicht einmal entschuldigt."
+    },
+    {
+     "en": "Rarely does she lose her temper.",
+     "de": "Selten verliert sie die Beherrschung."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Under no circumstances ___ this door.",
+     "options": [
+      "should you open",
+      "you should open",
+      "you open"
+     ],
+     "answer": "should you open",
+     "de": "Unter keinen Umständen sollten Sie diese Tür öffnen."
+    },
+    {
+     "type": "choice",
+     "en": "Hardly had we arrived ___ it started to snow.",
+     "options": [
+      "when",
+      "than",
+      "as"
+     ],
+     "answer": "when",
+     "de": "Kaum waren wir angekommen, fing es an zu schneien."
+    },
+    {
+     "type": "gap",
+     "en": "Not until later ___ I understand what she meant.",
+     "answer": "did",
+     "de": "Erst später verstand ich, was sie meinte.",
+     "loesung": "Not until later did I understand what she meant.",
+     "auch": [
+      "could"
+     ]
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Beginne mit „Rarely“.",
+     "en": "I have rarely enjoyed a concert so much.",
+     "loesung": "Rarely have I enjoyed a concert so much.",
+     "de": "Selten habe ich ein Konzert so genossen."
+    }
+   ],
+   "hinweis": "Bei „Not until“ wird erst im Hauptsatz umgestellt: „Not until I got home did I notice“, nicht „Not until did I get home“.",
+   "probe": "^(never|rarely|seldom|not only|not until|no sooner|hardly|scarcely|little|under no|only|at no)\\b.*\\b(have|has|had|do|does|did|is|are|was|were|can|could|should|will|would|must)\\b"
+  },
+  {
+   "id": "cleft",
+   "nr": 54,
+   "level": "C1",
+   "name": "What I need is … / It was Tom who …",
+   "kurz": "Das Wichtige herausheben",
+   "beispiel": {
+    "en": "What I like most is the silence.",
+    "de": "Was ich am meisten mag, ist die Stille."
+   },
+   "erklaerung": "Du teilst einen Satz in zwei Teile, damit klar wird, worauf es ankommt. „What …“ ist auch beim Sprechen sehr üblich und gibt dir Zeit. „It was … who/that …“ korrigiert oder betont eine einzelne Angabe.",
+   "formen": "What + Person + Verb + is/was …\nIt is/was + Wichtiges + who/that …\nThe thing (that) … is … · All I want is …",
+   "beispiele": [
+    {
+     "en": "It was my brother who called, not me.",
+     "de": "Mein Bruder hat angerufen, nicht ich."
+    },
+    {
+     "en": "All I want is a quiet evening.",
+     "de": "Alles, was ich will, ist ein ruhiger Abend."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "___ surprised me was the price.",
+     "options": [
+      "What",
+      "That",
+      "Which"
+     ],
+     "answer": "What",
+     "de": "Was mich überraschte, war der Preis."
+    },
+    {
+     "type": "choice",
+     "en": "It was in Leeds ___ we first met.",
+     "options": [
+      "that",
+      "which",
+      "what"
+     ],
+     "answer": "that",
+     "de": "In Leeds haben wir uns zum ersten Mal getroffen."
+    },
+    {
+     "type": "gap",
+     "en": "The thing I miss most ___ the food.",
+     "answer": "is",
+     "de": "Was ich am meisten vermisse, ist das Essen.",
+     "loesung": "The thing I miss most is the food."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Betone „Anna“ mit „It was“.",
+     "en": "Anna found the key.",
+     "loesung": "It was Anna who found the key.",
+     "de": "Anna war es, die den Schlüssel gefunden hat."
+    }
+   ],
+   "hinweis": "„Was“ am Satzanfang heißt what, nicht that: „What I need is time“.",
+   "probe": "\\b(what|all|the thing|the reason|the one)\\b.*\\b(is|was)\\b|\\bit('s| is| was)\\b.*\\b(who|that)\\b"
+  },
+  {
+   "id": "participle",
+   "nr": 55,
+   "level": "C1",
+   "name": "Having finished, she left",
+   "kurz": "Sätze mit ing und Partizip verkürzen",
+   "beispiel": {
+    "en": "Walking home, I met an old friend.",
+    "de": "Auf dem Heimweg traf ich einen alten Freund."
+   },
+   "erklaerung": "In Texten verkürzt man Nebensätze, wenn beide Teile dieselbe Person haben. Gleichzeitig oder als Grund: ing. Vorher abgeschlossen: having + Partizip. Mit passivem Sinn: nur das Partizip. Beim Sprechen nimmst du eher when, because oder after.",
+   "formen": "gleichzeitig, Grund: Feeling tired, he sat down.\nvorher: Having eaten, we went for a walk.\npassiv: Built in 1890, the house needs repairs.",
+   "beispiele": [
+    {
+     "en": "Not knowing what to say, I smiled.",
+     "de": "Da ich nicht wusste, was ich sagen sollte, lächelte ich."
+    },
+    {
+     "en": "Written in simple English, the book is easy to follow.",
+     "de": "Das Buch ist in einfachem Englisch geschrieben und leicht zu verstehen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "___ the letter, she put it in a drawer.",
+     "options": [
+      "Having read",
+      "Had read",
+      "Having reading"
+     ],
+     "answer": "Having read",
+     "de": "Nachdem sie den Brief gelesen hatte, legte sie ihn in eine Schublade."
+    },
+    {
+     "type": "choice",
+     "en": "___ from the hill, the village looks tiny.",
+     "options": [
+      "Seen",
+      "Seeing",
+      "Having seen"
+     ],
+     "answer": "Seen",
+     "de": "Vom Hügel aus gesehen wirkt das Dorf winzig."
+    },
+    {
+     "type": "gap",
+     "en": "___ tired, he went to bed early. (feel)",
+     "answer": "Feeling",
+     "de": "Da er müde war, ging er früh ins Bett.",
+     "loesung": "Feeling tired, he went to bed early."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Verkürze den ersten Teil mit „Having“.",
+     "en": "After she had finished her work, she went home.",
+     "loesung": "Having finished her work, she went home.",
+     "de": "Nachdem sie ihre Arbeit beendet hatte, ging sie nach Hause."
+    }
+   ],
+   "hinweis": "Beide Teile brauchen dieselbe Person. „Walking home, it started to rain“ klingt, als ginge der Regen nach Hause.",
+   "probe": "^(not )?(having )?\\w+(ing|ed|en|n|t|lt)\\b.*,"
+  },
+  {
+   "id": "if-mixed",
+   "nr": 56,
+   "level": "C1",
+   "name": "If I had studied, I would be …",
+   "kurz": "Früher anders, heute anders",
+   "beispiel": {
+    "en": "If I had taken that job, I would be living in Oslo now.",
+    "de": "Wenn ich die Stelle damals genommen hätte, würde ich jetzt in Oslo leben."
+   },
+   "erklaerung": "Bedingung und Folge liegen in verschiedenen Zeiten. Meistens geht es um etwas von früher, das heute noch wirkt. Umgekehrt kann eine dauerhafte Eigenschaft etwas in der Vergangenheit erklären.",
+   "formen": "früher → heute: If + had + Partizip, would + Grundform\nimmer → früher: If + Vergangenheit, would have + Partizip",
+   "beispiele": [
+    {
+     "en": "If you had listened, we wouldn’t be lost now.",
+     "de": "Wenn du zugehört hättest, hätten wir uns jetzt nicht verlaufen."
+    },
+    {
+     "en": "If I were braver, I would have said something.",
+     "de": "Wenn ich mutiger wäre, hätte ich etwas gesagt."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "If she had slept better, she ___ so tired now.",
+     "options": [
+      "wouldn’t be",
+      "wouldn’t have been",
+      "won’t be"
+     ],
+     "answer": "wouldn’t be",
+     "de": "Wenn sie besser geschlafen hätte, wäre sie jetzt nicht so müde."
+    },
+    {
+     "type": "choice",
+     "en": "If he ___ so stubborn, he would have asked for help.",
+     "options": [
+      "weren’t",
+      "hasn’t been",
+      "wouldn’t be"
+     ],
+     "answer": "weren’t",
+     "de": "Wenn er nicht so stur wäre, hätte er um Hilfe gebeten."
+    },
+    {
+     "type": "gap",
+     "en": "If I had saved more, I ___ be rich today.",
+     "answer": "would",
+     "de": "Wenn ich mehr gespart hätte, wäre ich heute reich.",
+     "loesung": "If I had saved more, I would be rich today.",
+     "auch": [
+      "might",
+      "could",
+      "’d"
+     ]
+    },
+    {
+     "type": "order",
+     "parts": [
+      "If",
+      "we had bought",
+      "the house,",
+      "we would have",
+      "a garden now."
+     ],
+     "de": "Wenn wir das Haus gekauft hätten, hätten wir jetzt einen Garten."
+    }
+   ],
+   "hinweis": "Geht es um die Folge jetzt, steht would + Grundform, nicht would have.",
+   "probe": "\\bif\\b.*(would|could|might|'d)|(would|could|might|'d).*\\bif\\b"
+  },
+  {
+   "id": "berichten",
+   "nr": 57,
+   "level": "C1",
+   "name": "He is said to be rich",
+   "kurz": "„Es heißt, dass …“ und „soll“",
+   "beispiel": {
+    "en": "The castle is said to be haunted.",
+    "de": "In dem Schloss soll es spuken."
+   },
+   "erklaerung": "Damit gibst du weiter, was allgemein behauptet, erwartet oder berichtet wird, ohne selbst dafür einzustehen. In Nachrichten ist das die übliche Form für das deutsche „soll“.",
+   "formen": "Person/Sache + is said / believed / expected / reported + to + Grundform\nfrüher: … to have + Partizip\noder: It is said that …",
+   "beispiele": [
+    {
+     "en": "Prices are expected to rise.",
+     "de": "Es wird erwartet, dass die Preise steigen."
+    },
+    {
+     "en": "He is believed to have left the country.",
+     "de": "Er soll das Land verlassen haben."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "She ___ over ninety.",
+     "options": [
+      "is said to be",
+      "says to be",
+      "is said that she is"
+     ],
+     "answer": "is said to be",
+     "de": "Sie soll über neunzig sein."
+    },
+    {
+     "type": "choice",
+     "en": "The thieves are believed ___ through a window.",
+     "options": [
+      "to have entered",
+      "that they entered",
+      "entering"
+     ],
+     "answer": "to have entered",
+     "de": "Die Diebe sollen durch ein Fenster eingestiegen sein."
+    },
+    {
+     "type": "gap",
+     "en": "It is ___ that the painting is a fake. (believe)",
+     "answer": "believed",
+     "de": "Man nimmt an, dass das Gemälde eine Fälschung ist.",
+     "loesung": "It is believed that the painting is a fake.",
+     "auch": []
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Beginne mit „The new road“.",
+     "en": "They expect that the new road will open in May.",
+     "loesung": "The new road is expected to open in May.",
+     "de": "Die neue Straße soll voraussichtlich im Mai eröffnet werden."
+    }
+   ],
+   "hinweis": "„Er soll reich sein“ ist nicht „He should be rich“ (das heißt: er sollte reich sein).",
+   "probe": "\\b(is|are|was|were|it's|he's|she's)\\b.*\\b(said|believed|expected|reported|thought|known|rumoured|supposed|understood)\\b"
+  },
+  {
+   "id": "unreal",
+   "nr": 58,
+   "level": "C1",
+   "name": "I’d rather you stayed / It’s time we left",
+   "kurz": "Vergangenheitsform, aber jetzt gemeint",
+   "beispiel": {
+    "en": "It’s time we went home.",
+    "de": "Es ist Zeit, dass wir nach Hause gehen."
+   },
+   "erklaerung": "Nach it’s time, I’d rather und as if steht oft die Vergangenheitsform, obwohl es um jetzt oder später geht. Sie zeigt nur: So ist es (noch) nicht.",
+   "formen": "It’s (high) time + Person + Vergangenheit\nI’d rather + andere Person + Vergangenheit\nas if / as though + Vergangenheit\naber gleiche Person: I’d rather stay.",
+   "beispiele": [
+    {
+     "en": "I’d rather you didn’t smoke in here.",
+     "de": "Mir wäre es lieber, wenn Sie hier drin nicht rauchen."
+    },
+    {
+     "en": "He talks as if he knew everything.",
+     "de": "Er redet, als ob er alles wüsste."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "It’s high time you ___ a holiday.",
+     "options": [
+      "took",
+      "take",
+      "will take"
+     ],
+     "answer": "took",
+     "de": "Es wird höchste Zeit, dass du Urlaub machst."
+    },
+    {
+     "type": "choice",
+     "en": "I’d rather ___ at home tonight.",
+     "options": [
+      "stay",
+      "to stay",
+      "stayed"
+     ],
+     "answer": "stay",
+     "de": "Ich bleibe heute Abend lieber zu Hause."
+    },
+    {
+     "type": "gap",
+     "en": "I’d rather you ___ me the truth. (tell)",
+     "answer": "told",
+     "de": "Mir wäre es lieber, du sagst mir die Wahrheit.",
+     "loesung": "I’d rather you told me the truth.",
+     "auch": [
+      "had told"
+     ]
+    },
+    {
+     "type": "choice",
+     "en": "She spends money as if she ___ a millionaire.",
+     "options": [
+      "were",
+      "will be",
+      "has been"
+     ],
+     "answer": "were",
+     "de": "Sie gibt Geld aus, als wäre sie Millionärin."
+    }
+   ],
+   "hinweis": "Bei derselben Person folgt die Grundform ohne to: „I’d rather walk“, nicht „I’d rather to walk“.",
+   "probe": "\\b(time|rather|as if|as though)\\b"
+  },
+  {
+   "id": "hecken",
+   "nr": 59,
+   "level": "C1",
+   "name": "It tends to … / It seems to …",
+   "kurz": "Vorsichtig formulieren",
+   "beispiel": {
+    "en": "Older houses tend to be cooler in summer.",
+    "de": "Ältere Häuser sind im Sommer meist kühler."
+   },
+   "erklaerung": "Im Englischen klingen klare Urteile schnell hart. Mit kleinen Abschwächungen wirkst du höflicher und genauer, beim Diskutieren wie beim Schreiben.",
+   "formen": "tend to, seem to, appear to + Grundform\nbe likely to, be bound to + Grundform\nsomewhat, rather, to some extent · I’d say …",
+   "beispiele": [
+    {
+     "en": "She seems to have changed her mind.",
+     "de": "Sie scheint ihre Meinung geändert zu haben."
+    },
+    {
+     "en": "It’s likely to rain later.",
+     "de": "Wahrscheinlich regnet es später."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "He ___ be late on Mondays.",
+     "options": [
+      "tends to",
+      "tends",
+      "is tending"
+     ],
+     "answer": "tends to",
+     "de": "Montags kommt er gern mal zu spät."
+    },
+    {
+     "type": "choice",
+     "en": "With that team, they are bound ___.",
+     "options": [
+      "to win",
+      "winning",
+      "that they win"
+     ],
+     "answer": "to win",
+     "de": "Mit dieser Mannschaft gewinnen sie bestimmt."
+    },
+    {
+     "type": "gap",
+     "en": "There ___ to be a mistake in the bill. (seem)",
+     "answer": "seems",
+     "de": "In der Rechnung scheint ein Fehler zu sein.",
+     "loesung": "There seems to be a mistake in the bill.",
+     "auch": []
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Schwäche den Satz mit „tend to“ ab.",
+     "en": "Children learn faster.",
+     "loesung": "Children tend to learn faster.",
+     "de": "Kinder lernen in der Regel schneller."
+    }
+   ],
+   "hinweis": "„Bound to“ heißt „ganz bestimmt“, „likely to“ nur „wahrscheinlich“.",
+   "probe": "\\b(tend|seem|appear|likely|bound|somewhat|rather|to some extent)\\w*\\b"
+  },
+  {
+   "id": "verbindung",
+   "nr": 60,
+   "level": "C1",
+   "name": "nevertheless, whereas, hence",
+   "kurz": "Gedanken in Texten verknüpfen",
+   "beispiel": {
+    "en": "The plan is expensive. Nevertheless, it is worth trying.",
+    "de": "Der Plan ist teuer. Trotzdem ist er einen Versuch wert."
+   },
+   "erklaerung": "Verknüpfungen zeigen, wie zwei Gedanken zusammenhängen. Manche verbinden zwei Teilsätze (whereas, provided that), andere beginnen einen neuen Satz und bekommen ein Komma (nevertheless, consequently, moreover).",
+   "formen": "neuer Satz: Nevertheless, … · Consequently, … · Moreover, …\nim Satz: whereas (während), provided that (vorausgesetzt), so that (damit)\nhence + Nomen: hence the delay",
+   "beispiele": [
+    {
+     "en": "He loves the city, whereas she prefers the coast.",
+     "de": "Er liebt die Stadt, während sie die Küste bevorzugt."
+    },
+    {
+     "en": "You can borrow it, provided that you bring it back.",
+     "de": "Du kannst es dir leihen, vorausgesetzt, du bringst es zurück."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "The road was closed. ___, we had to turn back.",
+     "options": [
+      "Consequently",
+      "Whereas",
+      "Provided that"
+     ],
+     "answer": "Consequently",
+     "de": "Die Straße war gesperrt. Folglich mussten wir umkehren."
+    },
+    {
+     "type": "choice",
+     "en": "My sister is tall, ___ I am quite short.",
+     "options": [
+      "whereas",
+      "nevertheless",
+      "moreover"
+     ],
+     "answer": "whereas",
+     "de": "Meine Schwester ist groß, während ich eher klein bin."
+    },
+    {
+     "type": "choice",
+     "en": "The bridge was flooded, ___ the long queue.",
+     "options": [
+      "hence",
+      "so that",
+      "whereas"
+     ],
+     "answer": "hence",
+     "de": "Die Brücke war überflutet, daher die lange Schlange."
+    },
+    {
+     "type": "choice",
+     "en": "We can go, ___ it doesn’t rain.",
+     "options": [
+      "provided that",
+      "nevertheless",
+      "consequently"
+     ],
+     "answer": "provided that",
+     "de": "Wir können gehen, vorausgesetzt, es regnet nicht."
+    }
+   ],
+   "hinweis": "Nevertheless verbindet keine zwei Sätze mit Komma. Setz einen Punkt oder ein Semikolon davor.",
+   "probe": "\\b(nevertheless|nonetheless|whereas|hence|consequently|moreover|furthermore|provided|so that|therefore|thus)\\b"
+  },
+  {
+   "id": "if-inversion",
+   "nr": 61,
+   "level": "C2",
+   "name": "Had I known … / Should you need …",
+   "kurz": "Bedingung ohne „if“",
+   "beispiel": {
+    "en": "Had I known, I would have stayed.",
+    "de": "Hätte ich es gewusst, wäre ich geblieben."
+   },
+   "erklaerung": "In formellen Texten kann if wegfallen, dann rückt das Hilfsverb nach vorn, genau wie im Deutschen „Hätte ich …“ und „Sollten Sie …“. In Briefen von Firmen liest du das ständig.",
+   "formen": "Had + Person + Partizip (statt if … had)\nShould + Person + Grundform (statt if … should)\nWere + Person + to + Grundform (statt if … were to)",
+   "beispiele": [
+    {
+     "en": "Should you have any questions, please contact us.",
+     "de": "Sollten Sie Fragen haben, melden Sie sich bitte bei uns."
+    },
+    {
+     "en": "Were it not for the noise, this would be a perfect spot.",
+     "de": "Wäre da nicht der Lärm, wäre das ein perfekter Platz."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "___ you need a taxi, just ask at reception.",
+     "options": [
+      "Should",
+      "Would",
+      "Had"
+     ],
+     "answer": "Should",
+     "de": "Sollten Sie ein Taxi brauchen, fragen Sie einfach an der Rezeption."
+    },
+    {
+     "type": "choice",
+     "en": "Had they ___ earlier, they would have found a table.",
+     "options": [
+      "come",
+      "came",
+      "been come"
+     ],
+     "answer": "come",
+     "de": "Wären sie früher gekommen, hätten sie einen Tisch gefunden."
+    },
+    {
+     "type": "gap",
+     "en": "___ it not for you, I would have given up.",
+     "answer": "Were",
+     "de": "Wärst du nicht, hätte ich aufgegeben.",
+     "loesung": "Were it not for you, I would have given up."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Sag es ohne if.",
+     "en": "If I had seen the sign, I would have stopped.",
+     "loesung": "Had I seen the sign, I would have stopped.",
+     "de": "Hätte ich das Schild gesehen, hätte ich angehalten."
+    }
+   ],
+   "hinweis": "Verneinungen werden nicht verkürzt: „Had I not known“, nicht „Hadn’t I known“.",
+   "probe": "^(had|should|were)\\b.*"
+  },
+  {
+   "id": "subjunctive",
+   "nr": 62,
+   "level": "C2",
+   "name": "I suggest that he be told",
+   "kurz": "Forderungen und Vorschläge, formell",
+   "beispiel": {
+    "en": "The doctor insisted that she stay in bed.",
+    "de": "Der Arzt bestand darauf, dass sie im Bett bleibt."
+   },
+   "erklaerung": "Nach Verben und Adjektiven des Forderns (insist, recommend, suggest, demand, essential, vital) steht in formellem Englisch die bloße Grundform, auch bei he und she. In Großbritannien hört man stattdessen oft should + Grundform oder die normale Form (that she arrives).",
+   "formen": "suggest / insist / demand that + Person + Grundform\nit is essential / vital that + Person + Grundform\nVerneinung: that he not be disturbed",
+   "beispiele": [
+    {
+     "en": "It is vital that everyone be present.",
+     "de": "Es ist äußerst wichtig, dass alle anwesend sind."
+    },
+    {
+     "en": "They recommended that he should apologise.",
+     "de": "Sie empfahlen, dass er sich entschuldigen solle."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "She demanded that he ___ at once.",
+     "options": [
+      "leave",
+      "leaving",
+      "to leave"
+     ],
+     "answer": "leave",
+     "de": "Sie verlangte, dass er sofort geht."
+    },
+    {
+     "type": "choice",
+     "en": "It is essential that the door ___ locked at all times.",
+     "options": [
+      "be",
+      "being",
+      "to be"
+     ],
+     "answer": "be",
+     "de": "Es ist unbedingt nötig, dass die Tür immer abgeschlossen ist."
+    },
+    {
+     "type": "gap",
+     "en": "The committee recommended that the plan ___ rejected.",
+     "answer": "be",
+     "de": "Der Ausschuss empfahl, den Plan abzulehnen.",
+     "loesung": "The committee recommended that the plan be rejected.",
+     "auch": [
+      "should be",
+      "is"
+     ]
+    },
+    {
+     "type": "order",
+     "parts": [
+      "I insist",
+      "that",
+      "he",
+      "be told",
+      "the truth."
+     ],
+     "de": "Ich bestehe darauf, dass man ihm die Wahrheit sagt."
+    }
+   ],
+   "hinweis": "Bedeutet suggest „darauf hindeuten“, bleibt die normale Form: „The tracks suggest that he was here“.",
+   "probe": "\\b(suggest|insist|demand|recommend|propose|essential|vital|important|request)\\w*\\b.*"
+  },
+  {
+   "id": "so-such",
+   "nr": 63,
+   "level": "C2",
+   "name": "So great was the noise that …",
+   "kurz": "Ausmaß mit Nachdruck",
+   "beispiel": {
+    "en": "So thick was the fog that we had to stop.",
+    "de": "So dicht war der Nebel, dass wir anhalten mussten."
+   },
+   "erklaerung": "Die gewohnte Form „so … that“ und „such a … that“ wird stärker, wenn so oder such am Satzanfang steht. Dann tauschen Verb und Person den Platz. Das ist Schriftsprache.",
+   "formen": "normal: The fog was so thick that …\nbetont: So thick was the fog that …\nSuch + be + Nomen + that: Such was his anger that …",
+   "beispiele": [
+    {
+     "en": "Such was her talent that everyone fell silent.",
+     "de": "Ihr Talent war so groß, dass alle verstummten."
+    },
+    {
+     "en": "It was such a hot day that the shops closed.",
+     "de": "Es war ein so heißer Tag, dass die Läden schlossen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "___ was the demand that they sold out in an hour.",
+     "options": [
+      "Such",
+      "So",
+      "Such a"
+     ],
+     "answer": "Such",
+     "de": "Die Nachfrage war so groß, dass sie in einer Stunde ausverkauft waren."
+    },
+    {
+     "type": "choice",
+     "en": "So ___ that nobody dared to speak.",
+     "options": [
+      "angry was he",
+      "was angry he",
+      "was he angry"
+     ],
+     "answer": "angry was he",
+     "de": "So wütend war er, dass niemand zu sprechen wagte."
+    },
+    {
+     "type": "gap",
+     "en": "It was ___ a long film that I fell asleep.",
+     "answer": "such",
+     "de": "Es war ein so langer Film, dass ich eingeschlafen bin.",
+     "loesung": "It was such a long film that I fell asleep."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Beginne mit „So quiet“.",
+     "en": "The house was so quiet that I could hear the clock.",
+     "loesung": "So quiet was the house that I could hear the clock.",
+     "de": "So still war das Haus, dass ich die Uhr hören konnte."
+    }
+   ],
+   "hinweis": "So steht vor Adjektiven, such vor Nomen: „so late“, aber „such a late hour“. Ausnahme: so much, so many.",
+   "probe": "\\b(so|such)\\b.*\\bthat\\b"
+  },
+  {
+   "id": "ellipsis",
+   "nr": 64,
+   "level": "C2",
+   "name": "I would if I could",
+   "kurz": "Weglassen, was klar ist",
+   "beispiel": {
+    "en": "I’d love to come, but I can’t.",
+    "de": "Ich würde gern kommen, aber ich kann nicht."
+   },
+   "erklaerung": "Gutes Englisch wiederholt nicht, was schon gesagt ist. Es genügt das Hilfsverb oder to. Ganze Satzteile ersetzt du mit so, not, one oder do so.",
+   "formen": "Hilfsverb allein: She hasn’t called, but she will.\nto allein: You don’t have to if you don’t want to.\nI think so. · I hope not. · I’m afraid so.",
+   "beispiele": [
+    {
+     "en": "He asked me to help, and I did so gladly.",
+     "de": "Er bat mich um Hilfe, und ich tat es gern."
+    },
+    {
+     "en": "Is it open on Sunday? – I’m afraid not.",
+     "de": "Hat es am Sonntag auf? – Leider nein."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "You can stay if you ___.",
+     "options": [
+      "want to",
+      "want it",
+      "want do"
+     ],
+     "answer": "want to",
+     "de": "Du kannst bleiben, wenn du willst."
+    },
+    {
+     "type": "choice",
+     "en": "I haven’t apologised yet, but I ___.",
+     "options": [
+      "should have",
+      "should had",
+      "should be"
+     ],
+     "answer": "should have",
+     "de": "Ich habe mich noch nicht entschuldigt, hätte es aber tun sollen."
+    },
+    {
+     "type": "dialog",
+     "a": "Will it rain?",
+     "options": [
+      "I hope not.",
+      "I don’t hope so.",
+      "I hope no."
+     ],
+     "answer": "I hope not.",
+     "de": "Wird es regnen? – Ich hoffe nicht."
+    },
+    {
+     "type": "gap",
+     "en": "I don’t smoke, but I used ___.",
+     "answer": "to",
+     "de": "Ich rauche nicht, habe aber früher geraucht.",
+     "loesung": "I don’t smoke, but I used to.",
+     "auch": [
+      "to smoke"
+     ]
+    }
+   ],
+   "hinweis": "Bei hope heißt die Verneinung „I hope not“, bei think meistens „I don’t think so“.",
+   "probe": "\\b(can|can't|will|won't|would|could|do|does|did|didn't|have|haven't|has|to|so|not|should|is|isn't|was)\\b[.,!?]?"
+  },
+  {
+   "id": "as-though",
+   "nr": 65,
+   "level": "C2",
+   "name": "Tired as he was, … / However hard I try",
+   "kurz": "„So … auch“ und „wie … auch immer“",
+   "beispiel": {
+    "en": "Tired as she was, she kept smiling.",
+    "de": "So müde sie auch war, sie lächelte weiter."
+   },
+   "erklaerung": "Elegante Formen für „obwohl“ und „egal, wie“. Das Adjektiv rückt nach vorn, danach folgt as oder though. Mit however, whatever und no matter sagst du, dass etwas keine Rolle spielt.",
+   "formen": "Adjektiv + as/though + Person + be\nHowever + Adjektiv/Adverb + Person + Verb\nNo matter how/what/who …",
+   "beispiele": [
+    {
+     "en": "However hard I try, I can’t remember his name.",
+     "de": "Wie sehr ich mich auch bemühe, sein Name fällt mir nicht ein."
+    },
+    {
+     "en": "No matter what you say, he won’t listen.",
+     "de": "Egal, was du sagst, er hört nicht zu."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "Strange ___ it may seem, I enjoyed the rain.",
+     "options": [
+      "as",
+      "so",
+      "like"
+     ],
+     "answer": "as",
+     "de": "So seltsam es klingen mag, ich habe den Regen genossen."
+    },
+    {
+     "type": "choice",
+     "en": "___ late you arrive, someone will let you in.",
+     "options": [
+      "However",
+      "Whatever",
+      "How"
+     ],
+     "answer": "However",
+     "de": "Egal, wie spät du ankommst, jemand lässt dich herein."
+    },
+    {
+     "type": "gap",
+     "en": "No ___ how early I get up, my wife is up first.",
+     "answer": "matter",
+     "de": "Egal, wie früh ich aufstehe, meine Frau ist zuerst wach.",
+     "loesung": "No matter how early I get up, my wife is up first."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Beginne mit dem Adjektiv.",
+     "en": "Although the room was small, it was comfortable.",
+     "loesung": "Small as the room was, it was comfortable.",
+     "de": "So klein das Zimmer auch war, es war gemütlich."
+    }
+   ],
+   "hinweis": "However heißt hier nicht „jedoch“ und steht ohne Komma direkt vor dem Adjektiv.",
+   "probe": "\\w+ (as|though) \\w+|\\b(however|whatever|whoever|no matter)\\b"
+  },
+  {
+   "id": "nominal",
+   "nr": 66,
+   "level": "C2",
+   "name": "his refusal to pay, the closure of the school",
+   "kurz": "Handlungen als Nomen",
+   "beispiel": {
+    "en": "The closure of the school came as a shock.",
+    "de": "Die Schließung der Schule kam als Schock."
+   },
+   "erklaerung": "Berichte und Zeitungen packen Handlungen in Nomen. Das spart Platz und klingt sachlich. Beim Sprechen wirkt es steif, dort bleibst du besser beim Verb.",
+   "formen": "Verb → Nomen: refuse → refusal, close → closure, fail → failure, arrive → arrival\nDer Anschluss bleibt oft gleich: refuse to → refusal to · agree with → agreement with",
+   "beispiele": [
+    {
+     "en": "Her decision to leave surprised everyone.",
+     "de": "Ihre Entscheidung zu gehen überraschte alle."
+    },
+    {
+     "en": "There has been a sharp rise in prices.",
+     "de": "Die Preise sind stark gestiegen."
+    }
+   ],
+   "uebungen": [
+    {
+     "type": "choice",
+     "en": "His ___ to answer annoyed the judge.",
+     "options": [
+      "refusal",
+      "refuse",
+      "refusing of"
+     ],
+     "answer": "refusal",
+     "de": "Seine Weigerung zu antworten ärgerte den Richter."
+    },
+    {
+     "type": "choice",
+     "en": "We are waiting for the ___ of the guests.",
+     "options": [
+      "arrival",
+      "arrive",
+      "arrivement"
+     ],
+     "answer": "arrival",
+     "de": "Wir warten auf die Ankunft der Gäste."
+    },
+    {
+     "type": "gap",
+     "en": "Their ___ to find a solution cost them the election. (fail)",
+     "answer": "failure",
+     "de": "Dass sie keine Lösung fanden, kostete sie die Wahl.",
+     "loesung": "Their failure to find a solution cost them the election."
+    },
+    {
+     "type": "transform",
+     "aufgabe": "Beginne mit „The sudden departure of“.",
+     "en": "The manager left suddenly and this caused problems.",
+     "loesung": "The sudden departure of the manager caused problems.",
+     "de": "Der plötzliche Weggang des Managers verursachte Probleme."
+    }
+   ],
+   "hinweis": "Nicht jedes Nomen endet auf -ing. Meistens gibt es ein eigenes Wort: „arrival“, nicht „the arriving“.",
+   "probe": "\\b\\w+(al|ure|tion|sion|ment|ance|ence|rise|fall|loss|growth)\\b"
   }
  ]
 }

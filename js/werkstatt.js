@@ -4,12 +4,13 @@
 import { mountCheer } from './eule.js';
 import { S, save, recordReview, block } from './store.js';
 import { schedule, MIN } from './scheduler.js';
-import { checkAnswer, checkWithAlso, alsoGap, realMistake, wordCard, wordsOfToday } from './cards.js';
+import { checkAnswer, checkWithAlso, alsoGap, realMistake, wordCard, wordsOfToday, knownWord, slowed } from './cards.js';
 import { markChanged, markMeta } from './sync.js';
 import { textUrl, play, stop, playSequence } from './audio.js';
 import { canRecord, startRecording } from './recorder.js';
 import { currentStage, stepsFor, dayIndex, commitDay, EXERCISES, todayKey } from './content.js';
 import { esc, focusTop } from './ui.js';
+import { stageLabel } from './niveau.js';
 
 const WS_ROW = 'en-werkstatt'; // own sentences + mistakes, synced as one row
 
@@ -27,7 +28,7 @@ export async function startWerkstatt(only) {
 
 /** Words of a personal lesson with the same exercise; does not count as the workshop of the day. */
 export function startWords(words, title, back) {
-  ses = { stage: { nr: S.course.stage, name: title, cando: '', words: [words] }, steps: [['words', 0]], i: 0, start: Date.now(), results: [], ended: false, back };
+  ses = { today: words, stage: { nr: S.course.stage, name: title, cando: '', words: [words] }, steps: [['words', 0]], i: 0, start: Date.now(), results: [], ended: false, back };
   go('#/werkstatt');
 }
 
@@ -72,10 +73,10 @@ function overview(root) {
   root.innerHTML = `
     <header class="bar"><a class="back" href="#/" aria-label="Zurück">‹</a><div class="bar-title">Werkstatt</div><div class="bar-meta"></div></header>
     <main class="ws">
-      <p class="eyebrow">Etappe ${st.nr}, Lerntag ${dayIndex() + 1}</p>
+      <p class="eyebrow">${stageLabel(st.nr)}, Lerntag ${dayIndex() + 1}</p>
       <h2>${esc(st.name)}</h2>
       <p class="cando">Ziel der Etappe: ${esc(st.cando)}</p>
-      <div class="panel"><p class="small">Heute in der Werkstatt, etwa 15 Minuten:</p><ol class="steps">${plan}</ol></div>
+      <div class="panel"><p class="small">Heute in der Werkstatt, etwa 15 Minuten:</p><ol class="steps">${plan}</ol>${slowed() ? '<p class="small">Heute kommen weniger neue Wörter, weil viele Karten zum Abrufen warten.</p>' : ''}</div>
       <button class="btn primary wide" id="go">Los geht's</button>
       <details class="more"><summary>Andere Übung wählen</summary><div class="chips">${all}</div></details>
     </main>`;
@@ -111,7 +112,7 @@ function summary(root) {
       <p class="big">${ses.back ? 'Neue Wörter gelernt' : 'Werkstatt erledigt'}</p>
       <ul class="plain">${lines}</ul>
       <p class="small">${Math.max(1, elapsedMin()) === 1 ? '1 Minute' : Math.max(1, elapsedMin()) + ' Minuten'}.${ses.results.some((r) => r.name === 'words') ? ' Die neuen Wörter kommen morgen beim Abrufen wieder.' : ''}</p>
-      ${ses.back ? `<a class="btn ghost" href="${ses.back}">Zurück zur Lektion</a>` : ''}
+      ${ses.back ? `<a class="btn ghost" href="${ses.back}">${ses.back.includes('woerter') ? 'Zurück zu den Wörtern' : 'Zurück zur Lektion'}</a>` : ''}
       <a class="btn primary" href="#/">Zurück zu Heute</a>
     </main>`;
   mountCheer(root);
@@ -152,19 +153,20 @@ const EX = {};
 
 // ---------- New words: show → gap at once → second round at the end ----------
 EX.words = (root, st, idx = 0, done, frame) => {
-  const words = (ses.today?.length ? ses.today : st.words[Math.min(idx, 2)]) ?? [];
+  const words = [...((ses.today?.length ? ses.today : st.words[Math.min(idx, 2)]) ?? [])];
   const queue = words.map((w, i) => ({ w, i, phase: 'show' }));
   const round2 = [];
   const result = { right1: 0, right2: 0, n: words.length };
+  let busy = false;
   const cards = {};
   const step = () => {
     const item = queue.shift() ?? round2.shift();
     if (!item) {
-      return done({ score: `${result.right2}/${result.n} am Ende richtig`, words: words.map((w) => w.en) });
+      return done({ score: `${result.right2}/${result.n} am Ende richtig`, words: words.filter(Boolean).map((w) => w.en) });
     }
     const { w } = item;
     if (item.phase === 'show') {
-      cards[item.i] ??= wordCard(w);
+      cards[item.i] = wordCard(w);
       root.innerHTML = frame(EXERCISES.words, `
         <p class="eyebrow">Neues Wort ${item.i + 1} von ${words.length}</p>
         <div class="word-card">
@@ -173,10 +175,20 @@ EX.words = (root, st, idx = 0, done, frame) => {
           <div class="w-ex en">${esc(w.ex)} ${audioBtn(w.ex)}</div>
           <div class="w-exde">${esc(w.exDe)}</div>
         </div>
-        <button class="btn primary wide" id="next">Gemerkt, abfragen</button>`);
+        <button class="btn primary wide" id="next">Gemerkt, abfragen</button>
+        <button class="btn ghost wide" id="known">Kenne ich schon</button>`);
       wireAudio(root);
       play(textUrl(w.en));
       root.querySelector('#next').addEventListener('click', () => (queue.unshift({ ...item, phase: 'gap1' }), step()));
+      root.querySelector('#known').addEventListener('click', async () => {
+        if (busy) return;
+        busy = true;
+        const other = await knownWord(w, st, idx);
+        busy = false;
+        if (other) (words[item.i] = other), queue.unshift({ w: other, i: item.i, phase: 'show' });
+        else words[item.i] = null, (result.n -= 1);
+        if (root.querySelector('#known')) step();
+      });
       return;
     }
     // gap phases
@@ -318,6 +330,7 @@ EX.choice = (root, st, _a, done, frame) => {
     root.innerHTML = frame(EXERCISES.choice, `
       <p class="eyebrow">Welches Wort passt?</p>
       <div class="gap-sentence en">${esc(it.en).replace('___', '<span class="gap">＿＿＿</span>')}</div>
+      ${it.de ? `<p class="gr-de">${esc(it.de)}</p>` : ''}
       <div class="opts">${opts.map((o) => `<button class="opt en" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
       <div id="fb"></div>`);
     root.querySelectorAll('.opt').forEach((b) =>

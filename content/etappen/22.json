@@ -1,0 +1,497 @@
+{
+ "nr": 22,
+ "level": "C1",
+ "name": "Erinnern und erzählen",
+ "en": "Isle of Skye",
+ "cando": "Du erzählst eine Geschichte mit Spannung und beschreibst Gefühle und Stimmungen genau.",
+ "dialog": {
+  "title": "Der Leuchtturm",
+  "lines": [
+   {
+    "who": "Morag",
+    "en": "There’s a story about that lighthouse, if you’ve time to spare.",
+    "de": "Zu dem Leuchtturm gibt es eine Geschichte, wenn du etwas Zeit übrig hast."
+   },
+   {
+    "who": "You",
+    "en": "I’m all ears.",
+    "de": "Ich bin ganz Ohr."
+   },
+   {
+    "who": "Morag",
+    "en": "One winter, three keepers vanished. The table was laid, but the men were never found.",
+    "de": "Eines Winters verschwanden drei Wärter. Der Tisch war gedeckt, doch die Männer wurden nie gefunden."
+   },
+   {
+    "who": "You",
+    "en": "That sends shivers down my spine. What is thought to have happened?",
+    "de": "Da läuft es mir kalt den Rücken herunter. Was soll passiert sein?"
+   },
+   {
+    "who": "Morag",
+    "en": "A freak wave, most likely. But my grandmother swore she’d heard singing that night.",
+    "de": "Höchstwahrscheinlich eine Riesenwelle. Aber meine Großmutter schwor, sie habe in jener Nacht Gesang gehört."
+   },
+   {
+    "who": "You",
+    "en": "Did you believe her?",
+    "de": "Hast du ihr geglaubt?"
+   },
+   {
+    "who": "Morag",
+    "en": "As a child, wholeheartedly. Now I’d say she knew how to hold an audience.",
+    "de": "Als Kind von ganzem Herzen. Heute würde ich sagen, sie wusste, wie man ein Publikum fesselt."
+   },
+   {
+    "who": "You",
+    "en": "My father was the same. What I wouldn’t give to hear him tell one more story.",
+    "de": "Mein Vater war genauso. Was gäbe ich darum, ihn noch eine Geschichte erzählen zu hören."
+   },
+   {
+    "who": "Morag",
+    "en": "Then you’d better tell it for him.",
+    "de": "Dann erzählst du sie am besten für ihn."
+   },
+   {
+    "who": "You",
+    "en": "You know, I might just do that.",
+    "de": "Weißt du, vielleicht mache ich das wirklich."
+   }
+  ],
+  "glossary": {
+   "to spare": "übrig",
+   "all ears": "ganz Ohr",
+   "keepers": "Wärter",
+   "vanished": "verschwanden",
+   "laid": "gedeckt",
+   "sends shivers down my spine": "lässt es mir kalt den Rücken herunterlaufen",
+   "freak wave": "Riesenwelle, Monsterwelle",
+   "swore": "schwor",
+   "wholeheartedly": "von ganzem Herzen",
+   "hold an audience": "ein Publikum fesseln",
+   "you’d better": "du solltest besser"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to vanish",
+    "de": "verschwinden",
+    "ex": "The path vanished in the fog.",
+    "exDe": "Der Weg verschwand im Nebel.",
+    "gap": "vanished"
+   },
+   {
+    "en": "to be all ears",
+    "de": "ganz Ohr sein",
+    "ex": "Go on, I’m all ears.",
+    "exDe": "Erzähl weiter, ich bin ganz Ohr.",
+    "gap": "all ears"
+   },
+   {
+    "en": "wholeheartedly",
+    "de": "von ganzem Herzen",
+    "ex": "I agree wholeheartedly.",
+    "exDe": "Ich stimme von ganzem Herzen zu.",
+    "gap": "wholeheartedly"
+   },
+   {
+    "en": "eerie",
+    "de": "unheimlich",
+    "ex": "An eerie silence fell over the house.",
+    "exDe": "Eine unheimliche Stille legte sich über das Haus.",
+    "gap": "eerie"
+   },
+   {
+    "en": "to swear",
+    "de": "schwören",
+    "ex": "He swore he had locked the door.",
+    "exDe": "Er schwor, er habe die Tür abgeschlossen.",
+    "gap": "swore"
+   },
+   {
+    "en": "to spare",
+    "de": "übrig haben, entbehren",
+    "ex": "Can you spare a minute?",
+    "exDe": "Hast du eine Minute Zeit?",
+    "gap": "spare"
+   }
+  ],
+  [
+   {
+    "en": "vivid",
+    "de": "lebhaft, anschaulich",
+    "ex": "I have vivid memories of that day.",
+    "exDe": "Ich habe lebhafte Erinnerungen an diesen Tag.",
+    "gap": "vivid"
+   },
+   {
+    "en": "to dawn on",
+    "de": "jemandem klar werden",
+    "ex": "It dawned on me that I was alone.",
+    "exDe": "Mir wurde klar, dass ich allein war.",
+    "gap": "dawned on me"
+   },
+   {
+    "en": "relief",
+    "de": "Erleichterung",
+    "ex": "To my relief, the light came back.",
+    "exDe": "Zu meiner Erleichterung ging das Licht wieder an.",
+    "gap": "relief"
+   },
+   {
+    "en": "to come across",
+    "de": "zufällig finden, stoßen auf",
+    "ex": "I came across some old letters.",
+    "exDe": "Ich stieß auf ein paar alte Briefe.",
+    "gap": "came across"
+   },
+   {
+    "en": "to recall",
+    "de": "sich erinnern an",
+    "ex": "I can’t recall her exact words.",
+    "exDe": "Ich kann mich nicht an ihre genauen Worte erinnern.",
+    "gap": "recall"
+   },
+   {
+    "en": "bittersweet",
+    "de": "bittersüß",
+    "ex": "It was a bittersweet farewell.",
+    "exDe": "Es war ein bittersüßer Abschied.",
+    "gap": "bittersweet"
+   }
+  ],
+  [
+   {
+    "en": "to burst into tears",
+    "de": "in Tränen ausbrechen",
+    "ex": "She read it and burst into tears.",
+    "exDe": "Sie las es und brach in Tränen aus.",
+    "gap": "burst into tears"
+   },
+   {
+    "en": "ancestor",
+    "de": "Vorfahr",
+    "ex": "My ancestors came from this island.",
+    "exDe": "Meine Vorfahren stammten von dieser Insel.",
+    "gap": "ancestors"
+   },
+   {
+    "en": "to hand down",
+    "de": "weitergeben, vererben",
+    "ex": "The ring was handed down to me.",
+    "exDe": "Der Ring wurde an mich weitergegeben.",
+    "gap": "handed down"
+   },
+   {
+    "en": "weird",
+    "de": "seltsam",
+    "ex": "I had a weird dream last night.",
+    "exDe": "Ich hatte letzte Nacht einen seltsamen Traum.",
+    "gap": "weird"
+   },
+   {
+    "en": "to long for",
+    "de": "sich sehnen nach",
+    "ex": "He longed for the sea.",
+    "exDe": "Er sehnte sich nach dem Meer.",
+    "gap": "longed for"
+   },
+   {
+    "en": "spellbound",
+    "de": "gebannt, verzaubert",
+    "ex": "The children listened spellbound.",
+    "exDe": "Die Kinder hörten gebannt zu.",
+    "gap": "spellbound"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "lighthouse",
+   "de": "Leuchtturm",
+   "ex": "The lighthouse is no longer manned.",
+   "exDe": "Der Leuchtturm ist nicht mehr besetzt.",
+   "gap": "lighthouse"
+  },
+  {
+   "en": "to haunt",
+   "de": "spuken in, verfolgen",
+   "ex": "The memory still haunts him.",
+   "exDe": "Die Erinnerung verfolgt ihn noch immer.",
+   "gap": "haunts"
+  },
+  {
+   "en": "legend",
+   "de": "Sage, Legende",
+   "ex": "Legend has it that she never slept.",
+   "exDe": "Der Sage nach schlief sie nie.",
+   "gap": "Legend"
+  },
+  {
+   "en": "gale",
+   "de": "Sturm",
+   "ex": "A gale was blowing from the west.",
+   "exDe": "Von Westen blies ein Sturm.",
+   "gap": "gale"
+  },
+  {
+   "en": "to stumble",
+   "de": "stolpern",
+   "ex": "He stumbled over a root.",
+   "exDe": "Er stolperte über eine Wurzel.",
+   "gap": "stumbled"
+  },
+  {
+   "en": "to gaze",
+   "de": "(lange) schauen",
+   "ex": "She gazed out to sea.",
+   "exDe": "Sie blickte aufs Meer hinaus.",
+   "gap": "gazed"
+  },
+  {
+   "en": "faint",
+   "de": "schwach, leise",
+   "ex": "We heard a faint cry.",
+   "exDe": "Wir hörten einen leisen Schrei.",
+   "gap": "faint"
+  },
+  {
+   "en": "to tremble",
+   "de": "zittern",
+   "ex": "His hands were trembling.",
+   "exDe": "Seine Hände zitterten.",
+   "gap": "trembling"
+  },
+  {
+   "en": "dread",
+   "de": "Grauen, Furcht",
+   "ex": "A feeling of dread came over me.",
+   "exDe": "Ein Gefühl des Grauens überkam mich.",
+   "gap": "dread"
+  },
+  {
+   "en": "to keep a promise",
+   "de": "ein Versprechen halten",
+   "ex": "She kept her promise.",
+   "exDe": "Sie hielt ihr Versprechen.",
+   "gap": "kept her promise"
+  },
+  {
+   "en": "to cherish",
+   "de": "in Ehren halten, wertschätzen",
+   "ex": "I cherish these letters.",
+   "exDe": "Diese Briefe halte ich in Ehren.",
+   "gap": "cherish"
+  },
+  {
+   "en": "nostalgic",
+   "de": "wehmütig, nostalgisch",
+   "ex": "Old songs make me nostalgic.",
+   "exDe": "Alte Lieder machen mich wehmütig.",
+   "gap": "nostalgic"
+  },
+  {
+   "en": "to resemble",
+   "de": "ähneln",
+   "ex": "She resembles her grandmother.",
+   "exDe": "Sie ähnelt ihrer Großmutter.",
+   "gap": "resembles"
+  },
+  {
+   "en": "to pass away",
+   "de": "sterben, versterben",
+   "ex": "My uncle passed away last spring.",
+   "exDe": "Mein Onkel ist letztes Frühjahr verstorben.",
+   "gap": "passed away"
+  },
+  {
+   "en": "to come to terms with",
+   "de": "sich abfinden mit",
+   "ex": "He never came to terms with it.",
+   "exDe": "Er hat sich nie damit abgefunden.",
+   "gap": "came to terms with"
+  },
+  {
+   "en": "in hindsight",
+   "de": "im Nachhinein",
+   "ex": "In hindsight, we were lucky.",
+   "exDe": "Im Nachhinein hatten wir Glück.",
+   "gap": "In hindsight"
+  },
+  {
+   "en": "uncanny",
+   "de": "verblüffend, unheimlich",
+   "ex": "The likeness is uncanny.",
+   "exDe": "Die Ähnlichkeit ist verblüffend.",
+   "gap": "uncanny"
+  },
+  {
+   "en": "to dwell on",
+   "de": "sich lange aufhalten mit",
+   "ex": "Don’t dwell on the past.",
+   "exDe": "Halte dich nicht mit der Vergangenheit auf.",
+   "gap": "dwell on"
+  },
+  {
+   "en": "tale",
+   "de": "Erzählung, Geschichte",
+   "ex": "It is a tale of love and loss.",
+   "exDe": "Es ist eine Geschichte von Liebe und Verlust.",
+   "gap": "tale"
+  },
+  {
+   "en": "heirloom",
+   "de": "Erbstück",
+   "ex": "This clock is a family heirloom.",
+   "exDe": "Diese Uhr ist ein Familienerbstück.",
+   "gap": "heirloom"
+  }
+ ],
+ "cloze": {
+  "title": "Der Leuchtturm",
+  "gaps": [
+   [
+    1,
+    "ears"
+   ],
+   [
+    2,
+    "vanished"
+   ],
+   [
+    2,
+    "laid"
+   ],
+   [
+    3,
+    "spine"
+   ],
+   [
+    4,
+    "swore"
+   ],
+   [
+    6,
+    "wholeheartedly"
+   ],
+   [
+    7,
+    "give"
+   ],
+   [
+    8,
+    "better"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "It slowly ___ on me that nobody was coming.",
+   "options": [
+    "dawned",
+    "dusked"
+   ],
+   "answer": "dawned",
+   "de": "Mir wurde langsam klar, dass niemand kommen würde."
+  },
+  {
+   "en": "Go on with the story, I’m all ___.",
+   "options": [
+    "ears",
+    "ear"
+   ],
+   "answer": "ears",
+   "de": "Erzähl die Geschichte weiter, ich bin ganz Ohr."
+  },
+  {
+   "en": "I came ___ an old photo of my parents.",
+   "options": [
+    "across",
+    "over"
+   ],
+   "answer": "across",
+   "de": "Ich bin auf ein altes Foto meiner Eltern gestoßen."
+  },
+  {
+   "en": "The recipe has been handed ___ for generations.",
+   "options": [
+    "down",
+    "under"
+   ],
+   "answer": "down",
+   "de": "Das Rezept wird seit Generationen weitergegeben."
+  }
+ ],
+ "shadowing": [
+  3,
+  7,
+  9
+ ],
+ "talk": {
+  "de": "Erzähl eine Geschichte, die in deiner Familie weitergegeben wurde.",
+  "en": "Tell a story that has been handed down in your family."
+ },
+ "speak": {
+  "situation": "An einem stürmischen Abend auf Skye erzählt ihr euch am Kamin Geschichten.",
+  "situationEn": "You are Morag, an old storyteller on the Isle of Skye. We are sitting by the fire. Ask me for a true story from my family or my life, listen, and ask about feelings and details.",
+  "turns": [
+   {
+    "q": "Your turn. Do you know a good story?",
+    "qDe": "Du bist dran. Kennst du eine gute Geschichte?",
+    "hint": "Neugierig machen",
+    "model": "I do, and it’s a true one. It happened to my grandfather."
+   },
+   {
+    "q": "Go on, set the scene for me.",
+    "qDe": "Los, beschreib mir, wo und wann es war.",
+    "hint": "Ort, Zeit, Stimmung mit was/were + ing",
+    "model": "It was a winter’s night. Snow was falling and the lamps had gone out."
+   },
+   {
+    "q": "And then what happened?",
+    "qDe": "Und was geschah dann?",
+    "hint": "Wendepunkt mit suddenly oder it dawned on",
+    "model": "He heard footsteps behind him, and it dawned on him that he wasn’t alone."
+   },
+   {
+    "q": "How did he feel?",
+    "qDe": "Wie hat er sich gefühlt?",
+    "hint": "Gefühle genau beschreiben",
+    "model": "He was terrified at first. Then, to his relief, he saw it was only his dog."
+   },
+   {
+    "q": "What does that story mean to you?",
+    "qDe": "Was bedeutet dir die Geschichte?",
+    "hint": "Persönlicher Schluss",
+    "model": "It reminds me of his voice. I’d love to hear him tell it once more."
+   }
+  ],
+  "check": [
+   "Ich konnte eine Geschichte beginnen.",
+   "Ich konnte Ort und Stimmung beschreiben.",
+   "Ich konnte Spannung aufbauen.",
+   "Ich konnte Gefühle genau benennen.",
+   "Ich konnte sagen, was mir die Geschichte bedeutet."
+  ]
+ },
+ "postcard": {
+  "place": "Isle of Skye",
+  "en": "The wind has been telling stories all night. Yours was better. Wrap up warm! Emma",
+  "de": "Der Wind hat die ganze Nacht Geschichten erzählt. Deine war besser. Zieh dich warm an! Emma",
+  "words": [
+   {
+    "en": "all night",
+    "de": "die ganze Nacht"
+   },
+   {
+    "en": "yours",
+    "de": "deiner, deine"
+   },
+   {
+    "en": "to wrap up warm",
+    "de": "sich warm anziehen"
+   }
+  ]
+ }
+}

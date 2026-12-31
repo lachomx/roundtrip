@@ -40,8 +40,8 @@ export const audioReady = fetch('content/audio/index.json')
 
 /** URL of a content sentence or word, or null if it has not been voiced yet. */
 export function textUrl(text) {
-  const k = audioKey(planKey(text));
-  return contentIndex.has(k) ? `content/audio/${k}.mp3` : clips.get(k) ?? null;
+  const t = planKey(text), k = audioKey(t.replace(/’/g, "'")); // old cards have straight apostrophes, the content curly ones
+  return contentIndex.has(k) ? `content/audio/${k}.mp3` : clips.get(k) ?? clips.get(audioKey(t)) ?? null;
 }
 
 // ---------- Clips of the personal lessons: come with the sync, stay on the device in their own database ----------

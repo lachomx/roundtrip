@@ -1,0 +1,500 @@
+{
+ "nr": 20,
+ "level": "C1",
+ "name": "Heikle Gespräche",
+ "en": "Manchester",
+ "cando": "Du sprichst ein heikles Thema diplomatisch an, ohne dein Anliegen zu verwässern.",
+ "dialog": {
+  "title": "Unter vier Augen",
+  "lines": [
+   {
+    "who": "Fiona",
+    "en": "You wanted a word. I hope it’s nothing serious.",
+    "de": "Du wolltest mit mir sprechen. Hoffentlich nichts Ernstes."
+   },
+   {
+    "who": "You",
+    "en": "It’s a bit awkward, so I’d rather you heard it from me.",
+    "de": "Es ist etwas unangenehm, deshalb ist es mir lieber, du hörst es von mir."
+   },
+   {
+    "who": "Fiona",
+    "en": "Go on. I won’t bite.",
+    "de": "Nur zu. Ich beiße nicht."
+   },
+   {
+    "who": "You",
+    "en": "It’s about the project. I feel my contribution has been somewhat overlooked.",
+    "de": "Es geht um das Projekt. Ich habe das Gefühl, dass mein Beitrag etwas untergegangen ist."
+   },
+   {
+    "who": "Fiona",
+    "en": "I see. I wasn’t aware you felt that way.",
+    "de": "Verstehe. Mir war nicht bewusst, dass du das so empfindest."
+   },
+   {
+    "who": "You",
+    "en": "I don’t mean to make a fuss. What bothers me is that my name wasn’t mentioned at all.",
+    "de": "Ich will kein Theater machen. Was mich stört, ist, dass mein Name überhaupt nicht erwähnt wurde."
+   },
+   {
+    "who": "Fiona",
+    "en": "That was an oversight on my part, and I can see why it stung.",
+    "de": "Das war ein Versehen meinerseits, und ich verstehe, dass das wehgetan hat."
+   },
+   {
+    "who": "You",
+    "en": "I appreciate your saying so. I’d be grateful if it could be put right.",
+    "de": "Schön, dass du das sagst. Ich wäre dankbar, wenn man das richtigstellen könnte."
+   },
+   {
+    "who": "Fiona",
+    "en": "Leave it with me. I’ll set the record straight at the next meeting.",
+    "de": "Überlass das mir. Ich stelle es bei der nächsten Sitzung richtig."
+   },
+   {
+    "who": "You",
+    "en": "Thank you. That takes a weight off my mind.",
+    "de": "Danke. Da fällt mir ein Stein vom Herzen."
+   }
+  ],
+  "glossary": {
+   "a word": "ein kurzes Gespräch",
+   "awkward": "unangenehm, heikel",
+   "contribution": "Beitrag",
+   "somewhat": "etwas, einigermaßen",
+   "overlooked": "übersehen",
+   "aware": "bewusst",
+   "make a fuss": "Theater machen",
+   "bothers": "stört",
+   "oversight": "Versehen",
+   "on my part": "meinerseits",
+   "stung": "hat wehgetan",
+   "put right": "in Ordnung gebracht",
+   "set the record straight": "etwas richtigstellen",
+   "a weight off my mind": "eine Last von der Seele"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "awkward",
+    "de": "unangenehm, peinlich, heikel",
+    "ex": "There was an awkward silence.",
+    "exDe": "Es entstand eine peinliche Stille.",
+    "gap": "awkward"
+   },
+   {
+    "en": "contribution",
+    "de": "Beitrag",
+    "ex": "Thank you for your contribution.",
+    "exDe": "Danke für deinen Beitrag.",
+    "gap": "contribution"
+   },
+   {
+    "en": "to make a fuss",
+    "de": "Aufhebens machen",
+    "ex": "Please don’t make a fuss about it.",
+    "exDe": "Mach bitte kein Theater darum.",
+    "gap": "make a fuss"
+   },
+   {
+    "en": "oversight",
+    "de": "Versehen",
+    "ex": "It was an oversight, not a lie.",
+    "exDe": "Es war ein Versehen, keine Lüge.",
+    "gap": "oversight"
+   },
+   {
+    "en": "to set the record straight",
+    "de": "etwas richtigstellen",
+    "ex": "She wrote a letter to set the record straight.",
+    "exDe": "Sie schrieb einen Brief, um die Sache richtigzustellen.",
+    "gap": "set the record straight"
+   },
+   {
+    "en": "to appreciate",
+    "de": "zu schätzen wissen",
+    "ex": "I really appreciate your honesty.",
+    "exDe": "Ich weiß deine Ehrlichkeit wirklich zu schätzen.",
+    "gap": "appreciate"
+   }
+  ],
+  [
+   {
+    "en": "tactful",
+    "de": "taktvoll",
+    "ex": "He tried to be tactful.",
+    "exDe": "Er versuchte, taktvoll zu sein.",
+    "gap": "tactful"
+   },
+   {
+    "en": "blunt",
+    "de": "unverblümt, direkt",
+    "ex": "To be blunt, it isn’t good enough.",
+    "exDe": "Um es direkt zu sagen, es reicht nicht.",
+    "gap": "blunt"
+   },
+   {
+    "en": "to address an issue",
+    "de": "ein Problem ansprechen",
+    "ex": "We need to address this issue soon.",
+    "exDe": "Wir müssen dieses Problem bald ansprechen.",
+    "gap": "address this issue"
+   },
+   {
+    "en": "to back down",
+    "de": "nachgeben, einen Rückzieher machen",
+    "ex": "Neither of them would back down.",
+    "exDe": "Keiner von beiden wollte nachgeben.",
+    "gap": "back down"
+   },
+   {
+    "en": "grudge",
+    "de": "Groll",
+    "ex": "She doesn’t bear grudges.",
+    "exDe": "Sie ist nicht nachtragend.",
+    "gap": "grudges"
+   },
+   {
+    "en": "to take offence",
+    "de": "beleidigt sein",
+    "ex": "Please don’t take offence.",
+    "exDe": "Bitte sei nicht beleidigt.",
+    "gap": "take offence"
+   }
+  ],
+  [
+   {
+    "en": "to acknowledge",
+    "de": "anerkennen, einräumen",
+    "ex": "He acknowledged that he had been unfair.",
+    "exDe": "Er räumte ein, dass er unfair gewesen war.",
+    "gap": "acknowledged"
+   },
+   {
+    "en": "candid",
+    "de": "offen, ehrlich",
+    "ex": "Let me be candid with you.",
+    "exDe": "Lass mich offen mit dir sein.",
+    "gap": "candid"
+   },
+   {
+    "en": "to clear the air",
+    "de": "die Luft reinigen, sich aussprechen",
+    "ex": "A long talk cleared the air.",
+    "exDe": "Ein langes Gespräch reinigte die Luft.",
+    "gap": "cleared the air"
+   },
+   {
+    "en": "resentment",
+    "de": "Groll, Verbitterung",
+    "ex": "There was no resentment in her voice.",
+    "exDe": "In ihrer Stimme lag kein Groll.",
+    "gap": "resentment"
+   },
+   {
+    "en": "to beat about the bush",
+    "de": "um den heißen Brei herumreden",
+    "ex": "Stop beating about the bush.",
+    "exDe": "Red nicht um den heißen Brei herum.",
+    "gap": "beating about the bush"
+   },
+   {
+    "en": "to jump to conclusions",
+    "de": "voreilige Schlüsse ziehen",
+    "ex": "Let’s not jump to conclusions.",
+    "exDe": "Lass uns keine voreiligen Schlüsse ziehen.",
+    "gap": "jump to conclusions"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "to be aware of",
+   "de": "sich bewusst sein",
+   "ex": "I was not aware of the problem.",
+   "exDe": "Ich war mir des Problems nicht bewusst.",
+   "gap": "was not aware of"
+  },
+  {
+   "en": "misunderstanding",
+   "de": "Missverständnis",
+   "ex": "It was a simple misunderstanding.",
+   "exDe": "Es war ein einfaches Missverständnis.",
+   "gap": "misunderstanding"
+  },
+  {
+   "en": "to hint at",
+   "de": "andeuten",
+   "ex": "She hinted at some changes.",
+   "exDe": "Sie deutete einige Änderungen an.",
+   "gap": "hinted at"
+  },
+  {
+   "en": "to play down",
+   "de": "herunterspielen",
+   "ex": "He tried to play down the row.",
+   "exDe": "Er versuchte, den Streit herunterzuspielen.",
+   "gap": "play down"
+  },
+  {
+   "en": "to tread carefully",
+   "de": "behutsam vorgehen",
+   "ex": "We need to tread carefully here.",
+   "exDe": "Hier müssen wir behutsam vorgehen.",
+   "gap": "tread carefully"
+  },
+  {
+   "en": "to lose one’s temper",
+   "de": "die Beherrschung verlieren",
+   "ex": "I’m sorry I lost my temper.",
+   "exDe": "Es tut mir leid, dass ich die Beherrschung verloren habe.",
+   "gap": "lost my temper"
+  },
+  {
+   "en": "to throw off balance",
+   "de": "aus dem Gleichgewicht bringen",
+   "ex": "Her question threw me off balance.",
+   "exDe": "Ihre Frage brachte mich aus dem Gleichgewicht.",
+   "gap": "threw me off balance"
+  },
+  {
+   "en": "to speak one’s mind",
+   "de": "offen seine Meinung sagen",
+   "ex": "He always speaks his mind.",
+   "exDe": "Er sagt immer offen seine Meinung.",
+   "gap": "speaks his mind"
+  },
+  {
+   "en": "assertive",
+   "de": "selbstbewusst, bestimmt",
+   "ex": "You should be more assertive.",
+   "exDe": "Du solltest bestimmter auftreten.",
+   "gap": "assertive"
+  },
+  {
+   "en": "feedback",
+   "de": "Rückmeldung",
+   "ex": "Thank you for your honest feedback.",
+   "exDe": "Danke für deine ehrliche Rückmeldung.",
+   "gap": "feedback"
+  },
+  {
+   "en": "to come up with",
+   "de": "sich einfallen lassen",
+   "ex": "We came up with a better plan.",
+   "exDe": "Uns fiel ein besserer Plan ein.",
+   "gap": "came up with"
+  },
+  {
+   "en": "to undermine",
+   "de": "untergraben",
+   "ex": "That would undermine her authority.",
+   "exDe": "Das würde ihre Autorität untergraben.",
+   "gap": "undermine"
+  },
+  {
+   "en": "workload",
+   "de": "Arbeitspensum",
+   "ex": "My workload has doubled.",
+   "exDe": "Mein Arbeitspensum hat sich verdoppelt.",
+   "gap": "workload"
+  },
+  {
+   "en": "to delegate",
+   "de": "delegieren",
+   "ex": "He finds it hard to delegate.",
+   "exDe": "Es fällt ihm schwer zu delegieren.",
+   "gap": "delegate"
+  },
+  {
+   "en": "on good terms",
+   "de": "in gutem Verhältnis",
+   "ex": "We parted on good terms.",
+   "exDe": "Wir sind im Guten auseinandergegangen.",
+   "gap": "on good terms"
+  },
+  {
+   "en": "to be at stake",
+   "de": "auf dem Spiel stehen",
+   "ex": "His reputation is at stake.",
+   "exDe": "Sein Ruf steht auf dem Spiel.",
+   "gap": "is at stake"
+  },
+  {
+   "en": "to smooth over",
+   "de": "glätten, schlichten",
+   "ex": "She tried to smooth things over.",
+   "exDe": "Sie versuchte, die Wogen zu glätten.",
+   "gap": "smooth things over"
+  },
+  {
+   "en": "to err on the side of caution",
+   "de": "lieber zu vorsichtig sein",
+   "ex": "Let’s err on the side of caution.",
+   "exDe": "Seien wir lieber etwas zu vorsichtig.",
+   "gap": "err on the side of caution"
+  },
+  {
+   "en": "ultimately",
+   "de": "letztlich",
+   "ex": "Ultimately, it’s your decision.",
+   "exDe": "Letztlich ist es deine Entscheidung.",
+   "gap": "Ultimately"
+  },
+  {
+   "en": "to swallow one’s pride",
+   "de": "über seinen Schatten springen",
+   "ex": "He swallowed his pride and apologised.",
+   "exDe": "Er sprang über seinen Schatten und entschuldigte sich.",
+   "gap": "swallowed his pride"
+  }
+ ],
+ "cloze": {
+  "title": "Unter vier Augen",
+  "gaps": [
+   [
+    1,
+    "awkward"
+   ],
+   [
+    3,
+    "contribution"
+   ],
+   [
+    3,
+    "overlooked"
+   ],
+   [
+    4,
+    "aware"
+   ],
+   [
+    5,
+    "fuss"
+   ],
+   [
+    6,
+    "oversight"
+   ],
+   [
+    7,
+    "grateful"
+   ],
+   [
+    8,
+    "straight"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I’d rather you ___ it from me.",
+   "options": [
+    "heard",
+    "hear it"
+   ],
+   "answer": "heard",
+   "de": "Es ist mir lieber, du hörst es von mir."
+  },
+  {
+   "en": "It was an ___. I simply forgot to mention you.",
+   "options": [
+    "oversight",
+    "overview"
+   ],
+   "answer": "oversight",
+   "de": "Es war ein Versehen. Ich habe einfach vergessen, dich zu erwähnen."
+  },
+  {
+   "en": "Please don’t ___ offence, but I disagree.",
+   "options": [
+    "take",
+    "make"
+   ],
+   "answer": "take",
+   "de": "Sei bitte nicht beleidigt, aber ich sehe das anders."
+  },
+  {
+   "en": "Stop beating about the ___ and tell me.",
+   "options": [
+    "bush",
+    "porridge"
+   ],
+   "answer": "bush",
+   "de": "Red nicht um den heißen Brei herum und sag es mir."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  5
+ ],
+ "talk": {
+  "de": "Schildere eine Situation, in der du etwas Unangenehmes ansprechen musstest.",
+  "en": "Describe a situation in which you had to bring up something unpleasant."
+ },
+ "speak": {
+  "situation": "Du sprichst mit Fiona, der Leiterin eures Projekts, weil dein Beitrag nicht erwähnt wurde.",
+  "situationEn": "You are Fiona, the head of a volunteer project in Manchester. I feel overlooked. Be friendly but a little defensive at first, ask for details, and find a solution with me.",
+  "turns": [
+   {
+    "q": "You said you wanted a word. What’s on your mind?",
+    "qDe": "Du wolltest mit mir reden. Was hast du auf dem Herzen?",
+    "hint": "Behutsam einsteigen",
+    "model": "It’s a bit awkward, but I’d rather you heard it from me."
+   },
+   {
+    "q": "I’m not sure I follow. What exactly bothers you?",
+    "qDe": "Ich weiß nicht, ob ich dir folgen kann. Was genau stört dich?",
+    "hint": "Mit „What bothers me is …“",
+    "model": "What bothers me is that my part of the work wasn’t mentioned."
+   },
+   {
+    "q": "There wasn’t much time. I had to keep it short.",
+    "qDe": "Die Zeit war knapp. Ich musste mich kurzfassen.",
+    "hint": "Verständnis zeigen, aber dabei bleiben",
+    "model": "I appreciate that, but it did leave me feeling overlooked."
+   },
+   {
+    "q": "What would you like me to do about it?",
+    "qDe": "Was soll ich deiner Meinung nach tun?",
+    "hint": "Höflich, aber klar bitten",
+    "model": "I’d be grateful if you could set the record straight at the next meeting."
+   },
+   {
+    "q": "I hope there are no hard feelings.",
+    "qDe": "Ich hoffe, du bist mir nicht böse.",
+    "hint": "Versöhnlich abschließen",
+    "model": "None at all. I’m glad we’ve cleared the air."
+   }
+  ],
+  "check": [
+   "Ich konnte ein heikles Thema einleiten.",
+   "Ich konnte sagen, was mich stört.",
+   "Ich konnte höflich hartnäckig bleiben.",
+   "Ich konnte eine klare Bitte formulieren.",
+   "Ich konnte das Gespräch versöhnlich beenden."
+  ]
+ },
+ "postcard": {
+  "place": "Manchester",
+  "en": "Saying the difficult thing kindly is an art, and you’ve just mastered it. Rain or shine, I’m proud of you. Emma",
+  "de": "Etwas Schwieriges freundlich zu sagen ist eine Kunst, und du beherrschst sie jetzt. Ob Regen oder Sonne, ich bin stolz auf dich. Emma",
+  "words": [
+   {
+    "en": "kindly",
+    "de": "freundlich"
+   },
+   {
+    "en": "to master",
+    "de": "beherrschen, meistern"
+   },
+   {
+    "en": "rain or shine",
+    "de": "bei jedem Wetter"
+   }
+  ]
+ }
+}

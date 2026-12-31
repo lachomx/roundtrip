@@ -1,0 +1,499 @@
+{
+ "nr": 23,
+ "level": "C1",
+ "name": "Humor und Zwischentöne",
+ "en": "Hay-on-Wye",
+ "cando": "Du erkennst Ironie und Untertreibung und reagierst passend darauf.",
+ "dialog": {
+  "title": "Im Antiquariat",
+  "lines": [
+   {
+    "who": "Bookseller",
+    "en": "Ah, a customer. I was beginning to think they’d died out.",
+    "de": "Ah, ein Kunde. Ich dachte schon, die wären ausgestorben."
+   },
+   {
+    "who": "You",
+    "en": "Business a little slow, is it?",
+    "de": "Läuft das Geschäft etwas schleppend?"
+   },
+   {
+    "who": "Bookseller",
+    "en": "Let’s just say I’ve had plenty of time to dust the shelves. Not that I have.",
+    "de": "Sagen wir, ich hatte reichlich Zeit, die Regale abzustauben. Nicht, dass ich es getan hätte."
+   },
+   {
+    "who": "You",
+    "en": "So I see. It adds to the atmosphere.",
+    "de": "Das sehe ich. Es trägt zur Atmosphäre bei."
+   },
+   {
+    "who": "Bookseller",
+    "en": "You’re too kind. Are you after anything in particular?",
+    "de": "Zu freundlich. Suchen Sie etwas Bestimmtes?"
+   },
+   {
+    "who": "You",
+    "en": "Something funny, but not the sort that tries too hard.",
+    "de": "Etwas Lustiges, aber keins von der bemühten Sorte."
+   },
+   {
+    "who": "Bookseller",
+    "en": "This one’s not bad. By which I mean it’s the best thing I’ve read in years.",
+    "de": "Das hier ist nicht schlecht. Womit ich meine: das Beste, was ich seit Jahren gelesen habe."
+   },
+   {
+    "who": "You",
+    "en": "High praise indeed! I’m slowly getting the hang of British understatement.",
+    "de": "Das ist ja ein großes Lob! Langsam habe ich den Dreh mit der britischen Untertreibung raus."
+   },
+   {
+    "who": "Bookseller",
+    "en": "You’re not doing too badly. It’s four pounds, or five if you want a smile with it.",
+    "de": "Sie machen das gar nicht so schlecht. Es kostet vier Pfund, oder fünf mit einem Lächeln."
+   },
+   {
+    "who": "You",
+    "en": "Here’s five. I’ll take my chances.",
+    "de": "Hier sind fünf. Ich lasse es darauf ankommen."
+   }
+  ],
+  "glossary": {
+   "died out": "ausgestorben",
+   "slow": "schleppend",
+   "plenty of": "reichlich",
+   "dust": "abstauben",
+   "adds to": "trägt bei zu",
+   "are you after": "suchen Sie",
+   "in particular": "Bestimmtes, im Besonderen",
+   "tries too hard": "bemüht wirkt",
+   "by which I mean": "womit ich meine",
+   "high praise": "großes Lob",
+   "getting the hang of": "den Dreh herausbekommen",
+   "understatement": "Untertreibung",
+   "take my chances": "es darauf ankommen lassen"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "understatement",
+    "de": "Untertreibung",
+    "ex": "That’s the understatement of the year.",
+    "exDe": "Das ist die Untertreibung des Jahres.",
+    "gap": "understatement"
+   },
+   {
+    "en": "to get the hang of",
+    "de": "den Dreh herausbekommen",
+    "ex": "You’ll soon get the hang of it.",
+    "exDe": "Du hast den Dreh bald heraus.",
+    "gap": "get the hang of"
+   },
+   {
+    "en": "to die out",
+    "de": "aussterben",
+    "ex": "The old trades are dying out.",
+    "exDe": "Die alten Handwerksberufe sterben aus.",
+    "gap": "dying out"
+   },
+   {
+    "en": "praise",
+    "de": "Lob",
+    "ex": "The book has won high praise.",
+    "exDe": "Das Buch hat viel Lob bekommen.",
+    "gap": "praise"
+   },
+   {
+    "en": "in particular",
+    "de": "besonders, Bestimmtes",
+    "ex": "I’m not looking for anything in particular.",
+    "exDe": "Ich suche nichts Bestimmtes.",
+    "gap": "in particular"
+   },
+   {
+    "en": "to take one’s chances",
+    "de": "es darauf ankommen lassen",
+    "ex": "There’s no booking, so take your chances.",
+    "exDe": "Man kann nicht reservieren, also lass es darauf ankommen.",
+    "gap": "take your chances"
+   }
+  ],
+  [
+   {
+    "en": "witty",
+    "de": "geistreich, witzig",
+    "ex": "He is known for his witty remarks.",
+    "exDe": "Er ist für seine geistreichen Bemerkungen bekannt.",
+    "gap": "witty"
+   },
+   {
+    "en": "sarcastic",
+    "de": "sarkastisch",
+    "ex": "Was that meant to be sarcastic?",
+    "exDe": "Sollte das sarkastisch sein?",
+    "gap": "sarcastic"
+   },
+   {
+    "en": "to pull someone’s leg",
+    "de": "jemanden auf den Arm nehmen",
+    "ex": "Relax, I’m only pulling your leg.",
+    "exDe": "Ganz ruhig, ich nehme dich nur auf den Arm.",
+    "gap": "pulling your leg"
+   },
+   {
+    "en": "subtle",
+    "de": "fein, subtil",
+    "ex": "There is a subtle difference.",
+    "exDe": "Es gibt einen feinen Unterschied.",
+    "gap": "subtle"
+   },
+   {
+    "en": "to read between the lines",
+    "de": "zwischen den Zeilen lesen",
+    "ex": "You have to read between the lines.",
+    "exDe": "Man muss zwischen den Zeilen lesen.",
+    "gap": "read between the lines"
+   },
+   {
+    "en": "pun",
+    "de": "Wortspiel",
+    "ex": "I’m sorry about the terrible pun.",
+    "exDe": "Entschuldigung für das furchtbare Wortspiel.",
+    "gap": "pun"
+   }
+  ],
+  [
+   {
+    "en": "deadpan",
+    "de": "mit todernster Miene",
+    "ex": "He told the joke completely deadpan.",
+    "exDe": "Er erzählte den Witz mit todernster Miene.",
+    "gap": "deadpan"
+   },
+   {
+    "en": "to take something literally",
+    "de": "etwas wörtlich nehmen",
+    "ex": "Don’t take everything so literally.",
+    "exDe": "Nimm nicht alles so wörtlich.",
+    "gap": "take everything so literally"
+   },
+   {
+    "en": "self-deprecating",
+    "de": "selbstironisch",
+    "ex": "Her humour is dry and self-deprecating.",
+    "exDe": "Ihr Humor ist trocken und selbstironisch.",
+    "gap": "self-deprecating"
+   },
+   {
+    "en": "to go down well",
+    "de": "gut ankommen",
+    "ex": "His speech went down well.",
+    "exDe": "Seine Rede kam gut an.",
+    "gap": "went down well"
+   },
+   {
+    "en": "to see the funny side",
+    "de": "das Komische daran sehen",
+    "ex": "Luckily, she saw the funny side.",
+    "exDe": "Zum Glück sah sie die komische Seite daran.",
+    "gap": "saw the funny side"
+   },
+   {
+    "en": "quirky",
+    "de": "schrullig, eigenwillig",
+    "ex": "It’s a quirky little bookshop.",
+    "exDe": "Es ist eine eigenwillige kleine Buchhandlung.",
+    "gap": "quirky"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "irony",
+   "de": "Ironie",
+   "ex": "He missed the irony completely.",
+   "exDe": "Die Ironie ist ihm völlig entgangen.",
+   "gap": "irony"
+  },
+  {
+   "en": "to tease",
+   "de": "necken",
+   "ex": "My brothers teased me all day.",
+   "exDe": "Meine Brüder neckten mich den ganzen Tag.",
+   "gap": "teased"
+  },
+  {
+   "en": "to crack a joke",
+   "de": "einen Witz reißen",
+   "ex": "He cracked a joke to calm us.",
+   "exDe": "Er riss einen Witz, um uns zu beruhigen.",
+   "gap": "cracked a joke"
+  },
+  {
+   "en": "punchline",
+   "de": "Pointe",
+   "ex": "I always forget the punchline.",
+   "exDe": "Ich vergesse immer die Pointe.",
+   "gap": "punchline"
+  },
+  {
+   "en": "hilarious",
+   "de": "urkomisch",
+   "ex": "Her stories are hilarious.",
+   "exDe": "Ihre Geschichten sind urkomisch.",
+   "gap": "hilarious"
+  },
+  {
+   "en": "to chuckle",
+   "de": "schmunzeln, leise lachen",
+   "ex": "He chuckled at the letter.",
+   "exDe": "Er schmunzelte über den Brief.",
+   "gap": "chuckled"
+  },
+  {
+   "en": "eccentric",
+   "de": "exzentrisch",
+   "ex": "Our eccentric neighbour keeps llamas.",
+   "exDe": "Unser exzentrischer Nachbar hält Lamas.",
+   "gap": "eccentric"
+  },
+  {
+   "en": "second-hand bookshop",
+   "de": "Antiquariat",
+   "ex": "I found it in a second-hand bookshop.",
+   "exDe": "Ich habe es in einem Antiquariat gefunden.",
+   "gap": "second-hand bookshop"
+  },
+  {
+   "en": "banter",
+   "de": "Geplänkel",
+   "ex": "I enjoy the banter at work.",
+   "exDe": "Ich mag das Geplänkel bei der Arbeit.",
+   "gap": "banter"
+  },
+  {
+   "en": "tongue-in-cheek",
+   "de": "nicht ganz ernst gemeint",
+   "ex": "It was a tongue-in-cheek remark.",
+   "exDe": "Die Bemerkung war nicht ganz ernst gemeint.",
+   "gap": "tongue-in-cheek"
+  },
+  {
+   "en": "to exaggerate",
+   "de": "übertreiben",
+   "ex": "You’re exaggerating, as usual.",
+   "exDe": "Du übertreibst, wie immer.",
+   "gap": "exaggerating"
+  },
+  {
+   "en": "to poke fun at",
+   "de": "sich lustig machen über",
+   "ex": "She pokes fun at everyone.",
+   "exDe": "Sie macht sich über alle lustig.",
+   "gap": "pokes fun at"
+  },
+  {
+   "en": "cheeky",
+   "de": "frech",
+   "ex": "That was a cheeky answer.",
+   "exDe": "Das war eine freche Antwort.",
+   "gap": "cheeky"
+  },
+  {
+   "en": "to mock",
+   "de": "verspotten",
+   "ex": "Don’t mock his accent.",
+   "exDe": "Verspotte seinen Akzent nicht.",
+   "gap": "mock"
+  },
+  {
+   "en": "to grin",
+   "de": "grinsen",
+   "ex": "He grinned from ear to ear.",
+   "exDe": "Er grinste von einem Ohr zum anderen.",
+   "gap": "grinned"
+  },
+  {
+   "en": "straight face",
+   "de": "ernstes Gesicht",
+   "ex": "I couldn’t keep a straight face.",
+   "exDe": "Ich konnte nicht ernst bleiben.",
+   "gap": "straight face"
+  },
+  {
+   "en": "to catch someone off guard",
+   "de": "jemanden überrumpeln",
+   "ex": "His honesty caught me off guard.",
+   "exDe": "Seine Ehrlichkeit überrumpelte mich.",
+   "gap": "caught me off guard"
+  },
+  {
+   "en": "to be an acquired taste",
+   "de": "gewöhnungsbedürftig sein",
+   "ex": "His humour is an acquired taste.",
+   "exDe": "Sein Humor ist gewöhnungsbedürftig.",
+   "gap": "is an acquired taste"
+  },
+  {
+   "en": "wit",
+   "de": "Geist, Witz",
+   "ex": "She is famous for her wit.",
+   "exDe": "Sie ist für ihren Witz berühmt.",
+   "gap": "wit"
+  },
+  {
+   "en": "bemused",
+   "de": "verwirrt, verwundert",
+   "ex": "He gave me a bemused look.",
+   "exDe": "Er sah mich verwundert an.",
+   "gap": "bemused"
+  }
+ ],
+ "cloze": {
+  "title": "Im Antiquariat",
+  "gaps": [
+   [
+    0,
+    "died"
+   ],
+   [
+    2,
+    "plenty"
+   ],
+   [
+    3,
+    "adds"
+   ],
+   [
+    4,
+    "particular"
+   ],
+   [
+    5,
+    "hard"
+   ],
+   [
+    7,
+    "praise"
+   ],
+   [
+    7,
+    "hang"
+   ],
+   [
+    9,
+    "chances"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I’m only pulling your ___. It’s not true.",
+   "options": [
+    "leg",
+    "arm"
+   ],
+   "answer": "leg",
+   "de": "Ich nehme dich nur auf den Arm. Es stimmt nicht."
+  },
+  {
+   "en": "It took me a while to get the ___ of it.",
+   "options": [
+    "hang",
+    "turn"
+   ],
+   "answer": "hang",
+   "de": "Ich habe eine Weile gebraucht, bis ich den Dreh heraushatte."
+  },
+  {
+   "en": "The joke didn’t go ___ very well.",
+   "options": [
+    "down",
+    "on"
+   ],
+   "answer": "down",
+   "de": "Der Witz kam nicht besonders gut an."
+  },
+  {
+   "en": "Don’t take it so ___. He was joking.",
+   "options": [
+    "literally",
+    "literarily"
+   ],
+   "answer": "literally",
+   "de": "Nimm es nicht so wörtlich. Er hat nur Spaß gemacht."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  7
+ ],
+ "talk": {
+  "de": "Was bringt dich zum Lachen? Vergleiche deutschen und britischen Humor.",
+  "en": "What makes you laugh? Compare German and British humour."
+ },
+ "speak": {
+  "situation": "In einem Antiquariat in Hay-on-Wye lieferst du dir ein trockenes Wortgefecht mit dem Buchhändler.",
+  "situationEn": "You are a dry, witty bookseller in Hay-on-Wye. Use understatement and gentle irony. I am a customer looking for something to read. If I do not get a joke, explain it kindly.",
+  "turns": [
+   {
+    "q": "Take your time. The books aren’t going anywhere, unfortunately.",
+    "qDe": "Lassen Sie sich Zeit. Die Bücher laufen nicht weg, leider.",
+    "hint": "Trocken zurückgeben",
+    "model": "Business a little slow today, is it?"
+   },
+   {
+    "q": "Only since about 1995. What sort of thing do you like?",
+    "qDe": "Erst seit ungefähr 1995. Was mögen Sie denn so?",
+    "hint": "Geschmack genau beschreiben",
+    "model": "Something witty, but not the sort that tries too hard."
+   },
+   {
+    "q": "I’ve a book on the history of cheese. Quite gripping, if you’re a mouse.",
+    "qDe": "Ich habe ein Buch über die Geschichte des Käses. Recht fesselnd, wenn man eine Maus ist.",
+    "hint": "Auf den Scherz eingehen",
+    "model": "Tempting, but I’d rather not take it literally. Anything with people in it?"
+   },
+   {
+    "q": "Try this. The author’s rather good, for someone who’s still alive.",
+    "qDe": "Versuchen Sie das. Der Autor ist ganz gut, dafür, dass er noch lebt.",
+    "hint": "Untertreibung erkennen",
+    "model": "From you, that sounds like high praise."
+   },
+   {
+    "q": "You’ve got the hang of this. Are you sure you’re not British?",
+    "qDe": "Sie haben den Dreh raus. Sind Sie sicher, dass Sie kein Brite sind?",
+    "hint": "Selbstironisch antworten",
+    "model": "Quite sure. I still can’t talk about the weather for more than an hour."
+   }
+  ],
+  "check": [
+   "Ich konnte Ironie erkennen.",
+   "Ich konnte trocken oder humorvoll antworten.",
+   "Ich konnte meinen Geschmack genau beschreiben.",
+   "Ich konnte eine Untertreibung verstehen.",
+   "Ich konnte über mich selbst schmunzeln."
+  ]
+ },
+ "postcard": {
+  "place": "Hay-on-Wye",
+  "en": "More books than people, and the books are better company. Don’t tell the locals I said that. Emma",
+  "de": "Mehr Bücher als Menschen, und die Bücher sind die bessere Gesellschaft. Verrat den Einheimischen nicht, dass ich das gesagt habe. Emma",
+  "words": [
+   {
+    "en": "company",
+    "de": "Gesellschaft"
+   },
+   {
+    "en": "the locals",
+    "de": "die Einheimischen"
+   },
+   {
+    "en": "to tell",
+    "de": "verraten, sagen"
+   }
+  ]
+ }
+}

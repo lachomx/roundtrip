@@ -12,6 +12,7 @@ import { createOwl, owlStill } from './eule.js';
 import { season, groundDefs, groundPaths, decorate } from './weg.js';
 import { newLesson } from './lektionen.js';
 import { esc, toast } from './ui.js';
+import { stageLabel, stageShort } from './niveau.js';
 
 const DAYS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
 const dateTxt = (key) => { const d = new Date(key + 'T12:00'); return `${DAYS[d.getDay()]} ${d.getDate()}.${d.getMonth() + 1}.`; };
@@ -97,10 +98,10 @@ export function renderHome(root) {
         <span><b>Lerntag ${dayIndex() + 1}</b> ${FOCUS[dayIndex()]}</span>
         <span class="tl-count">${todayDone}/${BLOCKS.length}</span>
       </div>
-      ${S.test ? '<a class="nudge" href="#/test">Einstufungstest fortsetzen ›</a>' : !S.profile.result ? '<a class="nudge" href="#/test">Einstufungstest machen, etwa 15 Minuten ›</a>' : ''}
+      ${S.test ? '<a class="nudge" href="#/test">Einstufungstest fortsetzen ›</a>' : !S.profile.result ? '<a class="nudge" href="#/test">Einstufungstest machen, 10 bis 25 Minuten ›</a>' : S.profile.result.v !== 2 ? '<a class="nudge" href="#/test">Neuer Einstufungstest für dich ›</a>' : ''}
       ${lesson ? `<a class="nudge" href="#/lektionen/${encodeURIComponent(lesson.id)}">Neu für dich: ${esc(lesson.title)} ›</a>` : ''}
       ${reviewDue ? '<a class="nudge" href="#/reise">Wochenrückblick ist offen, 2 Minuten ›</a>' : ''}
-      ${Object.values(an).some(Boolean) ? '' : '<a class="nudge soft" href="#/anker">Wann übst du am liebsten? Feste Momente festlegen ›</a>'}
+      ${Object.values(an).some(Boolean) || S.profile.result?.v !== 2 || lesson || reviewDue ? '' : '<a class="nudge soft" href="#/anker">Wann übst du am liebsten? Feste Momente festlegen ›</a>'}
       <div class="path" id="path"><div class="path-loading">${owlStill()}</div></div>
       <footer class="foot">${isTest ? '<span class="pill">Testmodus, keine echten Daten</span>' : syncLine(st)}</footer>
     </main>`;
@@ -114,7 +115,7 @@ export function renderHome(root) {
     const blocksAll = nodes.filter((n) => KIND[n.kind]).length;
     const sc = root.querySelector('#stage');
     sc.innerHTML = `
-      <div class="sc-eyebrow">Etappe ${stage.nr} von 12, ${stage.level}</div>
+      <div class="sc-eyebrow">${stageLabel(stage.nr)}, ${stage.level}</div>
       <div class="sc-title"><span class="en">${esc(stage.name)}</span><span class="sc-de">${esc(stage.en)}</span></div>
       <div class="sc-row"><div class="sc-bar"><span style="width:${Math.round((blocksDone / blocksAll) * 100)}%"></span></div><span class="sc-num">${blocksDone}/${blocksAll}</span>
       <button class="sc-info" aria-label="Was du in dieser Etappe lernst">${ICON.info}</button></div>
@@ -175,7 +176,7 @@ function drawPath(root, stage, nodes, groups, info) {
     const cls = ['node', `k-${n.kind}`, n.state ?? '', n.done ? 'done' : '', n.bonus ? 'bonus' : '', n.exam ? 'exam' : '', i === nextIdx ? 'next' : ''].join(' ');
     let inner;
     if (n.kind === 'start') inner = ICON.flag;
-    else if (n.kind === 'station') inner = `<span class="stamp-txt">${stage.nr}</span><span class="stamp-sub">${n.done ? 'Stempel' : 'Station'}</span>`;
+    else if (n.kind === 'station') inner = `<span class="stamp-txt">${stageShort(stage.nr)}</span><span class="stamp-sub">${n.done ? 'Stempel' : 'Station'}</span>`;
     else inner = ICON[n.kind] + (n.done ? `<span class="badge">${ICON.check}</span>` : '');
     return `<button class="${cls}" data-i="${i}" style="left:${p.x - p.size / 2}px;top:${p.y - p.size / 2}px;width:${p.size}px;height:${p.size}px" aria-label="${esc(label(n, stage))}">${inner}</button>`;
   };
@@ -240,7 +241,7 @@ function drawPath(root, stage, nodes, groups, info) {
       burst(box, pos[owlIdx]);
       const n = nodes[owlIdx];
       const hops = owlIdx - fromIdx;
-      toast(n.kind === 'station' ? `Stempel für Etappe ${stage.nr}!` : hops === 1 ? 'Geschafft, ein Feld weiter' : `Geschafft, ${hops} Felder weiter`);
+      toast(n.kind === 'station' ? `Stempel für ${stageLabel(stage.nr)}!` : hops === 1 ? 'Geschafft, ein Feld weiter' : `Geschafft, ${hops} Felder weiter`);
       await p.cheer();
       scrollTo(focusIdx, true);
     }
@@ -356,7 +357,7 @@ function burst(box, p) {
 }
 
 function label(n, stage) {
-  if (n.kind === 'start') return `Start Etappe ${stage.nr}`;
+  if (n.kind === 'start') return `Start ${stageLabel(stage.nr)}`;
   if (n.kind === 'station') return `Station: ${stage.name}`;
   return `Tag ${n.i + 1}: ${KIND[n.kind]}${n.done ? ', erledigt' : ''}`;
 }
@@ -369,7 +370,7 @@ function openPop(box, stage, nodes, pos, i, info) {
   const anc = (k) => (info.an[k] ? `<p class="pop-anchor">Wenn ${esc(info.an[k])}</p>` : '');
   let html = '';
   if (n.kind === 'start') {
-    html = `<p class="pop-eyebrow">Etappe ${stage.nr}, Start</p><h3>${esc(stage.name)}</h3><p>${esc(stage.cando ?? '')}</p>`;
+    html = `<p class="pop-eyebrow">${stageLabel(stage.nr)}, Start</p><h3>${esc(stage.name)}</h3><p>${esc(stage.cando ?? '')}</p>`;
   } else if (n.kind === 'station') {
     html = n.done
       ? `<p class="pop-eyebrow">Station erreicht</p><h3>${esc(stage.name)}</h3><p>Der Stempel ist im Pass, und es gibt eine Postkarte.</p><a class="btn primary wide" href="#/reise/stempel/${stage.nr}">Stempel und Postkarte</a>`

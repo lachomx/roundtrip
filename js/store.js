@@ -29,6 +29,8 @@ function empty() {
   return {
     profile: null, // { name, goals[], level, startStage, gramFirst[], result, createdAt, updatedAt }
     talks: {}, // conversations from ChatGPT (js/gespraeche.js)
+    decks: {}, // own decks (js/stapel.js)
+    gram: {}, // memory of the grammar round per pattern (js/gramrunde.js)
     lessons: {}, // personal lessons (js/lektionen.js)
     course: { stage: 1, days: [], history: {}, updatedAt: 0 }, // days = dates of the learning days of the current stage (max 5)
     test: null, // placement test in progress
@@ -95,7 +97,8 @@ export function recordReview(card, wasNew, finished, rating) {
   L.days[k] = (L.days[k] ?? 0) + 1;
   (L.ratings[k] ??= {})[rating] = (L.ratings[k][rating] ?? 0) + 1;
   if (wasNew) card.firstAt ??= Date.now(); // day of the first answer, for the statistics
-  if (wasNew) L.newIntroduced[k] = (L.newIntroduced[k] ?? 0) + 1;
+  // own words have their own counter, so they never use up the new words of the course
+  if (wasNew) { const n = card.kind === 'eigen' ? (L.newOwn ??= {}) : L.newIntroduced; n[k] = (n[k] ?? 0) + 1; }
 }
 
 export const block = (day, name) => ((S.blocks[day] ??= {})[name] ??= { done: false, minutes: 0, reviews: 0 });

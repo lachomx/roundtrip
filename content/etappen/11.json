@@ -19,7 +19,7 @@
    },
    {
     "who": "Agent",
-    "en": "I'm sorry to hear that. What exactly happened?",
+    "en": "I’m sorry to hear that. What exactly happened?",
     "de": "Das tut mir leid. Was genau ist passiert?"
    },
    {
@@ -44,7 +44,7 @@
    },
    {
     "who": "You",
-    "en": "Just a moment. It's four seven two nine.",
+    "en": "Just a moment. It’s four seven two nine.",
     "de": "Einen Moment. Es ist vier sieben zwei neun."
    },
    {
@@ -54,12 +54,12 @@
    },
    {
     "who": "You",
-    "en": "What should we do if he can't fix it?",
+    "en": "What should we do if he can’t fix it?",
     "de": "Was sollen wir tun, wenn er es nicht reparieren kann?"
    },
    {
     "who": "Agent",
-    "en": "Then you'll be given another car, free of charge.",
+    "en": "Then you’ll be given another car, free of charge.",
     "de": "Dann bekommen Sie kostenlos ein anderes Auto."
    }
   ],
@@ -473,7 +473,7 @@
   "situationEn": "You work for a car hire company in Ireland. I call because my car has broken down. Ask what happened, where I am and what I need. Then offer a solution.",
   "turns": [
    {
-    "q": "Emerald Car Hire. What's the problem?",
+    "q": "Emerald Car Hire. What’s the problem?",
     "qDe": "Emerald Autovermietung. Was ist das Problem?",
     "hint": "Sag, was los ist und wo ungefähr",
     "model": "Hello. Our car has broken down on the coast road to Galway."
@@ -488,13 +488,13 @@
     "q": "Where exactly are you now?",
     "qDe": "Wo genau sind Sie jetzt?",
     "hint": "Ort beschreiben",
-    "model": "We're next to a petrol station, opposite a small white church."
+    "model": "We’re next to a petrol station, opposite a small white church."
    },
    {
     "q": "Is anybody hurt?",
     "qDe": "Ist jemand verletzt?",
     "hint": "Nein, und frag, wie lange es dauert",
-    "model": "No, we're all fine. How long will it take until someone comes?"
+    "model": "No, we’re all fine. How long will it take until someone comes?"
    },
    {
     "q": "About an hour. Can I do anything else for you?",

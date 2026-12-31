@@ -1,13 +1,24 @@
 // Cards of the course. Every word gives two cards: EN → DE (understand) and DE → EN (say it, from the next day on).
 // Ids are fixed (w-<en>-r / -p, x-…, g-<pattern>), so two devices never create duplicates.
 import { S, save, block } from './store.js';
-import { newCardFields, addDays, dayKey } from './scheduler.js';
+import { newCardFields, addDays, dayKey, statusFields } from './scheduler.js';
 import { markChanged } from './sync.js';
-import { GRAM, EXTRAS, AUCH, todayKey, loadStage, STAGES } from './content.js';
+import { GRAM, EXTRAS, AUCH, todayKey, loadStage, STAGES, stageLevel } from './content.js';
 import { openWords, plan } from './lektionen.js';
+import { levelNumber, myLevel } from './niveau.js';
 
 const NEW_WORDS = 10; // new words a day (decided 28.12.2026); a personal lesson may change it
-export const wordGoal = () => Math.min(14, Math.max(4, Number(plan().newWords) || NEW_WORDS));
+/** Many cards due: the course brings fewer new words that day (fixed in the morning, so the goal does not jump). */
+function pace() {
+  if (S.pace?.day !== todayKey()) {
+    const n = vocabDue().length;
+    S.pace = { day: todayKey(), n, f: n > 180 ? 0.3 : n > 120 ? 0.5 : 1 };
+  }
+  return S.pace.f;
+}
+export const slowed = () => pace() < 1;
+export const wordGoal = () => Math.round(Math.min(14, Math.max(4, Number(plan().newWords) || NEW_WORDS)) * pace());
+export const OWN_PER_DAY = 10; // own words in „Abrufen“ each day, on top of the course; without limit in „Wörter“
 const perDay = () => 2 * wordGoal(); // cards: every word gives one card today and one from tomorrow on
 const PERSONAL_PER_DAY = 4;
 const EXTRAS_PER_DAY = 3;
@@ -34,7 +45,39 @@ function pair(prefix, w, kind) {
   return r;
 }
 export const wordCard = (w) => pair('w', w, 'word');
-export const hasWord = (w) => ['w', 'x'].some((k) => S.cards[`${k}-${slug(w.en)}-r`]);
+/** Is the word a card already? Own words count too, with or without „to“. */
+export function hasWord(w) {
+  const s = slug(w.en), t = s.startsWith('to-') ? s.slice(3) : `to-${s}`;
+  return !!s && (['w', 'x', 'e'].some((k) => alive(S.cards[`${k}-${s}-r`])) || alive(S.cards[`e-${t}-r`]) || false);
+}
+const alive = (c) => !!c && !c.deleted;
+/** Own word (js/stapel.js): the same two cards as a word of the course. old = card being changed, keeps its learning state. */
+export function ownCard(w, deck, old = null) {
+  const h = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const face = (b, i) => `<div><b>${h(b)}</b>${i ? `<br>${i}` : ''}</div>`;
+  const en = face(w.en, w.ex && h(w.ex)), de = face(w.de, w.exDe && `<i>${h(w.exDe)}</i>`);
+  const key = old ? old.id.slice(0, -2) : `e-${slug(w.en) || Date.now().toString(36)}`;
+  const base = { kind: 'eigen', deck, say: w.ex || w.en, en: w.en, de: w.de, ex: w.ex, exDe: w.exDe, deleted: false };
+  const now = Date.now();
+  for (const [end, f] of [['-r', { dir: 'en-de', front: en, back: de, answer: w.de }], ['-p', { dir: 'de-en', front: de, back: en, answer: w.en }]]) {
+    const id = key + end, had = S.cards[id];
+    if (had && !had.deleted) Object.assign(had, base, f, { updatedAt: now });
+    else S.cards[id] = Object.assign(had ?? {}, { id, createdAt: now, suspended: false, firstAt: undefined }, newCardFields(), { due: end === '-p' ? addDays(now, 1) : 0 }, base, f, { updatedAt: now });
+    markChanged(id);
+  }
+  return S.cards[key + '-r'];
+}
+/** Status for both cards of a word: 'neu' | 'eingeschlafen' | 'bekannt' (not asked any more). */
+export function setStatus(card, status) {
+  const now = Date.now(), key = card.id.slice(0, -2);
+  for (const end of ['-r', '-p']) {
+    const c = S.cards[key + end];
+    if (!c) continue;
+    Object.assign(c, statusFields(status, S.settings), { updatedAt: now });
+    if (status === 'neu' && end === '-p') c.due = addDays(now, 1);
+    markChanged(c.id);
+  }
+}
 export const gramCard = (id) => make('g-' + id, { kind: 'gram', gid: id, say: GRAM[id]?.beispiel.en });
 
 const vocab = () => Object.values(S.cards).filter((c) => !isGrammar(c) && !c.suspended);
@@ -44,7 +87,9 @@ export const vocabDue = (now = Date.now()) =>
 /** New cards of today, limited per day. */
 export function vocabNew(now = Date.now()) {
   const left = Math.max(0, perDay() - (S.log.newIntroduced[dayKey()] ?? 0));
-  return vocab().filter((c) => c.state === 'new' && c.due <= now).sort((a, b) => (a.kind === 'extra') - (b.kind === 'extra') || a.createdAt - b.createdAt).slice(0, left);
+  const ownLeft = Math.max(0, 2 * OWN_PER_DAY - (S.log.newOwn?.[dayKey()] ?? 0));
+  const fresh = vocab().filter((c) => c.state === 'new' && c.due <= now).sort((a, b) => (a.kind === 'extra') - (b.kind === 'extra') || a.createdAt - b.createdAt);
+  return [...fresh.filter((c) => c.kind === 'eigen').slice(0, ownLeft), ...fresh.filter((c) => c.kind !== 'eigen').slice(0, left)];
 }
 
 // ---------- About ten new words a day ----------
@@ -55,26 +100,52 @@ export const reverse = (c) => S.cards[c.id.replace(/-r$/, '-p')];
 /** Words still free today: the goal minus words learned today, begun cards that wait, and the open rest of today's list. */
 export function wordsLeft() {
   const t = dayKey();
-  const used = words().filter((c) => c.state === 'new' || learnedOn(c) === t).length;
+  const used = words().filter((c) => c.kind !== 'eigen' && (c.state === 'new' || learnedOn(c) === t)).length;
   const open = S.dayWords?.day === todayKey() ? S.dayWords.list.filter((w) => !hasWord(w)).length : 0;
   return Math.max(0, wordGoal() - used - open);
 }
-/** Words for the workshop of today: words of the stage first, then its further words, then those of the other stages. Same list all day. */
+/** Where further words come from once the stage has none left: stages of the same and the next level, then the level below,
+    then up to two levels below (only when all else is used up), never far above the learner. */
+function sources(nr) {
+  const order = STAGES(), at = order.indexOf(nr), lv = levelNumber(stageLevel(nr)) || myLevel();
+  const near = (lo, hi) => (x) => { const d = levelNumber(stageLevel(x)) - lv; return d >= lo && d <= hi; };
+  return [...order.slice(at + 1).filter(near(-1, 1)), ...order.slice(0, at).reverse().filter(near(-1, 1)), ...order.slice(0, at).reverse().filter(near(-2, -1.5))];
+}
+/** Words for the workshop of today: words of the stage first, then its further words, then those of stages nearby. Same list all day. */
 export async function wordsOfToday(stage, idx) {
   const d = S.dayWords;
   if (d?.day === todayKey() && d.stage === stage.nr && d.list.length) return d.list;
   if (d?.day === todayKey()) S.dayWords = null; // stage changed today: the open rest of the old list is free again
   const n = wordsLeft();
-  const list = [];
-  const take = (ws) => { for (const w of ws ?? []) if (list.length < n && !hasWord(w) && !list.some((x) => x.en === w.en)) list.push(w); };
-  take(stage.words.slice(0, idx + 1).flat());
-  take(stage.more);
-  const later = STAGES().filter((x) => x > stage.nr), before = STAGES().filter((x) => x < stage.nr).reverse();
-  for (const nr of [...later, ...before]) if (list.length < n) take((await loadStage(nr))?.more);
-  if (list.length < n) take(EXTRAS);
+  const list = await fill(stage, idx, n);
   S.dayWords = { day: todayKey(), stage: stage.nr, list };
   save();
   return list;
+}
+async function fill(stage, idx, n, not = []) {
+  const list = [];
+  const take = (ws) => { for (const w of ws ?? []) if (list.length < n && !hasWord(w) && ![...list, ...not].some((x) => x.en === w.en)) list.push(w); };
+  take(stage.words.slice(0, idx + 1).flat());
+  take(stage.more);
+  const order = STAGES(), at = order.indexOf(stage.nr);
+  for (const nr of sources(stage.nr)) {
+    if (list.length >= n) break;
+    const s = await loadStage(nr);
+    take(s?.more);
+    if (order.indexOf(nr) < at) take(s?.words.flat()); // skipped stages: their main words would never come otherwise
+  }
+  if (list.length < n) take(EXTRAS);
+  return list;
+}
+/** „Kenne ich schon“: the word is not asked any more, another one takes its place in today's list. Returns it or null. */
+export async function knownWord(w, stage, idx) {
+  setStatus(wordCard(w), 'bekannt');
+  const d = S.dayWords, at = d?.list.findIndex((x) => x.en === w.en) ?? -1;
+  if (at < 0) return null;
+  const [other] = stage.words?.length > 1 ? await fill(stage, idx, 1, d.list) : [];
+  d.list.splice(at, 1, ...(other ? [other] : []));
+  save();
+  return other ?? null;
 }
 
 /** Once a day: words of the personal lessons first; without any, three cards from the extra list (false friends, useful sentences). */
@@ -93,7 +164,7 @@ const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' ' };
 const decode = (s) => s.replace(/&(#?\w+);/g, (m, e) => ENT[e] ?? m);
 export const plain = (html) => decode(String(html ?? '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim();
 
-const SPELL = { tire: 'tyre', color: 'colour', favorite: 'favourite', neighbor: 'neighbour', center: 'centre', theater: 'theatre', traveling: 'travelling', traveled: 'travelled', canceled: 'cancelled', apologize: 'apologise', realize: 'realise', organize: 'organise', recognize: 'recognise', program: 'programme', license: 'licence' };
+const SPELL = { tire: 'tyre', color: 'colour', favorite: 'favourite', neighbor: 'neighbour', center: 'centre', theater: 'theatre', traveling: 'travelling', traveled: 'travelled', canceled: 'cancelled', apologize: 'apologise', realize: 'realise', organize: 'organise', recognize: 'recognise', program: 'programme', license: 'licence', cozy: 'cosy', offense: 'offence', candor: 'candour', savor: 'savour', epitomize: 'epitomise', defense: 'defence', theaters: 'theatres', colors: 'colours', neighbors: 'neighbours', neighborhood: 'neighbourhood', humor: 'humour', rumor: 'rumour', memorize: 'memorise', labor: 'labour', behavior: 'behaviour', honor: 'honour', gray: 'grey', practicing: 'practising', learned: 'learnt', burned: 'burnt', dreamed: 'dreamt' };
 /** Same text for „I'm“ and „I am“, British and American spelling, with or without punctuation. */
 export function norm(s) {
   return plain(s).toLowerCase().replace(/[’‘`´]/g, "'")
@@ -118,7 +189,7 @@ export function checkAnswer(typed, answer) {
   return 'miss';
 }
 /** Other correct answers for a gap and for a card. Looked up live, because a card keeps the text of the day it was made. */
-export const alsoGap = (sentence, gap) => AUCH.satz[`${sentence}|${gap}`] ?? [];
+export const alsoGap = (sentence, gap) => AUCH.satz[`${sentence}|${gap}`.replace(/'/g, '’')] ?? [];
 export const alsoCard = (c) => (c.dir === 'de-en' ? AUCH.wort[c.id.slice(2, -2)] ?? [] : []);
 /** Like checkAnswer, plus 'also' = a different answer that is right too. */
 export function checkWithAlso(typed, answer, also = []) {

@@ -1,0 +1,492 @@
+{
+ "nr": 102,
+ "level": "A1",
+ "name": "Mein Tag",
+ "en": "Packing for the trip",
+ "cando": "Du erzählst, was du jeden Tag machst, nennst Uhrzeiten und kaufst etwas ein.",
+ "dialog": {
+  "title": "Im Laden an der Ecke",
+  "lines": [
+   {
+    "who": "Seller",
+    "en": "Hello! Can I help you?",
+    "de": "Hallo! Kann ich Ihnen helfen?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, please. I need some bread and milk.",
+    "de": "Ja, bitte. Ich brauche etwas Brot und Milch."
+   },
+   {
+    "who": "Seller",
+    "en": "The bread is here and the milk is over there.",
+    "de": "Das Brot ist hier, und die Milch ist dort drüben."
+   },
+   {
+    "who": "You",
+    "en": "Thank you. How much is the cheese?",
+    "de": "Danke. Was kostet der Käse?"
+   },
+   {
+    "who": "Seller",
+    "en": "It is three pounds. Do you want some?",
+    "de": "Er kostet drei Pfund. Möchten Sie welchen?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, a small piece, please.",
+    "de": "Ja, ein kleines Stück, bitte."
+   },
+   {
+    "who": "Seller",
+    "en": "Anything else?",
+    "de": "Sonst noch etwas?"
+   },
+   {
+    "who": "You",
+    "en": "No, that is all. When do you close?",
+    "de": "Nein, das ist alles. Wann schließen Sie?"
+   },
+   {
+    "who": "Seller",
+    "en": "We close at eight in the evening.",
+    "de": "Wir schließen um acht Uhr abends."
+   },
+   {
+    "who": "You",
+    "en": "Good. I come here every day after work.",
+    "de": "Gut. Ich komme jeden Tag nach der Arbeit her."
+   }
+  ],
+  "glossary": {
+   "need": "brauchen",
+   "some": "etwas, einige",
+   "bread": "Brot",
+   "milk": "Milch",
+   "over there": "dort drüben",
+   "cheese": "Käse",
+   "piece": "Stück",
+   "close": "schließen",
+   "evening": "Abend",
+   "every day": "jeden Tag"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "bread",
+    "de": "Brot",
+    "ex": "I buy fresh bread every day.",
+    "exDe": "Ich kaufe jeden Tag frisches Brot.",
+    "gap": "bread"
+   },
+   {
+    "en": "milk",
+    "de": "Milch",
+    "ex": "Do you want milk in your tea?",
+    "exDe": "Möchten Sie Milch in Ihren Tee?",
+    "gap": "milk"
+   },
+   {
+    "en": "cheese",
+    "de": "Käse",
+    "ex": "This cheese is very good.",
+    "exDe": "Dieser Käse ist sehr gut.",
+    "gap": "cheese"
+   },
+   {
+    "en": "to need",
+    "de": "brauchen",
+    "ex": "I need a new bag.",
+    "exDe": "Ich brauche eine neue Tasche.",
+    "gap": "need"
+   },
+   {
+    "en": "to close",
+    "de": "schließen",
+    "ex": "The shop closes at six.",
+    "exDe": "Der Laden schließt um sechs.",
+    "gap": "closes"
+   },
+   {
+    "en": "piece",
+    "de": "Stück",
+    "ex": "A piece of cake, please.",
+    "exDe": "Ein Stück Kuchen, bitte.",
+    "gap": "piece"
+   }
+  ],
+  [
+   {
+    "en": "to get up",
+    "de": "aufstehen",
+    "ex": "I get up at half past six.",
+    "exDe": "Ich stehe um halb sieben auf.",
+    "gap": "get up"
+   },
+   {
+    "en": "breakfast",
+    "de": "Frühstück",
+    "ex": "We have breakfast at seven.",
+    "exDe": "Wir frühstücken um sieben.",
+    "gap": "breakfast"
+   },
+   {
+    "en": "to cook",
+    "de": "kochen",
+    "ex": "My son cooks on Sundays.",
+    "exDe": "Mein Sohn kocht sonntags.",
+    "gap": "cooks"
+   },
+   {
+    "en": "evening",
+    "de": "Abend",
+    "ex": "In the evening I read a book.",
+    "exDe": "Am Abend lese ich ein Buch.",
+    "gap": "evening"
+   },
+   {
+    "en": "to sleep",
+    "de": "schlafen",
+    "ex": "The baby sleeps all night.",
+    "exDe": "Das Baby schläft die ganze Nacht.",
+    "gap": "sleeps"
+   },
+   {
+    "en": "always",
+    "de": "immer",
+    "ex": "She always drinks green tea.",
+    "exDe": "Sie trinkt immer grünen Tee.",
+    "gap": "always"
+   }
+  ],
+  [
+   {
+    "en": "never",
+    "de": "nie",
+    "ex": "He never eats meat.",
+    "exDe": "Er isst nie Fleisch.",
+    "gap": "never"
+   },
+   {
+    "en": "early",
+    "de": "früh",
+    "ex": "I start work early.",
+    "exDe": "Ich fange früh mit der Arbeit an.",
+    "gap": "early"
+   },
+   {
+    "en": "late",
+    "de": "spät",
+    "ex": "It is late. Good night!",
+    "exDe": "Es ist spät. Gute Nacht!",
+    "gap": "late"
+   },
+   {
+    "en": "money",
+    "de": "Geld",
+    "ex": "I have no money with me.",
+    "exDe": "Ich habe kein Geld dabei.",
+    "gap": "money"
+   },
+   {
+    "en": "expensive",
+    "de": "teuer",
+    "ex": "This hotel is too expensive.",
+    "exDe": "Dieses Hotel ist zu teuer.",
+    "gap": "expensive"
+   },
+   {
+    "en": "to buy",
+    "de": "kaufen",
+    "ex": "I want to buy a map.",
+    "exDe": "Ich möchte eine Karte kaufen.",
+    "gap": "buy"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "water",
+   "de": "Wasser",
+   "ex": "A glass of water, please.",
+   "exDe": "Ein Glas Wasser, bitte.",
+   "gap": "water"
+  },
+  {
+   "en": "apple",
+   "de": "Apfel",
+   "ex": "This apple is sweet.",
+   "exDe": "Dieser Apfel ist süß.",
+   "gap": "apple"
+  },
+  {
+   "en": "egg",
+   "de": "Ei",
+   "ex": "I eat an egg every Sunday.",
+   "exDe": "Ich esse jeden Sonntag ein Ei.",
+   "gap": "egg"
+  },
+  {
+   "en": "butter",
+   "de": "Butter",
+   "ex": "Is there any butter?",
+   "exDe": "Gibt es Butter?",
+   "gap": "butter"
+  },
+  {
+   "en": "vegetables",
+   "de": "Gemüse",
+   "ex": "He never eats vegetables.",
+   "exDe": "Er isst nie Gemüse.",
+   "gap": "vegetables"
+  },
+  {
+   "en": "fruit",
+   "de": "Obst",
+   "ex": "We buy fruit at the market.",
+   "exDe": "Wir kaufen Obst auf dem Markt.",
+   "gap": "fruit"
+  },
+  {
+   "en": "lunch",
+   "de": "Mittagessen",
+   "ex": "Lunch is at one o’clock.",
+   "exDe": "Mittagessen gibt es um ein Uhr.",
+   "gap": "Lunch"
+  },
+  {
+   "en": "dinner",
+   "de": "Abendessen",
+   "ex": "What is for dinner?",
+   "exDe": "Was gibt es zum Abendessen?",
+   "gap": "dinner"
+  },
+  {
+   "en": "kitchen",
+   "de": "Küche",
+   "ex": "The kitchen is very small.",
+   "exDe": "Die Küche ist sehr klein.",
+   "gap": "kitchen"
+  },
+  {
+   "en": "table",
+   "de": "Tisch",
+   "ex": "The keys are on the table.",
+   "exDe": "Die Schlüssel liegen auf dem Tisch.",
+   "gap": "table"
+  },
+  {
+   "en": "door",
+   "de": "Tür",
+   "ex": "Please close the door.",
+   "exDe": "Bitte schließen Sie die Tür.",
+   "gap": "door"
+  },
+  {
+   "en": "window",
+   "de": "Fenster",
+   "ex": "Open the window, please.",
+   "exDe": "Öffnen Sie bitte das Fenster.",
+   "gap": "window"
+  },
+  {
+   "en": "morning",
+   "de": "Morgen",
+   "ex": "I drink coffee in the morning.",
+   "exDe": "Am Morgen trinke ich Kaffee.",
+   "gap": "morning"
+  },
+  {
+   "en": "week",
+   "de": "Woche",
+   "ex": "There are seven days in a week.",
+   "exDe": "Eine Woche hat sieben Tage.",
+   "gap": "week"
+  },
+  {
+   "en": "cheap",
+   "de": "billig, günstig",
+   "ex": "This shop is cheap.",
+   "exDe": "Dieser Laden ist billig.",
+   "gap": "cheap"
+  },
+  {
+   "en": "to pay",
+   "de": "bezahlen",
+   "ex": "Can I pay by card?",
+   "exDe": "Kann ich mit Karte bezahlen?",
+   "gap": "pay"
+  },
+  {
+   "en": "to eat",
+   "de": "essen",
+   "ex": "We eat at seven.",
+   "exDe": "Wir essen um sieben.",
+   "gap": "eat"
+  },
+  {
+   "en": "to drink",
+   "de": "trinken",
+   "ex": "I drink a lot of water.",
+   "exDe": "Ich trinke viel Wasser.",
+   "gap": "drink"
+  },
+  {
+   "en": "tired",
+   "de": "müde",
+   "ex": "I am tired today.",
+   "exDe": "Ich bin heute müde.",
+   "gap": "tired"
+  },
+  {
+   "en": "often",
+   "de": "oft",
+   "ex": "She often works at home.",
+   "exDe": "Sie arbeitet oft zu Hause.",
+   "gap": "often"
+  }
+ ],
+ "cloze": {
+  "title": "Im Laden an der Ecke",
+  "gaps": [
+   [
+    1,
+    "need"
+   ],
+   [
+    2,
+    "milk"
+   ],
+   [
+    3,
+    "cheese"
+   ],
+   [
+    5,
+    "piece"
+   ],
+   [
+    7,
+    "close"
+   ],
+   [
+    8,
+    "evening"
+   ],
+   [
+    9,
+    "every"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "The shop ___ at nine.",
+   "options": [
+    "opens",
+    "open"
+   ],
+   "answer": "opens",
+   "de": "Der Laden öffnet um neun."
+  },
+  {
+   "en": "How ___ is the bread?",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": "much",
+   "de": "Was kostet das Brot?"
+  },
+  {
+   "en": "I ___ up at seven o’clock.",
+   "options": [
+    "get",
+    "go"
+   ],
+   "answer": "get",
+   "de": "Ich stehe um sieben Uhr auf."
+  },
+  {
+   "en": "He ___ eats meat. He doesn’t like it.",
+   "options": [
+    "never",
+    "always"
+   ],
+   "answer": "never",
+   "de": "Er isst nie Fleisch. Er mag es nicht."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  9
+ ],
+ "talk": {
+  "de": "Erzähl von deinem Tag: aufstehen, arbeiten, essen, schlafen.",
+  "en": "Talk about your day: getting up, work, meals and sleep."
+ },
+ "speak": {
+  "situation": "Du bist in einem kleinen Laden, kaufst ein und plauderst kurz über deinen Tag.",
+  "situationEn": "You work in a small shop. I want to buy food. Ask me what I need, tell me the prices and ask about my day.",
+  "turns": [
+   {
+    "q": "Hello! What do you need today?",
+    "qDe": "Hallo! Was brauchen Sie heute?",
+    "hint": "Zwei Dinge nennen",
+    "model": "I need some bread and some cheese, please."
+   },
+   {
+    "q": "How much cheese do you want?",
+    "qDe": "Wie viel Käse möchten Sie?",
+    "hint": "Eine Menge sagen",
+    "model": "A small piece, please."
+   },
+   {
+    "q": "That is six pounds, please.",
+    "qDe": "Das macht sechs Pfund, bitte.",
+    "hint": "Bezahlen",
+    "model": "Here you are. Thank you."
+   },
+   {
+    "q": "When do you get up in the morning?",
+    "qDe": "Wann stehen Sie morgens auf?",
+    "hint": "Uhrzeit nennen",
+    "model": "I get up at half past six."
+   },
+   {
+    "q": "What do you do in the evening?",
+    "qDe": "Was machen Sie am Abend?",
+    "hint": "Einen Satz sagen",
+    "model": "In the evening I cook and watch TV."
+   }
+  ],
+  "check": [
+   "Ich konnte sagen, was ich brauche.",
+   "Ich konnte nach dem Preis fragen.",
+   "Ich konnte Uhrzeiten nennen.",
+   "Ich konnte von meinem Tag erzählen.",
+   "Ich konnte mich verabschieden."
+  ]
+ },
+ "postcard": {
+  "place": "Hamburg",
+  "en": "You are ready! Your bag is packed and the ferry leaves tomorrow. Don’t forget your umbrella. Emma",
+  "de": "Du bist bereit! Deine Tasche ist gepackt, und die Fähre fährt morgen. Vergiss deinen Schirm nicht. Emma",
+  "words": [
+   {
+    "en": "ready",
+    "de": "bereit"
+   },
+   {
+    "en": "ferry",
+    "de": "Fähre"
+   },
+   {
+    "en": "umbrella",
+    "de": "Regenschirm"
+   }
+  ]
+ }
+}

@@ -2,7 +2,7 @@
 // Retrieval before reveal (P1: R28, R55).
 import { S, save, recordReview, block } from './store.js';
 import { schedule, formatInterval, MIN } from './scheduler.js';
-import { vocabDue as dueCards, vocabNew as newToday, addExtras, isLearning, checkWithAlso, alsoCard } from './cards.js';
+import { vocabDue as dueCards, vocabNew as newToday, addExtras, isLearning, checkWithAlso, alsoCard, setStatus } from './cards.js';
 import { markChanged } from './sync.js';
 import { audioUrl, play, stop } from './audio.js';
 import { esc, focusTop } from './ui.js';
@@ -13,16 +13,18 @@ let ses = null;
 let waitTimer = null;
 let tick = null;
 
-export function startRecall(minutes) {
-  addExtras();
-  const queue = [...dueCards(), ...newToday()].map((c) => c.id);
-  ses = { minutes, start: Date.now(), queue, learning: [], current: null, revealed: false, typed: '', verdict: null, done: 0, ratings: { 1: 0, 2: 0, 3: 0, 4: 0 }, ended: false };
+/** free = { ids, title, back }: a deck from „Wörter“, no time limit, does not count as the block of the day. */
+export function startRecall(minutes, free = null) {
+  if (!free) addExtras();
+  const queue = free ? [...free.ids] : [...dueCards(), ...newToday()].map((c) => c.id);
+  ses = { minutes, free, total: queue.length, start: Date.now(), queue, learning: [], current: null, revealed: false, typed: '', verdict: null, done: 0, ratings: { 1: 0, 2: 0, 3: 0, 4: 0 }, ended: false };
   if (location.hash === '#/abrufen') window.dispatchEvent(new HashChangeEvent('hashchange'));
   else location.hash = '#/abrufen';
 }
 
 const elapsed = () => Date.now() - ses.start;
-const timeUp = () => elapsed() >= ses.minutes * MIN;
+const timeUp = () => !ses.free && elapsed() >= ses.minutes * MIN;
+const home = () => ses.free?.back ?? '#/';
 
 function nextCard() {
   const now = Date.now();
@@ -53,7 +55,7 @@ export function renderRecall(root) {
       ses.verdict = null;
       if (!ses.current) {
         const w = nextWaiting();
-        if (w && w.due - Date.now() < ses.minutes * MIN - elapsed()) return renderWait(root, w);
+        if (w && !ses.free && w.due - Date.now() < ses.minutes * MIN - elapsed()) return renderWait(root, w);
         ses.ended = true;
       }
     }
@@ -63,6 +65,11 @@ export function renderRecall(root) {
 }
 
 function header() {
+  if (ses.free) {
+    const open = ses.queue.length;
+    return `<header class="bar"><a class="back" href="${home()}" aria-label="Zurück">‹</a><div class="bar-title">${esc(ses.free.title)}</div><div class="bar-meta">noch ${open}</div></header>
+      <div class="progress"><span style="width:${ses.total ? ((ses.total - open) / ses.total) * 100 : 0}%"></span></div>`;
+  }
   const pct = Math.min(100, (elapsed() / (ses.minutes * MIN)) * 100);
   const left = Math.max(0, Math.ceil((ses.minutes * MIN - elapsed()) / MIN));
   return `
@@ -101,6 +108,7 @@ function renderCard(root) {
           <input id="typed" class="input" ${enFront ? 'lang="de"' : 'lang="en"'} placeholder="${enFront ? 'Bedeutung auf Deutsch' : 'Auf Englisch'}" value="${esc(ses.typed)}" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" />
           <button class="btn primary" type="submit">Aufdecken</button>
           <button class="btn ghost" type="button" id="skip">Weiß ich nicht</button>
+          ${c.state === 'new' ? '<button class="btn ghost" type="button" id="known">Kenne ich schon</button>' : ''}
           <p class="small">Du kannst die Antwort auch laut sagen und dann aufdecken.</p>
         </form>`}
     </main>`;
@@ -119,6 +127,11 @@ function renderCard(root) {
     };
     root.querySelector('#ans').addEventListener('submit', (e) => (e.preventDefault(), reveal(inp.value)));
     root.querySelector('#skip').addEventListener('click', () => reveal(''));
+    root.querySelector('#known')?.addEventListener('click', () => {
+      setStatus(c, 'bekannt');
+      ses.current = null;
+      renderRecall(root);
+    });
   } else {
     root.querySelectorAll('[data-rate]').forEach((b) => b.addEventListener('click', () => rate(Number(b.dataset.rate), root)));
     root.querySelector('#again')?.addEventListener('click', () => play(url));
@@ -191,24 +204,24 @@ function renderWait(root, w) {
 function renderSummary(root) {
   const b = block(todayKey(), 'recall');
   const mins = Math.max(1, Math.round(elapsed() / MIN));
-  if (!ses.saved) {
+  if (!ses.saved && !ses.free) {
     b.minutes += mins;
     if (b.minutes >= 5 || !dueCards().length) (b.done = true), commitDay();
     ses.saved = true;
     save();
   }
-  const left = dueCards().length;
+  const left = ses.free ? 0 : dueCards().length;
   const rt = ses.ratings;
   root.innerHTML = `
-    <header class="bar"><a class="back" href="#/" aria-label="Zurück">‹</a><div class="bar-title">Abrufen</div><div class="bar-meta"></div></header>
+    <header class="bar"><a class="back" href="${home()}" aria-label="Zurück">‹</a><div class="bar-title">${esc(ses.free?.title ?? 'Abrufen')}</div><div class="bar-meta"></div></header>
     <main class="recall center">
-      ${b.done ? '<div class="owl-slot"></div>' : '<div class="stamp">…</div>'}
+      ${b.done || ses.free ? '<div class="owl-slot"></div>' : '<div class="stamp">…</div>'}
       <p class="big">${ses.done} Karten in ${mins} Min</p>
       <p class="small">Schlecht ${rt[1]} · Geht so ${rt[2]} · Gut ${rt[3]} · Sehr gut ${rt[4]}</p>
-      <p class="small">${left ? `Noch ${left} fällig. Die laufen nicht weg.` : 'Alles Fällige ist erledigt.'}</p>
+      <p class="small">${ses.free ? 'Was noch wackelt, kommt beim nächsten Abrufen wieder.' : left ? `Noch ${left} fällig. Die laufen nicht weg.` : 'Alles Fällige ist erledigt.'}</p>
       <div class="row">
         ${left ? `<button class="btn ghost" id="more">Noch 5 Minuten</button>` : ''}
-        <a class="btn primary" href="#/">Zurück zu Heute</a>
+        <a class="btn primary" href="${home()}">${ses.free ? 'Zurück zum Stapel' : 'Zurück zu Heute'}</a>
       </div>
     </main>`;
   root.querySelector('#more')?.addEventListener('click', () => startRecall(5));

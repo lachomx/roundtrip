@@ -1,6 +1,14 @@
 {
  "etappen": [
   {
+   "nr": 101,
+   "file": "etappen/101.json"
+  },
+  {
+   "nr": 102,
+   "file": "etappen/102.json"
+  },
+  {
    "nr": 1,
    "file": "etappen/01.json"
   },
@@ -47,68 +55,212 @@
   {
    "nr": 12,
    "file": "etappen/12.json"
+  },
+  {
+   "nr": 13,
+   "file": "etappen/13.json"
+  },
+  {
+   "nr": 14,
+   "file": "etappen/14.json"
+  },
+  {
+   "nr": 15,
+   "file": "etappen/15.json"
+  },
+  {
+   "nr": 16,
+   "file": "etappen/16.json"
+  },
+  {
+   "nr": 17,
+   "file": "etappen/17.json"
+  },
+  {
+   "nr": 18,
+   "file": "etappen/18.json"
+  },
+  {
+   "nr": 19,
+   "file": "etappen/19.json"
+  },
+  {
+   "nr": 20,
+   "file": "etappen/20.json"
+  },
+  {
+   "nr": 21,
+   "file": "etappen/21.json"
+  },
+  {
+   "nr": 22,
+   "file": "etappen/22.json"
+  },
+  {
+   "nr": 23,
+   "file": "etappen/23.json"
+  },
+  {
+   "nr": 24,
+   "file": "etappen/24.json"
   }
  ],
  "route": [
   {
+   "nr": 101,
+   "name": "Erste Worte",
+   "en": "Your suitcase at home",
+   "level": "A1"
+  },
+  {
+   "nr": 102,
+   "name": "Mein Tag",
+   "en": "Packing for the trip",
+   "level": "A1"
+  },
+  {
    "nr": 1,
    "name": "Menschen kennenlernen",
-   "en": "Ferry to Dover"
+   "en": "Ferry to Dover",
+   "level": "A2"
   },
   {
    "nr": 2,
    "name": "Mit Bus und Bahn",
-   "en": "London, St Pancras"
+   "en": "London, King’s Cross",
+   "level": "A2"
   },
   {
    "nr": 3,
    "name": "Im Hotel",
-   "en": "London, Bloomsbury"
+   "en": "London, Bloomsbury",
+   "level": "A2"
   },
   {
    "nr": 4,
    "name": "Essen gehen",
-   "en": "Cambridge"
+   "en": "Cambridge",
+   "level": "A2"
   },
   {
    "nr": 5,
    "name": "Den Weg finden",
-   "en": "York"
+   "en": "York",
+   "level": "B1"
   },
   {
    "nr": 6,
    "name": "Einkaufen und umtauschen",
-   "en": "Newcastle"
+   "en": "Newcastle",
+   "level": "B1"
   },
   {
    "nr": 7,
    "name": "Beim Arzt und in der Apotheke",
-   "en": "Edinburgh"
+   "en": "Edinburgh",
+   "level": "B1"
   },
   {
    "nr": 8,
    "name": "Arbeit und Lebenslauf",
-   "en": "Glasgow"
+   "en": "Glasgow",
+   "level": "B1"
   },
   {
    "nr": 9,
    "name": "Wetter, Natur und Freizeit",
-   "en": "Scottish Highlands"
+   "en": "Scottish Highlands",
+   "level": "B1"
   },
   {
    "nr": 10,
    "name": "Meinungen und Nachrichten",
-   "en": "Belfast"
+   "en": "Belfast",
+   "level": "B1"
   },
   {
    "nr": 11,
    "name": "Wenn etwas schiefgeht",
-   "en": "Galway"
+   "en": "Galway",
+   "level": "B1"
   },
   {
    "nr": 12,
    "name": "Geschichten erzählen und Abschied",
-   "en": "Dublin"
+   "en": "Dublin",
+   "level": "B1"
+  },
+  {
+   "nr": 13,
+   "name": "Alte Freunde und Neuigkeiten",
+   "en": "Cardiff",
+   "level": "B1+"
+  },
+  {
+   "nr": 14,
+   "name": "Gesundheit und gute Gewohnheiten",
+   "en": "Bath",
+   "level": "B1+"
+  },
+  {
+   "nr": 15,
+   "name": "Ein Haus am Meer",
+   "en": "St Ives, Cornwall",
+   "level": "B1+"
+  },
+  {
+   "nr": 16,
+   "name": "Diskutieren und überzeugen",
+   "en": "Bristol",
+   "level": "B2"
+  },
+  {
+   "nr": 17,
+   "name": "Lernen und Wissen",
+   "en": "Oxford",
+   "level": "B2"
+  },
+  {
+   "nr": 18,
+   "name": "Bücher, Filme, Theater",
+   "en": "Stratford-upon-Avon",
+   "level": "B2"
+  },
+  {
+   "nr": 19,
+   "name": "Nachrichten und Gesellschaft",
+   "en": "Liverpool",
+   "level": "B2"
+  },
+  {
+   "nr": 20,
+   "name": "Heikle Gespräche",
+   "en": "Manchester",
+   "level": "C1"
+  },
+  {
+   "nr": 21,
+   "name": "Natur und Verantwortung",
+   "en": "The Lake District",
+   "level": "C1"
+  },
+  {
+   "nr": 22,
+   "name": "Erinnern und erzählen",
+   "en": "Isle of Skye",
+   "level": "C1"
+  },
+  {
+   "nr": 23,
+   "name": "Humor und Zwischentöne",
+   "en": "Hay-on-Wye",
+   "level": "C1"
+  },
+  {
+   "nr": 24,
+   "name": "Die Rede",
+   "en": "London, South Bank",
+   "level": "C2"
   }
  ]
 }

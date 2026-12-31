@@ -1,0 +1,496 @@
+{
+ "nr": 14,
+ "level": "B1+",
+ "name": "Gesundheit und gute Gewohnheiten",
+ "en": "Bath",
+ "cando": "Du sprichst über Gewohnheiten, gibst Ratschläge und erklärst, was dir guttut.",
+ "dialog": {
+  "title": "Nach dem Thermalbad",
+  "lines": [
+   {
+    "who": "Sophie",
+    "en": "I feel like a new person. Don’t you?",
+    "de": "Ich fühle mich wie neugeboren. Du nicht?"
+   },
+   {
+    "who": "You",
+    "en": "Absolutely. I had been feeling stressed for weeks before we came.",
+    "de": "Absolut. Ich hatte mich wochenlang gestresst gefühlt, bevor wir hergekommen sind."
+   },
+   {
+    "who": "Sophie",
+    "en": "You ought to do this more often, you know.",
+    "de": "Weißt du, du solltest das öfter machen."
+   },
+   {
+    "who": "You",
+    "en": "I wish I could. I keep telling myself to cut down on work.",
+    "de": "Ich wünschte, ich könnte. Ich sage mir ständig, dass ich weniger arbeiten sollte."
+   },
+   {
+    "who": "Sophie",
+    "en": "What’s stopping you?",
+    "de": "Was hält dich davon ab?"
+   },
+   {
+    "who": "You",
+    "en": "I suppose I find it hard to say no. And then I can’t switch off at night.",
+    "de": "Ich glaube, es fällt mir schwer, nein zu sagen. Und dann kann ich nachts nicht abschalten."
+   },
+   {
+    "who": "Sophie",
+    "en": "Have you tried going for a walk before bed? It works wonders for me.",
+    "de": "Hast du schon mal versucht, vor dem Schlafengehen spazieren zu gehen? Bei mir wirkt das Wunder."
+   },
+   {
+    "who": "You",
+    "en": "Not yet. I usually end up staring at my phone instead.",
+    "de": "Noch nicht. Stattdessen starre ich am Ende meistens auf mein Handy."
+   },
+   {
+    "who": "Sophie",
+    "en": "Well, there’s your problem. Leave it in the kitchen!",
+    "de": "Tja, da hast du dein Problem. Lass es in der Küche!"
+   },
+   {
+    "who": "You",
+    "en": "You’re probably right. I’ll give it a try tonight.",
+    "de": "Wahrscheinlich hast du recht. Ich probiere es heute Abend aus."
+   }
+  ],
+  "glossary": {
+   "ought to": "sollte",
+   "I wish": "ich wünschte",
+   "cut down on": "einschränken, weniger machen",
+   "stopping": "hält ab",
+   "suppose": "vermuten, glauben",
+   "switch off": "abschalten",
+   "works wonders": "wirkt Wunder",
+   "end up": "am Ende etwas tun",
+   "staring": "starren",
+   "give it a try": "es ausprobieren"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to cut down on",
+    "de": "einschränken, reduzieren",
+    "ex": "I’m trying to cut down on sugar.",
+    "exDe": "Ich versuche, weniger Zucker zu essen.",
+    "gap": "cut down on"
+   },
+   {
+    "en": "to end up",
+    "de": "am Ende etwas tun, landen",
+    "ex": "We ended up walking home.",
+    "exDe": "Am Ende sind wir nach Hause gelaufen.",
+    "gap": "ended up"
+   },
+   {
+    "en": "to stare at",
+    "de": "anstarren",
+    "ex": "Why are you staring at me?",
+    "exDe": "Warum starrst du mich an?",
+    "gap": "staring at"
+   },
+   {
+    "en": "stressed",
+    "de": "gestresst",
+    "ex": "He looks tired and stressed.",
+    "exDe": "Er sieht müde und gestresst aus.",
+    "gap": "stressed"
+   },
+   {
+    "en": "habit",
+    "de": "Gewohnheit",
+    "ex": "It’s hard to break a habit.",
+    "exDe": "Es ist schwer, eine Gewohnheit abzulegen.",
+    "gap": "habit"
+   },
+   {
+    "en": "to suppose",
+    "de": "annehmen, vermuten",
+    "ex": "I suppose you’re right.",
+    "exDe": "Ich nehme an, du hast recht.",
+    "gap": "suppose"
+   }
+  ],
+  [
+   {
+    "en": "to work out",
+    "de": "trainieren, Sport machen",
+    "ex": "She works out three times a week.",
+    "exDe": "Sie trainiert dreimal die Woche.",
+    "gap": "works out"
+   },
+   {
+    "en": "to put on weight",
+    "de": "zunehmen",
+    "ex": "I put on weight over Christmas.",
+    "exDe": "Über Weihnachten habe ich zugenommen.",
+    "gap": "put on weight"
+   },
+   {
+    "en": "to lose weight",
+    "de": "abnehmen",
+    "ex": "The doctor told him to lose weight.",
+    "exDe": "Der Arzt sagte ihm, er solle abnehmen.",
+    "gap": "lose weight"
+   },
+   {
+    "en": "well-being",
+    "de": "Wohlbefinden",
+    "ex": "Sleep is important for your well-being.",
+    "exDe": "Schlaf ist wichtig für dein Wohlbefinden.",
+    "gap": "well-being"
+   },
+   {
+    "en": "to stick to",
+    "de": "sich halten an, dabeibleiben",
+    "ex": "I never stick to my plans.",
+    "exDe": "Ich halte mich nie an meine Pläne.",
+    "gap": "stick to"
+   },
+   {
+    "en": "willpower",
+    "de": "Willenskraft",
+    "ex": "It takes a lot of willpower.",
+    "exDe": "Dafür braucht man viel Willenskraft.",
+    "gap": "willpower"
+   }
+  ],
+  [
+   {
+    "en": "balanced",
+    "de": "ausgewogen",
+    "ex": "Try to eat a balanced diet.",
+    "exDe": "Versuch, dich ausgewogen zu ernähren.",
+    "gap": "balanced"
+   },
+   {
+    "en": "to get over",
+    "de": "hinwegkommen über, überstehen",
+    "ex": "It took me weeks to get over it.",
+    "exDe": "Ich habe Wochen gebraucht, um darüber hinwegzukommen.",
+    "gap": "get over"
+   },
+   {
+    "en": "to come down with",
+    "de": "krank werden, sich einfangen",
+    "ex": "I think I’m coming down with something.",
+    "exDe": "Ich glaube, ich werde krank.",
+    "gap": "coming down with"
+   },
+   {
+    "en": "check-up",
+    "de": "Vorsorgeuntersuchung",
+    "ex": "I go for a check-up every year.",
+    "exDe": "Ich gehe jedes Jahr zur Vorsorgeuntersuchung.",
+    "gap": "check-up"
+   },
+   {
+    "en": "to be in good shape",
+    "de": "fit sein",
+    "ex": "She is in good shape for her age.",
+    "exDe": "Sie ist für ihr Alter gut in Form.",
+    "gap": "in good shape"
+   },
+   {
+    "en": "to wear out",
+    "de": "erschöpfen",
+    "ex": "The grandchildren wear me out.",
+    "exDe": "Die Enkelkinder schaffen mich.",
+    "gap": "wear me out"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "to take care of",
+   "de": "sich kümmern um",
+   "ex": "Who takes care of your mother?",
+   "exDe": "Wer kümmert sich um deine Mutter?",
+   "gap": "takes care of"
+  },
+  {
+   "en": "to skip",
+   "de": "auslassen",
+   "ex": "You shouldn’t skip breakfast.",
+   "exDe": "Du solltest das Frühstück nicht auslassen.",
+   "gap": "skip"
+  },
+  {
+   "en": "lack of sleep",
+   "de": "Schlafmangel",
+   "ex": "Lack of sleep makes me grumpy.",
+   "exDe": "Schlafmangel macht mich mürrisch.",
+   "gap": "Lack of sleep"
+  },
+  {
+   "en": "to stretch",
+   "de": "sich dehnen, strecken",
+   "ex": "Stretch for five minutes every morning.",
+   "exDe": "Dehne dich jeden Morgen fünf Minuten.",
+   "gap": "Stretch"
+  },
+  {
+   "en": "muscle",
+   "de": "Muskel",
+   "ex": "Every muscle in my body hurts.",
+   "exDe": "Mir tut jeder Muskel im Körper weh.",
+   "gap": "muscle"
+  },
+  {
+   "en": "back pain",
+   "de": "Rückenschmerzen",
+   "ex": "Walking helps with back pain.",
+   "exDe": "Gehen hilft gegen Rückenschmerzen.",
+   "gap": "back pain"
+  },
+  {
+   "en": "to calm down",
+   "de": "sich beruhigen",
+   "ex": "Calm down and breathe slowly.",
+   "exDe": "Beruhige dich und atme langsam.",
+   "gap": "Calm down"
+  },
+  {
+   "en": "anxious",
+   "de": "ängstlich, beunruhigt",
+   "ex": "I feel anxious before every flight.",
+   "exDe": "Vor jedem Flug bin ich unruhig.",
+   "gap": "anxious"
+  },
+  {
+   "en": "to give in",
+   "de": "nachgeben",
+   "ex": "I gave in and ate the cake.",
+   "exDe": "Ich gab nach und aß den Kuchen.",
+   "gap": "gave in"
+  },
+  {
+   "en": "treatment",
+   "de": "Behandlung",
+   "ex": "The treatment takes about an hour.",
+   "exDe": "Die Behandlung dauert etwa eine Stunde.",
+   "gap": "treatment"
+  },
+  {
+   "en": "to do without",
+   "de": "verzichten auf, ohne auskommen",
+   "ex": "I can’t do without coffee.",
+   "exDe": "Ich kann auf Kaffee nicht verzichten.",
+   "gap": "do without"
+  },
+  {
+   "en": "moderate",
+   "de": "mäßig, gemäßigt",
+   "ex": "Moderate exercise is enough.",
+   "exDe": "Mäßige Bewegung reicht aus.",
+   "gap": "Moderate"
+  },
+  {
+   "en": "to boost",
+   "de": "stärken, steigern",
+   "ex": "Fresh air boosts your mood.",
+   "exDe": "Frische Luft hebt die Stimmung.",
+   "gap": "boosts"
+  },
+  {
+   "en": "to be on a diet",
+   "de": "Diät halten",
+   "ex": "She is on a diet again.",
+   "exDe": "Sie macht schon wieder Diät.",
+   "gap": "is on a diet"
+  },
+  {
+   "en": "craving",
+   "de": "Heißhunger",
+   "ex": "I have a craving for chocolate.",
+   "exDe": "Ich habe Heißhunger auf Schokolade.",
+   "gap": "craving"
+  },
+  {
+   "en": "to nap",
+   "de": "ein Nickerchen machen",
+   "ex": "Grandpa naps after lunch.",
+   "exDe": "Opa macht nach dem Mittagessen ein Nickerchen.",
+   "gap": "naps"
+  },
+  {
+   "en": "to be addicted to",
+   "de": "süchtig sein nach",
+   "ex": "He is addicted to his phone.",
+   "exDe": "Er ist süchtig nach seinem Handy.",
+   "gap": "is addicted to"
+  },
+  {
+   "en": "to pull a muscle",
+   "de": "sich einen Muskel zerren",
+   "ex": "I pulled a muscle while skiing.",
+   "exDe": "Beim Skifahren habe ich mir einen Muskel gezerrt.",
+   "gap": "pulled a muscle"
+  },
+  {
+   "en": "to feel under the weather",
+   "de": "sich angeschlagen fühlen",
+   "ex": "I feel a bit under the weather.",
+   "exDe": "Ich fühle mich etwas angeschlagen.",
+   "gap": "feel a bit under the weather"
+  },
+  {
+   "en": "to look after oneself",
+   "de": "auf sich achten",
+   "ex": "Look after yourself, will you?",
+   "exDe": "Pass auf dich auf, ja?",
+   "gap": "Look after yourself"
+  }
+ ],
+ "cloze": {
+  "title": "Nach dem Thermalbad",
+  "gaps": [
+   [
+    1,
+    "stressed"
+   ],
+   [
+    2,
+    "ought"
+   ],
+   [
+    3,
+    "cut down"
+   ],
+   [
+    5,
+    "suppose"
+   ],
+   [
+    5,
+    "switch off"
+   ],
+   [
+    6,
+    "tried"
+   ],
+   [
+    7,
+    "end up"
+   ],
+   [
+    9,
+    "try"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I’m trying to cut ___ on coffee.",
+   "options": [
+    "down",
+    "off"
+   ],
+   "answer": "down",
+   "de": "Ich versuche, weniger Kaffee zu trinken."
+  },
+  {
+   "en": "We missed the bus and ended up ___ a taxi.",
+   "options": [
+    "taking",
+    "to take"
+   ],
+   "answer": "taking",
+   "de": "Wir verpassten den Bus und nahmen am Ende ein Taxi."
+  },
+  {
+   "en": "She made a plan and ___ to it.",
+   "options": [
+    "stuck",
+    "stayed"
+   ],
+   "answer": "stuck",
+   "de": "Sie machte einen Plan und hielt sich daran."
+  },
+  {
+   "en": "I can’t talk now. I’m coming ___ with a cold.",
+   "options": [
+    "down",
+    "over"
+   ],
+   "answer": "down",
+   "de": "Ich kann jetzt nicht reden. Ich bekomme gerade eine Erkältung."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  5
+ ],
+ "talk": {
+  "de": "Welche Gewohnheit tut dir gut, und welche würdest du gern ablegen?",
+  "en": "Which habit is good for you, and which one would you like to give up?"
+ },
+ "speak": {
+  "situation": "In einem Café in Bath sprichst du mit Sophie darüber, wie man gesund und gelassen bleibt.",
+  "situationEn": "You are Sophie, a friend. We have just been to the baths in Bath. Talk with me about stress, sleep and healthy habits, ask what works for me and give friendly advice.",
+  "turns": [
+   {
+    "q": "How have you been sleeping lately?",
+    "qDe": "Wie schläfst du in letzter Zeit?",
+    "hint": "Ehrlich antworten, mit have been + ing",
+    "model": "Not very well, to be honest. I’ve been waking up at four."
+   },
+   {
+    "q": "What do you do when you can’t switch off?",
+    "qDe": "Was machst du, wenn du nicht abschalten kannst?",
+    "hint": "Eine Gewohnheit nennen",
+    "model": "I usually read for a while, or I listen to the radio."
+   },
+   {
+    "q": "Is there anything you’d like to cut down on?",
+    "qDe": "Gibt es etwas, das du einschränken möchtest?",
+    "hint": "Wunsch und Schwierigkeit",
+    "model": "I’d like to cut down on sugar, but I never stick to it."
+   },
+   {
+    "q": "What would you advise me to do? I’m always tired.",
+    "qDe": "Was würdest du mir raten? Ich bin immer müde.",
+    "hint": "Einen Rat mit should oder try + ing",
+    "model": "You should have a check-up. And try going to bed earlier."
+   },
+   {
+    "q": "So, what’s your plan for next week?",
+    "qDe": "Und was nimmst du dir für nächste Woche vor?",
+    "hint": "Einen einfachen Vorsatz sagen",
+    "model": "I’m going to go for a walk every evening, even if it rains."
+   }
+  ],
+  "check": [
+   "Ich konnte über meine Gewohnheiten sprechen.",
+   "Ich konnte sagen, was mir schwerfällt.",
+   "Ich konnte einen Rat geben.",
+   "Ich konnte auf einen Rat reagieren.",
+   "Ich konnte einen Vorsatz formulieren."
+  ]
+ },
+ "postcard": {
+  "place": "Bath",
+  "en": "The Romans knew what they were doing: hot water, good company, no phones. Try it for one evening! Emma",
+  "de": "Die Römer wussten, was sie taten: heißes Wasser, gute Gesellschaft, keine Handys. Probier es einen Abend lang aus! Emma",
+  "words": [
+   {
+    "en": "Romans",
+    "de": "Römer"
+   },
+   {
+    "en": "company",
+    "de": "Gesellschaft"
+   },
+   {
+    "en": "to try",
+    "de": "ausprobieren"
+   }
+  ]
+ }
+}

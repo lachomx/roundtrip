@@ -1,79 +1,510 @@
 {
  "words": [
-  [
-   "early",
-   "weather",
-   "answer",
-   "remember",
-   "carry",
-   "enough",
-   "money",
-   "quiet"
-  ],
-  [
-   "borrow",
-   "invite",
-   "receipt",
-   "advice",
-   "neighbour",
-   "furniture",
-   "complain",
-   "improve"
-  ],
-  [
-   "reliable",
-   "delay",
-   "postpone",
-   "approve",
-   "rough",
-   "attempt",
-   "lack",
-   "purpose"
-  ],
-  [
-   "reluctant",
-   "vague",
-   "thorough",
-   "hesitate",
-   "burden",
-   "witness",
-   "temporary",
-   "rumour"
-  ],
-  [
-   "plausible",
-   "meticulous",
-   "obsolete",
-   "conceal",
-   "drought",
-   "negligible",
-   "tedious",
-   "shrewd"
-  ]
- ],
- "fake": [
-  "plindle",
-  "brenty",
-  "contrivial",
-  "mastle",
-  "dorrible",
-  "refumate",
-  "tasketry",
-  "overglance",
-  "nobbet",
-  "sarbling"
+  {
+   "level": "A1",
+   "en": "kitchen",
+   "ex": "We eat in the kitchen.",
+   "options": [
+    "Küche",
+    "Kirche",
+    "Kissen",
+    "Kuchen"
+   ],
+   "answer": "Küche"
+  },
+  {
+   "level": "A1",
+   "en": "tomorrow",
+   "ex": "See you tomorrow!",
+   "options": [
+    "morgen",
+    "gestern",
+    "heute Abend",
+    "am Morgen"
+   ],
+   "answer": "morgen"
+  },
+  {
+   "level": "A1",
+   "en": "cheap",
+   "ex": "This hotel is cheap.",
+   "options": [
+    "billig",
+    "sauber",
+    "teuer",
+    "klein"
+   ],
+   "answer": "billig"
+  },
+  {
+   "level": "A1",
+   "en": "to buy",
+   "ex": "I want to buy bread.",
+   "options": [
+    "kaufen",
+    "bringen",
+    "bauen",
+    "backen"
+   ],
+   "answer": "kaufen"
+  },
+  {
+   "level": "A1",
+   "en": "daughter",
+   "ex": "Their daughter is five.",
+   "options": [
+    "Tochter",
+    "Enkelin",
+    "Schwester",
+    "Tante"
+   ],
+   "answer": "Tochter"
+  },
+  {
+   "level": "A1",
+   "en": "hungry",
+   "ex": "Are you hungry?",
+   "options": [
+    "hungrig",
+    "müde",
+    "wütend",
+    "durstig"
+   ],
+   "answer": "hungrig"
+  },
+  {
+   "level": "A2",
+   "en": "to borrow",
+   "ex": "Can I borrow your pen?",
+   "options": [
+    "sich leihen",
+    "kaufen",
+    "behalten",
+    "verlieren"
+   ],
+   "answer": "sich leihen"
+  },
+  {
+   "level": "A2",
+   "en": "receipt",
+   "ex": "Keep the receipt, please.",
+   "options": [
+    "Kassenbon",
+    "Rezept",
+    "Geschenk",
+    "Wechselgeld"
+   ],
+   "answer": "Kassenbon"
+  },
+  {
+   "level": "A2",
+   "en": "weather",
+   "ex": "The weather was awful.",
+   "options": [
+    "Wetter",
+    "Weg",
+    "Essen",
+    "Verkehr"
+   ],
+   "answer": "Wetter"
+  },
+  {
+   "level": "A2",
+   "en": "to arrive",
+   "ex": "We arrived at six.",
+   "options": [
+    "ankommen",
+    "abfahren",
+    "aufstehen",
+    "anrufen"
+   ],
+   "answer": "ankommen"
+  },
+  {
+   "level": "A2",
+   "en": "quiet",
+   "ex": "It is a quiet street.",
+   "options": [
+    "ruhig",
+    "ziemlich",
+    "breit",
+    "gefährlich"
+   ],
+   "answer": "ruhig"
+  },
+  {
+   "level": "A2",
+   "en": "to forget",
+   "ex": "Don’t forget your keys.",
+   "options": [
+    "vergessen",
+    "verlieren",
+    "suchen",
+    "verzeihen"
+   ],
+   "answer": "vergessen"
+  },
+  {
+   "level": "B1",
+   "en": "to improve",
+   "ex": "She wants to improve her French.",
+   "options": [
+    "verbessern",
+    "beweisen",
+    "aufgeben",
+    "genießen"
+   ],
+   "answer": "verbessern"
+  },
+  {
+   "level": "B1",
+   "en": "advice",
+   "ex": "Thanks for your advice.",
+   "options": [
+    "Rat",
+    "Anzeige",
+    "Einladung",
+    "Vorteil"
+   ],
+   "answer": "Rat"
+  },
+  {
+   "level": "B1",
+   "en": "to avoid",
+   "ex": "I try to avoid busy roads.",
+   "options": [
+    "meiden",
+    "überqueren",
+    "ansehen",
+    "kennen"
+   ],
+   "answer": "meiden"
+  },
+  {
+   "level": "B1",
+   "en": "delay",
+   "ex": "There was a long delay.",
+   "options": [
+    "Verspätung",
+    "Schlange",
+    "Streit",
+    "Strecke"
+   ],
+   "answer": "Verspätung"
+  },
+  {
+   "level": "B1",
+   "en": "to complain",
+   "ex": "The guests complained about the food.",
+   "options": [
+    "sich beschweren",
+    "loben",
+    "sich erkundigen",
+    "bezahlen"
+   ],
+   "answer": "sich beschweren"
+  },
+  {
+   "level": "B1",
+   "en": "eventually",
+   "ex": "Eventually, we found the house.",
+   "options": [
+    "schließlich",
+    "eventuell",
+    "gelegentlich",
+    "sofort"
+   ],
+   "answer": "schließlich"
+  },
+  {
+   "level": "B2",
+   "en": "reluctant",
+   "ex": "He was reluctant to sign.",
+   "options": [
+    "widerwillig",
+    "bereit",
+    "erleichtert",
+    "verpflichtet"
+   ],
+   "answer": "widerwillig"
+  },
+  {
+   "level": "B2",
+   "en": "to postpone",
+   "ex": "They postponed the meeting.",
+   "options": [
+    "verschieben",
+    "absagen",
+    "leiten",
+    "vorbereiten"
+   ],
+   "answer": "verschieben"
+  },
+  {
+   "level": "B2",
+   "en": "thorough",
+   "ex": "She did a thorough check.",
+   "options": [
+    "gründlich",
+    "flüchtig",
+    "durchgehend",
+    "streng"
+   ],
+   "answer": "gründlich"
+  },
+  {
+   "level": "B2",
+   "en": "to assume",
+   "ex": "I assumed you knew.",
+   "options": [
+    "annehmen, vermuten",
+    "zusammenfassen",
+    "versichern",
+    "bestreiten"
+   ],
+   "answer": "annehmen, vermuten"
+  },
+  {
+   "level": "B2",
+   "en": "rumour",
+   "ex": "It is only a rumour.",
+   "options": [
+    "Gerücht",
+    "Geräusch",
+    "Scherz",
+    "Verdacht"
+   ],
+   "answer": "Gerücht"
+  },
+  {
+   "level": "B2",
+   "en": "to neglect",
+   "ex": "He neglected his garden.",
+   "options": [
+    "vernachlässigen",
+    "verkaufen",
+    "umgestalten",
+    "verteidigen"
+   ],
+   "answer": "vernachlässigen"
+  },
+  {
+   "level": "C1",
+   "en": "candid",
+   "ex": "He was candid about his mistakes.",
+   "options": [
+    "offen, ehrlich",
+    "verlegen",
+    "nachsichtig",
+    "ahnungslos"
+   ],
+   "answer": "offen, ehrlich"
+  },
+  {
+   "level": "C1",
+   "en": "to undermine",
+   "ex": "The article undermined his authority.",
+   "options": [
+    "untergraben",
+    "unterstreichen",
+    "unterstützen",
+    "untersuchen"
+   ],
+   "answer": "untergraben"
+  },
+  {
+   "level": "C1",
+   "en": "tedious",
+   "ex": "The work was tedious.",
+   "options": [
+    "ermüdend, langweilig",
+    "gefährlich",
+    "heikel",
+    "gut bezahlt"
+   ],
+   "answer": "ermüdend, langweilig"
+  },
+  {
+   "level": "C1",
+   "en": "scrutiny",
+   "ex": "The plan came under scrutiny.",
+   "options": [
+    "genaue Prüfung",
+    "Zeitdruck",
+    "Verschluss",
+    "Beschuss von Gegnern"
+   ],
+   "answer": "genaue Prüfung"
+  },
+  {
+   "level": "C1",
+   "en": "to alleviate",
+   "ex": "The tablets alleviate the pain.",
+   "options": [
+    "lindern",
+    "auslösen",
+    "verschlimmern",
+    "verlagern"
+   ],
+   "answer": "lindern"
+  },
+  {
+   "level": "C1",
+   "en": "meticulous",
+   "ex": "He keeps meticulous records.",
+   "options": [
+    "peinlich genau",
+    "lückenhaft",
+    "veraltet",
+    "geheim"
+   ],
+   "answer": "peinlich genau"
+  },
+  {
+   "level": "C2",
+   "en": "to exacerbate",
+   "ex": "The strike exacerbated the crisis.",
+   "options": [
+    "verschärfen",
+    "beenden",
+    "vorwegnehmen",
+    "verschleiern"
+   ],
+   "answer": "verschärfen"
+  },
+  {
+   "level": "C2",
+   "en": "ubiquitous",
+   "ex": "Phones have become ubiquitous.",
+   "options": [
+    "allgegenwärtig",
+    "unentbehrlich",
+    "überflüssig",
+    "erschwinglich"
+   ],
+   "answer": "allgegenwärtig"
+  },
+  {
+   "level": "C2",
+   "en": "to placate",
+   "ex": "He tried to placate the crowd.",
+   "options": [
+    "besänftigen",
+    "aufhetzen",
+    "zerstreuen",
+    "täuschen"
+   ],
+   "answer": "besänftigen"
+  },
+  {
+   "level": "C2",
+   "en": "reticent",
+   "ex": "She was reticent about her past.",
+   "options": [
+    "zurückhaltend, wortkarg",
+    "stolz",
+    "widersprüchlich",
+    "gleichgültig"
+   ],
+   "answer": "zurückhaltend, wortkarg"
+  },
+  {
+   "level": "C2",
+   "en": "spurious",
+   "ex": "The claim turned out to be spurious.",
+   "options": [
+    "falsch, unecht",
+    "berechtigt",
+    "harmlos",
+    "folgenreich"
+   ],
+   "answer": "falsch, unecht"
+  },
+  {
+   "level": "C2",
+   "en": "to equivocate",
+   "ex": "Stop equivocating and answer me.",
+   "options": [
+    "sich nicht festlegen, ausweichen",
+    "sich aufregen",
+    "gleichsetzen",
+    "flüstern"
+   ],
+   "answer": "sich nicht festlegen, ausweichen"
+  }
  ],
  "grammar": [
   {
-   "level": "A2",
-   "gid": "praesens",
-   "en": "She ___ in a hospital. She is a nurse.",
+   "level": "A1",
+   "gid": "be",
+   "en": "My parents ___ from Hamburg.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "answer": "are"
+  },
+  {
+   "level": "A1",
+   "gid": "simple-s",
+   "en": "My brother ___ in a bank.",
    "options": [
     "works",
-    "is work",
-    "work"
+    "work",
+    "working",
+    "is work"
    ],
    "answer": "works"
+  },
+  {
+   "level": "A1",
+   "gid": "dont",
+   "en": "I ___ coffee.",
+   "options": [
+    "don’t like",
+    "not like",
+    "like not",
+    "doesn’t like"
+   ],
+   "answer": "don’t like"
+  },
+  {
+   "level": "A1",
+   "gid": "there-is",
+   "en": "___ a park near here?",
+   "options": [
+    "Is there",
+    "Are there",
+    "Gives it",
+    "Has it"
+   ],
+   "answer": "Is there"
+  },
+  {
+   "level": "A1",
+   "gid": "besitz",
+   "en": "Anna is at home with ___ husband.",
+   "options": [
+    "her",
+    "his",
+    "she",
+    "him"
+   ],
+   "answer": "her"
+  },
+  {
+   "level": "A1",
+   "gid": "can",
+   "en": "___ you help me, please?",
+   "options": [
+    "Can",
+    "Are",
+    "Have",
+    "Do can"
+   ],
+   "answer": "Can"
   },
   {
    "level": "A2",
@@ -82,42 +513,34 @@
    "options": [
     "saw",
     "have seen",
-    "seen"
+    "seen",
+    "see"
    ],
    "answer": "saw"
   },
   {
    "level": "A2",
    "gid": "fragen",
-   "en": "Where ___ you go on holiday last year?",
+   "en": "Where ___ on holiday last year?",
    "options": [
-    "did",
-    "have",
-    "do"
+    "did you go",
+    "went you",
+    "have you gone",
+    "did you went"
    ],
-   "answer": "did"
-  },
-  {
-   "level": "A2",
-   "gid": "mengen",
-   "en": "How ___ sugar do you take in your tea?",
-   "options": [
-    "much",
-    "many",
-    "few"
-   ],
-   "answer": "much"
+   "answer": "did you go"
   },
   {
    "level": "A2",
    "gid": "vergleiche",
-   "en": "This coat is ___ than the blue one.",
+   "en": "This coat is ___ the blue one.",
    "options": [
-    "more expensive",
-    "expensiver",
-    "most expensive"
+    "more expensive than",
+    "expensiver than",
+    "more expensive as",
+    "most expensive than"
    ],
-   "answer": "more expensive"
+   "answer": "more expensive than"
   },
   {
    "level": "A2",
@@ -126,7 +549,8 @@
    "options": [
     "don’t have to",
     "mustn’t",
-    "haven’t to"
+    "haven’t to",
+    "needn’t to"
    ],
    "answer": "don’t have to"
   },
@@ -137,7 +561,8 @@
    "options": [
     "on",
     "at",
-    "in"
+    "in",
+    "to"
    ],
    "answer": "on"
   },
@@ -148,7 +573,8 @@
    "options": [
     "rains",
     "will rain",
-    "would rain"
+    "would rain",
+    "rained"
    ],
    "answer": "rains"
   },
@@ -159,20 +585,10 @@
    "options": [
     "have lived",
     "live",
-    "am living"
+    "am living",
+    "lived"
    ],
    "answer": "have lived"
-  },
-  {
-   "level": "B1",
-   "gid": "perfekt-past",
-   "en": "I ___ him two days ago.",
-   "options": [
-    "met",
-    "have met",
-    "had been meeting"
-   ],
-   "answer": "met"
   },
   {
    "level": "B1",
@@ -181,7 +597,8 @@
    "options": [
     "had",
     "would have",
-    "have"
+    "have",
+    "will have"
    ],
    "answer": "had"
   },
@@ -192,20 +609,10 @@
    "options": [
     "was built",
     "became built",
-    "has built"
+    "has built",
+    "is been built"
    ],
    "answer": "was built"
-  },
-  {
-   "level": "B1",
-   "gid": "indirekt",
-   "en": "He ___ me that he was tired.",
-   "options": [
-    "told",
-    "said",
-    "spoke"
-   ],
-   "answer": "told"
   },
   {
    "level": "B1",
@@ -214,42 +621,22 @@
    "options": [
     "used to",
     "use to",
-    "were used to"
+    "were used to",
+    "are used to"
    ],
    "answer": "used to"
   },
   {
    "level": "B1",
    "gid": "relativ",
-   "en": "I know a man ___ has eleven cats.",
+   "en": "The man ___ car was stolen is my neighbour.",
    "options": [
-    "who",
+    "whose",
+    "who’s",
     "which",
-    "what"
+    "that his"
    ],
-   "answer": "who"
-  },
-  {
-   "level": "B1",
-   "gid": "vermuten",
-   "en": "That ___ be Tom. He’s in Spain this week.",
-   "options": [
-    "can’t",
-    "mustn’t",
-    "doesn’t"
-   ],
-   "answer": "can’t"
-  },
-  {
-   "level": "B1",
-   "gid": "verbinden",
-   "en": "___ it was late, nobody wanted to leave.",
-   "options": [
-    "Although",
-    "Despite",
-    "However"
-   ],
-   "answer": "Although"
+   "answer": "whose"
   },
   {
    "level": "B1",
@@ -258,78 +645,460 @@
    "options": [
     "the bank is",
     "is the bank",
-    "does the bank be"
+    "does the bank stand",
+    "the bank does"
    ],
    "answer": "the bank is"
   },
   {
    "level": "B2",
-   "gid": "should-have",
+   "gid": "if3",
    "en": "If you had told me, I ___ you.",
    "options": [
     "would have helped",
     "would help",
-    "had helped"
+    "had helped",
+    "would had helped"
    ],
    "answer": "would have helped"
   },
   {
    "level": "B2",
-   "gid": "past-perfect",
-   "en": "By the time we got there, everyone ___.",
+   "gid": "wish",
+   "en": "I wish I ___ so far away from you. It makes everything harder.",
    "options": [
-    "had left",
-    "has left",
-    "was leaving since"
+    "didn’t live",
+    "don’t live",
+    "wouldn’t have lived",
+    "haven’t lived"
    ],
-   "answer": "had left"
+   "answer": "didn’t live"
   },
   {
    "level": "B2",
-   "gid": "if2",
-   "en": "I wish I ___ more languages.",
+   "gid": "future-perfect",
+   "en": "By this time next year, we ___ the house.",
    "options": [
-    "spoke",
-    "speak",
-    "would have speak"
-   ],
-   "answer": "spoke"
-  },
-  {
-   "level": "B2",
-   "gid": "passiv",
-   "en": "The report ___ by the end of next week.",
-   "options": [
-    "will have been finished",
     "will have finished",
-    "is been finished"
+    "will be finish",
+    "have finished",
+    "are finishing"
    ],
-   "answer": "will have been finished"
+   "answer": "will have finished"
   },
   {
    "level": "B2",
-   "gid": "relativ",
+   "gid": "vermuten-past",
+   "en": "You ___ Anna yesterday. She’s been abroad all month.",
+   "options": [
+    "can’t have seen",
+    "mustn’t see",
+    "couldn’t saw",
+    "shouldn’t have seen"
+   ],
+   "answer": "can’t have seen"
+  },
+  {
+   "level": "B2",
+   "gid": "relativ-komma",
    "en": "She passed the exam, ___ surprised everybody.",
    "options": [
     "which",
     "what",
-    "that"
+    "that",
+    "this"
    ],
    "answer": "which"
   },
   {
    "level": "B2",
-   "gid": "should-have",
-   "en": "You ___ have seen Anna. She’s been abroad all month.",
+   "gid": "have-done",
+   "en": "We’re going to ___ next week.",
    "options": [
-    "can’t",
-    "mustn’t",
-    "shouldn’t to"
+    "have the roof repaired",
+    "have repaired the roof by someone",
+    "let the roof repair",
+    "make the roof repaired"
    ],
-   "answer": "can’t"
+   "answer": "have the roof repaired"
+  },
+  {
+   "level": "C1",
+   "gid": "inversion",
+   "en": "Not until I got home ___ my keys were missing.",
+   "options": [
+    "did I realise",
+    "I realised",
+    "I did realise",
+    "had I realise"
+   ],
+   "answer": "did I realise"
+  },
+  {
+   "level": "C1",
+   "gid": "cleft",
+   "en": "___ worries me is how little time we have.",
+   "options": [
+    "What",
+    "That",
+    "Which",
+    "It"
+   ],
+   "answer": "What"
+  },
+  {
+   "level": "C1",
+   "gid": "participle",
+   "en": "___ the book before, she knew how it would end.",
+   "options": [
+    "Having read",
+    "Have read",
+    "Being read",
+    "Had read"
+   ],
+   "answer": "Having read"
+  },
+  {
+   "level": "C1",
+   "gid": "if-mixed",
+   "en": "If he had taken that job, he ___ in Canada now.",
+   "options": [
+    "would be living",
+    "would have lived",
+    "will be living",
+    "had been living"
+   ],
+   "answer": "would be living"
+  },
+  {
+   "level": "C1",
+   "gid": "berichten",
+   "en": "The minister is said ___ about it months ago.",
+   "options": [
+    "to have known",
+    "that he knew",
+    "to knew",
+    "having known"
+   ],
+   "answer": "to have known"
+  },
+  {
+   "level": "C1",
+   "gid": "unreal",
+   "en": "I’d rather you ___ anyone about this.",
+   "options": [
+    "didn’t tell",
+    "won’t tell",
+    "not to tell",
+    "not telling"
+   ],
+   "answer": "didn’t tell"
+  },
+  {
+   "level": "C2",
+   "gid": "if-inversion",
+   "en": "___ it not been for her help, I would have given up.",
+   "options": [
+    "Had",
+    "If",
+    "Has",
+    "Would"
+   ],
+   "answer": "Had"
+  },
+  {
+   "level": "C2",
+   "gid": "subjunctive",
+   "en": "It is essential that every member ___ informed.",
+   "options": [
+    "be",
+    "been",
+    "being",
+    "to be"
+   ],
+   "answer": "be"
+  },
+  {
+   "level": "C2",
+   "gid": "so-such",
+   "en": "___ was the damage that the bridge had to be closed.",
+   "options": [
+    "Such",
+    "So",
+    "Such great",
+    "That"
+   ],
+   "answer": "Such"
+  },
+  {
+   "level": "C2",
+   "gid": "ellipsis",
+   "en": "I haven’t written to him yet, but I ___.",
+   "options": [
+    "should have",
+    "should have to",
+    "should did",
+    "should had"
+   ],
+   "answer": "should have"
+  },
+  {
+   "level": "C2",
+   "gid": "inversion",
+   "en": "Little ___ that she was being watched.",
+   "options": [
+    "did she suspect",
+    "she suspected",
+    "she did suspect",
+    "had she suspect"
+   ],
+   "answer": "did she suspect"
+  },
+  {
+   "level": "C2",
+   "gid": "as-though",
+   "en": "Tired ___ he was, he insisted on driving.",
+   "options": [
+    "as",
+    "so",
+    "how",
+    "like"
+   ],
+   "answer": "as"
+  }
+ ],
+ "writing": [
+  {
+   "level": "A1",
+   "gid": "have",
+   "en": "My sister ___ two children.",
+   "de": "Meine Schwester hat zwei Kinder.",
+   "hint": "",
+   "answer": "has",
+   "auch": [
+    "has got",
+    "’s got"
+   ]
+  },
+  {
+   "level": "A1",
+   "gid": "fragen",
+   "en": "Where ___ you live?",
+   "de": "Wo wohnst du?",
+   "hint": "",
+   "answer": "do",
+   "auch": []
+  },
+  {
+   "level": "A1",
+   "gid": "artikel",
+   "en": "I would like ___ apple, please.",
+   "de": "Ich hätte gern einen Apfel, bitte.",
+   "hint": "",
+   "answer": "an",
+   "auch": [
+    "one"
+   ]
+  },
+  {
+   "level": "A2",
+   "gid": "past-simple",
+   "en": "Yesterday I ___ to the market.",
+   "de": "Gestern bin ich zum Markt gegangen.",
+   "hint": "go",
+   "answer": "went",
+   "auch": []
+  },
+  {
+   "level": "A2",
+   "gid": "praesens",
+   "en": "Look, it ___ again.",
+   "de": "Schau, es regnet wieder.",
+   "hint": "rain",
+   "answer": "is raining",
+   "auch": [
+    "’s raining"
+   ]
+  },
+  {
+   "level": "A2",
+   "gid": "muessen",
+   "en": "You ___ see a doctor.",
+   "de": "Du solltest zum Arzt gehen.",
+   "hint": "",
+   "answer": "should",
+   "auch": [
+    "ought to",
+    "’d better",
+    "had better"
+   ]
+  },
+  {
+   "level": "B1",
+   "gid": "perfekt",
+   "en": "I have never ___ to Scotland.",
+   "de": "Ich war noch nie in Schottland.",
+   "hint": "be",
+   "answer": "been",
+   "auch": []
+  },
+  {
+   "level": "B1",
+   "gid": "ing-to",
+   "en": "I’m looking forward to ___ you.",
+   "de": "Ich freue mich darauf, dich zu sehen.",
+   "hint": "see",
+   "answer": "seeing",
+   "auch": [
+    "meeting"
+   ]
+  },
+  {
+   "level": "B1",
+   "gid": "since-for",
+   "en": "I have known her ___ ten years.",
+   "de": "Ich kenne sie seit zehn Jahren.",
+   "hint": "",
+   "answer": "for",
+   "auch": [
+    "about",
+    "for about",
+    "for the last",
+    "for the past"
+   ]
+  },
+  {
+   "level": "B2",
+   "gid": "should-have",
+   "en": "I ___ asked before I took the car.",
+   "de": "Ich hätte fragen sollen, bevor ich das Auto nahm.",
+   "hint": "should",
+   "answer": "should have",
+   "auch": [
+    "should’ve",
+    "ought to have"
+   ]
+  },
+  {
+   "level": "B2",
+   "gid": "gewohnt",
+   "en": "I’m not used to ___ so early.",
+   "de": "Ich bin es nicht gewohnt, so früh aufzustehen.",
+   "hint": "get up",
+   "answer": "getting up",
+   "auch": [
+    "rising"
+   ]
+  },
+  {
+   "level": "B2",
+   "gid": "kontrast",
+   "en": "___ the rain, we went for a walk.",
+   "de": "Trotz des Regens gingen wir spazieren.",
+   "hint": "",
+   "answer": "Despite",
+   "auch": [
+    "In spite of",
+    "Notwithstanding",
+    "Regardless of"
+   ]
+  },
+  {
+   "level": "C1",
+   "gid": "unreal",
+   "en": "It’s high time we ___ home.",
+   "de": "Es ist höchste Zeit, dass wir nach Hause gehen.",
+   "hint": "go",
+   "answer": "went",
+   "auch": [
+    "were going"
+   ]
+  },
+  {
+   "level": "C1",
+   "gid": "inversion",
+   "en": "Never before ___ such a beautiful garden.",
+   "de": "Nie zuvor habe ich einen so schönen Garten gesehen.",
+   "hint": "I / see",
+   "answer": "have I seen",
+   "auch": [
+    "had I seen"
+   ]
+  },
+  {
+   "level": "C1",
+   "gid": "cleft",
+   "en": "The reason ___ I’m calling is that I need your advice.",
+   "de": "Der Grund, warum ich anrufe, ist, dass ich deinen Rat brauche.",
+   "hint": "",
+   "answer": "why",
+   "auch": [
+    "that",
+    "for which"
+   ]
+  },
+  {
+   "level": "C2",
+   "gid": "if-inversion",
+   "en": "___ you need any help, please let me know.",
+   "de": "Sollten Sie Hilfe brauchen, sagen Sie mir bitte Bescheid. (ohne „if“)",
+   "hint": "",
+   "answer": "Should",
+   "auch": []
+  },
+  {
+   "level": "C2",
+   "gid": "so-such",
+   "en": "No sooner had we sat down ___ the phone rang.",
+   "de": "Kaum hatten wir uns hingesetzt, klingelte das Telefon.",
+   "hint": "",
+   "answer": "than",
+   "auch": []
+  },
+  {
+   "level": "C2",
+   "gid": "subjunctive",
+   "en": "Be that as it ___, we need a decision today.",
+   "de": "Wie dem auch sei, wir brauchen heute eine Entscheidung.",
+   "hint": "",
+   "answer": "may",
+   "auch": []
   }
  ],
  "listening": [
+  {
+   "level": "A1",
+   "text": "Hello, my name is Kate. I’m from Leeds and I have two brothers.",
+   "frage": "Was erzählt Kate?",
+   "options": [
+    "Sie hat zwei Brüder",
+    "Sie hat zwei Kinder",
+    "Sie wohnt bei ihrem Bruder"
+   ],
+   "answer": "Sie hat zwei Brüder"
+  },
+  {
+   "level": "A1",
+   "text": "The soup is four pounds fifty.",
+   "frage": "Was kostet die Suppe?",
+   "options": [
+    "4,50 Pfund",
+    "4,15 Pfund",
+    "5,40 Pfund"
+   ],
+   "answer": "4,50 Pfund"
+  },
+  {
+   "level": "A1",
+   "text": "We open at half past eight.",
+   "frage": "Wann wird geöffnet?",
+   "options": [
+    "8:30 Uhr",
+    "7:30 Uhr",
+    "18:00 Uhr"
+   ],
+   "answer": "8:30 Uhr"
+  },
   {
    "level": "A2",
    "text": "The next train to Oxford leaves from platform four at ten fifteen.",
@@ -351,6 +1120,17 @@
     "Heute ab neun"
    ],
    "answer": "Morgen"
+  },
+  {
+   "level": "A2",
+   "text": "Go past the church, take the second left, and the museum is opposite the park.",
+   "frage": "Wo ist das Museum?",
+   "options": [
+    "Gegenüber vom Park",
+    "Neben der Kirche",
+    "Hinter dem Park"
+   ],
+   "answer": "Gegenüber vom Park"
   },
   {
    "level": "B1",
@@ -375,6 +1155,17 @@
    "answer": "Die Wartezeit"
   },
   {
+   "level": "B1",
+   "text": "I used to work in an office, but these days I run a small café with my sister.",
+   "frage": "Was macht die Person heute?",
+   "options": [
+    "Sie führt ein Café",
+    "Sie arbeitet im Büro",
+    "Sie sucht eine Stelle"
+   ],
+   "answer": "Sie führt ein Café"
+  },
+  {
    "level": "B2",
    "text": "If I’d known how crowded it would be, I’d have suggested meeting somewhere else.",
    "frage": "Was meint die Person?",
@@ -395,23 +1186,229 @@
     "Sie hat den Termin abgesagt"
    ],
    "answer": "Etwas hat sie aufgehalten"
+  },
+  {
+   "level": "B2",
+   "text": "I was about to turn the offer down when they agreed to put the salary up.",
+   "frage": "Was ist passiert?",
+   "options": [
+    "Das Gehalt wurde erhöht, bevor die Person absagen konnte",
+    "Die Person hat das Angebot abgelehnt",
+    "Das Angebot wurde zurückgezogen"
+   ],
+   "answer": "Das Gehalt wurde erhöht, bevor die Person absagen konnte"
+  },
+  {
+   "level": "C1",
+   "text": "I wouldn’t go so far as to call it a failure, but it certainly didn’t live up to the hype.",
+   "frage": "Wie sieht die Person das Ergebnis?",
+   "options": [
+    "Enttäuschend, aber kein völliger Fehlschlag",
+    "Als völligen Fehlschlag",
+    "Besser als erwartet"
+   ],
+   "answer": "Enttäuschend, aber kein völliger Fehlschlag"
+  },
+  {
+   "level": "C1",
+   "text": "Were it not for the volunteers, the library would have closed its doors long ago.",
+   "frage": "Was stimmt?",
+   "options": [
+    "Die Bücherei gibt es noch, dank der Freiwilligen",
+    "Die Bücherei wurde geschlossen",
+    "Die Freiwilligen haben aufgehört"
+   ],
+   "answer": "Die Bücherei gibt es noch, dank der Freiwilligen"
+  },
+  {
+   "level": "C1",
+   "text": "He’s not exactly renowned for his punctuality, so I’d take that with a pinch of salt.",
+   "frage": "Was rät die Person?",
+   "options": [
+    "Sich nicht darauf zu verlassen",
+    "Pünktlich zu sein",
+    "Salz mitzubringen"
+   ],
+   "answer": "Sich nicht darauf zu verlassen"
+  },
+  {
+   "level": "C2",
+   "text": "Far be it from me to criticise, but one might have hoped for a little more candour.",
+   "frage": "Was meint die Person?",
+   "options": [
+    "Sie hätte mehr Offenheit erwartet",
+    "Sie möchte wirklich nichts kritisieren",
+    "Sie lobt die Ehrlichkeit"
+   ],
+   "answer": "Sie hätte mehr Offenheit erwartet"
+  },
+  {
+   "level": "C2",
+   "text": "The committee stopped short of endorsing the plan, though it fell to the chair to put a brave face on it.",
+   "frage": "Was hat der Ausschuss getan?",
+   "options": [
+    "Er hat den Plan nicht ausdrücklich unterstützt",
+    "Er hat den Plan verboten",
+    "Er hat den Plan einstimmig angenommen"
+   ],
+   "answer": "Er hat den Plan nicht ausdrücklich unterstützt"
+  },
+  {
+   "level": "C2",
+   "text": "For all his bluster, he backed down the moment anyone called his bluff.",
+   "frage": "Wie verhielt sich der Mann?",
+   "options": [
+    "Er gab nach, sobald jemand ihn herausforderte",
+    "Er setzte sich am Ende durch",
+    "Er blieb die ganze Zeit ruhig"
+   ],
+   "answer": "Er gab nach, sobald jemand ihn herausforderte"
   }
  ],
- "self": [
+ "reading": [
   {
-   "de": "Ich kann im Restaurant bestellen und nach der Rechnung fragen."
+   "level": "A1",
+   "text": "Hi Tom! I am at the station. My train is late. Can you buy milk and bread, please? See you at seven. Lisa",
+   "fragen": [
+    {
+     "frage": "Wo ist Lisa?",
+     "options": [
+      "Am Bahnhof",
+      "Zu Hause",
+      "Im Supermarkt"
+     ],
+     "answer": "Am Bahnhof"
+    },
+    {
+     "frage": "Was soll Tom tun?",
+     "options": [
+      "Einkaufen",
+      "Lisa abholen",
+      "Kochen"
+     ],
+     "answer": "Einkaufen"
+    }
+   ]
   },
   {
-   "de": "Ich kann erzählen, was ich am Wochenende gemacht habe."
+   "level": "A2",
+   "text": "Dear guests, the swimming pool is closed this week because we are repairing the roof. You can use the pool at the Park Hotel for free. Just show your room key there.",
+   "fragen": [
+    {
+     "frage": "Warum ist das Schwimmbad zu?",
+     "options": [
+      "Das Dach wird repariert",
+      "Das Wasser ist zu kalt",
+      "Es ist Feiertag"
+     ],
+     "answer": "Das Dach wird repariert"
+    },
+    {
+     "frage": "Was brauchen die Gäste im Park Hotel?",
+     "options": [
+      "Den Zimmerschlüssel",
+      "Geld für den Eintritt",
+      "Eine Reservierung"
+     ],
+     "answer": "Den Zimmerschlüssel"
+    }
+   ]
   },
   {
-   "de": "Ich kann am Telefon ein Problem erklären."
+   "level": "B1",
+   "text": "When Maria moved to the village, she hardly knew anyone. She joined the choir, not because she could sing particularly well, but because it was the only group that met in the evening. Ten years later, some of its members are her closest friends.",
+   "fragen": [
+    {
+     "frage": "Warum ging Maria in den Chor?",
+     "options": [
+      "Er traf sich zu einer Zeit, die ihr passte",
+      "Sie singt sehr gut",
+      "Eine Freundin hatte sie eingeladen"
+     ],
+     "answer": "Er traf sich zu einer Zeit, die ihr passte"
+    },
+    {
+     "frage": "Was stimmt heute?",
+     "options": [
+      "Sie hat dort enge Freunde gefunden",
+      "Sie ist weggezogen",
+      "Sie hat den Chor verlassen"
+     ],
+     "answer": "Sie hat dort enge Freunde gefunden"
+    }
+   ]
   },
   {
-   "de": "Ich kann meine Meinung sagen und begründen."
+   "level": "B2",
+   "text": "Working from home was supposed to give people their evenings back. For many, the opposite has happened: with no journey to mark the end of the day, work simply spills over into the hours that used to be free. Those who cope best tend to invent a journey of their own, even if it is only a walk round the block.",
+   "fragen": [
+    {
+     "frage": "Welches Problem beschreibt der Text?",
+     "options": [
+      "Arbeit und Freizeit gehen ineinander über",
+      "Die Fahrt zur Arbeit dauert zu lange",
+      "Zu Hause arbeitet man weniger"
+     ],
+     "answer": "Arbeit und Freizeit gehen ineinander über"
+    },
+    {
+     "frage": "Wozu dient der Gang um den Block?",
+     "options": [
+      "Er markiert das Ende der Arbeit",
+      "Er ersetzt den Sport",
+      "Er hilft beim Einschlafen"
+     ],
+     "answer": "Er markiert das Ende der Arbeit"
+    }
+   ]
   },
   {
-   "de": "Ich kann eine längere Geschichte erzählen, ohne oft stecken zu bleiben."
+   "level": "C1",
+   "text": "Critics have been quick to dismiss the exhibition as nostalgic, yet the charge misses its mark. The curators do not so much celebrate the past as expose how selectively we remember it. If visitors leave with a warm glow, that says rather more about them than about what is hanging on the walls.",
+   "fragen": [
+    {
+     "frage": "Was hält der Autor vom Vorwurf der Nostalgie?",
+     "options": [
+      "Er hält ihn für unzutreffend",
+      "Er teilt ihn",
+      "Er lässt ihn offen"
+     ],
+     "answer": "Er hält ihn für unzutreffend"
+    },
+    {
+     "frage": "Was zeigt die Ausstellung laut Text?",
+     "options": [
+      "Wie selektiv wir uns erinnern",
+      "Wie schön es früher war",
+      "Wie sich Museen verändert haben"
+     ],
+     "answer": "Wie selektiv wir uns erinnern"
+    }
+   ]
+  },
+  {
+   "level": "C2",
+   "text": "It would be churlish to deny the author her moments of wit; there are pages here that lesser writers would give their eye teeth for. But wit is no substitute for an argument, and by the third chapter one begins to suspect that the fireworks are there precisely to keep us from noticing the dark.",
+   "fragen": [
+    {
+     "frage": "Wie urteilt der Text insgesamt?",
+     "options": [
+      "Glänzend geschrieben, aber inhaltlich dünn",
+      "Langweilig, aber gut begründet",
+      "Rundum gelungen"
+     ],
+     "answer": "Glänzend geschrieben, aber inhaltlich dünn"
+    },
+    {
+     "frage": "Wofür stehen „the fireworks“?",
+     "options": [
+      "Für die geistreichen Stellen",
+      "Für die Streitpunkte",
+      "Für die Bilder im Buch"
+     ],
+     "answer": "Für die geistreichen Stellen"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,2086 @@
+{
+ "be": [
+  {
+   "t": "u",
+   "q": "I am tired.",
+   "hint": "Beginne mit „She“.",
+   "de": "Sie ist müde.",
+   "a": [
+    "She is tired."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "we / not / at home",
+   "hint": "",
+   "de": "Wir sind nicht zu Hause.",
+   "a": [
+    "We are not at home.",
+    "We’re not at home."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I am from Hamburg.",
+   "hint": "",
+   "de": "Woher kommen Sie?",
+   "a": [
+    "Where are you from?",
+    "Where do you come from?"
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Name=Eva / Job=nurse",
+   "hint": "Beginne mit „Eva“.",
+   "de": "Eva ist Krankenschwester.",
+   "a": [
+    "Eva is a nurse."
+   ]
+  }
+ ],
+ "have": [
+  {
+   "t": "u",
+   "q": "I have a car.",
+   "hint": "Beginne mit „My brother“.",
+   "de": "Mein Bruder hat ein Auto.",
+   "a": [
+    "My brother has a car.",
+    "My brother has got a car.",
+    "My brother’s got a car."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "they / two dogs",
+   "hint": "",
+   "de": "Sie haben zwei Hunde.",
+   "a": [
+    "They have two dogs.",
+    "They have got two dogs."
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Name=Tom / Kinder=3",
+   "hint": "Beginne mit „Tom“.",
+   "de": "Tom hat drei Kinder.",
+   "a": [
+    "Tom has three children.",
+    "Tom has got three children."
+   ]
+  }
+ ],
+ "simple-s": [
+  {
+   "t": "u",
+   "q": "I work in a bank.",
+   "hint": "Beginne mit „Anna“.",
+   "de": "Anna arbeitet in einer Bank.",
+   "a": [
+    "Anna works in a bank."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "my husband / get up / at six",
+   "hint": "",
+   "de": "Mein Mann steht um sechs auf.",
+   "a": [
+    "My husband gets up at six.",
+    "My husband gets up at six o’clock."
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Name=Ben / Hobby=football",
+   "hint": "Benutze „play“.",
+   "de": "Ben spielt Fußball.",
+   "a": [
+    "Ben plays football."
+   ]
+  }
+ ],
+ "dont": [
+  {
+   "t": "u",
+   "q": "She likes fish.",
+   "hint": "Verneine den Satz.",
+   "de": "Sie mag keinen Fisch.",
+   "a": [
+    "She doesn’t like fish."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "we / not / live / here",
+   "hint": "",
+   "de": "Wir wohnen nicht hier.",
+   "a": [
+    "We don’t live here."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Dir wird Kaffee angeboten. Du trinkst keinen Kaffee.",
+   "hint": "Sag, dass du keinen trinkst.",
+   "de": "",
+   "a": [
+    "I don’t drink coffee.",
+    "I don’t drink coffee, thank you.",
+    "No, thank you. I don’t drink coffee."
+   ]
+  }
+ ],
+ "there-is": [
+  {
+   "t": "u",
+   "q": "Our street has a school.",
+   "hint": "Beginne mit „There“.",
+   "de": "In unserer Straße gibt es eine Schule.",
+   "a": [
+    "There is a school in our street."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "two chairs / in the garden",
+   "hint": "",
+   "de": "Im Garten stehen zwei Stühle.",
+   "a": [
+    "There are two chairs in the garden.",
+    "In the garden there are two chairs."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "Yes, there is a bank near the station.",
+   "hint": "",
+   "de": "Gibt es hier in der Nähe eine Bank?",
+   "a": [
+    "Is there a bank near here?",
+    "Is there a bank near the station?",
+    "Is there a bank nearby?",
+    "Is there a bank around here?"
+   ]
+  }
+ ],
+ "artikel": [
+  {
+   "t": "u",
+   "q": "I have one child.",
+   "hint": "Setz „three“ ein.",
+   "de": "Ich habe drei Kinder.",
+   "a": [
+    "I have three children."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "she / eat / apple / every day",
+   "hint": "",
+   "de": "Sie isst jeden Tag einen Apfel.",
+   "a": [
+    "She eats an apple every day.",
+    "Every day she eats an apple."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Du brauchst im Laden einen Regenschirm.",
+   "hint": "Sag, was du brauchst.",
+   "de": "",
+   "a": [
+    "I need an umbrella.",
+    "I need an umbrella, please."
+   ]
+  }
+ ],
+ "besitz": [
+  {
+   "t": "u",
+   "q": "This is my parents’ car.",
+   "hint": "Ersetze „my parents’“ durch „their“.",
+   "de": "Das ist ihr Auto.",
+   "a": [
+    "This is their car."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "her / brother / live / in Spain",
+   "hint": "",
+   "de": "Ihr Bruder wohnt in Spanien.",
+   "a": [
+    "Her brother lives in Spain."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "My name is Peter.",
+   "hint": "",
+   "de": "Wie heißen Sie?",
+   "a": [
+    "What is your name?",
+    "What’s your name?"
+   ]
+  }
+ ],
+ "can": [
+  {
+   "t": "u",
+   "q": "I speak French.",
+   "hint": "Sag, dass du es kannst.",
+   "de": "Ich kann Französisch.",
+   "a": [
+    "I can speak French."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "she / not / swim",
+   "hint": "",
+   "de": "Sie kann nicht schwimmen.",
+   "a": [
+    "She can’t swim.",
+    "She cannot swim."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Du verstehst jemanden nicht. Bitte ihn, es zu wiederholen.",
+   "hint": "Beginne mit „Can you“.",
+   "de": "",
+   "a": [
+    "Can you repeat that, please?",
+    "Can you say that again, please?",
+    "Can you repeat that?",
+    "Can you say that again?",
+    "Can you repeat it, please?",
+    "Can you please repeat that?"
+   ]
+  }
+ ],
+ "praesens": [
+  {
+   "t": "u",
+   "q": "I usually work at home.",
+   "hint": "Setz „today“ und „in the office“ ein.",
+   "de": "Heute arbeite ich im Büro.",
+   "a": [
+    "Today I am working in the office.",
+    "I am working in the office today."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "listen / the baby / cry",
+   "hint": "",
+   "de": "Hör mal! Das Baby weint.",
+   "a": [
+    "Listen! The baby is crying."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I am reading a book.",
+   "hint": "",
+   "de": "Was machst du gerade?",
+   "a": [
+    "What are you doing?",
+    "What are you doing at the moment?"
+   ]
+  }
+ ],
+ "past-simple": [
+  {
+   "t": "u",
+   "q": "We go to the seaside every summer.",
+   "hint": "Setz „last summer“ ein.",
+   "de": "Letzten Sommer sind wir ans Meer gefahren.",
+   "a": [
+    "We went to the seaside last summer.",
+    "Last summer we went to the seaside."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "I / not / see / him / yesterday",
+   "hint": "",
+   "de": "Ich habe ihn gestern nicht gesehen.",
+   "a": [
+    "I didn’t see him yesterday.",
+    "Yesterday I didn’t see him."
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Wer=my grandfather / Geburt=1920",
+   "hint": "Benutze „was born“.",
+   "de": "Mein Großvater wurde 1920 geboren.",
+   "a": [
+    "My grandfather was born in 1920."
+   ]
+  }
+ ],
+ "fragen": [
+  {
+   "t": "f",
+   "q": "He works in a hospital.",
+   "hint": "",
+   "de": "Wo arbeitet er?",
+   "a": [
+    "Where does he work?"
+   ]
+  },
+  {
+   "t": "f",
+   "q": "We arrived on Sunday.",
+   "hint": "",
+   "de": "Wann seid ihr angekommen?",
+   "a": [
+    "When did you arrive?"
+   ]
+  },
+  {
+   "t": "u",
+   "q": "She likes tea.",
+   "hint": "Mach eine Frage daraus.",
+   "de": "Mag sie Tee?",
+   "a": [
+    "Does she like tea?"
+   ]
+  }
+ ],
+ "wortstellung": [
+  {
+   "t": "u",
+   "q": "I drink tea in the evening.",
+   "hint": "Setz „always“ ein.",
+   "de": "Abends trinke ich immer Tee.",
+   "a": [
+    "I always drink tea in the evening.",
+    "In the evening I always drink tea."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "we / never / eat / meat / on Fridays",
+   "hint": "",
+   "de": "Freitags essen wir nie Fleisch.",
+   "a": [
+    "We never eat meat on Fridays.",
+    "On Fridays we never eat meat."
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Was=meet Anna / Wo=at the station / Wann=yesterday",
+   "hint": "Beginne mit „I“.",
+   "de": "Ich habe Anna gestern am Bahnhof getroffen.",
+   "a": [
+    "I met Anna at the station yesterday."
+   ]
+  }
+ ],
+ "mengen": [
+  {
+   "t": "u",
+   "q": "We have a lot of milk.",
+   "hint": "Verneine den Satz.",
+   "de": "Wir haben nicht viel Milch.",
+   "a": [
+    "We don’t have much milk.",
+    "We don’t have a lot of milk.",
+    "We haven’t got much milk.",
+    "We haven’t got a lot of milk."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "are there / apples / left",
+   "hint": "",
+   "de": "Sind noch Äpfel übrig?",
+   "a": [
+    "Are there any apples left?"
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I have two brothers.",
+   "hint": "",
+   "de": "Wie viele Brüder haben Sie?",
+   "a": [
+    "How many brothers do you have?",
+    "How many brothers have you got?"
+   ]
+  }
+ ],
+ "zukunft": [
+  {
+   "t": "r",
+   "q": "Es klingelt an der Tür. Du sagst spontan, dass du aufmachst.",
+   "hint": "Beginne mit „I’ll“.",
+   "de": "",
+   "a": [
+    "I’ll open the door.",
+    "I’ll get it.",
+    "I’ll answer the door.",
+    "I’ll get the door.",
+    "I’ll go."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "we / going to / buy / a new car",
+   "hint": "",
+   "de": "Wir haben vor, ein neues Auto zu kaufen.",
+   "a": [
+    "We are going to buy a new car."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I’m going to visit my sister.",
+   "hint": "",
+   "de": "Was hast du am Wochenende vor?",
+   "a": [
+    "What are you going to do at the weekend?",
+    "What are you doing at the weekend?",
+    "What are you going to do this weekend?"
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "t": "t",
+   "q": "Wann=Monday, 9 o’clock / Was=see the dentist",
+   "hint": "Beginne mit „I“.",
+   "de": "Am Montag um neun habe ich einen Termin beim Zahnarzt.",
+   "a": [
+    "I’m seeing the dentist on Monday at nine.",
+    "I’m seeing the dentist at nine on Monday.",
+    "I’m seeing the dentist on Monday at nine o’clock.",
+    "I’m seeing the dentist at nine o’clock on Monday."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "they / fly / to Spain / tomorrow",
+   "hint": "",
+   "de": "Sie fliegen morgen nach Spanien.",
+   "a": [
+    "They are flying to Spain tomorrow.",
+    "Tomorrow they are flying to Spain."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "We’re meeting at seven.",
+   "hint": "",
+   "de": "Um wie viel Uhr treffen wir uns?",
+   "a": [
+    "What time are we meeting?",
+    "When are we meeting?",
+    "At what time are we meeting?"
+   ]
+  }
+ ],
+ "vergleiche": [
+  {
+   "t": "t",
+   "q": "Zug=2 hours / Bus=3 hours",
+   "hint": "Benutze „fast“.",
+   "de": "Der Zug ist schneller als der Bus.",
+   "a": [
+    "The train is faster than the bus.",
+    "The bus isn’t as fast as the train."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "My room is small. Your room is smaller.",
+   "hint": "Beginne mit „Your room“.",
+   "de": "Dein Zimmer ist kleiner als meins.",
+   "a": [
+    "Your room is smaller than mine.",
+    "Your room is smaller than my room."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "this / interesting / book / in the shop",
+   "hint": "",
+   "de": "Das ist das interessanteste Buch im Laden.",
+   "a": [
+    "This is the most interesting book in the shop."
+   ]
+  }
+ ],
+ "ing-to": [
+  {
+   "t": "u",
+   "q": "I cook. I enjoy it.",
+   "hint": "Mach einen Satz daraus.",
+   "de": "Ich koche gern.",
+   "a": [
+    "I enjoy cooking."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "she / want / learn / Italian",
+   "hint": "",
+   "de": "Sie will Italienisch lernen.",
+   "a": [
+    "She wants to learn Italian."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Du fragst, ob dir jemand das Fenster öffnen kann.",
+   "hint": "Beginne mit „Would you mind“.",
+   "de": "",
+   "a": [
+    "Would you mind opening the window?",
+    "Would you mind opening the window, please?"
+   ]
+  }
+ ],
+ "muessen": [
+  {
+   "t": "u",
+   "q": "It isn’t necessary to wait.",
+   "hint": "Benutze „You“ und „have to“.",
+   "de": "Sie müssen nicht warten.",
+   "a": [
+    "You don’t have to wait."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "you / mustn’t / smoke / here",
+   "hint": "",
+   "de": "Hier dürfen Sie nicht rauchen.",
+   "a": [
+    "You mustn’t smoke here."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Ein Freund hustet seit Tagen. Rate ihm, zum Arzt zu gehen.",
+   "hint": "Benutze „should“.",
+   "de": "",
+   "a": [
+    "You should see a doctor.",
+    "You should go to the doctor.",
+    "You should go to a doctor.",
+    "You should go to the doctor’s.",
+    "You should go and see a doctor."
+   ]
+  }
+ ],
+ "zeit": [
+  {
+   "t": "t",
+   "q": "Was=the shop / Offen=Monday, 9 to 6",
+   "hint": "Benutze „is open“.",
+   "de": "Der Laden ist montags von neun bis sechs geöffnet.",
+   "a": [
+    "The shop is open on Mondays from nine to six.",
+    "The shop is open on Monday from nine to six.",
+    "The shop is open from nine to six on Mondays.",
+    "The shop is open from nine to six on Monday."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "I / need / the car back / by Friday",
+   "hint": "",
+   "de": "Ich brauche das Auto bis Freitag zurück.",
+   "a": [
+    "I need the car back by Friday."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "My birthday is in March.",
+   "hint": "",
+   "de": "Wann hast du Geburtstag?",
+   "a": [
+    "When is your birthday?"
+   ]
+  }
+ ],
+ "perfekt": [
+  {
+   "t": "u",
+   "q": "I don’t know where my keys are.",
+   "hint": "Benutze „lose“ und „I“.",
+   "de": "Ich habe meine Schlüssel verloren.",
+   "a": [
+    "I’ve lost my keys.",
+    "I have lost my keys."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "you / ever / eat / snails",
+   "hint": "",
+   "de": "Hast du schon mal Schnecken gegessen?",
+   "a": [
+    "Have you ever eaten snails?"
+   ]
+  },
+  {
+   "t": "f",
+   "q": "No, I have never been to Scotland.",
+   "hint": "",
+   "de": "Warst du schon mal in Schottland?",
+   "a": [
+    "Have you ever been to Scotland?"
+   ]
+  }
+ ],
+ "past-cont": [
+  {
+   "t": "u",
+   "q": "I was cooking. The phone rang.",
+   "hint": "Verbinde mit „when“.",
+   "de": "Ich war gerade beim Kochen, als das Telefon klingelte.",
+   "a": [
+    "I was cooking when the phone rang.",
+    "When the phone rang, I was cooking."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "it / rain / when / we / leave",
+   "hint": "",
+   "de": "Es regnete, als wir losgingen.",
+   "a": [
+    "It was raining when we left.",
+    "When we left, it was raining."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I was watching TV at eight.",
+   "hint": "",
+   "de": "Was hast du gestern um acht gemacht?",
+   "a": [
+    "What were you doing at eight yesterday?",
+    "What were you doing at eight last night?",
+    "What were you doing yesterday at eight?",
+    "What were you doing at eight?",
+    "What were you doing at eight o’clock yesterday?"
+   ]
+  }
+ ],
+ "if1": [
+  {
+   "t": "u",
+   "q": "Maybe it will rain. Then we’ll take the bus.",
+   "hint": "Verbinde mit „if“.",
+   "de": "Wenn es regnet, nehmen wir den Bus.",
+   "a": [
+    "If it rains, we’ll take the bus.",
+    "We’ll take the bus if it rains."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "if / you / be / late / we / start / without you",
+   "hint": "",
+   "de": "Wenn du zu spät kommst, fangen wir ohne dich an.",
+   "a": [
+    "If you are late, we’ll start without you.",
+    "We’ll start without you if you are late."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Ein Freund möchte heute mit dir reden. Versprich ihm: Wenn du Zeit hast, rufst du ihn an.",
+   "hint": "Beginne mit „If“.",
+   "de": "",
+   "a": [
+    "If I have time, I’ll call you.",
+    "If I have time, I’ll phone you.",
+    "If I have time, I’ll ring you.",
+    "If I have time, I’ll give you a call."
+   ]
+  }
+ ],
+ "perfekt-past": [
+  {
+   "t": "u",
+   "q": "I’ve seen that film.",
+   "hint": "Setz „last week“ ein.",
+   "de": "Ich habe den Film letzte Woche gesehen.",
+   "a": [
+    "I saw that film last week.",
+    "Last week I saw that film."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "we / be / to Rome / twice",
+   "hint": "",
+   "de": "Wir waren schon zweimal in Rom.",
+   "a": [
+    "We’ve been to Rome twice.",
+    "We have been to Rome twice."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I bought it in 2015.",
+   "hint": "",
+   "de": "Wann hast du es gekauft?",
+   "a": [
+    "When did you buy it?"
+   ]
+  }
+ ],
+ "since-for": [
+  {
+   "t": "u",
+   "q": "I moved here ten years ago. I still live here.",
+   "hint": "Benutze „for“.",
+   "de": "Ich wohne seit zehn Jahren hier.",
+   "a": [
+    "I’ve lived here for ten years.",
+    "I’ve been living here for ten years."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "she / know / him / since / school",
+   "hint": "",
+   "de": "Sie kennt ihn seit der Schule.",
+   "a": [
+    "She has known him since school."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I’ve worked here since 2010.",
+   "hint": "",
+   "de": "Wie lange arbeitest du schon hier?",
+   "a": [
+    "How long have you worked here?",
+    "How long have you been working here?"
+   ]
+  }
+ ],
+ "too-enough": [
+  {
+   "t": "u",
+   "q": "He is only sixteen. He can’t drive.",
+   "hint": "Verbinde mit „too young“.",
+   "de": "Er ist zu jung, um Auto zu fahren.",
+   "a": [
+    "He is too young to drive."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "The box is too heavy for me.",
+   "hint": "Benutze „strong enough“ und „I“.",
+   "de": "Ich bin nicht stark genug.",
+   "a": [
+    "I’m not strong enough.",
+    "I am not strong enough to lift it.",
+    "I’m not strong enough to lift the box.",
+    "I’m not strong enough to carry it."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "the water / not / warm enough / swim",
+   "hint": "",
+   "de": "Das Wasser ist nicht warm genug zum Schwimmen.",
+   "a": [
+    "The water isn’t warm enough to swim in.",
+    "The water isn’t warm enough to swim.",
+    "The water isn’t warm enough for swimming."
+   ]
+  }
+ ],
+ "vermuten": [
+  {
+   "t": "u",
+   "q": "I’m sure she is at home. The light is on.",
+   "hint": "Benutze „must“ für den ersten Satz.",
+   "de": "Sie muss zu Hause sein.",
+   "a": [
+    "She must be at home."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "that / can’t / be / true",
+   "hint": "",
+   "de": "Das kann nicht stimmen.",
+   "a": [
+    "That can’t be true.",
+    "That cannot be true."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Ein Freund kommt nicht. Vielleicht steht er im Stau.",
+   "hint": "Benutze „might be“ und „he“.",
+   "de": "",
+   "a": [
+    "He might be stuck in traffic.",
+    "He might be in a traffic jam."
+   ]
+  }
+ ],
+ "if2": [
+  {
+   "t": "u",
+   "q": "I don’t have a garden, so I don’t grow vegetables.",
+   "hint": "Beginne mit „If I had“.",
+   "de": "Wenn ich einen Garten hätte, würde ich Gemüse anbauen.",
+   "a": [
+    "If I had a garden, I would grow vegetables."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "if / I / be / you / I / wait",
+   "hint": "",
+   "de": "An deiner Stelle würde ich warten.",
+   "a": [
+    "If I were you, I would wait.",
+    "If I was you, I would wait.",
+    "I would wait if I were you.",
+    "I would wait if I was you."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I would buy a small house by the sea.",
+   "hint": "",
+   "de": "Was würdest du tun, wenn du im Lotto gewinnen würdest?",
+   "a": [
+    "What would you do if you won the lottery?"
+   ]
+  }
+ ],
+ "passiv": [
+  {
+   "t": "u",
+   "q": "Somebody stole my bike.",
+   "hint": "Beginne mit „My bike“.",
+   "de": "Mein Fahrrad wurde gestohlen.",
+   "a": [
+    "My bike was stolen.",
+    "My bike has been stolen."
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Gebäude=the church / Bau=1650",
+   "hint": "Benutze „build“.",
+   "de": "Die Kirche wurde 1650 gebaut.",
+   "a": [
+    "The church was built in 1650."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "breakfast / serve / until ten",
+   "hint": "",
+   "de": "Frühstück gibt es bis zehn Uhr.",
+   "a": [
+    "Breakfast is served until ten.",
+    "Breakfast is served until ten o’clock."
+   ]
+  }
+ ],
+ "indirekt": [
+  {
+   "t": "u",
+   "q": "“I’m busy,” he said.",
+   "hint": "Beginne mit „He said“.",
+   "de": "Er sagte, er sei beschäftigt.",
+   "a": [
+    "He said he was busy.",
+    "He said that he was busy."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "“I’ll call you,” she told me.",
+   "hint": "Beginne mit „She told me“.",
+   "de": "Sie sagte mir, sie werde mich anrufen.",
+   "a": [
+    "She told me she would call me.",
+    "She told me that she would call me."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "they / say / they / not / like / the hotel",
+   "hint": "",
+   "de": "Sie sagten, das Hotel habe ihnen nicht gefallen.",
+   "a": [
+    "They said they hadn’t liked the hotel.",
+    "They said they didn’t like the hotel.",
+    "They said that they hadn’t liked the hotel.",
+    "They said that they didn’t like the hotel."
+   ]
+  }
+ ],
+ "past-perfect": [
+  {
+   "t": "u",
+   "q": "The film started. Then we arrived.",
+   "hint": "Beginne mit „When we arrived“.",
+   "de": "Als wir ankamen, hatte der Film schon angefangen.",
+   "a": [
+    "When we arrived, the film had already started.",
+    "When we arrived, the film had started."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "I / be / tired / because / I / not / sleep / well",
+   "hint": "",
+   "de": "Ich war müde, weil ich nicht gut geschlafen hatte.",
+   "a": [
+    "I was tired because I hadn’t slept well."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "No, I had never flown before that trip.",
+   "hint": "",
+   "de": "Warst du vor dieser Reise schon mal geflogen?",
+   "a": [
+    "Had you ever flown before that trip?",
+    "Had you flown before that trip?",
+    "Had you ever flown before?"
+   ]
+  }
+ ],
+ "used-to": [
+  {
+   "t": "u",
+   "q": "I smoked for years. Now I don’t.",
+   "hint": "Benutze „used to“.",
+   "de": "Früher habe ich geraucht.",
+   "a": [
+    "I used to smoke."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "there / used to / be / a cinema / here",
+   "hint": "",
+   "de": "Hier gab es früher ein Kino.",
+   "a": [
+    "There used to be a cinema here."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "Yes, I used to play the piano.",
+   "hint": "",
+   "de": "Hast du früher Klavier gespielt?",
+   "a": [
+    "Did you use to play the piano?"
+   ]
+  }
+ ],
+ "relativ": [
+  {
+   "t": "u",
+   "q": "I met a man. He knows your sister.",
+   "hint": "Verbinde mit „who“.",
+   "de": "Ich habe einen Mann getroffen, der deine Schwester kennt.",
+   "a": [
+    "I met a man who knows your sister.",
+    "I met a man that knows your sister."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "This is the book. You recommended it.",
+   "hint": "Verbinde die Sätze.",
+   "de": "Das ist das Buch, das du empfohlen hast.",
+   "a": [
+    "This is the book you recommended.",
+    "This is the book that you recommended.",
+    "This is the book which you recommended."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "that / be / the hotel / where / we / stay / last year",
+   "hint": "",
+   "de": "Das ist das Hotel, in dem wir letztes Jahr waren.",
+   "a": [
+    "That is the hotel where we stayed last year.",
+    "That is the hotel in which we stayed last year."
+   ]
+  }
+ ],
+ "verbinden": [
+  {
+   "t": "u",
+   "q": "It was raining. We went for a walk.",
+   "hint": "Verbinde mit „although“.",
+   "de": "Obwohl es regnete, gingen wir spazieren.",
+   "a": [
+    "Although it was raining, we went for a walk.",
+    "We went for a walk although it was raining."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "I was ill. I stayed at home.",
+   "hint": "Verbinde mit „so“.",
+   "de": "Ich war krank, also blieb ich zu Hause.",
+   "a": [
+    "I was ill, so I stayed at home."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "we / not / go out / because / it / be / too cold",
+   "hint": "",
+   "de": "Wir gingen nicht aus, weil es zu kalt war.",
+   "a": [
+    "We didn’t go out because it was too cold.",
+    "Because it was too cold, we didn’t go out."
+   ]
+  }
+ ],
+ "should-have": [
+  {
+   "t": "u",
+   "q": "I didn’t ask for help. That was a mistake.",
+   "hint": "Benutze „should have“.",
+   "de": "Ich hätte um Hilfe bitten sollen.",
+   "a": [
+    "I should have asked for help."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "you / not / tell / him",
+   "hint": "",
+   "de": "Du hättest es ihm nicht sagen sollen.",
+   "a": [
+    "You shouldn’t have told him."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Ihr steht im Restaurant, alles ist voll. Ihr hattet keinen Tisch reserviert.",
+   "hint": "Benutze „We should have“.",
+   "de": "",
+   "a": [
+    "We should have booked a table.",
+    "We should have booked.",
+    "We should have reserved a table."
+   ]
+  }
+ ],
+ "phrasal": [
+  {
+   "t": "u",
+   "q": "Please turn off the radio.",
+   "hint": "Ersetze „the radio“ durch „it“.",
+   "de": "Bitte schalte es aus.",
+   "a": [
+    "Please turn it off."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "can / you / pick / me / up / at six",
+   "hint": "",
+   "de": "Kannst du mich um sechs abholen?",
+   "a": [
+    "Can you pick me up at six?"
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Jemand sucht die Abfahrtszeit. Biete an, sie herauszufinden.",
+   "hint": "Beginne mit „I’ll find“.",
+   "de": "",
+   "a": [
+    "I’ll find out.",
+    "I’ll find out the departure time.",
+    "I’ll find out when it leaves.",
+    "I’ll find out for you."
+   ]
+  }
+ ],
+ "hoeflich": [
+  {
+   "t": "u",
+   "q": "Where is the station?",
+   "hint": "Beginne mit „Could you tell me“.",
+   "de": "Könnten Sie mir sagen, wo der Bahnhof ist?",
+   "a": [
+    "Could you tell me where the station is?",
+    "Could you tell me where the station is, please?"
+   ]
+  },
+  {
+   "t": "u",
+   "q": "When does the shop close?",
+   "hint": "Beginne mit „Do you know“.",
+   "de": "Wissen Sie, wann der Laden schließt?",
+   "a": [
+    "Do you know when the shop closes?",
+    "Do you know what time the shop closes?"
+   ]
+  },
+  {
+   "t": "s",
+   "q": "I / wonder / if / you / help / me",
+   "hint": "",
+   "de": "Ich wollte fragen, ob Sie mir helfen könnten.",
+   "a": [
+    "I was wondering if you could help me.",
+    "I wonder if you could help me.",
+    "I wonder if you can help me."
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "t": "u",
+   "q": "You speak German.",
+   "hint": "Häng „oder?“ an.",
+   "de": "Du sprichst Deutsch, oder?",
+   "a": [
+    "You speak German, don’t you?"
+   ]
+  },
+  {
+   "t": "u",
+   "q": "He isn’t coming.",
+   "hint": "Häng „oder?“ an.",
+   "de": "Er kommt nicht, oder?",
+   "a": [
+    "He isn’t coming, is he?"
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Das Essen war gut. Such Zustimmung beim Nachbarn.",
+   "hint": "Beginne mit „The food“.",
+   "de": "",
+   "a": [
+    "The food was good, wasn’t it?",
+    "The food was great, wasn’t it?",
+    "The food was delicious, wasn’t it?"
+   ]
+  }
+ ],
+ "perfekt-cont": [
+  {
+   "t": "u",
+   "q": "It started raining this morning. It is still raining.",
+   "hint": "Benutze „since“.",
+   "de": "Es regnet seit heute Morgen.",
+   "a": [
+    "It has been raining since this morning."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "how long / you / wait",
+   "hint": "",
+   "de": "Wie lange wartest du schon?",
+   "a": [
+    "How long have you been waiting?"
+   ]
+  },
+  {
+   "t": "f",
+   "q": "She has been learning Spanish for two years.",
+   "hint": "",
+   "de": "Wie lange lernt sie schon Spanisch?",
+   "a": [
+    "How long has she been learning Spanish?"
+   ]
+  }
+ ],
+ "wish": [
+  {
+   "t": "u",
+   "q": "I don’t speak French. That’s a pity.",
+   "hint": "Beginne mit „I wish“.",
+   "de": "Ich wünschte, ich könnte Französisch.",
+   "a": [
+    "I wish I spoke French.",
+    "I wish I could speak French."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "I didn’t take his advice. I regret that.",
+   "hint": "Beginne mit „I wish“.",
+   "de": "Ich wünschte, ich hätte auf seinen Rat gehört.",
+   "a": [
+    "I wish I had taken his advice.",
+    "I wish I had listened to his advice."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Dein Nachbar übt jeden Abend Trompete. Das stört dich.",
+   "hint": "Beginne mit „I wish he“.",
+   "de": "",
+   "a": [
+    "I wish he would stop.",
+    "I wish he would stop playing the trumpet.",
+    "I wish he wouldn’t play the trumpet every evening."
+   ]
+  }
+ ],
+ "if3": [
+  {
+   "t": "u",
+   "q": "We didn’t know about the strike, so we went to the station.",
+   "hint": "Beginne mit „If we had known“.",
+   "de": "Wenn wir vom Streik gewusst hätten, wären wir nicht zum Bahnhof gegangen.",
+   "a": [
+    "If we had known about the strike, we wouldn’t have gone to the station."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "if / you / tell / me / I / help / you",
+   "hint": "",
+   "de": "Wenn du es mir gesagt hättest, hätte ich dir geholfen.",
+   "a": [
+    "If you had told me, I would have helped you.",
+    "I would have helped you if you had told me."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I would have called the police.",
+   "hint": "",
+   "de": "Was hättest du getan, wenn du dort gewesen wärst?",
+   "a": [
+    "What would you have done if you had been there?"
+   ]
+  }
+ ],
+ "future-perfect": [
+  {
+   "t": "t",
+   "q": "Film=8 to 10 pm / Frage=9 pm",
+   "hint": "Beginne mit „At nine I“ und benutze „watch“.",
+   "de": "Um neun werde ich gerade den Film schauen.",
+   "a": [
+    "At nine I’ll be watching the film.",
+    "At nine I will be watching the film."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "I’ll finish the report before Monday.",
+   "hint": "Beginne mit „By Monday“.",
+   "de": "Bis Montag habe ich den Bericht fertig.",
+   "a": [
+    "By Monday I’ll have finished the report.",
+    "By Monday, I will have finished the report."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "this time tomorrow / we / lie / on the beach",
+   "hint": "",
+   "de": "Morgen um diese Zeit liegen wir am Strand.",
+   "a": [
+    "This time tomorrow we’ll be lying on the beach.",
+    "We’ll be lying on the beach this time tomorrow."
+   ]
+  }
+ ],
+ "vermuten-past": [
+  {
+   "t": "u",
+   "q": "I’m sure he forgot the meeting.",
+   "hint": "Benutze „must have“.",
+   "de": "Er muss die Besprechung vergessen haben.",
+   "a": [
+    "He must have forgotten the meeting."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "It’s impossible that she saw us.",
+   "hint": "Benutze „can’t have“.",
+   "de": "Sie kann uns nicht gesehen haben.",
+   "a": [
+    "She can’t have seen us.",
+    "She couldn’t have seen us."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Deine Brille ist weg. Vielleicht hast du sie im Zug liegen lassen.",
+   "hint": "Benutze „I might have“ und „them“.",
+   "de": "",
+   "a": [
+    "I might have left them on the train."
+   ]
+  }
+ ],
+ "relativ-komma": [
+  {
+   "t": "u",
+   "q": "My neighbour repaired my bike. He is a mechanic.",
+   "hint": "Verbinde mit „who“.",
+   "de": "Mein Nachbar, der Mechaniker ist, hat mein Fahrrad repariert.",
+   "a": [
+    "My neighbour, who is a mechanic, repaired my bike.",
+    "My neighbour, who repaired my bike, is a mechanic."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "He forgot my birthday. That upset me.",
+   "hint": "Verbinde mit „which“.",
+   "de": "Er vergaß meinen Geburtstag, was mich verletzte.",
+   "a": [
+    "He forgot my birthday, which upset me."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "our house / which / be / over a hundred years old / need / a new roof",
+   "hint": "",
+   "de": "Unser Haus, das über hundert Jahre alt ist, braucht ein neues Dach.",
+   "a": [
+    "Our house, which is over a hundred years old, needs a new roof."
+   ]
+  }
+ ],
+ "have-done": [
+  {
+   "t": "u",
+   "q": "A mechanic is going to check our car.",
+   "hint": "Beginne mit „We’re going to have“.",
+   "de": "Wir lassen unser Auto überprüfen.",
+   "a": [
+    "We’re going to have our car checked."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "she / have / her hair / cut / yesterday",
+   "hint": "",
+   "de": "Sie hat sich gestern die Haare schneiden lassen.",
+   "a": [
+    "She had her hair cut yesterday.",
+    "Yesterday she had her hair cut.",
+    "She got her hair cut yesterday."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I have my eyes tested every two years.",
+   "hint": "",
+   "de": "Wie oft lässt du deine Augen testen?",
+   "a": [
+    "How often do you have your eyes tested?"
+   ]
+  }
+ ],
+ "gewohnt": [
+  {
+   "t": "u",
+   "q": "The noise doesn’t bother me any more.",
+   "hint": "Benutze „I’m used to“.",
+   "de": "Ich bin an den Lärm gewöhnt.",
+   "a": [
+    "I’m used to the noise.",
+    "I am used to the noise."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "she / not / used to / live / alone",
+   "hint": "",
+   "de": "Sie ist es nicht gewohnt, allein zu leben.",
+   "a": [
+    "She isn’t used to living alone."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Jemand klagt über das frühe Aufstehen. Sag, dass man sich daran gewöhnt.",
+   "hint": "Benutze „get used to“ und „you“.",
+   "de": "",
+   "a": [
+    "You’ll get used to it.",
+    "You get used to it.",
+    "You’ll soon get used to it."
+   ]
+  }
+ ],
+ "kontrast": [
+  {
+   "t": "u",
+   "q": "It was cold, but we ate outside.",
+   "hint": "Benutze „despite“.",
+   "de": "Trotz der Kälte aßen wir draußen.",
+   "a": [
+    "Despite the cold, we ate outside.",
+    "We ate outside despite the cold."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "She was ill, but she went to work.",
+   "hint": "Benutze „although“.",
+   "de": "Obwohl sie krank war, ging sie zur Arbeit.",
+   "a": [
+    "Although she was ill, she went to work.",
+    "She went to work although she was ill."
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Mein Bruder=loves the city / Ich=prefer the country",
+   "hint": "Verbinde mit „whereas“.",
+   "de": "Mein Bruder liebt die Stadt, während ich lieber auf dem Land bin.",
+   "a": [
+    "My brother loves the city, whereas I prefer the country.",
+    "My brother loves the city whereas I prefer the country."
+   ]
+  }
+ ],
+ "berichtsverben": [
+  {
+   "t": "u",
+   "q": "“Let’s take a taxi,” said Ben.",
+   "hint": "Benutze „suggested“.",
+   "de": "Ben schlug vor, ein Taxi zu nehmen.",
+   "a": [
+    "Ben suggested taking a taxi.",
+    "Ben suggested that we take a taxi.",
+    "Ben suggested that they take a taxi.",
+    "Ben suggested we take a taxi.",
+    "Ben suggested that we should take a taxi."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "“Don’t forget your passport,” she told me.",
+   "hint": "Benutze „reminded“.",
+   "de": "Sie erinnerte mich daran, meinen Pass mitzunehmen.",
+   "a": [
+    "She reminded me to take my passport.",
+    "She reminded me not to forget my passport."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "he / refuse / answer / my question",
+   "hint": "",
+   "de": "Er weigerte sich, meine Frage zu beantworten.",
+   "a": [
+    "He refused to answer my question."
+   ]
+  }
+ ],
+ "ing-bedeutung": [
+  {
+   "t": "u",
+   "q": "I don’t smoke any more. I gave it up last year.",
+   "hint": "Benutze „stopped“.",
+   "de": "Letztes Jahr habe ich aufgehört zu rauchen.",
+   "a": [
+    "I stopped smoking last year.",
+    "Last year I stopped smoking."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Erinnere einen Freund daran, die Tür abzuschließen.",
+   "hint": "Beginne mit „Remember“.",
+   "de": "",
+   "a": [
+    "Remember to lock the door.",
+    "Remember to lock the door, please."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "I / never / forget / see / the sea / for the first time",
+   "hint": "",
+   "de": "Ich werde nie vergessen, wie ich zum ersten Mal das Meer sah.",
+   "a": [
+    "I’ll never forget seeing the sea for the first time."
+   ]
+  }
+ ],
+ "passiv-adv": [
+  {
+   "t": "u",
+   "q": "They are repairing the lift.",
+   "hint": "Beginne mit „The lift“.",
+   "de": "Der Aufzug wird gerade repariert.",
+   "a": [
+    "The lift is being repaired."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "Somebody has moved my desk.",
+   "hint": "Beginne mit „My desk“.",
+   "de": "Mein Schreibtisch ist verschoben worden.",
+   "a": [
+    "My desk has been moved."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "the results / will / publish / in May",
+   "hint": "",
+   "de": "Die Ergebnisse werden im Mai veröffentlicht.",
+   "a": [
+    "The results will be published in May."
+   ]
+  }
+ ],
+ "artikel-b2": [
+  {
+   "t": "s",
+   "q": "money / not / make / everyone / happy",
+   "hint": "",
+   "de": "Geld macht nicht jeden glücklich.",
+   "a": [
+    "Money doesn’t make everyone happy.",
+    "Money doesn’t make everybody happy."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "the money / I / lend / you / be / my sister’s",
+   "hint": "",
+   "de": "Das Geld, das ich dir geliehen habe, gehört meiner Schwester.",
+   "a": [
+    "The money I lent you is my sister’s.",
+    "The money that I lent you is my sister’s.",
+    "The money I lent you belongs to my sister.",
+    "The money that I lent you belongs to my sister."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Sag allgemein, dass du klassische Musik liebst.",
+   "hint": "Beginne mit „I love“.",
+   "de": "",
+   "a": [
+    "I love classical music."
+   ]
+  }
+ ],
+ "praep-ing": [
+  {
+   "t": "u",
+   "q": "She didn’t say a word. She left.",
+   "hint": "Verbinde mit „without“.",
+   "de": "Sie ging, ohne ein Wort zu sagen.",
+   "a": [
+    "She left without saying a word."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "I / look forward to / see / you / again",
+   "hint": "",
+   "de": "Ich freue mich darauf, dich wiederzusehen.",
+   "a": [
+    "I’m looking forward to seeing you again.",
+    "I look forward to seeing you again."
+   ]
+  },
+  {
+   "t": "f",
+   "q": "I’m interested in learning Dutch.",
+   "hint": "",
+   "de": "Welche Sprache interessiert dich zum Lernen? (mit „interested in“)",
+   "a": [
+    "Which language are you interested in learning?",
+    "What language are you interested in learning?",
+    "Which language would you like to learn?",
+    "What language would you like to learn?"
+   ]
+  }
+ ],
+ "steigern": [
+  {
+   "t": "t",
+   "q": "Wohnung A=600 pounds / Wohnung B=1200 pounds",
+   "hint": "Benutze „twice as“ und „flat B“.",
+   "de": "Wohnung B ist doppelt so teuer wie Wohnung A.",
+   "a": [
+    "Flat B is twice as expensive as flat A.",
+    "Flat B costs twice as much as flat A."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "When you practise more, it gets easier.",
+   "hint": "Benutze „The more …, the …“.",
+   "de": "Je mehr man übt, desto leichter wird es.",
+   "a": [
+    "The more you practise, the easier it gets.",
+    "The more you practise, the easier it becomes."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "today / be / far / warm / than / yesterday",
+   "hint": "",
+   "de": "Heute ist es viel wärmer als gestern.",
+   "a": [
+    "Today is far warmer than yesterday.",
+    "It’s far warmer today than yesterday."
+   ]
+  }
+ ],
+ "inversion": [
+  {
+   "t": "u",
+   "q": "I have never been so embarrassed.",
+   "hint": "Beginne mit „Never“.",
+   "de": "Noch nie war mir etwas so peinlich.",
+   "a": [
+    "Never have I been so embarrassed."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "She not only sings, but she also writes her own songs.",
+   "hint": "Beginne mit „Not only“.",
+   "de": "Sie singt nicht nur, sondern schreibt auch eigene Lieder.",
+   "a": [
+    "Not only does she sing, but she also writes her own songs.",
+    "Not only does she sing, she also writes her own songs."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "rarely / you / see / such honesty",
+   "hint": "",
+   "de": "Selten sieht man solche Ehrlichkeit.",
+   "a": [
+    "Rarely do you see such honesty."
+   ]
+  }
+ ],
+ "cleft": [
+  {
+   "t": "u",
+   "q": "I need a holiday.",
+   "hint": "Beginne mit „What I need“.",
+   "de": "Was ich brauche, ist Urlaub.",
+   "a": [
+    "What I need is a holiday."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "Maria found the key, not Paul.",
+   "hint": "Beginne mit „It was“.",
+   "de": "Maria war es, die den Schlüssel gefunden hat.",
+   "a": [
+    "It was Maria who found the key.",
+    "It was Maria who found the key, not Paul.",
+    "It was Maria that found the key.",
+    "It was Maria, not Paul, who found the key."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Du wirst gefragt, was dich an der Stadt stört. Es ist der Lärm.",
+   "hint": "Beginne mit „What bothers me“.",
+   "de": "",
+   "a": [
+    "What bothers me is the noise."
+   ]
+  }
+ ],
+ "participle": [
+  {
+   "t": "u",
+   "q": "I walked through the park and saw a fox.",
+   "hint": "Beginne mit „Walking“.",
+   "de": "Als ich durch den Park ging, sah ich einen Fuchs.",
+   "a": [
+    "Walking through the park, I saw a fox."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "She had read the letter. She burned it.",
+   "hint": "Beginne mit „Having“.",
+   "de": "Nachdem sie den Brief gelesen hatte, verbrannte sie ihn.",
+   "a": [
+    "Having read the letter, she burned it.",
+    "Having read the letter, she burnt it."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "not / know / what to say / he / keep / quiet",
+   "hint": "",
+   "de": "Da er nicht wusste, was er sagen sollte, schwieg er.",
+   "a": [
+    "Not knowing what to say, he kept quiet."
+   ]
+  }
+ ],
+ "if-mixed": [
+  {
+   "t": "u",
+   "q": "I didn’t learn to drive, so I need a taxi now.",
+   "hint": "Beginne mit „If I had learnt“.",
+   "de": "Wenn ich den Führerschein gemacht hätte, bräuchte ich jetzt kein Taxi.",
+   "a": [
+    "If I had learnt to drive, I wouldn’t need a taxi now.",
+    "If I had learned to drive, I wouldn’t need a taxi now."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "if / you / listen / to me / you / not be / in trouble / now",
+   "hint": "",
+   "de": "Hättest du auf mich gehört, hättest du jetzt keinen Ärger.",
+   "a": [
+    "If you had listened to me, you wouldn’t be in trouble now."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "I’m not brave, so I didn’t jump.",
+   "hint": "Beginne mit „If I were“.",
+   "de": "Wenn ich mutig wäre, wäre ich gesprungen.",
+   "a": [
+    "If I were brave, I would have jumped."
+   ]
+  }
+ ],
+ "berichten": [
+  {
+   "t": "u",
+   "q": "People say that she is a genius.",
+   "hint": "Beginne mit „She“.",
+   "de": "Sie soll ein Genie sein.",
+   "a": [
+    "She is said to be a genius."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "People believe that he left the country.",
+   "hint": "Beginne mit „He“.",
+   "de": "Er soll das Land verlassen haben.",
+   "a": [
+    "He is believed to have left the country."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "the storm / expect / arrive / tonight",
+   "hint": "",
+   "de": "Der Sturm wird heute Nacht erwartet.",
+   "a": [
+    "The storm is expected to arrive tonight."
+   ]
+  }
+ ],
+ "unreal": [
+  {
+   "t": "u",
+   "q": "Please don’t smoke in here.",
+   "hint": "Beginne mit „I’d rather you“.",
+   "de": "Mir wäre es lieber, wenn du hier nicht rauchen würdest.",
+   "a": [
+    "I’d rather you didn’t smoke in here."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "it / be / high time / we / leave",
+   "hint": "",
+   "de": "Es ist höchste Zeit, dass wir gehen.",
+   "a": [
+    "It’s high time we left.",
+    "It is high time we were leaving."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Ein Freund will dich heute besuchen, dir passt morgen besser.",
+   "hint": "Beginne mit „I’d rather you came“.",
+   "de": "",
+   "a": [
+    "I’d rather you came tomorrow."
+   ]
+  }
+ ],
+ "hecken": [
+  {
+   "t": "u",
+   "q": "Older people sleep less.",
+   "hint": "Benutze „tend to“.",
+   "de": "Ältere Menschen schlafen meist weniger.",
+   "a": [
+    "Older people tend to sleep less."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "There is a mistake here.",
+   "hint": "Beginne mit „There seems“.",
+   "de": "Hier scheint ein Fehler zu sein.",
+   "a": [
+    "There seems to be a mistake here."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "it / would / appear / that / nobody / read / the letter",
+   "hint": "",
+   "de": "Offenbar hat niemand den Brief gelesen.",
+   "a": [
+    "It would appear that nobody has read the letter.",
+    "It would appear that nobody read the letter."
+   ]
+  }
+ ],
+ "verbindung": [
+  {
+   "t": "u",
+   "q": "The hotel was expensive. We enjoyed our stay.",
+   "hint": "Benutze „Nevertheless“ im zweiten Satz.",
+   "de": "Das Hotel war teuer. Trotzdem haben wir den Aufenthalt genossen.",
+   "a": [
+    "The hotel was expensive. Nevertheless, we enjoyed our stay."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "The road was blocked. We were late.",
+   "hint": "Benutze „Consequently“ im zweiten Satz.",
+   "de": "Die Straße war gesperrt. Folglich kamen wir zu spät.",
+   "a": [
+    "The road was blocked. Consequently, we were late."
+   ]
+  },
+  {
+   "t": "t",
+   "q": "Der Norden=mountainous / Der Süden=flat",
+   "hint": "Verbinde mit „whereas“.",
+   "de": "Der Norden ist bergig, während der Süden flach ist.",
+   "a": [
+    "The north is mountainous, whereas the south is flat.",
+    "The north is mountainous whereas the south is flat."
+   ]
+  }
+ ],
+ "if-inversion": [
+  {
+   "t": "u",
+   "q": "If I had known, I would have waited.",
+   "hint": "Schreib den Satz ohne „if“.",
+   "de": "Hätte ich es gewusst, hätte ich gewartet.",
+   "a": [
+    "Had I known, I would have waited."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "If you need anything, please call me.",
+   "hint": "Beginne mit „Should“.",
+   "de": "Sollten Sie etwas brauchen, rufen Sie mich bitte an.",
+   "a": [
+    "Should you need anything, please call me."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "be / it / not / for / your help / I / be / lost",
+   "hint": "",
+   "de": "Ohne deine Hilfe wäre ich verloren.",
+   "a": [
+    "Were it not for your help, I would be lost."
+   ]
+  }
+ ],
+ "subjunctive": [
+  {
+   "t": "u",
+   "q": "He must be told the truth. I insist.",
+   "hint": "Beginne mit „I insist that“.",
+   "de": "Ich bestehe darauf, dass man ihm die Wahrheit sagt.",
+   "a": [
+    "I insist that he be told the truth.",
+    "I insist that he should be told the truth.",
+    "I insist that he is told the truth."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "it / be / essential / that / she / arrive / on time",
+   "hint": "",
+   "de": "Es ist unbedingt nötig, dass sie pünktlich kommt.",
+   "a": [
+    "It is essential that she arrive on time.",
+    "It is essential that she should arrive on time.",
+    "It is essential that she arrives on time."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "“The meeting should be postponed,” he suggested.",
+   "hint": "Beginne mit „He suggested that the meeting“.",
+   "de": "Er schlug vor, die Sitzung zu verschieben.",
+   "a": [
+    "He suggested that the meeting be postponed.",
+    "He suggested that the meeting should be postponed."
+   ]
+  }
+ ],
+ "so-such": [
+  {
+   "t": "u",
+   "q": "The noise was so loud that nobody could sleep.",
+   "hint": "Beginne mit „So loud“.",
+   "de": "So laut war der Lärm, dass niemand schlafen konnte.",
+   "a": [
+    "So loud was the noise that nobody could sleep."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "His joy was so great that he cried.",
+   "hint": "Beginne mit „Such“.",
+   "de": "Seine Freude war so groß, dass er weinte.",
+   "a": [
+    "Such was his joy that he cried."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "it / be / such / a cold night / that / the pipes / freeze",
+   "hint": "",
+   "de": "Es war eine so kalte Nacht, dass die Rohre einfroren.",
+   "a": [
+    "It was such a cold night that the pipes froze."
+   ]
+  }
+ ],
+ "ellipsis": [
+  {
+   "t": "u",
+   "q": "I would like to stay longer, but I can’t stay longer.",
+   "hint": "Lass weg, was klar ist.",
+   "de": "Ich würde gern länger bleiben, aber ich kann nicht.",
+   "a": [
+    "I would like to stay longer, but I can’t.",
+    "I’d like to, but I can’t."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "She plays the piano and he plays the violin.",
+   "hint": "Lass das zweite „plays“ weg.",
+   "de": "Sie spielt Klavier und er Geige.",
+   "a": [
+    "She plays the piano and he the violin.",
+    "She plays the piano, and he the violin."
+   ]
+  },
+  {
+   "t": "r",
+   "q": "Jemand fragt: “Is it going to rain?” Du hoffst, dass nicht.",
+   "hint": "Antworte kurz mit „I hope“.",
+   "de": "",
+   "a": [
+    "I hope not."
+   ]
+  }
+ ],
+ "as-though": [
+  {
+   "t": "u",
+   "q": "Although he was tired, he drove on.",
+   "hint": "Beginne mit „Tired“.",
+   "de": "So müde er auch war, er fuhr weiter.",
+   "a": [
+    "Tired as he was, he drove on.",
+    "Tired though he was, he drove on."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "No matter how hard I try, I can’t remember.",
+   "hint": "Beginne mit „However“.",
+   "de": "So sehr ich es auch versuche, ich kann mich nicht erinnern.",
+   "a": [
+    "However hard I try, I can’t remember."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "whatever / you / decide / I / support / you",
+   "hint": "",
+   "de": "Wie auch immer du dich entscheidest, ich unterstütze dich.",
+   "a": [
+    "Whatever you decide, I’ll support you.",
+    "I’ll support you whatever you decide."
+   ]
+  }
+ ],
+ "nominal": [
+  {
+   "t": "u",
+   "q": "He refused to answer. This annoyed everyone.",
+   "hint": "Beginne mit „His refusal“.",
+   "de": "Seine Weigerung zu antworten ärgerte alle.",
+   "a": [
+    "His refusal to answer annoyed everyone."
+   ]
+  },
+  {
+   "t": "u",
+   "q": "The factory closed. This shocked the town.",
+   "hint": "Beginne mit „The closure of“.",
+   "de": "Die Schließung der Fabrik schockierte die Stadt.",
+   "a": [
+    "The closure of the factory shocked the town."
+   ]
+  },
+  {
+   "t": "s",
+   "q": "her / decision / resign / surprise / us",
+   "hint": "",
+   "de": "Ihre Entscheidung zurückzutreten überraschte uns.",
+   "a": [
+    "Her decision to resign surprised us."
+   ]
+  }
+ ]
+}

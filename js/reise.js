@@ -5,6 +5,7 @@ import { loadIndex, loadStage, currentStage, goToStage, today, todayKey } from '
 import { dayKey, addDays } from './scheduler.js';
 import { markMeta } from './sync.js';
 import { esc, toast } from './ui.js';
+import { stageLabel, stageShort } from './niveau.js';
 
 export const GOAL = 4;
 const R = () => (S.reise ??= { stamps: {}, reviews: {}, anchors: {}, updatedAt: 0 });
@@ -81,8 +82,12 @@ export function mergeReise(remote) {
 
 export async function renderReise(root, arg) {
   const idx = await loadIndex();
-  const route = idx.route ?? [];
   const cur = await currentStage();
+  const whole = idx.route ?? [];
+  // the map begins where this learner began; easier stages are one tap away
+  const first = Math.max(0, Math.min(...[S.profile?.startStage, cur?.nr, ...Object.keys(stamps()).map(Number)].map((nr) => whole.findIndex((r) => r.nr === nr)).filter((i) => i >= 0)));
+  const from = arg === 'alle' || !Number.isFinite(first) ? 0 : first;
+  const route = whole.slice(from);
   if (!location.hash.startsWith('#/reise')) return; // left while loading
   const st = stamps();
   if (arg?.startsWith('stempel/')) return renderNewStamp(root, Number(arg.split('/')[1]));
@@ -108,6 +113,7 @@ export async function renderReise(root, arg) {
         <p class="eyebrow">Route: fünf Lerntage pro Etappe</p>
         ${mapSvg(route, st, cur?.nr)}
         <div class="panel hidden" id="stopbox"></div>
+        ${from ? '<a class="btn ghost wide" href="#/reise/alle">Auch leichtere Etappen zeigen</a>' : ''}
       </section>
 
       ${postcards(route, st)}
@@ -146,7 +152,7 @@ async function openStop(root, nr, curNr) {
   const s = await loadStage(nr);
   if (!s) return;
   const box = root.querySelector('#stopbox');
-  box.innerHTML = `<h3>${esc(s.name)}</h3><p>${esc(s.cando)}</p>${nr === curNr ? '<p class="small">Hier bist du gerade.</p>' : '<button class="btn ghost wide" id="goto">Mit dieser Etappe weitermachen</button><p class="small">Dein Lernstand und deine Karten bleiben erhalten.</p>'}`;
+  box.innerHTML = `<p class="eyebrow">${stageLabel(nr)}, ${s.level}</p><h3>${esc(s.name)}</h3><p>${esc(s.cando)}</p>${nr === curNr ? '<p class="small">Hier bist du gerade.</p>' : '<button class="btn ghost wide" id="goto">Mit dieser Etappe weitermachen</button><p class="small">Dein Lernstand und deine Karten bleiben erhalten.</p>'}`;
   box.classList.remove('hidden');
   box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   box.querySelector('#goto')?.addEventListener('click', () => (goToStage(nr), toast('Etappe gewechselt'), (location.hash = '#/')));
@@ -179,7 +185,7 @@ async function shareWeek(good, change, cur) {
   const s = Object.keys(stamps()).length;
   const text = [
     `Round Trip, Woche ab ${weekKey().split('-').reverse().slice(0, 2).join('.')}.`,
-    `${n} Tage geübt${n >= GOAL ? ', Wochenziel geschafft' : ''}. Stempel: ${s}${cur ? `, gerade Etappe ${cur.nr}: ${cur.name}` : ''}.`,
+    `${n} Tage geübt${n >= GOAL ? ', Wochenziel geschafft' : ''}. Stempel: ${s}${cur ? `, gerade ${stageLabel(cur.nr)}: ${cur.name}` : ''}.`,
     good ? `Gut lief: ${good}` : '',
     change ? `Nächste Woche: ${change}` : '',
   ].filter(Boolean).join('\n');
@@ -211,7 +217,7 @@ function mapSvg(route, st, curNr) {
       const tx = right ? x(i) + 26 : x(i) - 26;
       return `<g data-stop="${r.nr}" tabindex="0" role="button" aria-label="${esc(r.name)}" class="stop ${done ? 'done' : ''} ${now ? 'now' : ''}">
         <circle cx="${x(i)}" cy="${y(i)}" r="${done ? 17 : 13}"/>
-        <text class="sn" x="${x(i)}" y="${y(i) + 5}" text-anchor="middle">${done ? '✓' : r.nr}</text>
+        <text class="sn" x="${x(i)}" y="${y(i) + 5}" text-anchor="middle">${done ? '✓' : stageShort(r.nr)}</text>
         <text class="sl" x="${tx}" y="${y(i) - 2}" text-anchor="${right ? 'start' : 'end'}">${esc(r.en)}</text>
         <text class="sd" x="${tx}" y="${y(i) + 15}" text-anchor="${right ? 'start' : 'end'}">${esc(r.name)}${now ? ' (jetzt)' : ''}</text>
       </g>`;
@@ -237,9 +243,9 @@ async function renderNewStamp(root, nr) {
   const s = stamps()[nr];
   const pc = stage?.postcard;
   root.innerHTML = `
-    <header class="bar"><a class="back" href="#/reise" aria-label="Zurück">‹</a><div class="bar-title">Etappe ${nr}</div><div class="bar-meta"></div></header>
+    <header class="bar"><a class="back" href="#/reise" aria-label="Zurück">‹</a><div class="bar-title">${stageLabel(nr)}</div><div class="bar-meta"></div></header>
     <main class="ws center">
-      ${s ? `<div class="stamp big-stamp">✓</div><h2>Etappe ${nr} geschafft</h2><p class="cando">${esc(stage?.cando ?? '')}</p>` : `<p>Etappe ${nr} hat noch keinen Stempel.</p>`}
+      ${s ? `<div class="stamp big-stamp">✓</div><h2>${stageLabel(nr)} geschafft</h2><p class="cando">${esc(stage?.cando ?? '')}</p>` : `<p>${stageLabel(nr)} hat noch keinen Stempel.</p>`}
       ${s && pc ? `<article class="postcard">
           <p class="eyebrow">Postkarte aus ${esc(pc.place)}</p>
           <p class="pc-en">${esc(pc.en)}</p>

@@ -3,6 +3,7 @@
 // Day 5: stage check without help, then self-assessment (4 of 5 points = stamp).
 // The same conversation comes back with less help each time (task repetition, R20). Nothing is graded automatically:
 // recordings stay in memory for comparing and are never stored or uploaded.
+import { stageLabel } from './niveau.js';
 import { S, save, block } from './store.js';
 import { currentStage, dayIndex, commitDay, todayKey } from './content.js';
 import { textUrl, play, stop, playSequence } from './audio.js';
@@ -42,7 +43,7 @@ export async function renderSprechen(root) {
   const mode = MODES[day];
   root.innerHTML = `${head()}
     <main class="ws">
-      <p class="eyebrow">Etappe ${stage.nr}, Lerntag ${day + 1}</p>
+      <p class="eyebrow">${stageLabel(stage.nr)}, Lerntag ${day + 1}</p>
       <h2>${mode.title}</h2>
       <p class="cando">${esc(stage.speak.situation)}</p>
       <div class="panel"><p>${mode.intro}</p>${canRecord ? '<p class="small">Wenn du willst, nimm dich auf und hör dir den Vergleich an. Aufnahmen werden nicht gespeichert.</p>' : ''}</div>

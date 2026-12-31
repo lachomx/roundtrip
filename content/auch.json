@@ -1,5 +1,104 @@
 {
  "wort": {
+  "slowly": [
+   "slow"
+  ],
+  "to-want": [
+   "would like"
+  ],
+  "child": [
+   "kid"
+  ],
+  "friend": [
+   "mate"
+  ],
+  "house": [
+   "home"
+  ],
+  "work": [
+   "job"
+  ],
+  "again": [
+   "once more"
+  ],
+  "mother": [
+   "mum"
+  ],
+  "father": [
+   "dad"
+  ],
+  "street": [
+   "road"
+  ],
+  "town": [
+   "city"
+  ],
+  "job": [
+   "occupation",
+   "position",
+   "profession"
+  ],
+  "happy": [
+   "glad"
+  ],
+  "to-understand": [
+   "get"
+  ],
+  "to-help": [
+   "assist"
+  ],
+  "to-learn": [
+   "study"
+  ],
+  "telephone-number": [
+   "number",
+   "phone number"
+  ],
+  "to-need": [
+   "require"
+  ],
+  "to-close": [
+   "shut"
+  ],
+  "piece": [
+   "slice"
+  ],
+  "to-get-up": [
+   "rise"
+  ],
+  "breakfast": [
+   "morning meal"
+  ],
+  "to-cook": [
+   "make food"
+  ],
+  "to-sleep": [
+   "be asleep"
+  ],
+  "expensive": [
+   "costly",
+   "dear"
+  ],
+  "to-buy": [
+   "get",
+   "purchase"
+  ],
+  "vegetables": [
+   "veg"
+  ],
+  "lunch": [
+   "midday meal"
+  ],
+  "dinner": [
+   "evening meal",
+   "supper"
+  ],
+  "cheap": [
+   "inexpensive"
+  ],
+  "often": [
+   "frequently"
+  ],
   "border": [
    "frontier"
   ],
@@ -332,7 +431,7 @@
    "reachable on foot"
   ],
   "to-get-lost": [
-   "lose one's way",
+   "lose one’s way",
    "lose your way"
   ],
   "roundabout": [
@@ -757,7 +856,8 @@
   "path": [
    "footpath",
    "track",
-   "trail"
+   "trail",
+   "way"
   ],
   "to-suggest": [
    "advise",
@@ -868,7 +968,7 @@
    "though"
   ],
   "to-change-your-mind": [
-   "change one's mind",
+   "change one’s mind",
    "change your opinion"
   ],
   "to-ban": [
@@ -913,7 +1013,7 @@
    "influence"
   ],
   "to-disagree": [
-   "don't agree",
+   "don’t agree",
    "have a different opinion",
    "see it differently"
   ],
@@ -960,7 +1060,7 @@
   "therefore": [
    "for that reason",
    "so",
-   "that's why",
+   "that’s why",
    "thus"
   ],
   "whether": [
@@ -1004,7 +1104,7 @@
    "eyewitness"
   ],
   "driving-licence": [
-   "driver's licence",
+   "driver’s licence",
    "licence"
   ],
   "to-lend": [
@@ -1190,6 +1290,1056 @@
    "become reality",
    "come to pass"
   ],
+  "to-take-up": [
+   "begin",
+   "start"
+  ],
+  "to-talk-into": [
+   "persuade",
+   "persuade to",
+   "talk someone into"
+  ],
+  "to-lose-touch": [
+   "lose contact"
+  ],
+  "to-slow-down": [
+   "take it easy"
+  ],
+  "to-be-honest": [
+   "frankly",
+   "honestly",
+   "to be frank",
+   "to tell the truth"
+  ],
+  "apparently": [
+   "evidently",
+   "seemingly"
+  ],
+  "to-bump-into": [
+   "run into"
+  ],
+  "to-settle-down": [
+   "settle"
+  ],
+  "to-fall-out": [
+   "argue",
+   "quarrel"
+  ],
+  "to-make-up": [
+   "be reconciled",
+   "reconcile"
+  ],
+  "to-get-on-with": [
+   "get along well with",
+   "get along with",
+   "get on well with"
+  ],
+  "upbringing": [
+   "childhood"
+  ],
+  "sibling": [
+   "brother or sister"
+  ],
+  "to-let-down": [
+   "disappoint"
+  ],
+  "supportive": [
+   "helpful"
+  ],
+  "to-bring-up": [
+   "raise"
+  ],
+  "in-laws": [
+   "parents-in-law"
+  ],
+  "reunion": [
+   "get-together"
+  ],
+  "to-get-in-touch": [
+   "be in touch",
+   "contact",
+   "get in contact",
+   "make contact"
+  ],
+  "gossip": [
+   "rumours"
+  ],
+  "stubborn": [
+   "obstinate",
+   "pig-headed"
+  ],
+  "easy-going": [
+   "laid-back",
+   "relaxed"
+  ],
+  "bad-tempered": [
+   "grumpy",
+   "in a bad mood",
+   "moody"
+  ],
+  "considerate": [
+   "thoughtful"
+  ],
+  "to-split-up": [
+   "break up",
+   "separate"
+  ],
+  "over-the-years": [
+   "in the course of the years"
+  ],
+  "to-have-a-lot-on": [
+   "be busy",
+   "have a lot to do"
+  ],
+  "to-mean-to": [
+   "intend to",
+   "plan to",
+   "want to"
+  ],
+  "out-of-the-blue": [
+   "unexpectedly"
+  ],
+  "to-cut-down-on": [
+   "cut back on",
+   "reduce"
+  ],
+  "stressed": [
+   "under stress"
+  ],
+  "to-suppose": [
+   "assume",
+   "guess",
+   "presume",
+   "think"
+  ],
+  "to-work-out": [
+   "do exercise",
+   "do sport",
+   "exercise",
+   "train"
+  ],
+  "to-put-on-weight": [
+   "gain weight"
+  ],
+  "to-lose-weight": [
+   "slim"
+  ],
+  "well-being": [
+   "wellbeing",
+   "wellness"
+  ],
+  "to-stick-to": [
+   "keep to"
+  ],
+  "balanced": [
+   "well-balanced"
+  ],
+  "to-get-over": [
+   "overcome",
+   "recover from"
+  ],
+  "to-come-down-with": [
+   "catch",
+   "fall ill",
+   "get",
+   "get ill",
+   "go down with"
+  ],
+  "check-up": [
+   "health check",
+   "medical",
+   "medical check-up"
+  ],
+  "to-be-in-good-shape": [
+   "be fit"
+  ],
+  "to-wear-out": [
+   "exhaust",
+   "tire out"
+  ],
+  "to-take-care-of": [
+   "care for",
+   "look after"
+  ],
+  "to-skip": [
+   "leave out",
+   "miss",
+   "omit"
+  ],
+  "lack-of-sleep": [
+   "sleep deprivation"
+  ],
+  "back-pain": [
+   "backache"
+  ],
+  "to-calm-down": [
+   "relax"
+  ],
+  "anxious": [
+   "nervous",
+   "worried"
+  ],
+  "to-give-in": [
+   "give way",
+   "yield"
+  ],
+  "to-do-without": [
+   "give up",
+   "go without",
+   "live without"
+  ],
+  "to-boost": [
+   "improve",
+   "increase",
+   "lift",
+   "strengthen"
+  ],
+  "to-be-on-a-diet": [
+   "diet"
+  ],
+  "to-nap": [
+   "have a nap",
+   "take a nap"
+  ],
+  "to-be-addicted-to": [
+   "be hooked on"
+  ],
+  "to-pull-a-muscle": [
+   "strain a muscle"
+  ],
+  "to-feel-under-the-weather": [
+   "feel ill",
+   "feel unwell"
+  ],
+  "to-look-after-oneself": [
+   "look after yourself",
+   "take care of oneself",
+   "take care of yourself"
+  ],
+  "damp": [
+   "humid",
+   "moist"
+  ],
+  "to-renovate": [
+   "do up",
+   "refurbish"
+  ],
+  "to-talk-over": [
+   "discuss",
+   "talk about"
+  ],
+  "charming": [
+   "delightful",
+   "lovely"
+  ],
+  "spacious": [
+   "roomy"
+  ],
+  "cosy": [
+   "comfortable",
+   "cozy",
+   "snug"
+  ],
+  "draught": [
+   "draft"
+  ],
+  "neighbourhood": [
+   "area",
+   "district"
+  ],
+  "to-do-up": [
+   "fix up",
+   "refurbish",
+   "renovate"
+  ],
+  "property": [
+   "real estate"
+  ],
+  "mortgage": [
+   "loan"
+  ],
+  "to-overlook": [
+   "have a view of",
+   "look out on",
+   "look out over"
+  ],
+  "drawback": [
+   "disadvantage",
+   "downside"
+  ],
+  "to-be-located": [
+   "be situated",
+   "lie"
+  ],
+  "attic": [
+   "loft"
+  ],
+  "cellar": [
+   "basement"
+  ],
+  "sink": [
+   "basin"
+  ],
+  "tap": [
+   "faucet"
+  ],
+  "cupboard": [
+   "cabinet",
+   "closet",
+   "wardrobe"
+  ],
+  "carpet": [
+   "rug"
+  ],
+  "to-decorate": [
+   "paint"
+  ],
+  "to-put-up": [
+   "build",
+   "hang",
+   "hang up",
+   "install"
+  ],
+  "to-extend": [
+   "enlarge",
+   "expand",
+   "widen"
+  ],
+  "estate-agent": [
+   "real estate agent",
+   "realtor"
+  ],
+  "condition": [
+   "shape",
+   "state"
+  ],
+  "to-let": [
+   "rent out"
+  ],
+  "evidence": [
+   "proof"
+  ],
+  "to-object-to": [
+   "be against",
+   "be opposed to",
+   "have something against",
+   "oppose"
+  ],
+  "to-compromise": [
+   "find a compromise",
+   "make a compromise",
+   "reach a compromise"
+  ],
+  "as-long-as": [
+   "provided",
+   "provided that",
+   "providing",
+   "so long as"
+  ],
+  "fair-enough": [
+   "all right",
+   "alright",
+   "okay"
+  ],
+  "to-consult": [
+   "ask"
+  ],
+  "reasonable": [
+   "sensible"
+  ],
+  "to-assume": [
+   "guess",
+   "presume",
+   "suppose",
+   "think"
+  ],
+  "to-persuade": [
+   "convince",
+   "talk into"
+  ],
+  "controversial": [
+   "disputed"
+  ],
+  "to-weigh-up": [
+   "consider",
+   "weigh"
+  ],
+  "to-back-up": [
+   "prove",
+   "support"
+  ],
+  "misleading": [
+   "deceptive"
+  ],
+  "to-overlook-the-fact": [
+   "ignore the fact"
+  ],
+  "to-have-a-point": [
+   "be right"
+  ],
+  "to-draw-a-conclusion": [
+   "come to a conclusion",
+   "conclude",
+   "draw conclusions",
+   "reach a conclusion"
+  ],
+  "biased": [
+   "one-sided",
+   "prejudiced"
+  ],
+  "proposal": [
+   "suggestion"
+  ],
+  "council": [
+   "city council",
+   "town council"
+  ],
+  "to-point-out": [
+   "draw attention to",
+   "point to"
+  ],
+  "to-deny": [
+   "dispute"
+  ],
+  "to-approve-of": [
+   "agree with"
+  ],
+  "to-stand-by": [
+   "stick by",
+   "stick to"
+  ],
+  "convincing": [
+   "persuasive"
+  ],
+  "concern": [
+   "worry"
+  ],
+  "to-rule-out": [
+   "exclude"
+  ],
+  "to-agree-to-differ": [
+   "agree to disagree"
+  ],
+  "to-reach-an-agreement": [
+   "agree",
+   "come to an agreement"
+  ],
+  "to-take-into-account": [
+   "allow for",
+   "bear in mind",
+   "consider",
+   "take account of"
+  ],
+  "beside-the-point": [
+   "irrelevant"
+  ],
+  "lecture": [
+   "talk"
+  ],
+  "to-struggle": [
+   "find it difficult",
+   "find it hard"
+  ],
+  "to-attend": [
+   "go to",
+   "participate in",
+   "take part in"
+  ],
+  "on-the-spot": [
+   "immediately",
+   "right away",
+   "there and then"
+  ],
+  "to-sign-up-for": [
+   "enrol in",
+   "register for"
+  ],
+  "to-grasp": [
+   "figure out",
+   "understand"
+  ],
+  "to-memorise": [
+   "learn by heart",
+   "memorize"
+  ],
+  "subject": [
+   "topic"
+  ],
+  "strict": [
+   "severe"
+  ],
+  "to-drop-out": [
+   "quit"
+  ],
+  "thorough": [
+   "careful"
+  ],
+  "scholarship": [
+   "grant"
+  ],
+  "to-broaden": [
+   "expand",
+   "extend",
+   "widen"
+  ],
+  "degree-course": [
+   "course of study",
+   "degree",
+   "degree programme"
+  ],
+  "to-revise": [
+   "study"
+  ],
+  "to-pass-an-exam": [
+   "pass a test"
+  ],
+  "mark": [
+   "grade"
+  ],
+  "to-figure-out": [
+   "find out",
+   "grasp",
+   "understand",
+   "work out"
+  ],
+  "to-take-notes": [
+   "make notes"
+  ],
+  "gifted": [
+   "talented"
+  ],
+  "to-concentrate-on": [
+   "focus on"
+  ],
+  "tuition-fees": [
+   "university fees"
+  ],
+  "challenging": [
+   "demanding"
+  ],
+  "to-brush-up-on": [
+   "brush up",
+   "refresh"
+  ],
+  "by-heart": [
+   "off by heart"
+  ],
+  "to-catch-on": [
+   "get it",
+   "understand"
+  ],
+  "to-pay-attention": [
+   "concentrate",
+   "listen"
+  ],
+  "plot": [
+   "story",
+   "storyline"
+  ],
+  "interval": [
+   "break",
+   "intermission"
+  ],
+  "superb": [
+   "excellent",
+   "outstanding"
+  ],
+  "beforehand": [
+   "in advance"
+  ],
+  "to-be-set-in": [
+   "take place in"
+  ],
+  "gripping": [
+   "captivating",
+   "exciting",
+   "riveting",
+   "thrilling"
+  ],
+  "performance": [
+   "show"
+  ],
+  "moving": [
+   "touching"
+  ],
+  "predictable": [
+   "foreseeable"
+  ],
+  "to-portray": [
+   "depict",
+   "show"
+  ],
+  "playwright": [
+   "dramatist"
+  ],
+  "to-rehearse": [
+   "practise"
+  ],
+  "leading-role": [
+   "lead",
+   "lead role",
+   "main role",
+   "starring role"
+  ],
+  "to-applaud": [
+   "clap"
+  ],
+  "bestseller": [
+   "best-seller"
+  ],
+  "to-be-worth-reading": [
+   "be worth a read"
+  ],
+  "to-put-down": [
+   "put away"
+  ],
+  "humour": [
+   "sense of humour"
+  ],
+  "dull": [
+   "boring"
+  ],
+  "to-miss-the-point": [
+   "not get the point"
+  ],
+  "to-identify-with": [
+   "relate to"
+  ],
+  "to-give-away": [
+   "betray",
+   "reveal"
+  ],
+  "due-to": [
+   "because of",
+   "owing to"
+  ],
+  "shortage": [
+   "lack"
+  ],
+  "staff": [
+   "personnel"
+  ],
+  "to-claim": [
+   "assert",
+   "maintain"
+  ],
+  "to-turn-up": [
+   "appear",
+   "show up"
+  ],
+  "to-stand-up-for": [
+   "defend"
+  ],
+  "to-resign": [
+   "give notice",
+   "hand in your notice",
+   "quit",
+   "step down"
+  ],
+  "to-raise-awareness": [
+   "create awareness"
+  ],
+  "survey": [
+   "opinion poll",
+   "poll"
+  ],
+  "to-accuse-of": [
+   "accuse"
+  ],
+  "rumour": [
+   "gossip"
+  ],
+  "to-tackle": [
+   "address",
+   "deal with"
+  ],
+  "outcome": [
+   "result"
+  ],
+  "demonstration": [
+   "demo",
+   "protest"
+  ],
+  "to-announce": [
+   "make public"
+  ],
+  "to-rise": [
+   "go up",
+   "increase"
+  ],
+  "to-volunteer": [
+   "do voluntary work",
+   "work as a volunteer"
+  ],
+  "to-demand": [
+   "ask for",
+   "call for"
+  ],
+  "wage": [
+   "pay",
+   "salary"
+  ],
+  "to-come-to-light": [
+   "come out",
+   "emerge"
+  ],
+  "to-be-on-the-rise": [
+   "be increasing",
+   "grow",
+   "increase",
+   "rise"
+  ],
+  "to-face": [
+   "be facing"
+  ],
+  "trustworthy": [
+   "reliable"
+  ],
+  "housing": [
+   "accommodation",
+   "living space"
+  ],
+  "awkward": [
+   "embarrassing",
+   "uncomfortable"
+  ],
+  "oversight": [
+   "mistake",
+   "error",
+   "slip"
+  ],
+  "to-appreciate": [
+   "value"
+  ],
+  "tactful": [
+   "diplomatic"
+  ],
+  "blunt": [
+   "direct",
+   "frank"
+  ],
+  "to-back-down": [
+   "give in",
+   "give way",
+   "climb down"
+  ],
+  "to-take-offence": [
+   "be offended"
+  ],
+  "to-acknowledge": [
+   "admit",
+   "concede",
+   "recognise"
+  ],
+  "candid": [
+   "frank",
+   "honest",
+   "open"
+  ],
+  "resentment": [
+   "bitterness",
+   "grudge"
+  ],
+  "to-play-down": [
+   "downplay"
+  ],
+  "to-tread-carefully": [
+   "be careful",
+   "tread lightly",
+   "proceed with caution",
+   "proceed carefully"
+  ],
+  "assertive": [
+   "confident",
+   "self-assured",
+   "self-confident"
+  ],
+  "to-come-up-with": [
+   "think of"
+  ],
+  "ultimately": [
+   "finally",
+   "in the end"
+  ],
+  "to-some-extent": [
+   "to a certain extent",
+   "to a degree",
+   "to an extent",
+   "up to a point"
+  ],
+  "to-foresee": [
+   "anticipate",
+   "predict"
+  ],
+  "to-put-off": [
+   "deter",
+   "discourage"
+  ],
+  "to-benefit": [
+   "profit"
+  ],
+  "catch": [
+   "snag"
+  ],
+  "decent": [
+   "proper",
+   "respectable"
+  ],
+  "to-erode": [
+   "wear away"
+  ],
+  "endangered": [
+   "at risk",
+   "threatened with extinction",
+   "threatened",
+   "under threat",
+   "in danger of extinction"
+  ],
+  "to-dwindle": [
+   "decline",
+   "shrink",
+   "decrease",
+   "diminish",
+   "fall"
+  ],
+  "to-thrive": [
+   "flourish"
+  ],
+  "to-preserve": [
+   "conserve",
+   "protect",
+   "keep",
+   "maintain"
+  ],
+  "tranquil": [
+   "calm",
+   "peaceful",
+   "quiet",
+   "serene"
+  ],
+  "dawn": [
+   "daybreak",
+   "sunrise"
+  ],
+  "dusk": [
+   "nightfall",
+   "twilight"
+  ],
+  "scarce": [
+   "in short supply",
+   "limited"
+  ],
+  "to-curb": [
+   "limit",
+   "reduce"
+  ],
+  "unspoilt": [
+   "unspoiled",
+   "untouched",
+   "pristine"
+  ],
+  "to-vanish": [
+   "disappear"
+  ],
+  "wholeheartedly": [
+   "completely"
+  ],
+  "eerie": [
+   "creepy",
+   "spooky",
+   "uncanny",
+   "scary"
+  ],
+  "vivid": [
+   "lively"
+  ],
+  "to-come-across": [
+   "find",
+   "stumble across",
+   "stumble upon",
+   "discover"
+  ],
+  "to-recall": [
+   "remember"
+  ],
+  "to-hand-down": [
+   "pass down",
+   "pass on",
+   "leave",
+   "bequeath"
+  ],
+  "weird": [
+   "odd",
+   "strange",
+   "peculiar",
+   "bizarre"
+  ],
+  "to-long-for": [
+   "yearn for"
+  ],
+  "spellbound": [
+   "captivated",
+   "enchanted"
+  ],
+  "gale": [
+   "storm"
+  ],
+  "to-stumble": [
+   "trip"
+  ],
+  "to-gaze": [
+   "look",
+   "stare"
+  ],
+  "to-tremble": [
+   "shake",
+   "quiver",
+   "shiver"
+  ],
+  "to-resemble": [
+   "look like",
+   "take after",
+   "be like",
+   "be similar to"
+  ],
+  "to-pass-away": [
+   "die"
+  ],
+  "in-hindsight": [
+   "looking back",
+   "with hindsight",
+   "in retrospect"
+  ],
+  "uncanny": [
+   "eerie",
+   "striking",
+   "amazing",
+   "astonishing",
+   "remarkable"
+  ],
+  "tale": [
+   "story"
+  ],
+  "witty": [
+   "clever",
+   "funny"
+  ],
+  "to-pull-someone-s-leg": [
+   "joke",
+   "tease",
+   "pull your leg",
+   "have someone on",
+   "tease someone",
+   "kid someone"
+  ],
+  "subtle": [
+   "fine"
+  ],
+  "to-go-down-well": [
+   "be well received"
+  ],
+  "quirky": [
+   "eccentric",
+   "odd"
+  ],
+  "to-tease": [
+   "make fun of"
+  ],
+  "to-crack-a-joke": [
+   "make a joke",
+   "tell a joke"
+  ],
+  "hilarious": [
+   "very funny"
+  ],
+  "to-poke-fun-at": [
+   "make fun of",
+   "mock",
+   "laugh at"
+  ],
+  "cheeky": [
+   "impertinent",
+   "insolent",
+   "rude",
+   "naughty"
+  ],
+  "to-mock": [
+   "make fun of",
+   "ridicule"
+  ],
+  "bemused": [
+   "confused",
+   "puzzled"
+  ],
+  "to-feign": [
+   "fake",
+   "pretend"
+  ],
+  "wary": [
+   "careful",
+   "cautious"
+  ],
+  "to-come-across-as": [
+   "appear",
+   "seem",
+   "come over as"
+  ],
+  "eloquent": [
+   "articulate"
+  ],
+  "poignant": [
+   "moving",
+   "touching"
+  ],
+  "succinct": [
+   "concise",
+   "to the point",
+   "brief"
+  ],
+  "to-belittle": [
+   "play down"
+  ],
+  "unassuming": [
+   "modest",
+   "humble",
+   "unpretentious"
+  ],
+  "to-relish": [
+   "enjoy",
+   "savour"
+  ],
+  "ephemeral": [
+   "fleeting",
+   "short-lived"
+  ],
+  "gregarious": [
+   "outgoing",
+   "sociable"
+  ],
+  "to-placate": [
+   "appease",
+   "pacify",
+   "calm",
+   "calm down",
+   "soothe"
+  ],
+  "ubiquitous": [
+   "everywhere",
+   "omnipresent"
+  ],
+  "candour": [
+   "frankness",
+   "honesty",
+   "openness"
+  ],
+  "to-savour": [
+   "enjoy",
+   "relish"
+  ],
+  "verbose": [
+   "long-winded",
+   "wordy"
+  ],
   "could-you-say-that-again": [
    "can you repeat that",
    "can you say that again",
@@ -1233,10 +2383,10 @@
    "let me think about it"
   ],
   "it-doesn-t-matter": [
-   "it's not a problem",
+   "it’s not a problem",
    "never mind",
    "no problem",
-   "that doesn't matter"
+   "that doesn’t matter"
   ],
   "gift": [
    "present"
@@ -1255,8 +2405,8 @@
    "cook"
   ],
   "i-m-just-looking": [
-   "I'm just browsing",
-   "I'm just looking around",
+   "I’m just browsing",
+   "I’m just looking around",
    "just looking"
   ],
   "brave": [
@@ -1273,10 +2423,10 @@
    "useful"
   ],
   "it-s-up-to-you": [
-   "it's your choice",
-   "it's your decision",
-   "that's up to you",
-   "that's your decision",
+   "it’s your choice",
+   "it’s your decision",
+   "that’s up to you",
+   "that’s your decision",
    "you decide"
   ],
   "mobile-phone": [
@@ -1292,7 +2442,8 @@
   ],
   "self-confident": [
    "confident",
-   "self-assured"
+   "self-assured",
+   "assertive"
   ],
   "by-the-way": [
    "incidentally"
@@ -1321,8 +2472,8 @@
    "make a donation"
   ],
   "i-don-t-mind": [
-   "it doesn't bother me",
-   "that doesn't bother me"
+   "it doesn’t bother me",
+   "that doesn’t bother me"
   ],
   "map": [
    "city map",
@@ -1355,7 +2506,7 @@
   ],
   "it-s-worth-it": [
    "it is worthwhile",
-   "it's worthwhile"
+   "it’s worthwhile"
   ],
   "to-wonder": [
    "ask oneself",
@@ -1378,9 +2529,382 @@
   "instead-of": [
    "in place of",
    "rather than"
+  ],
+  "to-make-a-fuss": [
+   "kick up a fuss",
+   "make a scene"
+  ],
+  "to-set-the-record-straight": [
+   "put the record straight",
+   "put things right"
+  ],
+  "to-address-an-issue": [
+   "address a problem",
+   "raise an issue",
+   "raise a problem",
+   "tackle a problem",
+   "bring up a problem"
+  ],
+  "grudge": [
+   "resentment",
+   "ill will"
+  ],
+  "to-clear-the-air": [
+   "clear things up"
+  ],
+  "to-beat-about-the-bush": [
+   "beat around the bush"
+  ],
+  "to-jump-to-conclusions": [
+   "leap to conclusions",
+   "rush to conclusions",
+   "draw hasty conclusions"
+  ],
+  "to-be-aware-of": [
+   "be conscious of"
+  ],
+  "to-hint-at": [
+   "allude to",
+   "imply",
+   "suggest",
+   "indicate"
+  ],
+  "to-lose-one-s-temper": [
+   "lose your temper",
+   "lose your cool",
+   "lose control"
+  ],
+  "to-speak-one-s-mind": [
+   "speak your mind",
+   "say what you think"
+  ],
+  "to-undermine": [
+   "weaken"
+  ],
+  "on-good-terms": [
+   "on friendly terms"
+  ],
+  "to-be-at-stake": [
+   "be on the line",
+   "be at risk"
+  ],
+  "to-err-on-the-side-of-caution": [
+   "play it safe",
+   "be on the safe side"
+  ],
+  "to-swallow-one-s-pride": [
+   "swallow your pride"
+  ],
+  "drought": [
+   "dry spell"
+  ],
+  "consequence": [
+   "result",
+   "effect",
+   "repercussion"
+  ],
+  "to-strike-a-balance": [
+   "find a balance",
+   "achieve a balance"
+  ],
+  "at-the-expense-of": [
+   "at the cost of"
+  ],
+  "irreversible": [
+   "irreparable",
+   "irrevocable"
+  ],
+  "to-turn-a-blind-eye-to": [
+   "close your eyes to",
+   "shut your eyes to",
+   "ignore"
+  ],
+  "barren": [
+   "bleak",
+   "infertile"
+  ],
+  "incentive": [
+   "motivation",
+   "stimulus",
+   "inducement",
+   "encouragement"
+  ],
+  "to-have-one-s-doubts": [
+   "have doubts",
+   "have your doubts"
+  ],
+  "in-the-long-run": [
+   "in the long term",
+   "over the long term"
+  ],
+  "to-take-its-toll": [
+   "take a toll"
+  ],
+  "to-spare": [
+   "do without"
+  ],
+  "to-dawn-on": [
+   "become clear to",
+   "occur to"
+  ],
+  "to-burst-into-tears": [
+   "burst out crying",
+   "start crying"
+  ],
+  "ancestor": [
+   "forefather",
+   "forebear"
+  ],
+  "faint": [
+   "weak",
+   "quiet",
+   "soft",
+   "feeble"
+  ],
+  "dread": [
+   "horror",
+   "terror",
+   "fear"
+  ],
+  "to-keep-a-promise": [
+   "keep your word",
+   "keep one’s word"
+  ],
+  "to-cherish": [
+   "treasure",
+   "value"
+  ],
+  "nostalgic": [
+   "wistful",
+   "melancholy"
+  ],
+  "to-come-to-terms-with": [
+   "accept",
+   "resign yourself to"
+  ],
+  "to-get-the-hang-of": [
+   "get the knack of"
+  ],
+  "to-die-out": [
+   "become extinct"
+  ],
+  "in-particular": [
+   "particularly",
+   "especially",
+   "specifically"
+  ],
+  "to-take-one-s-chances": [
+   "take your chances",
+   "take a chance",
+   "chance it",
+   "risk it"
+  ],
+  "pun": [
+   "play on words",
+   "wordplay"
+  ],
+  "deadpan": [
+   "straight-faced",
+   "with a straight face"
+  ],
+  "to-chuckle": [
+   "smile",
+   "laugh quietly"
+  ],
+  "eccentric": [
+   "quirky",
+   "odd"
+  ],
+  "second-hand-bookshop": [
+   "second-hand bookstore",
+   "used bookstore",
+   "antiquarian bookshop"
+  ],
+  "to-exaggerate": [
+   "overdo it",
+   "overstate"
+  ],
+  "to-catch-someone-off-guard": [
+   "catch someone by surprise",
+   "take someone by surprise"
+  ],
+  "to-be-an-acquired-taste": [
+   "take some getting used to"
+  ],
+  "wit": [
+   "humour"
+  ],
+  "be-that-as-it-may": [
+   "however that may be",
+   "in any case",
+   "at any rate"
+  ],
+  "glib": [
+   "slick",
+   "smooth",
+   "superficial"
+  ],
+  "to-digress": [
+   "go off topic",
+   "stray from the point"
+  ],
+  "serendipity": [
+   "lucky coincidence",
+   "happy coincidence",
+   "happy accident",
+   "stroke of luck"
+  ],
+  "to-rest-on-one-s-laurels": [
+   "rest on your laurels"
+  ],
+  "to-elicit": [
+   "evoke",
+   "draw",
+   "bring out"
+  ],
+  "quintessential": [
+   "typical",
+   "classic",
+   "archetypal"
+  ],
+  "to-allude-to": [
+   "hint at",
+   "refer to"
+  ],
+  "to-pale-into-insignificance": [
+   "fade into insignificance"
+  ],
+  "to-hold-sway": [
+   "prevail",
+   "dominate"
+  ],
+  "to-go-without-saying": [
+   "be self-evident",
+   "be obvious"
+  ],
+  "to-epitomise": [
+   "embody",
+   "personify"
+  ],
+  "to-err": [
+   "be wrong",
+   "be mistaken",
+   "make a mistake"
+  ],
+  "farewell-speech": [
+   "goodbye speech",
+   "leaving speech"
+  ],
+  "to-retire": [
+   "stop working"
+  ],
+  "to-guess": [
+   "suppose",
+   "assume",
+   "estimate"
+  ],
+  "to-become": [
+   "turn into"
+  ],
+  "factory": [
+   "plant"
+  ],
+  "to-throw-off-balance": [
+   "knock off balance",
+   "catch off balance",
+   "put off balance"
   ]
  },
  "satz": {
+  "Please speak slowly.|slowly": [
+   "more slowly"
+  ],
+  "I want a cup of tea.|want": [
+   "would like",
+   "’d like"
+  ],
+  "They travel by train.|travel": [
+   "go",
+   "are travelling"
+  ],
+  "The child is three years old.|child": [
+   "kid"
+  ],
+  "This is my friend Tom.|friend": [
+   "mate"
+  ],
+  "Our house is very old.|house": [
+   "home"
+  ],
+  "Can you say that again?|again": [
+   "once more",
+   "one more time"
+  ],
+  "My mother is from Poland.|mother": [
+   "mum"
+  ],
+  "His father is a doctor.|father": [
+   "dad"
+  ],
+  "We live in this street.|street": [
+   "road"
+  ],
+  "It is a small town.|town": [
+   "city"
+  ],
+  "She has a new job.|job": [
+   "position"
+  ],
+  "I don’t understand.|understand": [
+   "get"
+  ],
+  "Can you help me?|help": [
+   "assist"
+  ],
+  "We learn English together.|learn": [
+   "are learning",
+   "study",
+   "are studying"
+  ],
+  "What is your telephone number?|telephone number": [
+   "phone number",
+   "number"
+  ],
+  "I need a new bag.|need": [
+   "require"
+  ],
+  "The shop closes at six.|closes": [
+   "shuts"
+  ],
+  "A piece of cake, please.|piece": [
+   "slice",
+   "bit"
+  ],
+  "I get up at half past six.|get up": [
+   "rise"
+  ],
+  "This hotel is too expensive.|expensive": [
+   "pricey",
+   "costly"
+  ],
+  "I want to buy a map.|buy": [
+   "get",
+   "purchase"
+  ],
+  "He never eats vegetables.|vegetables": [
+   "veg"
+  ],
+  "What is for dinner?|dinner": [
+   "supper",
+   "tea"
+  ],
+  "This shop is cheap.|cheap": [
+   "inexpensive",
+   "affordable"
+  ],
+  "She often works at home.|often": [
+   "frequently"
+  ],
   "We live close to the French border.|border": [
    "frontier"
   ],
@@ -1388,16 +2912,19 @@
    "close by",
    "near here",
    "around here",
-   "in the area"
+   "in the area",
+   "in the neighbourhood"
   ],
   "They have two grown-up sons.|grown-up": [
-   "adult"
+   "adult",
+   "grown"
   ],
   "May I introduce my wife?|introduce": [
    "present"
   ],
   "I look forward to the trip.|look forward to": [
-   "am looking forward to"
+   "am looking forward to",
+   "am excited about"
   ],
   "Most of my relatives live in the north.|relatives": [
    "relations",
@@ -1415,13 +2942,14 @@
    "calm",
    "peaceful"
   ],
-  "Let's keep in touch!|keep in touch": [
+  "Let’s keep in touch!|keep in touch": [
    "stay in touch",
    "stay in contact",
    "keep in contact"
   ],
   "They got married in May.|got married": [
-   "married"
+   "married",
+   "were married"
   ],
   "The staff were very polite.|polite": [
    "courteous"
@@ -1435,7 +2963,8 @@
    "unmarried"
   ],
   "That is very kind of you.|kind": [
-   "nice"
+   "nice",
+   "good"
   ],
   "She told us a funny story.|funny": [
    "humorous"
@@ -1451,7 +2980,8 @@
   ],
   "Our son works abroad.|abroad": [
    "overseas",
-   "in a foreign country"
+   "in a foreign country",
+   "in another country"
   ],
   "My hometown is quite small.|hometown": [
    "home town"
@@ -1484,7 +3014,8 @@
   "We got on the wrong train.|got on": [
    "boarded",
    "got into",
-   "got onto"
+   "got onto",
+   "took"
   ],
   "You can leave your luggage here.|luggage": [
    "baggage",
@@ -1612,7 +3143,8 @@
   "The cake was delicious.|delicious": [
    "very tasty",
    "tasty",
-   "yummy"
+   "yummy",
+   "lovely"
   ],
   "I do not like spicy food.|spicy": [
    "hot"
@@ -1646,12 +3178,15 @@
    "pan-fried"
   ],
   "He has a boiled egg every morning.|boiled": [
-   "cooked"
+   "cooked",
+   "hard-boiled"
   ],
   "The soup was really tasty.|tasty": [
    "delicious",
    "good",
-   "yummy"
+   "yummy",
+   "lovely",
+   "nice"
   ],
   "Shall I pour the tea?|pour": [
    "serve"
@@ -1745,7 +3280,8 @@
   "The beach is just beyond the hill.|beyond": [
    "behind",
    "past",
-   "on the other side of"
+   "on the other side of",
+   "over"
   ],
   "Walk towards the station.|towards": [
    "toward",
@@ -1799,7 +3335,8 @@
   ],
   "Is there a discount for older people?|discount": [
    "reduction",
-   "price reduction"
+   "price reduction",
+   "concession"
   ],
   "A small knife is always useful.|useful": [
    "handy",
@@ -1920,9 +3457,6 @@
    "temperature",
    "high temperature"
   ],
-  "I was in bed with the flu.|flu": [
-   "influenza"
-  ],
   "Take one pill after dinner.|pill": [
    "tablet"
   ],
@@ -1959,7 +3493,8 @@
   ],
   "I hope you get better soon.|get better": [
    "get well",
-   "recover"
+   "recover",
+   "feel better"
   ],
   "After the walk I was exhausted.|exhausted": [
    "worn out",
@@ -1992,7 +3527,8 @@
   ],
   "How do you manage all that work?|manage": [
    "handle",
-   "cope with"
+   "cope with",
+   "get through"
   ],
   "My English has improved.|improved": [
    "got better",
@@ -2017,7 +3553,8 @@
    "staff"
   ],
   "The salary is paid monthly.|salary": [
-   "pay"
+   "pay",
+   "wage"
   ],
   "They want to hire two people.|hire": [
    "employ",
@@ -2040,7 +3577,11 @@
    "closing date"
   ],
   "My wife is self-employed.|is self-employed": [
-   "works for herself"
+   "works for herself",
+   "is freelance",
+   "works freelance",
+   "is a freelancer",
+   "has her own business"
   ],
   "She has a degree in history.|degree": [
    "university degree"
@@ -2115,14 +3656,17 @@
    "enthusiastic about",
    "into",
    "crazy about",
-   "passionate about"
+   "passionate about",
+   "fond of",
+   "mad about"
   ],
   "I relax best by the sea.|relax": [
    "unwind"
   ],
   "We arranged to meet at six.|arranged": [
    "agreed",
-   "made plans"
+   "made plans",
+   "planned"
   ],
   "A cool breeze came from the sea.|breeze": [
    "wind"
@@ -2227,7 +3771,7 @@
    "impacts"
   ],
   "I’m sorry, but I disagree.|disagree": [
-   "don't agree",
+   "don’t agree",
    "have a different opinion",
    "see it differently"
   ],
@@ -2312,7 +3856,7 @@
    "eyewitnesses"
   ],
   "Can I see your driving licence?|driving licence": [
-   "driver's licence",
+   "driver’s licence",
    "licence"
   ],
   "He lent me his map.|lent": [
@@ -2387,8 +3931,7 @@
    "ultimately"
   ],
   "I will definitely come back.|definitely": [
-   "certainly",
-   "for sure"
+   "certainly"
   ],
   "Suddenly the lights went out.|Suddenly": [
    "all of a sudden",
@@ -2407,7 +3950,8 @@
    "awkward"
   ],
   "It turned out that he was right.|turned out": [
-   "emerged"
+   "emerged",
+   "transpired"
   ],
   "Luckily, nobody noticed.|Luckily": [
    "fortunately",
@@ -2438,7 +3982,8 @@
   ],
   "Call me as soon as you arrive.|as soon as": [
    "once",
-   "the moment"
+   "the moment",
+   "when"
   ],
   "We talked until midnight.|until": [
    "till"
@@ -2484,24 +4029,1121 @@
    "became reality",
    "has come true"
   ],
+  "She took up tennis at fifty.|took up": [
+   "started",
+   "began"
+  ],
+  "He talked me into buying it.|talked me into": [
+   "persuaded me into"
+  ],
+  "We lost touch after school.|lost touch": [
+   "lost contact"
+  ],
+  "You really need to slow down.|slow down": [
+   "take it easy"
+  ],
+  "To be honest, I forgot.|To be honest": [
+   "Honestly",
+   "Frankly",
+   "To tell the truth",
+   "To be frank",
+   "In all honesty"
+  ],
+  "Apparently, they have moved to Spain.|Apparently": [
+   "Evidently",
+   "Seemingly"
+  ],
+  "I bumped into my old boss.|bumped into": [
+   "ran into",
+   "met",
+   "came across"
+  ],
+  "We should catch up over lunch.|catch up": [
+   "meet up"
+  ],
+  "They want to settle down here.|settle down": [
+   "settle"
+  ],
+  "The two brothers fell out over money.|fell out": [
+   "quarrelled",
+   "argued"
+  ],
+  "They argued, but soon made up.|made up": [
+   "reconciled",
+   "were reconciled",
+   "made it up"
+  ],
+  "I get on well with my neighbours.|get on well with": [
+   "get along well with"
+  ],
+  "She had a strict upbringing.|upbringing": [
+   "childhood"
+  ],
+  "Do you have any siblings?|siblings": [
+   "brothers or sisters",
+   "brothers and sisters"
+  ],
+  "I won’t let you down.|let you down": [
+   "disappoint you"
+  ],
+  "My family has been very supportive.|supportive": [
+   "helpful"
+  ],
+  "She brought up three children alone.|brought up": [
+   "raised"
+  ],
+  "We visit my in-laws every Easter.|in-laws": [
+   "parents-in-law"
+  ],
+  "We had a class reunion in May.|reunion": [
+   "get-together"
+  ],
+  "Get in touch when you’re back.|Get in touch": [
+   "Get in contact",
+   "Be in touch",
+   "Contact me",
+   "Call me"
+  ],
+  "I don’t listen to gossip.|gossip": [
+   "rumours"
+  ],
+  "He is as stubborn as his father.|stubborn": [
+   "obstinate",
+   "pig-headed"
+  ],
+  "Our neighbours are friendly and easy-going.|easy-going": [
+   "relaxed",
+   "laid-back"
+  ],
+  "She is bad-tempered before breakfast.|bad-tempered": [
+   "grumpy",
+   "moody",
+   "in a bad mood"
+  ],
+  "It was considerate of you to call.|considerate": [
+   "thoughtful",
+   "kind"
+  ],
+  "They split up after ten years.|split up": [
+   "separated",
+   "broke up"
+  ],
+  "I have a lot on this week.|have a lot on": [
+   "have a lot to do",
+   "am busy",
+   "am very busy",
+   "have a lot going on",
+   "have a lot on my plate"
+  ],
+  "I meant to call you yesterday.|meant to": [
+   "wanted to",
+   "intended to",
+   "was going to",
+   "planned to"
+  ],
+  "He rang me out of the blue.|out of the blue": [
+   "unexpectedly"
+  ],
+  "I’m trying to cut down on sugar.|cut down on": [
+   "cut back on",
+   "eat less"
+  ],
+  "Why are you staring at me?|staring at": [
+   "looking at"
+  ],
+  "He looks tired and stressed.|stressed": [
+   "stressed out"
+  ],
+  "I suppose you’re right.|suppose": [
+   "guess",
+   "assume",
+   "think"
+  ],
+  "She works out three times a week.|works out": [
+   "exercises",
+   "trains"
+  ],
+  "I put on weight over Christmas.|put on weight": [
+   "gained weight"
+  ],
+  "The doctor told him to lose weight.|lose weight": [
+   "slim down"
+  ],
+  "Sleep is important for your well-being.|well-being": [
+   "wellbeing"
+  ],
+  "I never stick to my plans.|stick to": [
+   "keep to"
+  ],
+  "Try to eat a balanced diet.|balanced": [
+   "well-balanced"
+  ],
+  "It took me weeks to get over it.|get over": [
+   "overcome",
+   "recover from"
+  ],
+  "I think I’m coming down with something.|coming down with": [
+   "getting",
+   "catching",
+   "going down with"
+  ],
+  "I go for a check-up every year.|check-up": [
+   "medical",
+   "health check"
+  ],
+  "She is in good shape for her age.|in good shape": [
+   "fit",
+   "in great shape"
+  ],
+  "The grandchildren wear me out.|wear me out": [
+   "exhaust me",
+   "tire me out"
+  ],
+  "Who takes care of your mother?|takes care of": [
+   "looks after",
+   "cares for"
+  ],
+  "You shouldn’t skip breakfast.|skip": [
+   "miss"
+  ],
+  "Lack of sleep makes me grumpy.|Lack of sleep": [
+   "Sleep deprivation"
+  ],
+  "Walking helps with back pain.|back pain": [
+   "backache"
+  ],
+  "Calm down and breathe slowly.|Calm down": [
+   "Relax"
+  ],
+  "I feel anxious before every flight.|anxious": [
+   "nervous",
+   "worried"
+  ],
+  "I can’t do without coffee.|do without": [
+   "go without",
+   "live without",
+   "give up"
+  ],
+  "Fresh air boosts your mood.|boosts": [
+   "improves",
+   "lifts"
+  ],
+  "She is on a diet again.|is on a diet": [
+   "is dieting"
+  ],
+  "Grandpa naps after lunch.|naps": [
+   "takes a nap",
+   "has a nap"
+  ],
+  "He is addicted to his phone.|is addicted to": [
+   "is hooked on"
+  ],
+  "I pulled a muscle while skiing.|pulled a muscle": [
+   "strained a muscle"
+  ],
+  "I feel a bit under the weather.|feel a bit under the weather": [
+   "feel a bit unwell",
+   "feel a little under the weather"
+  ],
+  "Look after yourself, will you?|Look after yourself": [
+   "Take care of yourself"
+  ],
+  "The cellar is cold and damp.|damp": [
+   "wet",
+   "moist"
+  ],
+  "They are renovating the old school.|renovating": [
+   "refurbishing",
+   "doing up"
+  ],
+  "Let’s talk it over at dinner.|talk it over": [
+   "discuss it",
+   "talk about it"
+  ],
+  "It’s a charming little village.|charming": [
+   "lovely",
+   "delightful"
+  ],
+  "The living room is bright and spacious.|spacious": [
+   "roomy"
+  ],
+  "We found a cosy café.|cosy": [
+   "snug",
+   "cozy",
+   "comfortable"
+  ],
+  "There’s a draught from the window.|draught": [
+   "draft"
+  ],
+  "It’s a quiet neighbourhood.|neighbourhood": [
+   "area",
+   "district"
+  ],
+  "They bought a farm and did it up.|did it up": [
+   "renovated it",
+   "refurbished it",
+   "restored it",
+   "fixed it up"
+  ],
+  "Property is expensive by the sea.|Property": [
+   "Real estate"
+  ],
+  "We paid off the mortgage last year.|mortgage": [
+   "loan"
+  ],
+  "Our room overlooks the harbour.|overlooks": [
+   "has a view of",
+   "looks out on",
+   "looks out over",
+   "has a view over"
+  ],
+  "The only drawback is the stairs.|drawback": [
+   "disadvantage",
+   "downside"
+  ],
+  "The house is located near the beach.|is located": [
+   "is situated",
+   "is",
+   "lies"
+  ],
+  "The boxes are in the attic.|attic": [
+   "loft"
+  ],
+  "We keep the wine in the cellar.|cellar": [
+   "basement"
+  ],
+  "The tap in the bathroom drips.|tap": [
+   "faucet"
+  ],
+  "The plates are in the cupboard.|cupboard": [
+   "cabinet"
+  ],
+  "The red carpet has to go.|carpet": [
+   "rug"
+  ],
+  "We decorated the hall ourselves.|decorated": [
+   "painted"
+  ],
+  "He put up some shelves.|put up": [
+   "hung",
+   "fitted",
+   "hung up",
+   "installed"
+  ],
+  "They want to extend the kitchen.|extend": [
+   "enlarge",
+   "expand"
+  ],
+  "The estate agent showed us round.|estate agent": [
+   "real estate agent",
+   "realtor"
+  ],
+  "The beach is within easy reach.|within easy reach": [
+   "easy to reach",
+   "easily accessible"
+  ],
+  "The roof is in good condition.|condition": [
+   "shape"
+  ],
+  "They let rooms in the summer.|let": [
+   "rent out",
+   "rent"
+  ],
+  "There is no evidence for that.|evidence": [
+   "proof"
+  ],
+  "Would you object to a short break?|object to": [
+   "mind",
+   "have anything against"
+  ],
+  "Neither side was willing to compromise.|compromise": [
+   "make a compromise",
+   "reach a compromise",
+   "find a compromise"
+  ],
+  "You can stay as long as you’re quiet.|as long as": [
+   "provided",
+   "provided that",
+   "if",
+   "so long as",
+   "providing"
+  ],
+  "Fair enough, that’s a good argument.|Fair enough": [
+   "All right",
+   "OK",
+   "Alright",
+   "Okay"
+  ],
+  "You should have consulted a lawyer.|consulted": [
+   "asked"
+  ],
+  "That sounds like a reasonable plan.|reasonable": [
+   "sensible"
+  ],
+  "I assumed you had already left.|assumed": [
+   "thought",
+   "supposed",
+   "presumed"
+  ],
+  "She persuaded them to change the route.|persuaded": [
+   "convinced",
+   "got"
+  ],
+  "It was a controversial decision.|controversial": [
+   "contentious",
+   "disputed"
+  ],
+  "We weighed up the pros and cons.|weighed up": [
+   "considered",
+   "weighed"
+  ],
+  "Can you back that up with figures?|back that up": [
+   "support that",
+   "back it up",
+   "prove that",
+   "support it"
+  ],
+  "The headline was misleading.|misleading": [
+   "deceptive"
+  ],
+  "You overlook the fact that it costs money.|overlook the fact": [
+   "ignore the fact",
+   "forget the fact"
+  ],
+  "I hate to say it, but he has a point.|has a point": [
+   "is right"
+  ],
+  "It’s too early to draw a conclusion.|draw a conclusion": [
+   "reach a conclusion",
+   "come to a conclusion",
+   "draw conclusions"
+  ],
+  "The report is clearly biased.|biased": [
+   "one-sided"
+  ],
+  "The council rejected the proposal.|proposal": [
+   "suggestion"
+  ],
+  "The council meets once a month.|council": [
+   "city council",
+   "town council"
+  ],
+  "She pointed out a small mistake.|pointed out": [
+   "pointed to",
+   "drew attention to"
+  ],
+  "My parents didn’t approve of it.|approve of": [
+   "like",
+   "agree with"
+  ],
+  "It is arguably his best film.|arguably": [
+   "probably",
+   "possibly"
+  ],
+  "I stand by what I said.|stand by": [
+   "stick by",
+   "stick to"
+  ],
+  "Her argument was not very convincing.|convincing": [
+   "persuasive"
+  ],
+  "I understand your concerns.|concerns": [
+   "worries",
+   "doubts",
+   "reservations",
+   "misgivings"
+  ],
+  "We can’t rule out rain.|rule out": [
+   "exclude"
+  ],
+  "Let’s just agree to differ.|agree to differ": [
+   "agree to disagree"
+  ],
+  "They finally reached an agreement.|reached an agreement": [
+   "came to an agreement",
+   "agreed",
+   "reached a deal"
+  ],
+  "Take the weather into account.|Take the weather into account": [
+   "Take into account the weather",
+   "Take account of the weather",
+   "Consider the weather",
+   "Allow for the weather",
+   "Bear the weather in mind"
+  ],
+  "The price is beside the point.|beside the point": [
+   "irrelevant",
+   "not the point"
+  ],
+  "The lecture was packed.|lecture": [
+   "talk"
+  ],
+  "I struggled to follow the film.|struggled": [
+   "found it hard",
+   "found it difficult"
+  ],
+  "Over fifty people attended the course.|attended": [
+   "took part in",
+   "went to",
+   "participated in"
+  ],
+  "He was hired on the spot.|on the spot": [
+   "immediately",
+   "there and then",
+   "straight away",
+   "right away"
+  ],
+  "I’ve signed up for a pottery class.|signed up for": [
+   "registered for",
+   "enrolled in",
+   "enrolled on"
+  ],
+  "I never grasped the rules of cricket.|grasped": [
+   "understood"
+  ],
+  "We had to memorise long poems.|memorise": [
+   "learn by heart",
+   "memorize",
+   "learn"
+  ],
+  "Our headmaster was very strict.|strict": [
+   "severe"
+  ],
+  "He dropped out after one year.|dropped out": [
+   "quit",
+   "left"
+  ],
+  "She did a thorough job.|thorough": [
+   "careful"
+  ],
+  "Travel broadens the mind.|broadens": [
+   "widens"
+  ],
+  "The degree course takes three years.|degree course": [
+   "degree",
+   "course",
+   "degree programme"
+  ],
+  "He is revising for his exams.|revising": [
+   "studying"
+  ],
+  "She passed the exam with ease.|passed the exam": [
+   "passed the test"
+  ],
+  "He got good marks in maths.|marks": [
+   "grades"
+  ],
+  "I can’t figure out how it works.|figure out": [
+   "work out",
+   "understand"
+  ],
+  "I took notes during the talk.|took notes": [
+   "made notes"
+  ],
+  "She is a gifted musician.|gifted": [
+   "talented"
+  ],
+  "I can’t concentrate on my book.|concentrate on": [
+   "focus on"
+  ],
+  "Tuition fees have gone up again.|Tuition fees": [
+   "University fees"
+  ],
+  "The course was challenging but fun.|challenging": [
+   "demanding",
+   "difficult",
+   "hard"
+  ],
+  "I need to brush up on my French.|brush up on": [
+   "refresh",
+   "brush up"
+  ],
+  "He knows the poem by heart.|by heart": [
+   "off by heart",
+   "from memory"
+  ],
+  "She catches on very quickly.|catches on": [
+   "learns",
+   "understands"
+  ],
+  "Pay attention, this is important.|Pay attention": [
+   "Listen",
+   "Concentrate"
+  ],
+  "The plot is easy to follow.|plot": [
+   "story",
+   "storyline"
+  ],
+  "We had an ice cream in the interval.|interval": [
+   "break",
+   "intermission"
+  ],
+  "The food was superb.|superb": [
+   "excellent",
+   "outstanding",
+   "wonderful"
+  ],
+  "Let me know beforehand, please.|beforehand": [
+   "in advance"
+  ],
+  "The novel is set in Ireland.|is set in": [
+   "takes place in"
+  ],
+  "It’s a gripping story from start to finish.|gripping": [
+   "thrilling",
+   "riveting",
+   "captivating"
+  ],
+  "The performance starts at half past seven.|performance": [
+   "show",
+   "play"
+  ],
+  "The last scene was very moving.|moving": [
+   "touching"
+  ],
+  "The ending was rather predictable.|predictable": [
+   "foreseeable"
+  ],
+  "The film portrays her as a hero.|portrays": [
+   "depicts",
+   "shows"
+  ],
+  "Shakespeare is England’s most famous playwright.|playwright": [
+   "dramatist"
+  ],
+  "They rehearsed for six weeks.|rehearsed": [
+   "practised"
+  ],
+  "Who plays the leading role?|leading role": [
+   "lead",
+   "main role",
+   "lead role"
+  ],
+  "Everyone stood up and applauded.|applauded": [
+   "clapped"
+  ],
+  "Her first novel became a bestseller.|bestseller": [
+   "best-seller"
+  ],
+  "This biography is worth reading.|is worth reading": [
+   "is worth a read"
+  ],
+  "I couldn’t put the book down.|put the book down": [
+   "put down the book"
+  ],
+  "I love her dry humour.|humour": [
+   "sense of humour"
+  ],
+  "The second act was rather dull.|dull": [
+   "boring"
+  ],
+  "The critics missed the point.|missed the point": [
+   "didn’t get the point"
+  ],
+  "I could identify with the hero.|identify with": [
+   "relate to"
+  ],
+  "Don’t give away the ending!|give away": [
+   "reveal",
+   "spoil"
+  ],
+  "The match was cancelled due to rain.|due to": [
+   "because of",
+   "owing to"
+  ],
+  "There is a shortage of doctors.|shortage": [
+   "lack"
+  ],
+  "The staff were very friendly.|staff": [
+   "personnel"
+  ],
+  "He claims he never got the letter.|claims": [
+   "says",
+   "maintains",
+   "asserts"
+  ],
+  "Only six people turned up.|turned up": [
+   "came",
+   "showed up",
+   "appeared"
+  ],
+  "You have to stand up for your rights.|stand up for": [
+   "defend",
+   "fight for"
+  ],
+  "The minister resigned last night.|resigned": [
+   "stepped down",
+   "quit"
+  ],
+  "The campaign raises awareness of the problem.|raises awareness": [
+   "increases awareness"
+  ],
+  "We took part in a survey.|survey": [
+   "poll"
+  ],
+  "I don’t listen to rumours.|rumours": [
+   "gossip"
+  ],
+  "How can we tackle this problem?|tackle": [
+   "solve",
+   "deal with",
+   "address"
+  ],
+  "Nobody could predict the outcome.|outcome": [
+   "result"
+  ],
+  "The demonstration was peaceful.|demonstration": [
+   "protest",
+   "demo"
+  ],
+  "They announced the results at noon.|announced": [
+   "published"
+  ],
+  "House prices are rising fast.|rising": [
+   "going up",
+   "increasing"
+  ],
+  "I volunteer at the food bank.|volunteer": [
+   "work as a volunteer",
+   "do voluntary work"
+  ],
+  "The area was neglected for years.|neglected": [
+   "ignored"
+  ],
+  "The workers demanded higher wages.|demanded": [
+   "called for",
+   "asked for",
+   "wanted"
+  ],
+  "Wages have not kept up with prices.|Wages": [
+   "Salaries"
+  ],
+  "New facts have come to light.|come to light": [
+   "emerged",
+   "come out"
+  ],
+  "Scams are on the rise.|are on the rise": [
+   "are increasing",
+   "are rising",
+   "are growing"
+  ],
+  "The city faces a difficult winter.|faces": [
+   "is facing"
+  ],
+  "Is this website trustworthy?|trustworthy": [
+   "reliable"
+  ],
+  "The town needs affordable housing.|housing": [
+   "accommodation",
+   "homes"
+  ],
+  "There was an awkward silence.|awkward": [
+   "uncomfortable",
+   "embarrassed",
+   "embarrassing"
+  ],
+  "Please don’t make a fuss about it.|make a fuss": [
+   "make a scene",
+   "kick up a fuss"
+  ],
+  "It was an oversight, not a lie.|oversight": [
+   "accident",
+   "error"
+  ],
+  "I really appreciate your honesty.|appreciate": [
+   "value"
+  ],
+  "He tried to be tactful.|tactful": [
+   "diplomatic"
+  ],
+  "To be blunt, it isn’t good enough.|blunt": [
+   "honest",
+   "frank",
+   "direct",
+   "candid"
+  ],
+  "Neither of them would back down.|back down": [
+   "give in",
+   "give way",
+   "climb down",
+   "yield"
+  ],
+  "Please don’t take offence.|take offence": [
+   "be offended",
+   "feel offended",
+   "get offended",
+   "take it personally"
+  ],
+  "He acknowledged that he had been unfair.|acknowledged": [
+   "admitted",
+   "conceded",
+   "accepted"
+  ],
+  "Let me be candid with you.|candid": [
+   "frank",
+   "open",
+   "honest",
+   "straight",
+   "direct",
+   "upfront"
+  ],
+  "There was no resentment in her voice.|resentment": [
+   "bitterness"
+  ],
+  "He tried to play down the row.|play down": [
+   "downplay",
+   "make light of"
+  ],
+  "We need to tread carefully here.|tread carefully": [
+   "be careful",
+   "tread lightly",
+   "proceed carefully",
+   "proceed with caution",
+   "go carefully"
+  ],
+  "I’m sorry I lost my temper.|lost my temper": [
+   "got angry",
+   "lost my cool",
+   "lost control",
+   "lost it"
+  ],
+  "You should be more assertive.|assertive": [
+   "confident",
+   "self-confident"
+  ],
+  "We came up with a better plan.|came up with": [
+   "thought of",
+   "thought up"
+  ],
+  "Ultimately, it’s your decision.|Ultimately": [
+   "In the end",
+   "In the final analysis",
+   "At the end of the day"
+  ],
+  "I agree with you to some extent.|to some extent": [
+   "to a certain extent",
+   "to a degree",
+   "up to a point",
+   "to an extent",
+   "partly"
+  ],
+  "Nobody could have foreseen the flood.|foreseen": [
+   "predicted",
+   "anticipated"
+  ],
+  "Don’t let the weather put you off.|put you off": [
+   "deter you",
+   "discourage you",
+   "stop you"
+  ],
+  "The new path benefits everybody.|benefits": [
+   "helps",
+   "is good for",
+   "serves"
+  ],
+  "It’s free, but there’s a catch.|catch": [
+   "snag"
+  ],
+  "You can get a decent meal there.|decent": [
+   "good",
+   "proper",
+   "reasonable",
+   "respectable"
+  ],
+  "The river has eroded the bank.|eroded": [
+   "worn away",
+   "washed away"
+  ],
+  "The red squirrel is endangered here.|endangered": [
+   "under threat",
+   "threatened",
+   "at risk"
+  ],
+  "The number of bees is dwindling.|dwindling": [
+   "shrinking",
+   "declining",
+   "falling",
+   "decreasing",
+   "dropping",
+   "going down",
+   "diminishing"
+  ],
+  "Wild flowers thrive on this soil.|thrive": [
+   "flourish",
+   "do well",
+   "grow well"
+  ],
+  "We must preserve these woods.|preserve": [
+   "protect",
+   "conserve",
+   "save",
+   "keep"
+  ],
+  "The lake was tranquil at dawn.|tranquil": [
+   "calm",
+   "peaceful",
+   "still",
+   "quiet",
+   "serene"
+  ],
+  "We set off at dawn.|dawn": [
+   "daybreak",
+   "first light",
+   "sunrise"
+  ],
+  "Bats come out at dusk.|dusk": [
+   "nightfall",
+   "twilight",
+   "sunset",
+   "sundown"
+  ],
+  "Water is scarce in August.|scarce": [
+   "in short supply",
+   "limited",
+   "short"
+  ],
+  "We have to curb emissions.|curb": [
+   "cut",
+   "reduce",
+   "limit",
+   "rein in",
+   "bring down"
+  ],
+  "It is one of the last unspoilt valleys.|unspoilt": [
+   "unspoiled",
+   "untouched",
+   "pristine"
+  ],
+  "The path vanished in the fog.|vanished": [
+   "disappeared"
+  ],
+  "I agree wholeheartedly.|wholeheartedly": [
+   "completely",
+   "with all my heart",
+   "entirely",
+   "totally",
+   "absolutely",
+   "fully"
+  ],
+  "An eerie silence fell over the house.|eerie": [
+   "uncanny"
+  ],
+  "I have vivid memories of that day.|vivid": [
+   "clear"
+  ],
+  "I came across some old letters.|came across": [
+   "found",
+   "discovered",
+   "stumbled across",
+   "stumbled upon",
+   "stumbled on",
+   "happened upon",
+   "chanced upon"
+  ],
+  "I can’t recall her exact words.|recall": [
+   "remember",
+   "recollect"
+  ],
+  "The ring was handed down to me.|handed down": [
+   "passed down",
+   "passed on",
+   "left"
+  ],
+  "I had a weird dream last night.|weird": [
+   "strange",
+   "peculiar",
+   "bizarre",
+   "funny"
+  ],
+  "He longed for the sea.|longed for": [
+   "yearned for",
+   "pined for"
+  ],
+  "A gale was blowing from the west.|gale": [
+   "storm"
+  ],
+  "He stumbled over a root.|stumbled": [
+   "tripped"
+  ],
+  "She gazed out to sea.|gazed": [
+   "looked",
+   "stared"
+  ],
+  "His hands were trembling.|trembling": [
+   "shaking",
+   "quivering"
+  ],
+  "She resembles her grandmother.|resembles": [
+   "looks like",
+   "takes after",
+   "is like",
+   "is similar to"
+  ],
+  "My uncle passed away last spring.|passed away": [
+   "died",
+   "passed on"
+  ],
+  "In hindsight, we were lucky.|In hindsight": [
+   "Looking back",
+   "With hindsight",
+   "In retrospect"
+  ],
+  "It is a tale of love and loss.|tale": [
+   "story"
+  ],
+  "You’ll soon get the hang of it.|get the hang of": [
+   "get the knack of"
+  ],
+  "He is known for his witty remarks.|witty": [
+   "clever",
+   "funny",
+   "humorous",
+   "amusing"
+  ],
+  "Relax, I’m only pulling your leg.|pulling your leg": [
+   "joking with you",
+   "teasing you",
+   "joking",
+   "kidding",
+   "teasing",
+   "having you on",
+   "winding you up"
+  ],
+  "There is a subtle difference.|subtle": [
+   "slight"
+  ],
+  "His speech went down well.|went down well": [
+   "was well received",
+   "went over well",
+   "was a success"
+  ],
+  "He cracked a joke to calm us.|cracked a joke": [
+   "told a joke",
+   "made a joke"
+  ],
+  "Her stories are hilarious.|hilarious": [
+   "very funny",
+   "extremely funny",
+   "really funny"
+  ],
+  "He chuckled at the letter.|chuckled": [
+   "laughed quietly",
+   "smiled"
+  ],
+  "She pokes fun at everyone.|pokes fun at": [
+   "makes fun of",
+   "mocks",
+   "laughs at"
+  ],
+  "That was a cheeky answer.|cheeky": [
+   "rude",
+   "sassy"
+  ],
+  "Don’t mock his accent.|mock": [
+   "make fun of",
+   "laugh at",
+   "ridicule"
+  ],
+  "He gave me a bemused look.|bemused": [
+   "puzzled",
+   "confused",
+   "bewildered",
+   "perplexed"
+  ],
+  "He feigned interest in the stamps.|feigned": [
+   "faked"
+  ],
+  "Be wary of strangers offering bargains.|wary": [
+   "careful",
+   "suspicious",
+   "cautious"
+  ],
+  "She comes across as rather cold.|comes across as": [
+   "seems",
+   "comes over as",
+   "appears",
+   "appears to be",
+   "seems to be"
+  ],
+  "The song has a poignant ending.|poignant": [
+   "moving",
+   "touching"
+  ],
+  "Her answer was clear and succinct.|succinct": [
+   "concise",
+   "to the point",
+   "brief"
+  ],
+  "Don’t belittle what you have achieved.|belittle": [
+   "play down",
+   "downplay",
+   "run down"
+  ],
+  "She is brilliant, yet unassuming.|unassuming": [
+   "modest",
+   "humble",
+   "unpretentious"
+  ],
+  "He relished every minute.|relished": [
+   "enjoyed",
+   "savoured"
+  ],
+  "Fame is ephemeral.|ephemeral": [
+   "fleeting",
+   "short-lived",
+   "transient"
+  ],
+  "She is more gregarious than her brother.|gregarious": [
+   "sociable",
+   "outgoing"
+  ],
+  "Nothing would placate him.|placate": [
+   "appease",
+   "pacify",
+   "calm",
+   "soothe",
+   "mollify"
+  ],
+  "Umbrellas are ubiquitous in London.|ubiquitous": [
+   "everywhere",
+   "omnipresent"
+  ],
+  "I admire her candour.|candour": [
+   "openness",
+   "honesty",
+   "frankness"
+  ],
+  "Savour the moment.|Savour": [
+   "Enjoy",
+   "Relish"
+  ],
+  "His letters are rather verbose.|verbose": [
+   "wordy",
+   "long-winded"
+  ],
   "Excuse me, is this seat free?|seat": [
    "place"
   ],
   "Thank you. Are you on holiday?|holiday": [
    "vacation"
   ],
-  "Yes, I'm travelling around Britain for a few weeks.|travelling": [
-   "touring"
+  "Yes, I’m travelling around Britain for a few weeks.|travelling": [
+   "touring",
+   "going",
+   "driving"
   ],
-  "I'm from Germany. I live in a small town near the border.|near": [
+  "I’m from Germany. I live in a small town near the border.|near": [
    "close to",
-   "by"
+   "by",
+   "on",
+   "next to"
   ],
-  "I'm from Dover. I've just visited my daughter in France.|visited": [
+  "I’m from Dover. I’ve just visited my daughter in France.|visited": [
    "seen"
   ],
   "That sounds nice. I have grown-up children too.|grown-up": [
-   "adult"
+   "adult",
+   "grown"
   ],
   "Do they live nearby?|nearby": [
    "close by",
@@ -2514,14 +5156,15 @@
   "Single or return?|return": [
    "round trip"
   ],
-  "That's thirty-two pounds. The next train leaves at ten fifteen.|leaves": [
+  "That’s thirty-two pounds. The next train leaves at ten fifteen.|leaves": [
    "departs",
-   "goes"
+   "goes",
+   "is"
   ],
   "Do I have to change trains?|change": [
    "switch"
   ],
-  "No, it's a direct train. It leaves from platform nine.|platform": [
+  "No, it’s a direct train. It leaves from platform nine.|platform": [
    "track"
   ],
   "How long does the journey take?|journey": [
@@ -2544,20 +5187,23 @@
    "till",
    "to"
   ],
-  "By eleven o'clock. Enjoy your stay!|stay": [
+  "By eleven o’clock. Enjoy your stay!|stay": [
    "visit"
   ],
   "Almost. What do you recommend?|recommend": [
    "suggest"
   ],
-  "Does it contain any nuts? I'm allergic to them.|contain": [
-   "have"
+  "Does it contain any nuts? I’m allergic to them.|contain": [
+   "have",
+   "include"
   ],
-  "No, thanks. But I'd like to see the dessert menu later.|dessert": [
+  "No, thanks. But I’d like to see the dessert menu later.|dessert": [
    "pudding"
   ],
   "Of course. Your food will be ready in fifteen minutes.|ready": [
-   "done"
+   "done",
+   "with you",
+   "here"
   ],
   "Excuse me, could you tell me how to get to the railway museum?|get to": [
    "reach",
@@ -2572,25 +5218,26 @@
    "faulty",
    "defective"
   ],
-  "Yes, here it is. I'd like to exchange it, if possible.|exchange": [
+  "Yes, here it is. I’d like to exchange it, if possible.|exchange": [
    "change",
    "swap"
   ],
-  "I'm afraid we've sold out of this one in your size.|sold out": [
+  "I’m afraid we’ve sold out of this one in your size.|sold out": [
    "run out"
   ],
-  "Of course. Or you could try this one. It's warmer and slightly cheaper.|cheaper": [
+  "Of course. Or you could try this one. It’s warmer and slightly cheaper.|cheaper": [
    "less expensive"
   ],
   "Have you got a temperature?|temperature": [
    "fever",
    "high temperature"
   ],
-  "Then you shouldn't take this one. This syrup is safer for you.|shouldn't": [
-   "mustn't",
-   "ought not to"
+  "Then you shouldn’t take this one. This syrup is safer for you.|shouldn’t": [
+   "mustn’t",
+   "ought not to",
+   "can’t"
   ],
-  "Twice a day after meals. If it doesn't get better, you should see a doctor.|Twice": [
+  "Twice a day after meals. If it doesn’t get better, you should see a doctor.|Twice": [
    "two times"
   ],
   "Most of the time. I like my colleagues, but the job has changed a lot.|colleagues": [
@@ -2602,18 +5249,18 @@
    "own",
    "manage"
   ],
-  "That's a big change! Why did you decide to do that?|decide": [
+  "That’s a big change! Why did you decide to do that?|decide": [
    "choose"
   ],
-  "It might. The forecast says there'll be showers in the afternoon.|forecast": [
+  "It might. The forecast says there’ll be showers in the afternoon.|forecast": [
    "weather forecast",
    "weather report"
   ],
-  "Then I'd better leave soon. Which path would you suggest?|suggest": [
+  "Then I’d better leave soon. Which path would you suggest?|suggest": [
    "recommend",
    "advise"
   ],
-  "About three hours. You must be careful near the river. It's slippery.|careful": [
+  "About three hours. You must be careful near the river. It’s slippery.|careful": [
    "cautious"
   ],
   "I will. Would you like to join me?|join": [
@@ -2624,10 +5271,10 @@
   "Have you read this? They want to ban cars from the city centre.|ban": [
    "prohibit"
   ],
-  "Do you? I'm not so sure. What about older people?|sure": [
+  "Do you? I’m not so sure. What about older people?|sure": [
    "certain"
   ],
-  "That's a good point. There should be more buses, though.|though": [
+  "That’s a good point. There should be more buses, though.|though": [
    "however"
   ],
   "Yes, although some shopkeepers were against it at first.|although": [
@@ -2637,7 +5284,7 @@
   "Well, maybe I should change my mind.|mind": [
    "opinion"
   ],
-  "I'm sorry to hear that. What exactly happened?|happened": [
+  "I’m sorry to hear that. What exactly happened?|happened": [
    "occurred"
   ],
   "I was driving along the coast when a red light came on. Then the engine stopped.|driving": [
@@ -2652,7 +5299,7 @@
    "filling",
    "service"
   ],
-  "What should we do if he can't fix it?|fix": [
+  "What should we do if he can’t fix it?|fix": [
    "repair",
    "mend"
   ],
@@ -2663,11 +5310,706 @@
    "irritating",
    "frustrating"
   ],
-  "Definitely. And if you're ever in Germany, you must visit us.|Definitely": [
+  "Definitely. And if you’re ever in Germany, you must visit us.|Definitely": [
    "certainly",
    "absolutely",
    "of course",
    "for sure"
+  ],
+  "I am from Germany. I live in Hamburg.|live": [],
+  "Yes, please. I need some bread and milk.|need": [
+   "want",
+   "’d like",
+   "would like"
+  ],
+  "Yes, a small piece, please.|piece": [
+   "bit",
+   "slice"
+  ],
+  "No, that is all. When do you close?|close": [
+   "shut"
+  ],
+  "Quite a lot, actually. I’ve been working part-time and I’ve taken up painting.|taken up": [
+   "started",
+   "begun"
+  ],
+  "Painting? I had no idea you were into that sort of thing.|idea": [
+   "clue"
+  ],
+  "Neither did I, to be honest. A friend talked me into it.|honest": [
+   "frank"
+  ],
+  "Look, I’ve got to dash, but let’s not lose touch again.|lose touch": [
+   "lose contact"
+  ],
+  "You ought to do this more often, you know.|ought": [],
+  "I wish I could. I keep telling myself to cut down on work.|cut down": [
+   "cut back"
+  ],
+  "I suppose I find it hard to say no. And then I can’t switch off at night.|suppose": [
+   "guess",
+   "think"
+  ],
+  "You’re probably right. I’ll give it a try tonight.|try": [
+   "go",
+   "shot"
+  ],
+  "What a charming place! How old is the cottage?|charming": [
+   "lovely",
+   "delightful"
+  ],
+  "It was built around 1820, but it’s been completely renovated.|renovated": [
+   "modernised",
+   "refurbished",
+   "done up",
+   "restored"
+  ],
+  "The harbour can be lively, but you’re far enough away to sleep in peace.|lively": [
+   "busy"
+  ],
+  "And what about heating? I imagine it’s damp in winter.|damp": [],
+  "That’s good to know. If we stayed for a month, would you lower the rent?|lower": [
+   "reduce",
+   "cut",
+   "bring down",
+   "drop"
+  ],
+  "I might be able to knock a hundred pounds off.|knock": [
+   "take"
+  ],
+  "I see your point, but the evidence suggests otherwise.|evidence": [],
+  "In other cities, more people came into town once the traffic had gone.|once": [
+   "after",
+   "when",
+   "as soon as"
+  ],
+  "Fair enough. They should have been consulted before anything was decided.|consulted": [
+   "asked",
+   "involved"
+  ],
+  "Couldn’t they compromise and allow deliveries in the morning?|compromise": [
+   "make a compromise"
+  ],
+  "I wouldn’t object to that, as long as they stick to it.|object": [
+   "be opposed"
+  ],
+  "Fascinating, although I struggled to keep up at times.|keep up": [
+   "follow"
+  ],
+  "What struck me most was his point about curiosity.|struck": [
+   "impressed"
+  ],
+  "You don’t have to sit any. You can simply attend out of interest.|attend": [
+   "come",
+   "take part",
+   "participate"
+  ],
+  "In that case, I’d be tempted to sign up on the spot.|on the spot": [
+   "immediately",
+   "straight away",
+   "right now",
+   "right away",
+   "there and then"
+  ],
+  "The acting is superb, but I found the first half a bit slow.|superb": [
+   "excellent",
+   "brilliant",
+   "outstanding",
+   "great",
+   "wonderful",
+   "fantastic"
+  ],
+  "I must admit I read the plot beforehand. Otherwise I’d be completely lost.|plot": [
+   "story"
+  ],
+  "I must admit I read the plot beforehand. Otherwise I’d be completely lost.|beforehand": [
+   "in advance",
+   "before"
+  ],
+  "Of course! The one set in Shetland, which I watched twice.|set": [
+   "that is set",
+   "that’s set",
+   "which is set"
+  ],
+  "I did. According to the news, it’s due to a shortage of staff.|shortage": [
+   "lack"
+  ],
+  "A nurse I know claims they were warned about it two years ago.|claims": [
+   "says",
+   "maintains"
+  ],
+  "There’s a protest on Saturday. Thousands are expected to turn up.|turn up": [
+   "come",
+   "show up",
+   "appear",
+   "attend"
+  ],
+  "It’s a bit awkward, so I’d rather you heard it from me.|awkward": [
+   "uncomfortable",
+   "embarrassing",
+   "delicate",
+   "tricky",
+   "difficult",
+   "sensitive"
+  ],
+  "It’s about the project. I feel my contribution has been somewhat overlooked.|overlooked": [
+   "ignored",
+   "forgotten",
+   "neglected"
+  ],
+  "I see. I wasn’t aware you felt that way.|aware": [],
+  "That was an oversight on my part, and I can see why it stung.|oversight": [
+   "error",
+   "omission"
+  ],
+  "I appreciate your saying so. I’d be grateful if it could be put right.|grateful": [
+   "thankful",
+   "pleased",
+   "glad",
+   "obliged"
+  ],
+  "It is, and yet the valley would struggle to survive without visitors.|survive": [
+   "cope",
+   "get by",
+   "manage"
+  ],
+  "To some extent, yes. Had anyone foreseen this, they might have limited the parking.|extent": [
+   "degree"
+  ],
+  "To some extent, yes. Had anyone foreseen this, they might have limited the parking.|foreseen": [
+   "predicted",
+   "anticipated",
+   "expected"
+  ],
+  "Whereas a decent bus service would benefit everyone.|Whereas": [
+   "While",
+   "Whilst",
+   "But"
+  ],
+  "One winter, three keepers vanished. The table was laid, but the men were never found.|vanished": [
+   "disappeared",
+   "went missing"
+  ],
+  "One winter, three keepers vanished. The table was laid, but the men were never found.|laid": [
+   "set"
+  ],
+  "As a child, wholeheartedly. Now I’d say she knew how to hold an audience.|wholeheartedly": [
+   "completely",
+   "absolutely",
+   "with all my heart",
+   "totally"
+  ],
+  "Let’s just say I’ve had plenty of time to dust the shelves. Not that I have.|plenty": [
+   "lots",
+   "a lot",
+   "loads",
+   "heaps"
+  ],
+  "You’re too kind. Are you after anything in particular?|particular": [],
+  "Frayed. Had I known there’d be a hundred people, I would have feigned a cold.|feigned": [
+   "faked",
+   "pretended to have"
+  ],
+  "“Seldom has a journey begun with so little talent and so much luggage.”|Seldom": [
+   "Rarely",
+   "Never"
+  ],
+  "I suppose I’m wary of coming across as glib.|wary": [
+   "afraid",
+   "scared",
+   "cautious",
+   "nervous",
+   "frightened"
+  ],
+  "What did you make of the lecture?|make of": [
+   "think of"
+  ],
+  "Yes, it is. I want to travel to London.|want": [
+   "would like",
+   "’d like"
+  ],
+  "Only a little. Please speak slowly.|slowly": [
+   "more slowly"
+  ],
+  "That is a good reason. Welcome!|good": [
+   "great"
+  ],
+  "Good. I come here every day after work.|every": [
+   "each"
+  ],
+  "I don’t believe it! We haven’t seen each other for ages, have we?|ages": [
+   "years",
+   "a long time",
+   "so long"
+  ],
+  "Absolutely. I had been feeling stressed for weeks before we came.|stressed": [
+   "stressed out"
+  ],
+  "I suppose I find it hard to say no. And then I can’t switch off at night.|switch off": [
+   "relax",
+   "unwind",
+   "wind down"
+  ],
+  "Have you tried going for a walk before bed? It works wonders for me.|tried": [
+   "considered",
+   "thought about"
+  ],
+  "That sounds fair. We’ll talk it over and let you know tomorrow.|talk": [
+   "think"
+  ],
+  "I’m not sure I could cope with exams any more.|cope": [
+   "deal"
+  ],
+  "It picks up after the interval, I promise.|picks up": [
+   "gets better",
+   "improves",
+   "gets going"
+  ],
+  "The actor playing the king is brilliant. Haven’t I seen him somewhere before?|playing": [
+   "who plays",
+   "who is playing",
+   "who’s playing"
+  ],
+  "You must have seen him on television. He was in that crime series.|must": [
+   "may",
+   "might",
+   "could"
+  ],
+  "Yes, I can’t wait to find out who gets poisoned.|poisoned": [
+   "killed",
+   "murdered"
+  ],
+  "That’s the official version. I doubt it’s the whole story.|doubt": [
+   "don’t think",
+   "don’t believe"
+  ],
+  "If that’s the case, someone should be held responsible.|responsible": [
+   "accountable"
+  ],
+  "So I’ve been told. I’ll come along, if only to listen.|only": [
+   "just"
+  ],
+  "It’s about the project. I feel my contribution has been somewhat overlooked.|contribution": [
+   "work",
+   "input"
+  ],
+  "I don’t mean to make a fuss. What bothers me is that my name wasn’t mentioned at all.|fuss": [
+   "scene"
+  ],
+  "And now it’s worn down to bare rock. It’s a shame, really.|bare": [
+   "solid",
+   "naked"
+  ],
+  "It’s likely to put off those who can least afford it, which hardly seems fair.|likely": [
+   "liable"
+  ],
+  "Whereas a decent bus service would benefit everyone.|benefit": [
+   "help",
+   "serve"
+  ],
+  "There’s always a catch, isn’t there?|catch": [
+   "snag"
+  ],
+  "That sends shivers down my spine. What is thought to have happened?|spine": [
+   "back"
+  ],
+  "A freak wave, most likely. But my grandmother swore she’d heard singing that night.|swore": [
+   "insisted",
+   "claimed"
+  ],
+  "My father was the same. What I wouldn’t give to hear him tell one more story.|give": [
+   "do"
+  ],
+  "Then you’d better tell it for him.|better": [
+   "best"
+  ],
+  "So I see. It adds to the atmosphere.|adds": [
+   "contributes"
+  ],
+  "Here’s five. I’ll take my chances.|chances": [
+   "chance"
+  ],
+  "Nonsense. You’ve come a long way since Dover, in every sense.|every sense": [
+   "every way",
+   "every respect"
+  ],
+  "She wrote a letter to set the record straight.|set the record straight": [
+   "put the record straight",
+   "set things straight",
+   "put things right",
+   "clear things up"
+  ],
+  "We need to address this issue soon.|address this issue": [
+   "address this problem",
+   "raise this issue",
+   "bring up this issue",
+   "tackle this issue",
+   "tackle this problem",
+   "deal with this problem"
+  ],
+  "She doesn’t bear grudges.|grudges": [
+   "malice"
+  ],
+  "Stop beating about the bush.|beating about the bush": [
+   "beating around the bush"
+  ],
+  "Let’s not jump to conclusions.|jump to conclusions": [
+   "leap to conclusions",
+   "rush to conclusions",
+   "draw hasty conclusions"
+  ],
+  "I was not aware of the problem.|was not aware of": [
+   "was unaware of",
+   "was not conscious of",
+   "didn’t know about"
+  ],
+  "She hinted at some changes.|hinted at": [
+   "alluded to"
+  ],
+  "Her question threw me off balance.|threw me off balance": [
+   "knocked me off balance",
+   "put me off balance",
+   "caught me off balance",
+   "threw me"
+  ],
+  "He always speaks his mind.|speaks his mind": [
+   "says what he thinks"
+  ],
+  "That would undermine her authority.|undermine": [
+   "weaken"
+  ],
+  "We parted on good terms.|on good terms": [
+   "on friendly terms",
+   "amicably",
+   "as friends"
+  ],
+  "His reputation is at stake.|is at stake": [
+   "is on the line",
+   "is at risk"
+  ],
+  "She tried to smooth things over.|smooth things over": [
+   "patch things up",
+   "calm things down"
+  ],
+  "Let’s err on the side of caution.|err on the side of caution": [
+   "play it safe",
+   "be on the safe side"
+  ],
+  "The drought lasted all summer.|drought": [
+   "dry spell"
+  ],
+  "We have to live with the consequences.|consequences": [
+   "results",
+   "effects"
+  ],
+  "It’s hard to strike a balance.|strike a balance": [
+   "find a balance",
+   "achieve a balance",
+   "get the balance right"
+  ],
+  "Profit came at the expense of nature.|at the expense of": [
+   "at the cost of"
+  ],
+  "Some of the damage is irreversible.|irreversible": [
+   "irreparable",
+   "permanent"
+  ],
+  "It was a short-sighted decision.|short-sighted": [
+   "shortsighted"
+  ],
+  "They turned a blind eye to it.|turned a blind eye to": [
+   "closed their eyes to",
+   "shut their eyes to",
+   "ignored"
+  ],
+  "The wetland is a habitat for birds.|habitat": [
+   "home"
+  ],
+  "Biodiversity is declining worldwide.|Biodiversity": [
+   "Species diversity",
+   "Biological diversity"
+  ],
+  "The valley has fertile soil.|fertile": [
+   "rich"
+  ],
+  "The hills look barren in winter.|barren": [
+   "bare",
+   "bleak"
+  ],
+  "Tourists littered the beach.|littered": [
+   "left litter on",
+   "left rubbish on"
+  ],
+  "Farmers need an incentive to change.|incentive": [
+   "inducement"
+  ],
+  "I have my doubts about that.|have my doubts": [
+   "have doubts",
+   "am doubtful",
+   "am sceptical"
+  ],
+  "It will save money in the long run.|in the long run": [
+   "in the long term",
+   "over the long term",
+   "over time"
+  ],
+  "Go on, I’m all ears.|all ears": [
+   "listening"
+  ],
+  "It dawned on me that I was alone.|dawned on me": [
+   "became clear to me",
+   "struck me",
+   "occurred to me",
+   "hit me"
+  ],
+  "She read it and burst into tears.|burst into tears": [
+   "burst out crying",
+   "started crying",
+   "started to cry",
+   "began to cry",
+   "broke down in tears"
+  ],
+  "My ancestors came from this island.|ancestors": [
+   "forefathers",
+   "forebears"
+  ],
+  "The children listened spellbound.|spellbound": [
+   "entranced",
+   "enthralled",
+   "captivated"
+  ],
+  "The memory still haunts him.|haunts": [
+   "torments",
+   "troubles"
+  ],
+  "We heard a faint cry.|faint": [
+   "weak",
+   "quiet",
+   "soft",
+   "feeble"
+  ],
+  "A feeling of dread came over me.|dread": [
+   "horror",
+   "terror",
+   "fear"
+  ],
+  "She kept her promise.|kept her promise": [
+   "kept her word"
+  ],
+  "I cherish these letters.|cherish": [
+   "treasure",
+   "value"
+  ],
+  "Old songs make me nostalgic.|nostalgic": [
+   "wistful",
+   "sentimental",
+   "melancholy"
+  ],
+  "He never came to terms with it.|came to terms with": [
+   "accepted",
+   "got over"
+  ],
+  "The likeness is uncanny.|uncanny": [
+   "striking",
+   "remarkable",
+   "amazing",
+   "astonishing",
+   "incredible"
+  ],
+  "Don’t dwell on the past.|dwell on": [
+   "live in",
+   "brood over"
+  ],
+  "The old trades are dying out.|dying out": [
+   "disappearing",
+   "vanishing",
+   "becoming extinct"
+  ],
+  "I’m not looking for anything in particular.|in particular": [
+   "specific"
+  ],
+  "There’s no booking, so take your chances.|take your chances": [
+   "take a chance",
+   "chance it",
+   "risk it"
+  ],
+  "I’m sorry about the terrible pun.|pun": [
+   "play on words",
+   "wordplay"
+  ],
+  "He told the joke completely deadpan.|deadpan": [
+   "straight-faced"
+  ],
+  "Her humour is dry and self-deprecating.|self-deprecating": [
+   "self-mocking"
+  ],
+  "It’s a quirky little bookshop.|quirky": [
+   "peculiar"
+  ],
+  "My brothers teased me all day.|teased": [
+   "made fun of",
+   "poked fun at"
+  ],
+  "Our eccentric neighbour keeps llamas.|eccentric": [
+   "odd",
+   "quirky"
+  ],
+  "I found it in a second-hand bookshop.|second-hand bookshop": [
+   "second-hand bookstore",
+   "used bookshop",
+   "used bookstore"
+  ],
+  "You’re exaggerating, as usual.|exaggerating": [
+   "overdoing it"
+  ],
+  "His honesty caught me off guard.|caught me off guard": [
+   "took me by surprise",
+   "caught me by surprise",
+   "surprised me",
+   "took me unawares",
+   "caught me unawares"
+  ],
+  "His humour is an acquired taste.|is an acquired taste": [
+   "takes some getting used to"
+  ],
+  "She is famous for her wit.|wit": [
+   "humour",
+   "sense of humour"
+  ],
+  "Be that as it may, we must decide.|Be that as it may": [
+   "However that may be",
+   "In any case",
+   "At any rate",
+   "Anyway"
+  ],
+  "My joke fell completely flat.|fell completely flat": [
+   "fell flat",
+   "fell totally flat",
+   "bombed completely"
+  ],
+  "He had a glib answer for everything.|glib": [
+   "slick",
+   "smooth"
+  ],
+  "It was an eloquent speech.|eloquent": [
+   "articulate"
+  ],
+  "But I digress. Back to the point.|digress": [
+   "am digressing"
+  ],
+  "We met by pure serendipity.|serendipity": [
+   "chance",
+   "luck",
+   "coincidence",
+   "accident"
+  ],
+  "He tends to embellish his stories.|embellish": [
+   "embroider"
+  ],
+  "Her words struck a chord with me.|struck a chord": [
+   "resonated"
+  ],
+  "Without further ado, here is Emma.|Without further ado": [
+   "Without further delay"
+  ],
+  "I tend to ramble when I’m nervous.|ramble": [
+   "waffle",
+   "babble"
+  ],
+  "The joke elicited a few smiles.|elicited": [
+   "drew",
+   "raised",
+   "produced",
+   "got"
+  ],
+  "It is the quintessential English village.|quintessential": [
+   "typical",
+   "classic",
+   "archetypal"
+  ],
+  "She alluded to an old quarrel.|alluded to": [
+   "hinted at",
+   "referred to"
+  ],
+  "He was dressed as befits a king.|befits": [
+   "becomes",
+   "suits"
+  ],
+  "Beside hers, my worries pale into insignificance.|pale into insignificance": [
+   "fade into insignificance",
+   "pale in comparison"
+  ],
+  "Old ideas still hold sway here.|hold sway": [
+   "prevail",
+   "dominate"
+  ],
+  "It goes without saying that you’re invited.|goes without saying": [
+   "is obvious",
+   "is clear",
+   "is self-evident"
+  ],
+  "A little levity does no harm.|levity": [
+   "humour",
+   "light-heartedness"
+  ],
+  "She epitomises calm.|epitomises": [
+   "embodies",
+   "personifies",
+   "is the epitome of",
+   "is the embodiment of"
+  ],
+  "He kept his farewell speech short.|farewell speech": [
+   "goodbye speech",
+   "leaving speech",
+   "parting speech"
+  ],
+  "About fifty minutes, if there are no delays.|delays": [
+   "problems"
+  ],
+  "Certainly. Would you like a starter?|starter": [
+   "first course"
+  ],
+  "Then I’d better leave soon. Which path would you suggest?|better": [
+   "best"
+  ],
+  "That’s a good point. There should be more buses, though.|point": [
+   "argument"
+  ],
+  "Thank you. A mechanic will be with you within an hour.|within": [
+   "in",
+   "in less than"
+  ],
+  "You’ll pass the old city wall. The view from up there is wonderful.|view": [
+   "panorama"
+  ],
+  "He wants to retire next year.|retire": [
+   "stop working"
+  ],
+  "The bus fare is two pounds.|fare": [
+   "ticket"
+  ],
+  "We missed our connection in York.|connection": [
+   "connecting train"
+  ],
+  "The room is on the second floor.|floor": [
+   "storey"
+  ],
+  "I need an extra blanket.|blanket": [
+   "duvet",
+   "cover"
+  ],
+  "Tap water is free here.|Tap water": [
+   "Water from the tap"
+  ],
+  "Walking keeps you healthy.|healthy": [
+   "fit",
+   "in good health"
+  ],
+  "I enjoyed every minute.|enjoyed": [
+   "loved"
+  ],
+  "The wildlife here is amazing.|wildlife": [
+   "fauna"
   ]
  }
 }

@@ -1,0 +1,497 @@
+{
+ "nr": 15,
+ "level": "B1+",
+ "name": "Ein Haus am Meer",
+ "en": "St Ives, Cornwall",
+ "cando": "Du beschreibst eine Wohnung genau, wägst Vor- und Nachteile ab und verhandelst freundlich.",
+ "dialog": {
+  "title": "Die Besichtigung",
+  "lines": [
+   {
+    "who": "Landlady",
+    "en": "Come in, come in. Mind your head, the ceilings are rather low.",
+    "de": "Kommen Sie herein. Achten Sie auf Ihren Kopf, die Decken sind ziemlich niedrig."
+   },
+   {
+    "who": "You",
+    "en": "What a charming place! How old is the cottage?",
+    "de": "Was für ein reizendes Haus! Wie alt ist das Cottage?"
+   },
+   {
+    "who": "Landlady",
+    "en": "It was built around 1820, but it’s been completely renovated.",
+    "de": "Es wurde um 1820 gebaut, ist aber komplett renoviert worden."
+   },
+   {
+    "who": "You",
+    "en": "I love the view. Does it get noisy in the summer?",
+    "de": "Die Aussicht ist herrlich. Wird es im Sommer laut?"
+   },
+   {
+    "who": "Landlady",
+    "en": "The harbour can be lively, but you’re far enough away to sleep in peace.",
+    "de": "Am Hafen kann es lebhaft werden, aber Sie sind weit genug weg, um in Ruhe zu schlafen."
+   },
+   {
+    "who": "You",
+    "en": "And what about heating? I imagine it’s damp in winter.",
+    "de": "Und wie ist es mit der Heizung? Ich stelle mir vor, dass es im Winter feucht ist."
+   },
+   {
+    "who": "Landlady",
+    "en": "There’s a wood burner, and we had new windows put in last year.",
+    "de": "Es gibt einen Holzofen, und wir haben letztes Jahr neue Fenster einbauen lassen."
+   },
+   {
+    "who": "You",
+    "en": "That’s good to know. If we stayed for a month, would you lower the rent?",
+    "de": "Gut zu wissen. Würden Sie mit der Miete heruntergehen, wenn wir einen Monat blieben?"
+   },
+   {
+    "who": "Landlady",
+    "en": "I might be able to knock a hundred pounds off.",
+    "de": "Ich könnte vielleicht hundert Pfund nachlassen."
+   },
+   {
+    "who": "You",
+    "en": "That sounds fair. We’ll talk it over and let you know tomorrow.",
+    "de": "Das klingt fair. Wir besprechen es und sagen Ihnen morgen Bescheid."
+   }
+  ],
+  "glossary": {
+   "mind": "achten auf",
+   "ceilings": "Zimmerdecken",
+   "charming": "reizend, bezaubernd",
+   "renovated": "renoviert",
+   "lively": "lebhaft",
+   "damp": "feucht, klamm",
+   "wood burner": "Holzofen",
+   "lower": "senken",
+   "rent": "Miete",
+   "knock": "(vom Preis) nachlassen",
+   "talk it over": "es besprechen"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "ceiling",
+    "de": "Zimmerdecke",
+    "ex": "There is a crack in the ceiling.",
+    "exDe": "In der Decke ist ein Riss.",
+    "gap": "ceiling"
+   },
+   {
+    "en": "damp",
+    "de": "feucht, klamm",
+    "ex": "The cellar is cold and damp.",
+    "exDe": "Der Keller ist kalt und feucht.",
+    "gap": "damp"
+   },
+   {
+    "en": "rent",
+    "de": "Miete",
+    "ex": "The rent includes water and heating.",
+    "exDe": "In der Miete sind Wasser und Heizung enthalten.",
+    "gap": "rent"
+   },
+   {
+    "en": "to renovate",
+    "de": "renovieren",
+    "ex": "They are renovating the old school.",
+    "exDe": "Sie renovieren die alte Schule.",
+    "gap": "renovating"
+   },
+   {
+    "en": "to talk over",
+    "de": "besprechen",
+    "ex": "Let’s talk it over at dinner.",
+    "exDe": "Lass es uns beim Abendessen besprechen.",
+    "gap": "talk it over"
+   },
+   {
+    "en": "charming",
+    "de": "reizend, bezaubernd",
+    "ex": "It’s a charming little village.",
+    "exDe": "Es ist ein bezauberndes kleines Dorf.",
+    "gap": "charming"
+   }
+  ],
+  [
+   {
+    "en": "landlord",
+    "de": "Vermieter",
+    "ex": "The landlord lives next door.",
+    "exDe": "Der Vermieter wohnt nebenan.",
+    "gap": "landlord"
+   },
+   {
+    "en": "tenant",
+    "de": "Mieter, Mieterin",
+    "ex": "The new tenants moved in on Friday.",
+    "exDe": "Die neuen Mieter sind am Freitag eingezogen.",
+    "gap": "tenants"
+   },
+   {
+    "en": "spacious",
+    "de": "geräumig",
+    "ex": "The living room is bright and spacious.",
+    "exDe": "Das Wohnzimmer ist hell und geräumig.",
+    "gap": "spacious"
+   },
+   {
+    "en": "cosy",
+    "de": "gemütlich",
+    "ex": "We found a cosy café.",
+    "exDe": "Wir haben ein gemütliches Café gefunden.",
+    "gap": "cosy"
+   },
+   {
+    "en": "draught",
+    "de": "Luftzug",
+    "ex": "There’s a draught from the window.",
+    "exDe": "Vom Fenster her zieht es.",
+    "gap": "draught"
+   },
+   {
+    "en": "neighbourhood",
+    "de": "Nachbarschaft, Viertel",
+    "ex": "It’s a quiet neighbourhood.",
+    "exDe": "Es ist ein ruhiges Viertel.",
+    "gap": "neighbourhood"
+   }
+  ],
+  [
+   {
+    "en": "to do up",
+    "de": "herrichten, renovieren",
+    "ex": "They bought a farm and did it up.",
+    "exDe": "Sie kauften einen Bauernhof und richteten ihn her.",
+    "gap": "did it up"
+   },
+   {
+    "en": "property",
+    "de": "Immobilie, Grundstück",
+    "ex": "Property is expensive by the sea.",
+    "exDe": "Immobilien am Meer sind teuer.",
+    "gap": "Property"
+   },
+   {
+    "en": "mortgage",
+    "de": "Hypothek, Baukredit",
+    "ex": "We paid off the mortgage last year.",
+    "exDe": "Wir haben den Kredit letztes Jahr abbezahlt.",
+    "gap": "mortgage"
+   },
+   {
+    "en": "to overlook",
+    "de": "Ausblick haben auf",
+    "ex": "Our room overlooks the harbour.",
+    "exDe": "Unser Zimmer hat Blick auf den Hafen.",
+    "gap": "overlooks"
+   },
+   {
+    "en": "drawback",
+    "de": "Nachteil",
+    "ex": "The only drawback is the stairs.",
+    "exDe": "Der einzige Nachteil ist die Treppe.",
+    "gap": "drawback"
+   },
+   {
+    "en": "to be located",
+    "de": "gelegen sein",
+    "ex": "The house is located near the beach.",
+    "exDe": "Das Haus liegt in Strandnähe.",
+    "gap": "is located"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "attic",
+   "de": "Dachboden",
+   "ex": "The boxes are in the attic.",
+   "exDe": "Die Kisten sind auf dem Dachboden.",
+   "gap": "attic"
+  },
+  {
+   "en": "cellar",
+   "de": "Keller",
+   "ex": "We keep the wine in the cellar.",
+   "exDe": "Den Wein bewahren wir im Keller auf.",
+   "gap": "cellar"
+  },
+  {
+   "en": "sink",
+   "de": "Spüle, Waschbecken",
+   "ex": "The sink is blocked again.",
+   "exDe": "Die Spüle ist wieder verstopft.",
+   "gap": "sink"
+  },
+  {
+   "en": "tap",
+   "de": "Wasserhahn",
+   "ex": "The tap in the bathroom drips.",
+   "exDe": "Der Wasserhahn im Bad tropft.",
+   "gap": "tap"
+  },
+  {
+   "en": "plumber",
+   "de": "Klempner",
+   "ex": "We had to call a plumber.",
+   "exDe": "Wir mussten einen Klempner rufen.",
+   "gap": "plumber"
+  },
+  {
+   "en": "furnished",
+   "de": "möbliert",
+   "ex": "Is the flat furnished?",
+   "exDe": "Ist die Wohnung möbliert?",
+   "gap": "furnished"
+  },
+  {
+   "en": "cupboard",
+   "de": "Schrank",
+   "ex": "The plates are in the cupboard.",
+   "exDe": "Die Teller sind im Schrank.",
+   "gap": "cupboard"
+  },
+  {
+   "en": "curtain",
+   "de": "Vorhang",
+   "ex": "Could you draw the curtains?",
+   "exDe": "Könntest du die Vorhänge zuziehen?",
+   "gap": "curtains"
+  },
+  {
+   "en": "carpet",
+   "de": "Teppich",
+   "ex": "The red carpet has to go.",
+   "exDe": "Der rote Teppich muss weg.",
+   "gap": "carpet"
+  },
+  {
+   "en": "fence",
+   "de": "Zaun",
+   "ex": "The wind blew down our fence.",
+   "exDe": "Der Wind hat unseren Zaun umgeweht.",
+   "gap": "fence"
+  },
+  {
+   "en": "drawer",
+   "de": "Schublade",
+   "ex": "The scissors are in the drawer.",
+   "exDe": "Die Schere liegt in der Schublade.",
+   "gap": "drawer"
+  },
+  {
+   "en": "to decorate",
+   "de": "streichen, tapezieren, einrichten",
+   "ex": "We decorated the hall ourselves.",
+   "exDe": "Wir haben den Flur selbst gestrichen.",
+   "gap": "decorated"
+  },
+  {
+   "en": "to move in",
+   "de": "einziehen",
+   "ex": "When can we move in?",
+   "exDe": "Wann können wir einziehen?",
+   "gap": "move in"
+  },
+  {
+   "en": "to put up",
+   "de": "aufhängen, aufbauen",
+   "ex": "He put up some shelves.",
+   "exDe": "Er hat ein paar Regale aufgehängt.",
+   "gap": "put up"
+  },
+  {
+   "en": "to extend",
+   "de": "erweitern, verlängern",
+   "ex": "They want to extend the kitchen.",
+   "exDe": "Sie wollen die Küche vergrößern.",
+   "gap": "extend"
+  },
+  {
+   "en": "estate agent",
+   "de": "Makler, Maklerin",
+   "ex": "The estate agent showed us round.",
+   "exDe": "Die Maklerin führte uns herum.",
+   "gap": "estate agent"
+  },
+  {
+   "en": "within reach",
+   "de": "in Reichweite",
+   "ex": "The beach is within easy reach.",
+   "exDe": "Der Strand ist gut zu erreichen.",
+   "gap": "within easy reach"
+  },
+  {
+   "en": "to negotiate",
+   "de": "verhandeln",
+   "ex": "We negotiated a lower price.",
+   "exDe": "Wir haben einen niedrigeren Preis ausgehandelt.",
+   "gap": "negotiated"
+  },
+  {
+   "en": "condition",
+   "de": "Zustand; Bedingung",
+   "ex": "The roof is in good condition.",
+   "exDe": "Das Dach ist in gutem Zustand.",
+   "gap": "condition"
+  },
+  {
+   "en": "to let",
+   "de": "vermieten",
+   "ex": "They let rooms in the summer.",
+   "exDe": "Im Sommer vermieten sie Zimmer.",
+   "gap": "let"
+  }
+ ],
+ "cloze": {
+  "title": "Die Besichtigung",
+  "gaps": [
+   [
+    0,
+    "ceilings"
+   ],
+   [
+    1,
+    "charming"
+   ],
+   [
+    2,
+    "renovated"
+   ],
+   [
+    4,
+    "lively"
+   ],
+   [
+    5,
+    "damp"
+   ],
+   [
+    7,
+    "lower"
+   ],
+   [
+    8,
+    "knock"
+   ],
+   [
+    9,
+    "talk"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "The flat is small, but very ___.",
+   "options": [
+    "cosy",
+    "damp"
+   ],
+   "answer": "cosy",
+   "de": "Die Wohnung ist klein, aber sehr gemütlich."
+  },
+  {
+   "en": "There’s a ___ in here. Can you close the window?",
+   "options": [
+    "draught",
+    "drought"
+   ],
+   "answer": "draught",
+   "de": "Hier zieht es. Kannst du das Fenster zumachen?"
+  },
+  {
+   "en": "We’re going to have new windows ___.",
+   "options": [
+    "put in",
+    "to put in"
+   ],
+   "answer": "put in",
+   "de": "Wir lassen neue Fenster einbauen."
+  },
+  {
+   "en": "The only ___ is that there is no garden.",
+   "options": [
+    "drawback",
+    "background"
+   ],
+   "answer": "drawback",
+   "de": "Der einzige Nachteil ist, dass es keinen Garten gibt."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  7
+ ],
+ "talk": {
+  "de": "Beschreib dein Zuhause: Was magst du daran, was würdest du ändern?",
+  "en": "Describe your home: what do you like about it and what would you change?"
+ },
+ "speak": {
+  "situation": "Du besichtigst ein altes Cottage in St Ives und möchtest es für einen Monat mieten.",
+  "situationEn": "You are the landlady of an old cottage in St Ives. I would like to rent it for a month. Show me round, answer my questions honestly and let me negotiate a little.",
+  "turns": [
+   {
+    "q": "Welcome! What do you think of the place?",
+    "qDe": "Willkommen! Wie gefällt es Ihnen?",
+    "hint": "Zwei Dinge loben",
+    "model": "It’s charming, and the view is wonderful."
+   },
+   {
+    "q": "Is there anything you’re worried about?",
+    "qDe": "Gibt es etwas, das Ihnen Sorgen macht?",
+    "hint": "Einen möglichen Nachteil ansprechen",
+    "model": "Yes, I wonder whether it gets damp in winter."
+   },
+   {
+    "q": "How long would you like to stay?",
+    "qDe": "Wie lange möchten Sie bleiben?",
+    "hint": "Dauer und Zeitpunkt",
+    "model": "We’d like to stay for a month, from the first of May."
+   },
+   {
+    "q": "The rent is nine hundred pounds. Is that all right?",
+    "qDe": "Die Miete beträgt neunhundert Pfund. Ist das in Ordnung?",
+    "hint": "Höflich verhandeln",
+    "model": "It’s slightly more than we had planned. Would you take eight hundred?"
+   },
+   {
+    "q": "I could do eight fifty. What do you say?",
+    "qDe": "Ich könnte 850 anbieten. Was meinen Sie?",
+    "hint": "Zusagen oder Bedenkzeit",
+    "model": "That sounds fair. We’ll talk it over and let you know tonight."
+   }
+  ],
+  "check": [
+   "Ich konnte sagen, was mir gefällt.",
+   "Ich konnte nach Problemen fragen.",
+   "Ich konnte Dauer und Bedingungen nennen.",
+   "Ich konnte höflich verhandeln.",
+   "Ich konnte um Bedenkzeit bitten."
+  ]
+ },
+ "postcard": {
+  "place": "St Ives",
+  "en": "Can you hear the seagulls from your window? Watch out for them, they love chips. Emma",
+  "de": "Hörst du die Möwen von deinem Fenster aus? Nimm dich vor ihnen in Acht, sie lieben Pommes. Emma",
+  "words": [
+   {
+    "en": "seagull",
+    "de": "Möwe"
+   },
+   {
+    "en": "to watch out for",
+    "de": "sich in Acht nehmen vor"
+   },
+   {
+    "en": "chips",
+    "de": "Pommes (britisch)"
+   }
+  ]
+ }
+}

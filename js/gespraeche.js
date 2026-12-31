@@ -5,6 +5,7 @@ import { currentStage, commitDay, todayKey, GRAM } from './content.js';
 import { markMeta } from './sync.js';
 import { lessonTopics } from './lektionen.js';
 import { esc, toast } from './ui.js';
+import { levelNumber } from './niveau.js';
 
 export const TALK = 'en-talk|';
 export const talks = () => Object.values(S.talks ?? {}).filter((t) => !t.deleted).sort((a, b) => (a.savedAt < b.savedAt ? 1 : -1));
@@ -36,10 +37,16 @@ export function topics(stage) {
 // ---------- Prompt ----------
 const LEVEL = {
   A1: ['Use only very simple English: short sentences of up to 8 words, present tense, everyday words.', 6],
+  'A1+': ['Use very simple English: short sentences of up to 9 words, mostly present tense, everyday words.', 7],
   A2: ['Use simple English: sentences of up to 10 words, present and simple past, everyday words.', 8],
   'A2+': ['Use simple everyday English with short sentences. You may use past and future.', 8],
   B1: ['Use clear everyday English. Sentences may be a little longer, but no rare words or idioms.', 10],
+  'B1+': ['Use clear, natural everyday English. Use a common phrasal verb or idiom now and then and explain it in easy words.', 10],
   B2: ['Use natural everyday English at a calm speed.', 10],
+  'B2+': ['Speak naturally, with common idioms. Ask me to give reasons and examples.', 10],
+  C1: ['Speak as you would to another native speaker. Challenge my opinions politely, use idioms, and offer a more precise or more natural wording when mine is correct but clumsy.', 12],
+  'C1+': ['Speak as you would to another native speaker, with irony and understatement. Push me to be precise, and offer more elegant wordings.', 12],
+  C2: ['Speak as you would to an eloquent native speaker, with irony, wordplay and rare expressions. Comment on nuance, tone and register.', 12],
 };
 /** The id stays the same until a talk with it is saved, so copying twice does not create two talks. */
 function draft(stage, t) {
@@ -57,6 +64,7 @@ export function buildPrompt(stage, t, id) {
   const p = S.profile ?? {};
   const [style, turns] = LEVEL[p.level] ?? LEVEL.A2;
   const err = knownErrors();
+  const high = levelNumber(p.level) >= 4;
   return `You are Emma, a friendly and patient English teacher from England. I am ${p.name ? p.name + ', ' : ''}a German speaker. My level is ${p.level ?? 'A2'}. We are having a short spoken conversation of about 5 minutes.
 
 TOPIC
@@ -64,9 +72,9 @@ ${t.en}
 
 HOW YOU SPEAK
 - ${style}
-- Speak slowly. Ask one question at a time and then wait for my answer.
-- Say no more than two sentences at a time.
-- If I do not understand, say it again with easier words. If I am still stuck, help me with one short sentence in German.
+- ${high ? 'Speak at a normal speed' : 'Speak slowly'}. Ask one question at a time and then wait for my answer.
+- Say no more than ${high ? 'three' : 'two'} sentences at a time.
+- If I do not understand, say it again with easier words.${high ? '' : ' If I am still stuck, help me with one short sentence in German.'}
 
 WHAT I AM PRACTISING
 - Grammar: ${knownGrammar().map((g) => `${g.name} (${g.beispiel.en})`).join('; ')}

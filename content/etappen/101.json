@@ -1,0 +1,491 @@
+{
+ "nr": 101,
+ "level": "A1",
+ "name": "Erste Worte",
+ "en": "Your suitcase at home",
+ "cando": "Du begrüßt jemanden, sagst deinen Namen und woher du kommst, und fragst einfache Dinge.",
+ "dialog": {
+  "title": "Im Sprachkurs",
+  "lines": [
+   {
+    "who": "Teacher",
+    "en": "Good morning! What is your name?",
+    "de": "Guten Morgen! Wie heißen Sie?"
+   },
+   {
+    "who": "You",
+    "en": "Good morning. My name is Peter.",
+    "de": "Guten Morgen. Ich heiße Peter."
+   },
+   {
+    "who": "Teacher",
+    "en": "Where are you from, Peter?",
+    "de": "Woher kommen Sie, Peter?"
+   },
+   {
+    "who": "You",
+    "en": "I am from Germany. I live in Hamburg.",
+    "de": "Ich komme aus Deutschland. Ich wohne in Hamburg."
+   },
+   {
+    "who": "Teacher",
+    "en": "Do you speak English?",
+    "de": "Sprechen Sie Englisch?"
+   },
+   {
+    "who": "You",
+    "en": "Only a little. Please speak slowly.",
+    "de": "Nur ein bisschen. Bitte sprechen Sie langsam."
+   },
+   {
+    "who": "Teacher",
+    "en": "No problem. Is this your first English course?",
+    "de": "Kein Problem. Ist das Ihr erster Englischkurs?"
+   },
+   {
+    "who": "You",
+    "en": "Yes, it is. I want to travel to London.",
+    "de": "Ja. Ich möchte nach London reisen."
+   },
+   {
+    "who": "Teacher",
+    "en": "That is a good reason. Welcome!",
+    "de": "Das ist ein guter Grund. Willkommen!"
+   },
+   {
+    "who": "You",
+    "en": "Thank you very much.",
+    "de": "Vielen Dank."
+   }
+  ],
+  "glossary": {
+   "name": "Name",
+   "where": "wo, woher",
+   "live": "wohnen, leben",
+   "speak": "sprechen",
+   "slowly": "langsam",
+   "first": "erster, erste",
+   "want": "wollen",
+   "travel": "reisen",
+   "welcome": "willkommen"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "name",
+    "de": "Name",
+    "ex": "My name is Anna.",
+    "exDe": "Ich heiße Anna.",
+    "gap": "name"
+   },
+   {
+    "en": "to live",
+    "de": "wohnen, leben",
+    "ex": "We live in a small town.",
+    "exDe": "Wir wohnen in einer kleinen Stadt.",
+    "gap": "live"
+   },
+   {
+    "en": "to speak",
+    "de": "sprechen",
+    "ex": "I speak German.",
+    "exDe": "Ich spreche Deutsch.",
+    "gap": "speak"
+   },
+   {
+    "en": "slowly",
+    "de": "langsam",
+    "ex": "Please speak slowly.",
+    "exDe": "Bitte sprechen Sie langsam.",
+    "gap": "slowly"
+   },
+   {
+    "en": "first",
+    "de": "erster, erste, erstes",
+    "ex": "This is my first visit.",
+    "exDe": "Das ist mein erster Besuch.",
+    "gap": "first"
+   },
+   {
+    "en": "to want",
+    "de": "wollen, möchten",
+    "ex": "I want a cup of tea.",
+    "exDe": "Ich möchte eine Tasse Tee.",
+    "gap": "want"
+   }
+  ],
+  [
+   {
+    "en": "to travel",
+    "de": "reisen",
+    "ex": "They travel by train.",
+    "exDe": "Sie reisen mit dem Zug.",
+    "gap": "travel"
+   },
+   {
+    "en": "family",
+    "de": "Familie",
+    "ex": "My family is in Germany.",
+    "exDe": "Meine Familie ist in Deutschland.",
+    "gap": "family"
+   },
+   {
+    "en": "husband",
+    "de": "Ehemann",
+    "ex": "Her husband is a teacher.",
+    "exDe": "Ihr Mann ist Lehrer.",
+    "gap": "husband"
+   },
+   {
+    "en": "wife",
+    "de": "Ehefrau",
+    "ex": "My wife likes music.",
+    "exDe": "Meine Frau mag Musik.",
+    "gap": "wife"
+   },
+   {
+    "en": "child",
+    "de": "Kind",
+    "ex": "The child is three years old.",
+    "exDe": "Das Kind ist drei Jahre alt.",
+    "gap": "child"
+   },
+   {
+    "en": "friend",
+    "de": "Freund, Freundin",
+    "ex": "This is my friend Tom.",
+    "exDe": "Das ist mein Freund Tom.",
+    "gap": "friend"
+   }
+  ],
+  [
+   {
+    "en": "house",
+    "de": "Haus",
+    "ex": "Our house is very old.",
+    "exDe": "Unser Haus ist sehr alt.",
+    "gap": "house"
+   },
+   {
+    "en": "work",
+    "de": "Arbeit",
+    "ex": "I go to work at seven.",
+    "exDe": "Ich gehe um sieben zur Arbeit.",
+    "gap": "work"
+   },
+   {
+    "en": "today",
+    "de": "heute",
+    "ex": "Today is Monday.",
+    "exDe": "Heute ist Montag.",
+    "gap": "Today"
+   },
+   {
+    "en": "tomorrow",
+    "de": "morgen",
+    "ex": "See you tomorrow!",
+    "exDe": "Bis morgen!",
+    "gap": "tomorrow"
+   },
+   {
+    "en": "again",
+    "de": "noch einmal, wieder",
+    "ex": "Can you say that again?",
+    "exDe": "Können Sie das noch einmal sagen?",
+    "gap": "again"
+   },
+   {
+    "en": "please",
+    "de": "bitte",
+    "ex": "A coffee, please.",
+    "exDe": "Einen Kaffee, bitte.",
+    "gap": "please"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "mother",
+   "de": "Mutter",
+   "ex": "My mother is from Poland.",
+   "exDe": "Meine Mutter kommt aus Polen.",
+   "gap": "mother"
+  },
+  {
+   "en": "father",
+   "de": "Vater",
+   "ex": "His father is a doctor.",
+   "exDe": "Sein Vater ist Arzt.",
+   "gap": "father"
+  },
+  {
+   "en": "brother",
+   "de": "Bruder",
+   "ex": "I have one brother.",
+   "exDe": "Ich habe einen Bruder.",
+   "gap": "brother"
+  },
+  {
+   "en": "sister",
+   "de": "Schwester",
+   "ex": "Her sister lives in Bonn.",
+   "exDe": "Ihre Schwester wohnt in Bonn.",
+   "gap": "sister"
+  },
+  {
+   "en": "son",
+   "de": "Sohn",
+   "ex": "Our son is ten.",
+   "exDe": "Unser Sohn ist zehn.",
+   "gap": "son"
+  },
+  {
+   "en": "daughter",
+   "de": "Tochter",
+   "ex": "My daughter is a student.",
+   "exDe": "Meine Tochter ist Studentin.",
+   "gap": "daughter"
+  },
+  {
+   "en": "street",
+   "de": "Straße",
+   "ex": "We live in this street.",
+   "exDe": "Wir wohnen in dieser Straße.",
+   "gap": "street"
+  },
+  {
+   "en": "town",
+   "de": "Stadt",
+   "ex": "It is a small town.",
+   "exDe": "Es ist eine kleine Stadt.",
+   "gap": "town"
+  },
+  {
+   "en": "country",
+   "de": "Land",
+   "ex": "Germany is a big country.",
+   "exDe": "Deutschland ist ein großes Land.",
+   "gap": "country"
+  },
+  {
+   "en": "job",
+   "de": "Beruf, Stelle",
+   "ex": "She has a new job.",
+   "exDe": "Sie hat eine neue Stelle.",
+   "gap": "job"
+  },
+  {
+   "en": "school",
+   "de": "Schule",
+   "ex": "The school is near here.",
+   "exDe": "Die Schule ist hier in der Nähe.",
+   "gap": "school"
+  },
+  {
+   "en": "old",
+   "de": "alt",
+   "ex": "How old are you?",
+   "exDe": "Wie alt sind Sie?",
+   "gap": "old"
+  },
+  {
+   "en": "young",
+   "de": "jung",
+   "ex": "He is very young.",
+   "exDe": "Er ist sehr jung.",
+   "gap": "young"
+  },
+  {
+   "en": "happy",
+   "de": "glücklich",
+   "ex": "They are happy here.",
+   "exDe": "Sie sind hier glücklich.",
+   "gap": "happy"
+  },
+  {
+   "en": "to understand",
+   "de": "verstehen",
+   "ex": "I don’t understand.",
+   "exDe": "Ich verstehe nicht.",
+   "gap": "understand"
+  },
+  {
+   "en": "to help",
+   "de": "helfen",
+   "ex": "Can you help me?",
+   "exDe": "Können Sie mir helfen?",
+   "gap": "help"
+  },
+  {
+   "en": "to know",
+   "de": "wissen, kennen",
+   "ex": "I know that man.",
+   "exDe": "Ich kenne diesen Mann.",
+   "gap": "know"
+  },
+  {
+   "en": "question",
+   "de": "Frage",
+   "ex": "I have a question.",
+   "exDe": "Ich habe eine Frage.",
+   "gap": "question"
+  },
+  {
+   "en": "to learn",
+   "de": "lernen",
+   "ex": "We learn English together.",
+   "exDe": "Wir lernen zusammen Englisch.",
+   "gap": "learn"
+  },
+  {
+   "en": "telephone number",
+   "de": "Telefonnummer",
+   "ex": "What is your telephone number?",
+   "exDe": "Wie ist Ihre Telefonnummer?",
+   "gap": "telephone number"
+  }
+ ],
+ "cloze": {
+  "title": "Im Sprachkurs",
+  "gaps": [
+   [
+    0,
+    "name"
+   ],
+   [
+    2,
+    "from"
+   ],
+   [
+    3,
+    "live"
+   ],
+   [
+    5,
+    "slowly"
+   ],
+   [
+    6,
+    "first"
+   ],
+   [
+    7,
+    "want"
+   ],
+   [
+    8,
+    "good"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I ___ from Germany.",
+   "options": [
+    "am",
+    "is"
+   ],
+   "answer": "am",
+   "de": "Ich komme aus Deutschland."
+  },
+  {
+   "en": "We ___ in a small town.",
+   "options": [
+    "live",
+    "life"
+   ],
+   "answer": "live",
+   "de": "Wir wohnen in einer kleinen Stadt."
+  },
+  {
+   "en": "My ___ is a teacher. He works at a school.",
+   "options": [
+    "husband",
+    "wife"
+   ],
+   "answer": "husband",
+   "de": "Mein Mann ist Lehrer. Er arbeitet an einer Schule."
+  },
+  {
+   "en": "See you ___!",
+   "options": [
+    "tomorrow",
+    "today morning"
+   ],
+   "answer": "tomorrow",
+   "de": "Bis morgen!"
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  5
+ ],
+ "talk": {
+  "de": "Stell dich vor: Name, Wohnort, Familie.",
+  "en": "Introduce yourself: your name, where you live and your family."
+ },
+ "speak": {
+  "situation": "Du bist zum ersten Mal in einem Englischkurs und stellst dich der Lehrerin vor.",
+  "situationEn": "You are my English teacher. It is my first lesson. Ask me very simple questions about my name, my town and my family.",
+  "turns": [
+   {
+    "q": "Hello! What is your name?",
+    "qDe": "Hallo! Wie heißen Sie?",
+    "hint": "Deinen Namen sagen",
+    "model": "Hello, my name is Peter."
+   },
+   {
+    "q": "Where do you live?",
+    "qDe": "Wo wohnen Sie?",
+    "hint": "Deinen Wohnort nennen",
+    "model": "I live in Hamburg."
+   },
+   {
+    "q": "Are you married?",
+    "qDe": "Sind Sie verheiratet?",
+    "hint": "Ja oder nein, dann ein Satz",
+    "model": "Yes, I am. My wife is a doctor."
+   },
+   {
+    "q": "Do you have children?",
+    "qDe": "Haben Sie Kinder?",
+    "hint": "Eine Zahl nennen",
+    "model": "Yes, I have two children."
+   },
+   {
+    "q": "Why do you want to learn English?",
+    "qDe": "Warum möchten Sie Englisch lernen?",
+    "hint": "Einen Grund sagen",
+    "model": "I want to travel."
+   }
+  ],
+  "check": [
+   "Ich konnte meinen Namen sagen.",
+   "Ich konnte sagen, wo ich wohne.",
+   "Ich konnte etwas über meine Familie sagen.",
+   "Ich konnte um langsames Sprechen bitten.",
+   "Ich konnte mich bedanken."
+  ]
+ },
+ "postcard": {
+  "place": "Home",
+  "en": "Your suitcase is open and your first words are inside. Well done! See you at the harbour. Emma",
+  "de": "Dein Koffer ist offen, und deine ersten Wörter liegen darin. Gut gemacht! Wir sehen uns am Hafen. Emma",
+  "words": [
+   {
+    "en": "suitcase",
+    "de": "Koffer"
+   },
+   {
+    "en": "inside",
+    "de": "darin, drinnen"
+   },
+   {
+    "en": "harbour",
+    "de": "Hafen"
+   }
+  ]
+ }
+}

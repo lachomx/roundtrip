@@ -1,17 +1,19 @@
-// Station „Grammatik“: new pattern (explanation, exercises) → review of due patterns by tapping → one own sentence.
+// Station „Grammatik“: new pattern (explanation, exercises) → round of mixed tasks, due patterns first (gramrunde.js) → one own sentence.
 // First come the patterns that went wrong in the placement test (S.profile.gramFirst), then the order of the course.
 import { S, save, recordReview, block } from './store.js';
-import { schedule, formatInterval } from './scheduler.js';
-import { isGrammar, gramCard, grammarParts, grammarPool, checkWithAlso } from './cards.js';
+import { schedule, statusFields } from './scheduler.js';
+import { isGrammar, gramCard, grammarParts, checkWithAlso } from './cards.js';
 import { markChanged, markMeta } from './sync.js';
 import { audioUrl, play, stop, textUrl } from './audio.js';
 import { esc, focusTop } from './ui.js';
 import { todayKey, commitDay, GRAM } from './content.js';
 import { mountCheer } from './eule.js';
 import { plan } from './lektionen.js';
+import { gramLevel, levelNumber } from './niveau.js';
+import { buildRound, gramRound, canRound } from './gramrunde.js';
 
 const WS_ROW = 'en-werkstatt';
-const MAX_REVIEWS = 12;
+const MAX_REVIEWS = 8;
 let ses = null;
 
 // ---------- Which cards ----------
@@ -19,16 +21,19 @@ const grammarCards = () => Object.values(S.cards).filter((c) => isGrammar(c) && 
 export function dueGrammar(now = Date.now()) {
   return grammarCards().filter((c) => c.state !== 'new' && c.due <= now).sort((a, b) => a.due - b.due);
 }
-/** Order: what the newest personal lesson puts first, the basics (A1), weak spots of the placement test, personal topics, then the course from easy to hard. */
+/** Order: what the newest personal lesson puts first, for beginners (below B1) the basics (A1), weak spots of the placement test,
+    personal topics, then the course from the level below the learner's own upwards; what lies further below comes last. */
 export function grammarOrder() {
   const all = Object.values(GRAM).sort((a, b) => a.nr - b.nr);
   const byId = (ids) => (ids ?? []).map((id) => GRAM[id]).filter(Boolean);
-  return [...new Set([...byId(plan().gramFirst), ...all.filter((p) => p.level === 'A1' && !p.personal), ...byId(S.profile?.gramFirst), ...all.filter((p) => p.personal), ...all])];
+  const lv = gramLevel(), from = lv < 3 ? 1 : Math.floor(lv) - 1;
+  const course = all.filter((p) => !p.personal), num = (p) => levelNumber(p.level) || 3;
+  return [...new Set([...byId(plan().gramFirst), ...(lv < 3 ? course.filter((p) => p.level === 'A1') : []), ...byId(S.profile?.gramFirst), ...all.filter((p) => p.personal), ...course.filter((p) => num(p) >= from), ...course.reverse()])];
 }
 /** Today's new pattern id (one per day, fixed once started). */
 export function newGrammarToday() {
   const b = S.blocks?.[todayKey()]?.grammatik;
-  const open = (id) => !S.cards['g-' + id] || S.cards['g-' + id].state === 'new';
+  const open = (id) => !S.cards['g-' + id] || (S.cards['g-' + id].state === 'new' && !S.cards['g-' + id].suspended);
   if (b?.newId) return open(b.newId) ? b.newId : null;
   return grammarOrder().find((p) => open(p.id))?.id ?? null;
 }
@@ -37,7 +42,7 @@ export function startGrammatik() {
   const id = newGrammarToday();
   const fresh = id ? gramCard(id) : null;
   const due = dueGrammar().slice(0, MAX_REVIEWS);
-  ses = { fresh, queue: [], nNew: fresh ? 1 : 0, due, idx: 0, step: fresh ? 'intro' : due.length ? 'review' : 'write', ex: 0, task: null, wrong: [], done: 0, written: false, ended: false };
+  ses = { fresh, queue: [], nNew: fresh ? 1 : 0, due, idx: 0, step: fresh ? 'intro' : 'round', ex: 0, round: null, wrong: [], done: 0, written: false, ended: false };
   if (fresh) block(todayKey(), 'grammatik').newId ??= id;
   if (location.hash === '#/grammatik') window.dispatchEvent(new HashChangeEvent('hashchange'));
   else location.hash = '#/grammatik';
@@ -49,7 +54,7 @@ export async function renderGrammatik(root) {
   window.scrollTo(0, 0);
   if (ses.step === 'intro') return intro(root);
   if (ses.step === 'ex') return exercise(root);
-  if (ses.step === 'review') return review(root);
+  if (ses.step === 'round') return round(root);
   if (ses.step === 'write') return write(root);
   return summary(root);
 }
@@ -87,6 +92,7 @@ function intro(root) {
       </section>
       ${e?.hinweis ? `<section class="gram-box warn"><h4>Typischer Fehler</h4><p>${esc(e.hinweis)}</p></section>` : ''}
       <button class="btn primary wide" id="go">${(e?.uebungen ?? []).length ? `Üben (${e.uebungen.length})` : 'Weiter'}</button>
+      <button class="btn ghost wide" id="known">Kann ich schon</button>
     </main>`;
   const urls = examples.map((x, i) => (i === 0 ? audioUrl(c) : null) ?? textUrl(x.en));
   root.querySelectorAll('[data-say]').forEach((b) => {
@@ -95,6 +101,15 @@ function intro(root) {
     else b.addEventListener('click', () => play(u));
   });
   if (urls[0]) play(urls[0]);
+  // „Kann ich schon“: this topic does not come again, the next open one takes its place today
+  root.querySelector('#known').addEventListener('click', () => {
+    const card = S.cards[c.id] ?? c;
+    Object.assign(card, statusFields('bekannt', S.settings), { updatedAt: Date.now() });
+    markChanged(card.id);
+    delete block(todayKey(), 'grammatik').newId;
+    save();
+    startGrammatik();
+  });
   root.querySelector('#go').addEventListener('click', () => {
     ses.ex = 0;
     if ((e?.uebungen ?? []).length) next(root, 'ex');
@@ -108,7 +123,7 @@ function learned(root) {
   ses.fresh = ses.queue.shift() ?? null;
   ses.ex = 0;
   if (ses.fresh) return next(root, 'intro');
-  next(root, ses.due.length ? 'review' : 'write');
+  next(root, 'round');
 }
 
 // ---------- 2. Exercises of the new pattern (from the textbook, later) ----------
@@ -143,6 +158,7 @@ function exercise(root) {
     const opts = [...x.options].sort(() => Math.random() - 0.5);
     frame(x.aufgabe ?? 'Was passt in die Lücke?', `
       <div class="card-face en gram-en">${esc(x.en)}</div>
+      ${x.de ? `<p class="gr-de">${esc(x.de)}</p>` : ''}
       <div class="gram-opts en">${opts.map((o, i) => `<button class="gram-opt" data-o="${i}">${esc(o)}</button>`).join('')}</div>
       <div id="ans"></div>`);
     root.querySelectorAll('.gram-opt').forEach((b) => b.addEventListener('click', () => {
@@ -159,6 +175,7 @@ function exercise(root) {
     // { type, aufgabe?, en: "… ___ …", answer, tipp?, de? } – one short word or ending, not a translation
     frame(x.aufgabe ?? 'Ergänze die Lücke.', `
       <div class="card-face en gram-en">${esc(x.en)}</div>
+      ${x.de ? `<p class="gr-de">${esc(x.de)}</p>` : ''}
       ${x.tipp ? `<p class="small">Tipp: ${esc(x.tipp)}</p>` : ''}
       <form id="f" class="answer" autocomplete="off">
         <input id="t" class="input" lang="en" placeholder="Auf Englisch" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" />
@@ -230,71 +247,26 @@ function exercise(root) {
   }
 }
 
-// ---------- 3. Review: tap instead of typing ----------
-const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
-function task(c) {
-  const g = grammarParts(c);
-  const others = shuffle(grammarPool().filter((x) => x.pattern !== g.pattern && x.meaning !== g.meaning)).slice(0, 2);
-  const kind = others.length < 2 ? 'none' : g.translation && Math.random() < 0.5 ? 'pattern' : 'meaning';
-  const key = kind === 'pattern' ? 'pattern' : 'meaning';
-  return { kind, g, options: shuffle([g[key], ...others.map((o) => o[key])]), right: g[key], picked: null };
-}
-
-function review(root) {
-  const c = ses.due[ses.idx];
-  if (!c) return next(root, 'write');
-  ses.task ??= task(c);
-  const { kind, g, options, right, picked } = ses.task;
-  const url = audioUrl(c);
-  const answered = picked !== null;
-  const ok = picked === right;
-  const ask = kind === 'pattern'
-    ? `<p class="hint">Welches Thema steckt in diesem Satz?</p><div class="card-face en gram-en">${esc(g.example)}</div><p class="small">${esc(g.translation)}</p>`
-    : `<p class="hint">${kind === 'none' ? 'Wofür brauchst du das? Erst denken, dann aufdecken.' : 'Wofür brauchst du das?'}</p>
-       <div class="card-face en gram-en"><span class="gram-pat">${esc(g.pattern)}</span>${esc(g.example)}</div>`;
-  const opts = kind === 'none' ? (answered ? '' : `<button class="btn primary" id="show">Aufdecken</button>`) : `
-    <div class="gram-opts ${kind === 'pattern' ? 'en' : ''}">
-      ${options.map((o, i) => `<button class="gram-opt ${answered ? (o === right ? 'right' : o === picked ? 'wrong' : 'dim') : ''}" data-o="${i}" ${answered ? 'disabled' : ''}>${esc(o)}</button>`).join('')}
-    </div>
-    ${answered ? '' : `<button class="btn ghost" id="dunno">Weiß ich nicht</button>`}`;
-  const labels = [1, 2, 3, 4].map((r) => formatInterval(schedule(c, r, S.settings)));
-  const suggest = kind === 'none' ? 0 : ok ? 3 : 1;
-  const sol = answered ? `
-    <p class="yours ${kind === 'none' ? '' : ok ? 'ok' : 'off'}">${kind === 'none' ? '' : ok ? '<em>Richtig.</em>' : '<em>Nicht ganz. So ist es:</em>'}</p>
-    <div class="card-back gram-sol">
-      <div class="en"><b>${esc(g.pattern)}</b> · ${esc(g.example)}</div>
-      <div><b>${esc(g.meaning)}</b></div>
-      ${g.translation ? `<div><i>${esc(g.translation)}</i></div>` : ''}
-      ${g.forms ? `<div class="gram-forms">${esc(g.forms)}</div>` : ''}
-      ${GRAM[c.gid]?.erklaerung ? `<details><summary>Erklärung</summary><p>${esc(GRAM[c.gid].erklaerung)}</p></details>` : ''}
-    </div>
-    ${url ? `<button class="icon-btn" id="again">▶︎ Satz hören</button>` : ''}
-    <div class="rates">
-      ${[['Schlecht', 1], ['Geht so', 2], ['Gut', 3], ['Sehr gut', 4]]
-        .map(([l, r]) => `<button class="rate r${r} ${suggest === r ? 'suggest' : ''}" data-rate="${r}"><b>${l}</b><small>${labels[r - 1]}</small></button>`)
-        .join('')}
-    </div>` : '';
-  root.innerHTML = `${header(`${ses.idx + 1}/${ses.due.length}`)}
-    <main class="recall gram">
-      <p class="gram-tag">Wiederholen</p>
-      ${ask}${opts}${sol}
-    </main>`;
-  const pick = (v) => {
-    ses.task.picked = v;
-    if (v !== right) ses.wrong.push(c.id);
-    review(root);
-    if (url) play(url);
-  };
-  root.querySelectorAll('.gram-opt').forEach((b) => b.addEventListener('click', () => pick(options[Number(b.dataset.o)])));
-  root.querySelector('#dunno')?.addEventListener('click', () => pick(''));
-  root.querySelector('#show')?.addEventListener('click', () => pick(right));
-  root.querySelector('#again')?.addEventListener('click', () => play(url));
-  root.querySelectorAll('[data-rate]').forEach((b) => b.addEventListener('click', () => {
-    rateCard(c, Number(b.dataset.rate));
-    ses.idx += 1;
-    ses.task = null;
-    renderGrammatik(root);
-  }));
+// ---------- 3. Round: mixed tasks, due patterns first ----------
+function round(root) {
+  if (!ses.round) {
+    const tasks = buildRound(ses.due.map((c) => c.gid));
+    ses.round = { tasks, n: tasks.length, i: 0, right: 0, results: {} };
+  }
+  gramRound(root, ses.round, {
+    frame: (sub, html) => `${header(sub)}<main class="recall gram">${html}</main>`,
+    done: () => {
+      for (const c of ses.due) {
+        const r = ses.round.results[c.gid];
+        if (!r) continue;
+        const right = r.filter(Boolean).length;
+        rateCard(c, right === r.length ? 3 : right ? 2 : 1);
+        if (right < r.length) ses.wrong.push(c.id);
+      }
+      ses.due = [];
+      next(root, ses.extra ? 'summary' : 'write');
+    },
+  });
 }
 
 function rateCard(card, r) {
@@ -376,9 +348,11 @@ function summary(root) {
     <main class="recall center">
       <div class="owl-slot"></div>
       <p class="big">Grammatik geschafft</p>
-      <p class="small">${[ses.nNew ? `${ses.nNew} neues Thema` : '', ses.done - ses.nNew > 0 ? `${ses.done - ses.nNew} wiederholt` : '', ses.written ? 'ein eigener Satz' : ''].filter(Boolean).join(' · ') || 'Für heute erledigt'}</p>
+      <p class="small">${[ses.nNew ? `${ses.nNew} neues Thema` : '', ses.round?.n ? `${ses.round.right} von ${ses.round.n} Aufgaben richtig` : '', ses.written ? 'ein eigener Satz' : ''].filter(Boolean).join(' · ') || 'Für heute erledigt'}</p>
       ${left ? `<p class="small">Noch ${left} fällig, die kommen morgen dran.</p>` : ''}
       <a class="btn primary" href="#/">Zurück zu Heute</a>
+      ${canRound() ? '<button class="btn ghost" id="more">Noch eine Übungsrunde</button>' : ''}
     </main>`;
+  root.querySelector('#more')?.addEventListener('click', () => ((ses.round = null), (ses.due = []), (ses.extra = true), next(root, 'round')));
   mountCheer(root);
 }

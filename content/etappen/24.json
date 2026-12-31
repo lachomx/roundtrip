@@ -1,0 +1,500 @@
+{
+ "nr": 24,
+ "level": "C2",
+ "name": "Die Rede",
+ "en": "London, South Bank",
+ "cando": "Du hältst eine kleine Rede, spielst mit Stilmitteln und triffst den richtigen Ton.",
+ "dialog": {
+  "title": "Lampenfieber",
+  "lines": [
+   {
+    "who": "Emma",
+    "en": "You’re on in ten minutes. How are the nerves?",
+    "de": "In zehn Minuten bist du dran. Was macht das Lampenfieber?"
+   },
+   {
+    "who": "You",
+    "en": "Frayed. Had I known there’d be a hundred people, I would have feigned a cold.",
+    "de": "Blank liegende Nerven. Hätte ich gewusst, dass hundert Leute kommen, hätte ich eine Erkältung vorgetäuscht."
+   },
+   {
+    "who": "Emma",
+    "en": "Nonsense. You’ve come a long way since Dover, in every sense.",
+    "de": "Unsinn. Du hast seit Dover einen weiten Weg zurückgelegt, in jeder Hinsicht."
+   },
+   {
+    "who": "You",
+    "en": "Be that as it may, my opening line still falls flat.",
+    "de": "Wie dem auch sei, mein erster Satz zündet immer noch nicht."
+   },
+   {
+    "who": "Emma",
+    "en": "Let’s hear it, then.",
+    "de": "Dann lass mal hören."
+   },
+   {
+    "who": "You",
+    "en": "“Seldom has a journey begun with so little talent and so much luggage.”",
+    "de": "„Selten hat eine Reise mit so wenig Talent und so viel Gepäck begonnen.“"
+   },
+   {
+    "who": "Emma",
+    "en": "But that’s delightful! Whatever made you doubt it?",
+    "de": "Aber das ist doch reizend! Wie konntest du nur daran zweifeln?"
+   },
+   {
+    "who": "You",
+    "en": "I suppose I’m wary of coming across as glib.",
+    "de": "Ich fürchte wohl, oberflächlich und glatt zu wirken."
+   },
+   {
+    "who": "Emma",
+    "en": "Not a chance. Glib is precisely what you’re not.",
+    "de": "Keine Sorge. Glatt ist genau das, was du nicht bist."
+   },
+   {
+    "who": "You",
+    "en": "Right. No sooner said than done. Wish me luck.",
+    "de": "Gut. Gesagt, getan. Wünsch mir Glück."
+   }
+  ],
+  "glossary": {
+   "nerves": "Nerven, Lampenfieber",
+   "frayed": "blank liegend, ausgefranst",
+   "feigned": "vorgetäuscht",
+   "in every sense": "in jeder Hinsicht",
+   "be that as it may": "wie dem auch sei",
+   "falls flat": "zündet nicht",
+   "seldom": "selten",
+   "delightful": "reizend, entzückend",
+   "whatever": "was nur, was in aller Welt",
+   "wary of": "vorsichtig bei, auf der Hut vor",
+   "coming across as": "wirken wie",
+   "glib": "glatt, oberflächlich gewandt",
+   "precisely": "genau",
+   "no sooner said than done": "gesagt, getan"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to feign",
+    "de": "vortäuschen",
+    "ex": "He feigned interest in the stamps.",
+    "exDe": "Er täuschte Interesse an den Briefmarken vor.",
+    "gap": "feigned"
+   },
+   {
+    "en": "be that as it may",
+    "de": "wie dem auch sei",
+    "ex": "Be that as it may, we must decide.",
+    "exDe": "Wie dem auch sei, wir müssen uns entscheiden.",
+    "gap": "Be that as it may"
+   },
+   {
+    "en": "to fall flat",
+    "de": "nicht zünden, danebengehen",
+    "ex": "My joke fell completely flat.",
+    "exDe": "Mein Witz ging völlig daneben.",
+    "gap": "fell completely flat"
+   },
+   {
+    "en": "wary",
+    "de": "vorsichtig, auf der Hut",
+    "ex": "Be wary of strangers offering bargains.",
+    "exDe": "Sei auf der Hut vor Fremden mit Schnäppchen.",
+    "gap": "wary"
+   },
+   {
+    "en": "to come across as",
+    "de": "wirken wie",
+    "ex": "She comes across as rather cold.",
+    "exDe": "Sie wirkt eher kühl.",
+    "gap": "comes across as"
+   },
+   {
+    "en": "glib",
+    "de": "glatt, oberflächlich gewandt",
+    "ex": "He had a glib answer for everything.",
+    "exDe": "Er hatte auf alles eine glatte Antwort.",
+    "gap": "glib"
+   }
+  ],
+  [
+   {
+    "en": "eloquent",
+    "de": "redegewandt",
+    "ex": "It was an eloquent speech.",
+    "exDe": "Es war eine redegewandte Ansprache.",
+    "gap": "eloquent"
+   },
+   {
+    "en": "poignant",
+    "de": "ergreifend, wehmütig",
+    "ex": "The song has a poignant ending.",
+    "exDe": "Das Lied hat ein ergreifendes Ende.",
+    "gap": "poignant"
+   },
+   {
+    "en": "to digress",
+    "de": "abschweifen",
+    "ex": "But I digress. Back to the point.",
+    "exDe": "Aber ich schweife ab. Zurück zum Thema.",
+    "gap": "digress"
+   },
+   {
+    "en": "succinct",
+    "de": "kurz und treffend",
+    "ex": "Her answer was clear and succinct.",
+    "exDe": "Ihre Antwort war klar und treffend.",
+    "gap": "succinct"
+   },
+   {
+    "en": "to belittle",
+    "de": "kleinreden, herabsetzen",
+    "ex": "Don’t belittle what you have achieved.",
+    "exDe": "Rede nicht klein, was du erreicht hast.",
+    "gap": "belittle"
+   },
+   {
+    "en": "serendipity",
+    "de": "glücklicher Zufall",
+    "ex": "We met by pure serendipity.",
+    "exDe": "Wir haben uns durch einen glücklichen Zufall kennengelernt.",
+    "gap": "serendipity"
+   }
+  ],
+  [
+   {
+    "en": "to embellish",
+    "de": "ausschmücken",
+    "ex": "He tends to embellish his stories.",
+    "exDe": "Er schmückt seine Geschichten gern aus.",
+    "gap": "embellish"
+   },
+   {
+    "en": "unassuming",
+    "de": "bescheiden, unaufdringlich",
+    "ex": "She is brilliant, yet unassuming.",
+    "exDe": "Sie ist brillant und doch bescheiden.",
+    "gap": "unassuming"
+   },
+   {
+    "en": "to rest on one’s laurels",
+    "de": "sich auf seinen Lorbeeren ausruhen",
+    "ex": "This is no time to rest on our laurels.",
+    "exDe": "Jetzt ist nicht die Zeit, sich auf den Lorbeeren auszuruhen.",
+    "gap": "rest on our laurels"
+   },
+   {
+    "en": "nuance",
+    "de": "Nuance, Feinheit",
+    "ex": "Translation is all about nuance.",
+    "exDe": "Beim Übersetzen geht es vor allem um Feinheiten.",
+    "gap": "nuance"
+   },
+   {
+    "en": "to strike a chord",
+    "de": "einen Nerv treffen, berühren",
+    "ex": "Her words struck a chord with me.",
+    "exDe": "Ihre Worte haben mich berührt.",
+    "gap": "struck a chord"
+   },
+   {
+    "en": "without further ado",
+    "de": "ohne weitere Umschweife",
+    "ex": "Without further ado, here is Emma.",
+    "exDe": "Ohne weitere Umschweife: Hier ist Emma.",
+    "gap": "Without further ado"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "to ramble",
+   "de": "vom Hundertsten ins Tausendste kommen",
+   "ex": "I tend to ramble when I’m nervous.",
+   "exDe": "Wenn ich nervös bin, komme ich ins Schwafeln.",
+   "gap": "ramble"
+  },
+  {
+   "en": "to elicit",
+   "de": "hervorrufen, entlocken",
+   "ex": "The joke elicited a few smiles.",
+   "exDe": "Der Witz entlockte einigen ein Lächeln.",
+   "gap": "elicited"
+  },
+  {
+   "en": "quintessential",
+   "de": "typisch, der Inbegriff von",
+   "ex": "It is the quintessential English village.",
+   "exDe": "Es ist der Inbegriff eines englischen Dorfes.",
+   "gap": "quintessential"
+  },
+  {
+   "en": "to relish",
+   "de": "genießen, auskosten",
+   "ex": "He relished every minute.",
+   "exDe": "Er kostete jede Minute aus.",
+   "gap": "relished"
+  },
+  {
+   "en": "ephemeral",
+   "de": "flüchtig, vergänglich",
+   "ex": "Fame is ephemeral.",
+   "exDe": "Ruhm ist vergänglich.",
+   "gap": "ephemeral"
+  },
+  {
+   "en": "gregarious",
+   "de": "gesellig",
+   "ex": "She is more gregarious than her brother.",
+   "exDe": "Sie ist geselliger als ihr Bruder.",
+   "gap": "gregarious"
+  },
+  {
+   "en": "to placate",
+   "de": "besänftigen",
+   "ex": "Nothing would placate him.",
+   "exDe": "Nichts konnte ihn besänftigen.",
+   "gap": "placate"
+  },
+  {
+   "en": "ubiquitous",
+   "de": "allgegenwärtig",
+   "ex": "Umbrellas are ubiquitous in London.",
+   "exDe": "Regenschirme sind in London allgegenwärtig.",
+   "gap": "ubiquitous"
+  },
+  {
+   "en": "to allude to",
+   "de": "anspielen auf",
+   "ex": "She alluded to an old quarrel.",
+   "exDe": "Sie spielte auf einen alten Streit an.",
+   "gap": "alluded to"
+  },
+  {
+   "en": "candour",
+   "de": "Offenheit",
+   "ex": "I admire her candour.",
+   "exDe": "Ich bewundere ihre Offenheit.",
+   "gap": "candour"
+  },
+  {
+   "en": "to befit",
+   "de": "sich gehören für, passen zu",
+   "ex": "He was dressed as befits a king.",
+   "exDe": "Er war gekleidet, wie es sich für einen König gehört.",
+   "gap": "befits"
+  },
+  {
+   "en": "to savour",
+   "de": "genießen, auf der Zunge zergehen lassen",
+   "ex": "Savour the moment.",
+   "exDe": "Genieße den Augenblick.",
+   "gap": "Savour"
+  },
+  {
+   "en": "verbose",
+   "de": "weitschweifig",
+   "ex": "His letters are rather verbose.",
+   "exDe": "Seine Briefe sind recht weitschweifig.",
+   "gap": "verbose"
+  },
+  {
+   "en": "to pale into insignificance",
+   "de": "bedeutungslos werden",
+   "ex": "Beside hers, my worries pale into insignificance.",
+   "exDe": "Neben ihren werden meine Sorgen bedeutungslos.",
+   "gap": "pale into insignificance"
+  },
+  {
+   "en": "to hold sway",
+   "de": "den Ton angeben, vorherrschen",
+   "ex": "Old ideas still hold sway here.",
+   "exDe": "Hier herrschen noch alte Vorstellungen vor.",
+   "gap": "hold sway"
+  },
+  {
+   "en": "to go without saying",
+   "de": "sich von selbst verstehen",
+   "ex": "It goes without saying that you’re invited.",
+   "exDe": "Es versteht sich von selbst, dass du eingeladen bist.",
+   "gap": "goes without saying"
+  },
+  {
+   "en": "levity",
+   "de": "Leichtigkeit, Unernst",
+   "ex": "A little levity does no harm.",
+   "exDe": "Etwas Leichtigkeit schadet nicht.",
+   "gap": "levity"
+  },
+  {
+   "en": "to epitomise",
+   "de": "verkörpern",
+   "ex": "She epitomises calm.",
+   "exDe": "Sie ist die Ruhe in Person.",
+   "gap": "epitomises"
+  },
+  {
+   "en": "to err",
+   "de": "sich irren",
+   "ex": "To err is human.",
+   "exDe": "Irren ist menschlich.",
+   "gap": "err"
+  },
+  {
+   "en": "farewell speech",
+   "de": "Abschiedsrede",
+   "ex": "He kept his farewell speech short.",
+   "exDe": "Er hielt seine Abschiedsrede kurz.",
+   "gap": "farewell speech"
+  }
+ ],
+ "cloze": {
+  "title": "Lampenfieber",
+  "gaps": [
+   [
+    1,
+    "Had"
+   ],
+   [
+    1,
+    "feigned"
+   ],
+   [
+    2,
+    "every sense"
+   ],
+   [
+    3,
+    "may"
+   ],
+   [
+    3,
+    "flat"
+   ],
+   [
+    5,
+    "Seldom"
+   ],
+   [
+    7,
+    "wary"
+   ],
+   [
+    9,
+    "sooner"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "His jokes usually fall ___.",
+   "options": [
+    "flat",
+    "even"
+   ],
+   "answer": "flat",
+   "de": "Seine Witze zünden meistens nicht."
+  },
+  {
+   "en": "But I ___. Let me return to the question.",
+   "options": [
+    "digress",
+    "regress"
+   ],
+   "answer": "digress",
+   "de": "Aber ich schweife ab. Zurück zur Frage."
+  },
+  {
+   "en": "She comes ___ as arrogant, but she is just shy.",
+   "options": [
+    "across",
+    "over to"
+   ],
+   "answer": "across",
+   "de": "Sie wirkt arrogant, ist aber nur schüchtern."
+  },
+  {
+   "en": "The film struck a ___ with older viewers.",
+   "options": [
+    "chord",
+    "cord"
+   ],
+   "answer": "chord",
+   "de": "Der Film berührte ältere Zuschauer."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  9
+ ],
+ "talk": {
+  "de": "Halte eine kleine Dankesrede: ein guter erster Satz, eine Anekdote, ein Schluss.",
+  "en": "Give a short speech of thanks: a good opening line, an anecdote and a closing thought."
+ },
+ "speak": {
+  "situation": "Beim Abschiedsabend an der South Bank hältst du eine kurze Rede über deine Reise.",
+  "situationEn": "You are Emma. It is my farewell evening in London and I am about to give a short speech. Help me rehearse: ask about my opening, my story and my ending, and give honest feedback on tone and style.",
+  "turns": [
+   {
+    "q": "Right, give me your opening line.",
+    "qDe": "Gut, dann lass deinen ersten Satz hören.",
+    "hint": "Ein Stilmittel verwenden, z. B. Umstellung",
+    "model": "Seldom has anyone packed so many jumpers for an English summer."
+   },
+   {
+    "q": "Lovely. And which story will you tell?",
+    "qDe": "Schön. Und welche Geschichte erzählst du?",
+    "hint": "Kurz anreißen, neugierig machen",
+    "model": "The one about the wrong ferry. It was serendipity, really: that’s how I found the best café in Wales."
+   },
+   {
+    "q": "Aren’t you worried it might sound sentimental?",
+    "qDe": "Hast du keine Angst, dass es sentimental klingt?",
+    "hint": "Einräumen und abwehren",
+    "model": "Slightly. Be that as it may, I’d rather be moved than clever."
+   },
+   {
+    "q": "How will you end it?",
+    "qDe": "Wie hörst du auf?",
+    "hint": "Ein runder letzter Satz",
+    "model": "I’ll say that I arrived with a suitcase of words and am leaving with a house full of friends."
+   },
+   {
+    "q": "You’ll be marvellous. Any last wishes?",
+    "qDe": "Du wirst wunderbar sein. Noch einen letzten Wunsch?",
+    "hint": "Selbstironisch",
+    "model": "Only that someone catch me if I faint. Without further ado, then!"
+   }
+  ],
+  "check": [
+   "Ich konnte einen wirkungsvollen Anfang formulieren.",
+   "Ich konnte eine Anekdote anreißen.",
+   "Ich konnte auf einen Einwand eingehen.",
+   "Ich konnte einen runden Schluss finden.",
+   "Ich konnte den passenden Ton treffen."
+  ]
+ },
+ "postcard": {
+  "place": "London, South Bank",
+  "en": "Round trip complete, though I suspect you’ll never quite be back. That’s the trouble with languages: they keep a part of you. Emma",
+  "de": "Die Rundreise ist zu Ende, obwohl ich vermute, dass du nie ganz zurück sein wirst. Das ist das Problem mit Sprachen: Sie behalten einen Teil von dir. Emma",
+  "words": [
+   {
+    "en": "to suspect",
+    "de": "vermuten"
+   },
+   {
+    "en": "quite",
+    "de": "ganz"
+   },
+   {
+    "en": "trouble",
+    "de": "Problem, Ärger"
+   }
+  ]
+ }
+}

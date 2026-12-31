@@ -1,0 +1,497 @@
+{
+ "nr": 19,
+ "level": "B2",
+ "name": "Nachrichten und Gesellschaft",
+ "en": "Liverpool",
+ "cando": "Du fasst Nachrichten zusammen, gibst wieder, was andere behaupten, und ordnest es ein.",
+ "dialog": {
+  "title": "Im Radio gehört",
+  "lines": [
+   {
+    "who": "Nadia",
+    "en": "Did you hear they’re closing the maternity unit?",
+    "de": "Hast du gehört, dass sie die Geburtsstation schließen?"
+   },
+   {
+    "who": "You",
+    "en": "I did. According to the news, it’s due to a shortage of staff.",
+    "de": "Ja. Den Nachrichten zufolge liegt es am Personalmangel."
+   },
+   {
+    "who": "Nadia",
+    "en": "That’s the official version. I doubt it’s the whole story.",
+    "de": "Das ist die offizielle Version. Ich bezweifle, dass das die ganze Wahrheit ist."
+   },
+   {
+    "who": "You",
+    "en": "What makes you say that?",
+    "de": "Wie kommst du darauf?"
+   },
+   {
+    "who": "Nadia",
+    "en": "A nurse I know claims they were warned about it two years ago.",
+    "de": "Eine Krankenschwester, die ich kenne, behauptet, sie seien schon vor zwei Jahren gewarnt worden."
+   },
+   {
+    "who": "You",
+    "en": "If that’s the case, someone should be held responsible.",
+    "de": "Wenn das stimmt, sollte jemand dafür zur Verantwortung gezogen werden."
+   },
+   {
+    "who": "Nadia",
+    "en": "There’s a protest on Saturday. Thousands are expected to turn up.",
+    "de": "Am Samstag ist eine Demonstration. Es werden Tausende erwartet."
+   },
+   {
+    "who": "You",
+    "en": "I hope it makes a difference. These things so often come to nothing.",
+    "de": "Hoffentlich bewirkt es etwas. So etwas verläuft so oft im Sande."
+   },
+   {
+    "who": "Nadia",
+    "en": "Not here. This city has a long tradition of standing up for itself.",
+    "de": "Hier nicht. Diese Stadt hat eine lange Tradition darin, sich zu wehren."
+   },
+   {
+    "who": "You",
+    "en": "So I’ve been told. I’ll come along, if only to listen.",
+    "de": "Das habe ich auch schon gehört. Ich komme mit, und sei es nur zum Zuhören."
+   }
+  ],
+  "glossary": {
+   "maternity unit": "Geburtsstation",
+   "according to": "laut, zufolge",
+   "due to": "wegen, aufgrund von",
+   "shortage": "Mangel",
+   "staff": "Personal",
+   "doubt": "bezweifeln",
+   "claims": "behauptet",
+   "held responsible": "zur Verantwortung gezogen",
+   "turn up": "erscheinen",
+   "come to nothing": "im Sande verlaufen",
+   "standing up for": "eintreten für"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "according to",
+    "de": "laut, zufolge",
+    "ex": "According to the paper, he has resigned.",
+    "exDe": "Laut der Zeitung ist er zurückgetreten.",
+    "gap": "According to"
+   },
+   {
+    "en": "due to",
+    "de": "wegen, aufgrund von",
+    "ex": "The match was cancelled due to rain.",
+    "exDe": "Das Spiel wurde wegen Regens abgesagt.",
+    "gap": "due to"
+   },
+   {
+    "en": "shortage",
+    "de": "Mangel",
+    "ex": "There is a shortage of doctors.",
+    "exDe": "Es herrscht Ärztemangel.",
+    "gap": "shortage"
+   },
+   {
+    "en": "staff",
+    "de": "Personal",
+    "ex": "The staff were very friendly.",
+    "exDe": "Das Personal war sehr freundlich.",
+    "gap": "staff"
+   },
+   {
+    "en": "to claim",
+    "de": "behaupten",
+    "ex": "He claims he never got the letter.",
+    "exDe": "Er behauptet, er habe den Brief nie bekommen.",
+    "gap": "claims"
+   },
+   {
+    "en": "to turn up",
+    "de": "auftauchen, erscheinen",
+    "ex": "Only six people turned up.",
+    "exDe": "Nur sechs Leute sind erschienen.",
+    "gap": "turned up"
+   }
+  ],
+  [
+   {
+    "en": "to stand up for",
+    "de": "eintreten für",
+    "ex": "You have to stand up for your rights.",
+    "exDe": "Man muss für seine Rechte eintreten.",
+    "gap": "stand up for"
+   },
+   {
+    "en": "to resign",
+    "de": "zurücktreten, kündigen",
+    "ex": "The minister resigned last night.",
+    "exDe": "Die Ministerin ist gestern Abend zurückgetreten.",
+    "gap": "resigned"
+   },
+   {
+    "en": "strike",
+    "de": "Streik",
+    "ex": "The bus drivers are on strike.",
+    "exDe": "Die Busfahrer streiken.",
+    "gap": "strike"
+   },
+   {
+    "en": "poverty",
+    "de": "Armut",
+    "ex": "Many children grow up in poverty.",
+    "exDe": "Viele Kinder wachsen in Armut auf.",
+    "gap": "poverty"
+   },
+   {
+    "en": "to raise awareness",
+    "de": "Bewusstsein schaffen",
+    "ex": "The campaign raises awareness of the problem.",
+    "exDe": "Die Kampagne macht auf das Problem aufmerksam.",
+    "gap": "raises awareness"
+   },
+   {
+    "en": "survey",
+    "de": "Umfrage",
+    "ex": "We took part in a survey.",
+    "exDe": "Wir haben an einer Umfrage teilgenommen.",
+    "gap": "survey"
+   }
+  ],
+  [
+   {
+    "en": "to accuse of",
+    "de": "beschuldigen",
+    "ex": "They accused him of lying.",
+    "exDe": "Sie beschuldigten ihn zu lügen.",
+    "gap": "accused him of"
+   },
+   {
+    "en": "rumour",
+    "de": "Gerücht",
+    "ex": "I don’t listen to rumours.",
+    "exDe": "Ich höre nicht auf Gerüchte.",
+    "gap": "rumours"
+   },
+   {
+    "en": "inequality",
+    "de": "Ungleichheit",
+    "ex": "Inequality has been growing for years.",
+    "exDe": "Die Ungleichheit wächst seit Jahren.",
+    "gap": "Inequality"
+   },
+   {
+    "en": "charity",
+    "de": "wohltätige Organisation",
+    "ex": "She volunteers for a local charity.",
+    "exDe": "Sie arbeitet ehrenamtlich für eine örtliche Hilfsorganisation.",
+    "gap": "charity"
+   },
+   {
+    "en": "to tackle",
+    "de": "angehen, bekämpfen",
+    "ex": "How can we tackle this problem?",
+    "exDe": "Wie können wir dieses Problem angehen?",
+    "gap": "tackle"
+   },
+   {
+    "en": "outcome",
+    "de": "Ergebnis, Ausgang",
+    "ex": "Nobody could predict the outcome.",
+    "exDe": "Niemand konnte den Ausgang vorhersagen.",
+    "gap": "outcome"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "demonstration",
+   "de": "Demonstration",
+   "ex": "The demonstration was peaceful.",
+   "exDe": "Die Demonstration war friedlich.",
+   "gap": "demonstration"
+  },
+  {
+   "en": "prime minister",
+   "de": "Premierminister, Premierministerin",
+   "ex": "The prime minister refused to comment.",
+   "exDe": "Der Premierminister lehnte einen Kommentar ab.",
+   "gap": "prime minister"
+  },
+  {
+   "en": "to announce",
+   "de": "bekannt geben, ankündigen",
+   "ex": "They announced the results at noon.",
+   "exDe": "Sie gaben die Ergebnisse mittags bekannt.",
+   "gap": "announced"
+  },
+  {
+   "en": "budget",
+   "de": "Haushalt, Etat",
+   "ex": "The budget was cut again.",
+   "exDe": "Der Etat wurde wieder gekürzt.",
+   "gap": "budget"
+  },
+  {
+   "en": "unemployment",
+   "de": "Arbeitslosigkeit",
+   "ex": "Unemployment has fallen this year.",
+   "exDe": "Die Arbeitslosigkeit ist dieses Jahr gesunken.",
+   "gap": "Unemployment"
+  },
+  {
+   "en": "to rise",
+   "de": "steigen",
+   "ex": "House prices are rising fast.",
+   "exDe": "Die Hauspreise steigen schnell.",
+   "gap": "rising"
+  },
+  {
+   "en": "crime",
+   "de": "Kriminalität, Verbrechen",
+   "ex": "Crime is a serious problem here.",
+   "exDe": "Kriminalität ist hier ein ernstes Problem.",
+   "gap": "Crime"
+  },
+  {
+   "en": "to deserve",
+   "de": "verdienen (zu Recht)",
+   "ex": "Nurses deserve better pay.",
+   "exDe": "Pflegekräfte verdienen eine bessere Bezahlung.",
+   "gap": "deserve"
+  },
+  {
+   "en": "to volunteer",
+   "de": "ehrenamtlich arbeiten",
+   "ex": "I volunteer at the food bank.",
+   "exDe": "Ich arbeite ehrenamtlich bei der Tafel.",
+   "gap": "volunteer"
+  },
+  {
+   "en": "citizen",
+   "de": "Bürger, Bürgerin",
+   "ex": "Every citizen has the right to vote.",
+   "exDe": "Jeder Bürger hat das Recht zu wählen.",
+   "gap": "citizen"
+  },
+  {
+   "en": "to neglect",
+   "de": "vernachlässigen",
+   "ex": "The area was neglected for years.",
+   "exDe": "Die Gegend wurde jahrelang vernachlässigt.",
+   "gap": "neglected"
+  },
+  {
+   "en": "to demand",
+   "de": "fordern",
+   "ex": "The workers demanded higher wages.",
+   "exDe": "Die Arbeiter forderten höhere Löhne.",
+   "gap": "demanded"
+  },
+  {
+   "en": "wage",
+   "de": "Lohn",
+   "ex": "Wages have not kept up with prices.",
+   "exDe": "Die Löhne haben mit den Preisen nicht Schritt gehalten.",
+   "gap": "Wages"
+  },
+  {
+   "en": "widespread",
+   "de": "weit verbreitet",
+   "ex": "There is widespread anger about it.",
+   "exDe": "Der Ärger darüber ist weit verbreitet.",
+   "gap": "widespread"
+  },
+  {
+   "en": "to come to light",
+   "de": "ans Licht kommen",
+   "ex": "New facts have come to light.",
+   "exDe": "Neue Tatsachen sind ans Licht gekommen.",
+   "gap": "come to light"
+  },
+  {
+   "en": "to be on the rise",
+   "de": "zunehmen",
+   "ex": "Scams are on the rise.",
+   "exDe": "Betrugsfälle nehmen zu.",
+   "gap": "are on the rise"
+  },
+  {
+   "en": "to face",
+   "de": "gegenüberstehen, sich stellen",
+   "ex": "The city faces a difficult winter.",
+   "exDe": "Der Stadt steht ein schwieriger Winter bevor.",
+   "gap": "faces"
+  },
+  {
+   "en": "trustworthy",
+   "de": "vertrauenswürdig",
+   "ex": "Is this website trustworthy?",
+   "exDe": "Ist diese Website vertrauenswürdig?",
+   "gap": "trustworthy"
+  },
+  {
+   "en": "to spread",
+   "de": "sich verbreiten",
+   "ex": "The news spread quickly.",
+   "exDe": "Die Nachricht verbreitete sich schnell.",
+   "gap": "spread"
+  },
+  {
+   "en": "housing",
+   "de": "Wohnraum",
+   "ex": "The town needs affordable housing.",
+   "exDe": "Die Stadt braucht bezahlbaren Wohnraum.",
+   "gap": "housing"
+  }
+ ],
+ "cloze": {
+  "title": "Im Radio gehört",
+  "gaps": [
+   [
+    1,
+    "According"
+   ],
+   [
+    1,
+    "shortage"
+   ],
+   [
+    2,
+    "doubt"
+   ],
+   [
+    4,
+    "claims"
+   ],
+   [
+    5,
+    "responsible"
+   ],
+   [
+    6,
+    "turn up"
+   ],
+   [
+    7,
+    "difference"
+   ],
+   [
+    9,
+    "only"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "___ to my neighbour, the shop is closing.",
+   "options": [
+    "According",
+    "After"
+   ],
+   "answer": "According",
+   "de": "Laut meinem Nachbarn schließt der Laden."
+  },
+  {
+   "en": "They accused him ___ stealing the money.",
+   "options": [
+    "of",
+    "for"
+   ],
+   "answer": "of",
+   "de": "Sie beschuldigten ihn, das Geld gestohlen zu haben."
+  },
+  {
+   "en": "The train was late due ___ the storm.",
+   "options": [
+    "to",
+    "of"
+   ],
+   "answer": "to",
+   "de": "Der Zug hatte wegen des Sturms Verspätung."
+  },
+  {
+   "en": "Hundreds of people are expected ___ up.",
+   "options": [
+    "to turn",
+    "turning"
+   ],
+   "answer": "to turn",
+   "de": "Es werden Hunderte von Leuten erwartet."
+  }
+ ],
+ "shadowing": [
+  1,
+  5,
+  7
+ ],
+ "talk": {
+  "de": "Welche Nachricht hat dich zuletzt beschäftigt? Fass sie zusammen und sag, was du davon hältst.",
+  "en": "Which news story has been on your mind lately? Sum it up and say what you think of it."
+ },
+ "speak": {
+  "situation": "In Liverpool sprichst du mit Nadia über eine Nachricht, die gerade alle beschäftigt.",
+  "situationEn": "You are Nadia from Liverpool. A hospital unit is going to be closed and you are angry about it. Tell me about it, ask what I think and whether something similar has happened where I live.",
+  "turns": [
+   {
+    "q": "Have you heard about the hospital?",
+    "qDe": "Hast du das mit dem Krankenhaus gehört?",
+    "hint": "Wiedergeben, was du gehört hast",
+    "model": "Yes, according to the radio they’re closing a unit because of a shortage of staff."
+   },
+   {
+    "q": "Do you believe that?",
+    "qDe": "Glaubst du das?",
+    "hint": "Vorsichtig zweifeln",
+    "model": "I’m not sure. I doubt it’s the whole story."
+   },
+   {
+    "q": "Has anything like that happened where you live?",
+    "qDe": "Ist bei dir so etwas auch schon passiert?",
+    "hint": "Beispiel erzählen",
+    "model": "Yes, our swimming pool was closed last year, although hundreds of people protested."
+   },
+   {
+    "q": "Do protests make any difference, in your view?",
+    "qDe": "Bringen Demonstrationen deiner Meinung nach etwas?",
+    "hint": "Abwägen",
+    "model": "Sometimes. They raise awareness, even if the outcome isn’t what people hoped for."
+   },
+   {
+    "q": "Will you come with us on Saturday?",
+    "qDe": "Kommst du am Samstag mit?",
+    "hint": "Zusagen oder höflich ablehnen",
+    "model": "I’d like to, as long as it stays peaceful."
+   }
+  ],
+  "check": [
+   "Ich konnte eine Nachricht wiedergeben.",
+   "Ich konnte Zweifel ausdrücken.",
+   "Ich konnte ein Beispiel erzählen.",
+   "Ich konnte abwägen.",
+   "Ich konnte zusagen oder höflich ablehnen."
+  ]
+ },
+ "postcard": {
+  "place": "Liverpool",
+  "en": "The whole city seems to sing, even when it’s angry. I hope you joined in. Emma",
+  "de": "Die ganze Stadt scheint zu singen, selbst wenn sie wütend ist. Ich hoffe, du hast mitgesungen. Emma",
+  "words": [
+   {
+    "en": "whole",
+    "de": "ganz"
+   },
+   {
+    "en": "even when",
+    "de": "selbst wenn"
+   },
+   {
+    "en": "to join in",
+    "de": "mitmachen"
+   }
+  ]
+ }
+}

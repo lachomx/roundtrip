@@ -1,0 +1,496 @@
+{
+ "nr": 13,
+ "level": "B1+",
+ "name": "Alte Freunde und Neuigkeiten",
+ "en": "Cardiff",
+ "cando": "Du erzählst, was sich in den letzten Jahren verändert hat, und fragst interessiert nach.",
+ "dialog": {
+  "title": "Zufällig getroffen",
+  "lines": [
+   {
+    "who": "Megan",
+    "en": "I don’t believe it! We haven’t seen each other for ages, have we?",
+    "de": "Das gibt es doch nicht! Wir haben uns ewig nicht gesehen, oder?"
+   },
+   {
+    "who": "You",
+    "en": "It must be at least ten years. You haven’t changed at all.",
+    "de": "Das muss mindestens zehn Jahre her sein. Du hast dich überhaupt nicht verändert."
+   },
+   {
+    "who": "Megan",
+    "en": "That’s kind of you. What have you been up to?",
+    "de": "Das ist lieb von dir. Was hast du so getrieben?"
+   },
+   {
+    "who": "You",
+    "en": "Quite a lot, actually. I’ve been working part-time and I’ve taken up painting.",
+    "de": "Eine ganze Menge sogar. Ich arbeite seit einiger Zeit in Teilzeit und habe mit dem Malen angefangen."
+   },
+   {
+    "who": "Megan",
+    "en": "Painting? I had no idea you were into that sort of thing.",
+    "de": "Malen? Ich hatte keine Ahnung, dass du dich für so etwas interessierst."
+   },
+   {
+    "who": "You",
+    "en": "Neither did I, to be honest. A friend talked me into it.",
+    "de": "Ich ehrlich gesagt auch nicht. Eine Freundin hat mich dazu überredet."
+   },
+   {
+    "who": "Megan",
+    "en": "Good for you. I’ve been thinking about slowing down myself.",
+    "de": "Schön für dich. Ich denke selbst schon länger darüber nach, kürzer zu treten."
+   },
+   {
+    "who": "You",
+    "en": "You should. It took me a while to get used to it, but it’s been worth it.",
+    "de": "Das solltest du. Ich habe eine Weile gebraucht, um mich daran zu gewöhnen, aber es hat sich gelohnt."
+   },
+   {
+    "who": "Megan",
+    "en": "Look, I’ve got to dash, but let’s not lose touch again.",
+    "de": "Du, ich muss los, aber lass uns nicht wieder den Kontakt verlieren."
+   },
+   {
+    "who": "You",
+    "en": "Definitely not. Let me give you my number.",
+    "de": "Auf keinen Fall. Ich gebe dir meine Nummer."
+   }
+  ],
+  "glossary": {
+   "for ages": "ewig, seit Ewigkeiten",
+   "at all": "überhaupt",
+   "up to": "(been up to) getrieben, gemacht",
+   "taken up": "angefangen (Hobby)",
+   "no idea": "keine Ahnung",
+   "to be honest": "ehrlich gesagt",
+   "talked me into": "dazu überredet",
+   "slowing down": "kürzertreten",
+   "dash": "losmüssen",
+   "lose touch": "den Kontakt verlieren"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "to take up",
+    "de": "anfangen mit (Hobby)",
+    "ex": "She took up tennis at fifty.",
+    "exDe": "Sie hat mit fünfzig mit Tennis angefangen.",
+    "gap": "took up"
+   },
+   {
+    "en": "to talk into",
+    "de": "überreden zu",
+    "ex": "He talked me into buying it.",
+    "exDe": "Er hat mich überredet, es zu kaufen.",
+    "gap": "talked me into"
+   },
+   {
+    "en": "to lose touch",
+    "de": "den Kontakt verlieren",
+    "ex": "We lost touch after school.",
+    "exDe": "Nach der Schule haben wir den Kontakt verloren.",
+    "gap": "lost touch"
+   },
+   {
+    "en": "to slow down",
+    "de": "langsamer machen, kürzertreten",
+    "ex": "You really need to slow down.",
+    "exDe": "Du musst wirklich kürzertreten.",
+    "gap": "slow down"
+   },
+   {
+    "en": "to be honest",
+    "de": "ehrlich gesagt",
+    "ex": "To be honest, I forgot.",
+    "exDe": "Ehrlich gesagt habe ich es vergessen.",
+    "gap": "To be honest"
+   },
+   {
+    "en": "apparently",
+    "de": "anscheinend",
+    "ex": "Apparently, they have moved to Spain.",
+    "exDe": "Anscheinend sind sie nach Spanien gezogen.",
+    "gap": "Apparently"
+   }
+  ],
+  [
+   {
+    "en": "to bump into",
+    "de": "zufällig treffen",
+    "ex": "I bumped into my old boss.",
+    "exDe": "Ich habe zufällig meinen alten Chef getroffen.",
+    "gap": "bumped into"
+   },
+   {
+    "en": "to catch up",
+    "de": "sich auf den neuesten Stand bringen",
+    "ex": "We should catch up over lunch.",
+    "exDe": "Wir sollten beim Mittagessen mal wieder ausführlich reden.",
+    "gap": "catch up"
+   },
+   {
+    "en": "to settle down",
+    "de": "sesshaft werden",
+    "ex": "They want to settle down here.",
+    "exDe": "Sie möchten hier sesshaft werden.",
+    "gap": "settle down"
+   },
+   {
+    "en": "to fall out",
+    "de": "sich zerstreiten",
+    "ex": "The two brothers fell out over money.",
+    "exDe": "Die beiden Brüder haben sich wegen Geld zerstritten.",
+    "gap": "fell out"
+   },
+   {
+    "en": "to make up",
+    "de": "sich versöhnen",
+    "ex": "They argued, but soon made up.",
+    "exDe": "Sie stritten sich, versöhnten sich aber bald.",
+    "gap": "made up"
+   },
+   {
+    "en": "to get on with",
+    "de": "gut auskommen mit",
+    "ex": "I get on well with my neighbours.",
+    "exDe": "Ich komme mit meinen Nachbarn gut aus.",
+    "gap": "get on well with"
+   }
+  ],
+  [
+   {
+    "en": "upbringing",
+    "de": "Erziehung, Kindheit",
+    "ex": "She had a strict upbringing.",
+    "exDe": "Sie wurde streng erzogen.",
+    "gap": "upbringing"
+   },
+   {
+    "en": "sibling",
+    "de": "Geschwisterteil",
+    "ex": "Do you have any siblings?",
+    "exDe": "Hast du Geschwister?",
+    "gap": "siblings"
+   },
+   {
+    "en": "to take after",
+    "de": "nach jemandem kommen",
+    "ex": "He takes after his grandfather.",
+    "exDe": "Er kommt nach seinem Großvater.",
+    "gap": "takes after"
+   },
+   {
+    "en": "to let down",
+    "de": "im Stich lassen",
+    "ex": "I won’t let you down.",
+    "exDe": "Ich lasse dich nicht im Stich.",
+    "gap": "let you down"
+   },
+   {
+    "en": "supportive",
+    "de": "unterstützend, hilfsbereit",
+    "ex": "My family has been very supportive.",
+    "exDe": "Meine Familie hat mich sehr unterstützt.",
+    "gap": "supportive"
+   },
+   {
+    "en": "to look back on",
+    "de": "zurückblicken auf",
+    "ex": "I look back on it with pleasure.",
+    "exDe": "Ich blicke gern darauf zurück.",
+    "gap": "look back on"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "acquaintance",
+   "de": "Bekannter, Bekannte",
+   "ex": "He is an acquaintance, not a friend.",
+   "exDe": "Er ist ein Bekannter, kein Freund.",
+   "gap": "acquaintance"
+  },
+  {
+   "en": "to move on",
+   "de": "nach vorn schauen, weitergehen",
+   "ex": "It’s time to move on.",
+   "exDe": "Es ist Zeit, nach vorn zu schauen.",
+   "gap": "move on"
+  },
+  {
+   "en": "to bring up",
+   "de": "großziehen; ansprechen",
+   "ex": "She brought up three children alone.",
+   "exDe": "Sie hat allein drei Kinder großgezogen.",
+   "gap": "brought up"
+  },
+  {
+   "en": "only child",
+   "de": "Einzelkind",
+   "ex": "I grew up as an only child.",
+   "exDe": "Ich bin als Einzelkind aufgewachsen.",
+   "gap": "only child"
+  },
+  {
+   "en": "in-laws",
+   "de": "Schwiegereltern",
+   "ex": "We visit my in-laws every Easter.",
+   "exDe": "Jedes Jahr zu Ostern besuchen wir meine Schwiegereltern.",
+   "gap": "in-laws"
+  },
+  {
+   "en": "to trust",
+   "de": "vertrauen",
+   "ex": "I trust her completely.",
+   "exDe": "Ich vertraue ihr völlig.",
+   "gap": "trust"
+  },
+  {
+   "en": "reunion",
+   "de": "Wiedersehen, Treffen",
+   "ex": "We had a class reunion in May.",
+   "exDe": "Im Mai hatten wir ein Klassentreffen.",
+   "gap": "reunion"
+  },
+  {
+   "en": "to get in touch",
+   "de": "sich melden, Kontakt aufnehmen",
+   "ex": "Get in touch when you’re back.",
+   "exDe": "Melde dich, wenn du zurück bist.",
+   "gap": "Get in touch"
+  },
+  {
+   "en": "gossip",
+   "de": "Klatsch, Tratsch",
+   "ex": "I don’t listen to gossip.",
+   "exDe": "Ich höre nicht auf Klatsch.",
+   "gap": "gossip"
+  },
+  {
+   "en": "stubborn",
+   "de": "stur",
+   "ex": "He is as stubborn as his father.",
+   "exDe": "Er ist so stur wie sein Vater.",
+   "gap": "stubborn"
+  },
+  {
+   "en": "easy-going",
+   "de": "unkompliziert, gelassen",
+   "ex": "Our neighbours are friendly and easy-going.",
+   "exDe": "Unsere Nachbarn sind freundlich und unkompliziert.",
+   "gap": "easy-going"
+  },
+  {
+   "en": "bad-tempered",
+   "de": "schlecht gelaunt",
+   "ex": "She is bad-tempered before breakfast.",
+   "exDe": "Vor dem Frühstück ist sie schlecht gelaunt.",
+   "gap": "bad-tempered"
+  },
+  {
+   "en": "considerate",
+   "de": "rücksichtsvoll",
+   "ex": "It was considerate of you to call.",
+   "exDe": "Es war aufmerksam von dir, anzurufen.",
+   "gap": "considerate"
+  },
+  {
+   "en": "to split up",
+   "de": "sich trennen",
+   "ex": "They split up after ten years.",
+   "exDe": "Sie trennten sich nach zehn Jahren.",
+   "gap": "split up"
+  },
+  {
+   "en": "to get engaged",
+   "de": "sich verloben",
+   "ex": "They got engaged in Paris.",
+   "exDe": "Sie haben sich in Paris verlobt.",
+   "gap": "got engaged"
+  },
+  {
+   "en": "turning point",
+   "de": "Wendepunkt",
+   "ex": "That summer was a turning point.",
+   "exDe": "Jener Sommer war ein Wendepunkt.",
+   "gap": "turning point"
+  },
+  {
+   "en": "over the years",
+   "de": "im Laufe der Jahre",
+   "ex": "We have changed over the years.",
+   "exDe": "Wir haben uns im Laufe der Jahre verändert.",
+   "gap": "over the years"
+  },
+  {
+   "en": "to have a lot on",
+   "de": "viel um die Ohren haben",
+   "ex": "I have a lot on this week.",
+   "exDe": "Ich habe diese Woche viel um die Ohren.",
+   "gap": "have a lot on"
+  },
+  {
+   "en": "to mean to",
+   "de": "vorhaben, wollen",
+   "ex": "I meant to call you yesterday.",
+   "exDe": "Ich wollte dich gestern anrufen.",
+   "gap": "meant to"
+  },
+  {
+   "en": "out of the blue",
+   "de": "aus heiterem Himmel",
+   "ex": "He rang me out of the blue.",
+   "exDe": "Er rief mich aus heiterem Himmel an.",
+   "gap": "out of the blue"
+  }
+ ],
+ "cloze": {
+  "title": "Zufällig getroffen",
+  "gaps": [
+   [
+    0,
+    "ages"
+   ],
+   [
+    1,
+    "least"
+   ],
+   [
+    3,
+    "taken up"
+   ],
+   [
+    4,
+    "idea"
+   ],
+   [
+    5,
+    "honest"
+   ],
+   [
+    6,
+    "thinking"
+   ],
+   [
+    7,
+    "worth"
+   ],
+   [
+    8,
+    "lose touch"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I ___ my old teacher in town yesterday.",
+   "options": [
+    "bumped into",
+    "bumped on"
+   ],
+   "answer": "bumped into",
+   "de": "Ich habe gestern in der Stadt zufällig meinen alten Lehrer getroffen."
+  },
+  {
+   "en": "She has ___ painting since she retired.",
+   "options": [
+    "taken up",
+    "taken in"
+   ],
+   "answer": "taken up",
+   "de": "Seit sie im Ruhestand ist, hat sie mit dem Malen angefangen."
+  },
+  {
+   "en": "Don’t worry, I won’t let you ___.",
+   "options": [
+    "down",
+    "off"
+   ],
+   "answer": "down",
+   "de": "Keine Sorge, ich lasse dich nicht im Stich."
+  },
+  {
+   "en": "He looks like his father, but he ___ after his mother.",
+   "options": [
+    "takes",
+    "comes"
+   ],
+   "answer": "takes",
+   "de": "Er sieht aus wie sein Vater, kommt aber nach seiner Mutter."
+  }
+ ],
+ "shadowing": [
+  1,
+  5,
+  7
+ ],
+ "talk": {
+  "de": "Was hat sich in deinem Leben in den letzten zehn Jahren verändert?",
+  "en": "What has changed in your life over the last ten years?"
+ },
+ "speak": {
+  "situation": "In Cardiff triffst du zufällig Megan, die du seit zehn Jahren nicht gesehen hast.",
+  "situationEn": "You are Megan, an old friend I have not seen for ten years. We meet by chance in Cardiff. Be curious, ask follow-up questions and tell me some news of your own.",
+  "turns": [
+   {
+    "q": "What a surprise! How long has it been?",
+    "qDe": "Was für eine Überraschung! Wie lange ist das her?",
+    "hint": "Schätzen und dich freuen",
+    "model": "It must be ten years at least. It’s so good to see you!"
+   },
+   {
+    "q": "So what have you been doing all this time?",
+    "qDe": "Und was hast du die ganze Zeit gemacht?",
+    "hint": "Zwei Veränderungen mit have been / have done",
+    "model": "I’ve been working less, and I’ve taken up photography."
+   },
+   {
+    "q": "What made you start that?",
+    "qDe": "Wie bist du darauf gekommen?",
+    "hint": "Einen Grund oder Anlass erzählen",
+    "model": "A friend talked me into going to a course, and I loved it."
+   },
+   {
+    "q": "Do you still see anyone from the old days?",
+    "qDe": "Siehst du noch jemanden von früher?",
+    "hint": "Kontakt gehalten oder verloren",
+    "model": "I’ve lost touch with most of them, but I still get on well with Paul."
+   },
+   {
+    "q": "We mustn’t leave it so long next time, must we?",
+    "qDe": "Das nächste Mal dürfen wir nicht so lange warten, oder?",
+    "hint": "Etwas Konkretes vorschlagen",
+    "model": "No, we mustn’t. Why don’t we have lunch together next week?"
+   }
+  ],
+  "check": [
+   "Ich konnte sagen, wie lange etwas her ist.",
+   "Ich konnte erzählen, was sich verändert hat.",
+   "Ich konnte einen Grund erklären.",
+   "Ich konnte interessiert nachfragen.",
+   "Ich konnte ein Treffen vorschlagen."
+  ]
+ },
+ "postcard": {
+  "place": "Cardiff",
+  "en": "Ten years go by in a flash, don’t they? Megan is still talking about you. Keep in touch this time! Emma",
+  "de": "Zehn Jahre vergehen wie im Flug, oder? Megan redet immer noch von dir. Bleib diesmal in Kontakt! Emma",
+  "words": [
+   {
+    "en": "to go by",
+    "de": "vergehen"
+   },
+   {
+    "en": "in a flash",
+    "de": "wie im Flug"
+   },
+   {
+    "en": "this time",
+    "de": "diesmal"
+   }
+  ]
+ }
+}

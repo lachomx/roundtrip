@@ -19,17 +19,17 @@
    },
    {
     "who": "Assistant",
-    "en": "I'm sorry about that. Have you got the receipt?",
+    "en": "I’m sorry about that. Have you got the receipt?",
     "de": "Das tut mir leid. Haben Sie den Kassenbon?"
    },
    {
     "who": "You",
-    "en": "Yes, here it is. I'd like to exchange it, if possible.",
+    "en": "Yes, here it is. I’d like to exchange it, if possible.",
     "de": "Ja, hier ist er. Ich möchte sie umtauschen, wenn das geht."
    },
    {
     "who": "Assistant",
-    "en": "I'm afraid we've sold out of this one in your size.",
+    "en": "I’m afraid we’ve sold out of this one in your size.",
     "de": "Leider ist diese in Ihrer Größe ausverkauft."
    },
    {
@@ -39,7 +39,7 @@
    },
    {
     "who": "Assistant",
-    "en": "Of course. Or you could try this one. It's warmer and slightly cheaper.",
+    "en": "Of course. Or you could try this one. It’s warmer and slightly cheaper.",
     "de": "Natürlich. Oder Sie probieren diese an. Sie ist wärmer und etwas günstiger."
    },
    {
@@ -54,7 +54,7 @@
    },
    {
     "who": "You",
-    "en": "It fits perfectly. I'll take it.",
+    "en": "It fits perfectly. I’ll take it.",
     "de": "Sie passt perfekt. Ich nehme sie."
    }
   ],
@@ -474,13 +474,13 @@
     "q": "Oh dear. Do you have the receipt?",
     "qDe": "Oje. Haben Sie den Kassenbon?",
     "hint": "Du hast ihn. Sag, was du möchtest",
-    "model": "Yes, I do. I'd like to exchange it, please."
+    "model": "Yes, I do. I’d like to exchange it, please."
    },
    {
-    "q": "We don't have your size any more. What about this green one?",
+    "q": "We don’t have your size any more. What about this green one?",
     "qDe": "Ihre Größe haben wir nicht mehr. Wie wäre es mit dieser grünen?",
     "hint": "Vergleiche: Farbe, Preis oder Qualität",
-    "model": "It's nice, but it's more expensive than mine. Do you have a cheaper one?"
+    "model": "It’s nice, but it’s more expensive than mine. Do you have a cheaper one?"
    },
    {
     "q": "This one is on sale. Would you like to try it on?",
@@ -492,7 +492,7 @@
     "q": "How does it fit?",
     "qDe": "Wie passt sie?",
     "hint": "Sag, ob sie passt, und entscheide dich",
-    "model": "It fits very well and it's warm. I'll take it."
+    "model": "It fits very well and it’s warm. I’ll take it."
    }
   ],
   "check": [

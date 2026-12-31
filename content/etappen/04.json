@@ -24,17 +24,17 @@
    },
    {
     "who": "You",
-    "en": "Does it contain any nuts? I'm allergic to them.",
+    "en": "Does it contain any nuts? I’m allergic to them.",
     "de": "Sind da Nüsse drin? Ich bin dagegen allergisch."
    },
    {
     "who": "Waiter",
-    "en": "No, it doesn't. Would you like something to drink?",
+    "en": "No, it doesn’t. Would you like something to drink?",
     "de": "Nein. Möchten Sie etwas trinken?"
    },
    {
     "who": "You",
-    "en": "Yes, I'll have half a pint of beer and some tap water.",
+    "en": "Yes, I’ll have half a pint of beer and some tap water.",
     "de": "Ja, ich nehme ein kleines Bier und etwas Leitungswasser."
    },
    {
@@ -44,7 +44,7 @@
    },
    {
     "who": "You",
-    "en": "No, thanks. But I'd like to see the dessert menu later.",
+    "en": "No, thanks. But I’d like to see the dessert menu later.",
     "de": "Nein, danke. Aber ich würde später gern die Dessertkarte sehen."
    },
    {
@@ -356,7 +356,7 @@
  },
  "choice": [
   {
-   "en": "I'll ___ the soup, please.",
+   "en": "I’ll ___ the soup, please.",
    "options": [
     "have",
     "become"
@@ -409,31 +409,31 @@
     "q": "Hi there. Can I get you something to drink?",
     "qDe": "Hallo. Kann ich Ihnen etwas zu trinken bringen?",
     "hint": "Getränk bestellen",
-    "model": "Yes, please. I'll have half a pint of beer and some tap water."
+    "model": "Yes, please. I’ll have half a pint of beer and some tap water."
    },
    {
     "q": "What would you like to eat?",
     "qDe": "Was möchten Sie essen?",
     "hint": "Nach einer Empfehlung fragen",
-    "model": "I'm not sure yet. What do you recommend?"
+    "model": "I’m not sure yet. What do you recommend?"
    },
    {
     "q": "Our fish pie is very good today.",
     "qDe": "Unser Fischauflauf ist heute sehr gut.",
     "hint": "Nach einer Zutat fragen und bestellen",
-    "model": "Does it contain any nuts? If not, I'll have the fish pie."
+    "model": "Does it contain any nuts? If not, I’ll have the fish pie."
    },
    {
     "q": "Is everything all right with your meal?",
     "qDe": "Ist alles in Ordnung mit Ihrem Essen?",
     "hint": "Sag, wie es schmeckt",
-    "model": "Yes, it's delicious, thank you."
+    "model": "Yes, it’s delicious, thank you."
    },
    {
     "q": "Would you like a dessert?",
     "qDe": "Möchten Sie einen Nachtisch?",
     "hint": "Ablehnen und um die Rechnung bitten",
-    "model": "No, thank you, I'm full. Could I have the bill, please?"
+    "model": "No, thank you, I’m full. Could I have the bill, please?"
    }
   ],
   "check": [

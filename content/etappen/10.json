@@ -14,22 +14,22 @@
    },
    {
     "who": "You",
-    "en": "Yes, I saw it on the news. I think it's a good idea.",
+    "en": "Yes, I saw it on the news. I think it’s a good idea.",
     "de": "Ja, ich habe es in den Nachrichten gesehen. Ich halte das für eine gute Idee."
    },
    {
     "who": "Declan",
-    "en": "Do you? I'm not so sure. What about older people?",
+    "en": "Do you? I’m not so sure. What about older people?",
     "de": "Ja? Ich bin nicht so sicher. Was ist mit älteren Leuten?"
    },
    {
     "who": "You",
-    "en": "That's a good point. There should be more buses, though.",
+    "en": "That’s a good point. There should be more buses, though.",
     "de": "Das ist ein gutes Argument. Aber dann sollte es mehr Busse geben."
    },
    {
     "who": "Declan",
-    "en": "The buses are already full, and they're expensive.",
+    "en": "The buses are already full, and they’re expensive.",
     "de": "Die Busse sind schon voll, und sie sind teuer."
    },
    {
@@ -465,7 +465,7 @@
     "q": "What do you think about banning cars from the city centre?",
     "qDe": "Was halten Sie davon, Autos aus der Innenstadt zu verbannen?",
     "hint": "Meinung und ein Grund",
-    "model": "In my opinion, it's a good idea because the air would be cleaner."
+    "model": "In my opinion, it’s a good idea because the air would be cleaner."
    },
    {
     "q": "But how will people do their shopping?",
@@ -483,7 +483,7 @@
     "q": "Do you follow the news every day?",
     "qDe": "Verfolgen Sie jeden Tag die Nachrichten?",
     "hint": "Wie informierst du dich?",
-    "model": "Yes, I read the newspaper in the morning, but I don't watch the news before bed."
+    "model": "Yes, I read the newspaper in the morning, but I don’t watch the news before bed."
    },
    {
     "q": "So, have I changed your mind?",

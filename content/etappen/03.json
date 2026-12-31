@@ -39,7 +39,7 @@
    },
    {
     "who": "Receptionist",
-    "en": "Yes, it's on the left. Your room is on the third floor.",
+    "en": "Yes, it’s on the left. Your room is on the third floor.",
     "de": "Ja, links. Ihr Zimmer ist im dritten Stock."
    },
    {
@@ -49,7 +49,7 @@
    },
    {
     "who": "Receptionist",
-    "en": "By eleven o'clock. Enjoy your stay!",
+    "en": "By eleven o’clock. Enjoy your stay!",
     "de": "Bis elf Uhr. Einen schönen Aufenthalt!"
    }
   ],
@@ -415,13 +415,13 @@
     "q": "Is everything all right with your room?",
     "qDe": "Ist mit Ihrem Zimmer alles in Ordnung?",
     "hint": "Freundlich sagen, dass die Heizung nicht geht",
-    "model": "I'm afraid there's a problem. The heating doesn't work, and it's quite cold."
+    "model": "I’m afraid there’s a problem. The heating doesn’t work, and it’s quite cold."
    },
    {
-    "q": "I'm so sorry. We can repair it, or you can have another room.",
+    "q": "I’m so sorry. We can repair it, or you can have another room.",
     "qDe": "Das tut mir sehr leid. Wir können sie reparieren, oder Sie bekommen ein anderes Zimmer.",
     "hint": "Sag, was dir lieber ist",
-    "model": "I'd prefer another room, please. A quiet one, if possible."
+    "model": "I’d prefer another room, please. A quiet one, if possible."
    },
    {
     "q": "Of course. Do you need anything else tonight?",

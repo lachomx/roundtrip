@@ -20,11 +20,13 @@ let index = { etappen: [], route: [] };
 export let GRAM = {}; // id → pattern
 export let EXTRAS = [];
 export let AUCH = { wort: {}, satz: {} }; // other correct answers: slug → [...], „sentence|gap“ → [...] (tools/inhalt/auch.py)
+export let RUNDE = {}; // tasks of the grammar round: pattern id → [...] (tools/inhalt/runde.py)
 export let ITEMS = null; // placement test
 const cache = {};
 
 export async function loadContent() {
-  const [i, g, x, a] = await Promise.all([get('content/index.json', index), get('content/grammatik.json', { patterns: [] }), get('content/extras.json', []), get('content/auch.json', AUCH)]);
+  const [i, g, x, a, r] = await Promise.all([get('content/index.json', index), get('content/grammatik.json', { patterns: [] }), get('content/extras.json', []), get('content/auch.json', AUCH), get('content/runde.json', {})]);
+  RUNDE = r;
   index = i;
   GRAM = Object.fromEntries(g.patterns.map((p) => [p.id, p]));
   EXTRAS = x;
@@ -43,6 +45,9 @@ export async function loadStage(nr) {
 export const DAYS_PER_STAGE = 5;
 export const STAGES = () => index.etappen.map((e) => e.nr);
 const hasStage = (nr) => index.etappen.some((e) => e.nr === nr);
+/** The order of the course is the order in index.json: 101, 102 (beginners), 1, 2 … 24. */
+const after = (nr) => STAGES()[STAGES().indexOf(nr) + 1] ?? null;
+export const stageLevel = (nr) => index.route.find((r) => r.nr === nr)?.level ?? null;
 const bumpCourse = () => {
   S.course.updatedAt = Date.now();
   (S.sync.dirtyMeta ??= {})['en-profil'] = true;
@@ -51,9 +56,9 @@ const bumpCourse = () => {
 /** Moves on to the next stage once all five days are done and a new day has begun. */
 function advance() {
   const c = S.course;
-  if (c.days.length < DAYS_PER_STAGE || c.days.includes(todayKey()) || !hasStage(c.stage + 1)) return;
+  if (c.days.length < DAYS_PER_STAGE || c.days.includes(todayKey()) || !after(c.stage)) return;
   c.history[c.stage] = c.days;
-  c.stage += 1;
+  c.stage = after(c.stage);
   c.days = [];
   bumpCourse();
 }

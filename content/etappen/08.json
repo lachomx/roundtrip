@@ -14,7 +14,7 @@
    },
    {
     "who": "You",
-    "en": "I've worked in the same company for over twenty years.",
+    "en": "I’ve worked in the same company for over twenty years.",
     "de": "Ich arbeite seit über zwanzig Jahren in derselben Firma."
    },
    {
@@ -34,7 +34,7 @@
    },
    {
     "who": "You",
-    "en": "We used to do everything on paper. Now it's all on the computer.",
+    "en": "We used to do everything on paper. Now it’s all on the computer.",
     "de": "Früher haben wir alles auf Papier gemacht. Jetzt läuft alles am Computer."
    },
    {
@@ -44,12 +44,12 @@
    },
    {
     "who": "You",
-    "en": "That's a big change! Why did you decide to do that?",
+    "en": "That’s a big change! Why did you decide to do that?",
     "de": "Das ist eine große Veränderung! Warum haben Sie sich dafür entschieden?"
    },
    {
     "who": "Callum",
-    "en": "I wanted to be my own boss. It's hard work, but I've never regretted it.",
+    "en": "I wanted to be my own boss. It’s hard work, but I’ve never regretted it.",
     "de": "Ich wollte mein eigener Chef sein. Es ist harte Arbeit, aber ich habe es nie bereut."
    }
   ],
@@ -463,13 +463,13 @@
     "q": "What do you do for a living?",
     "qDe": "Was machen Sie beruflich?",
     "hint": "Beruf (oder früherer Beruf) und wie lange schon",
-    "model": "I work for a small company. I've been there for more than twenty years."
+    "model": "I work for a small company. I’ve been there for more than twenty years."
    },
    {
     "q": "What do you like about it?",
     "qDe": "Was gefällt Ihnen daran?",
     "hint": "Eine gute Seite und eine schlechte",
-    "model": "I like my colleagues, but sometimes there's too much paperwork."
+    "model": "I like my colleagues, but sometimes there’s too much paperwork."
    },
    {
     "q": "How has your work changed over the years?",
@@ -481,13 +481,13 @@
     "q": "If you could start again, would you choose the same job?",
     "qDe": "Wenn Sie neu anfangen könnten, würden Sie denselben Beruf wählen?",
     "hint": "I would … because …",
-    "model": "I think I would, because I've learnt a lot. But I would travel more."
+    "model": "I think I would, because I’ve learnt a lot. But I would travel more."
    },
    {
     "q": "What are your plans for the next few years?",
     "qDe": "Was haben Sie in den nächsten Jahren vor?",
     "hint": "Ein oder zwei Pläne",
-    "model": "I'm going to work a bit less, and I'd like to improve my English."
+    "model": "I’m going to work a bit less, and I’d like to improve my English."
    }
   ],
   "check": [
@@ -500,7 +500,7 @@
  },
  "postcard": {
   "place": "Glasgow",
-  "en": "Did you visit Callum's café? He told me that you had a long chat about work. He is right: it is never too late to try something new! Emma",
+  "en": "Did you visit Callum’s café? He told me that you had a long chat about work. He is right: it is never too late to try something new! Emma",
   "de": "Warst du in Callums Café? Er hat mir erzählt, dass ihr lange über die Arbeit geplaudert habt. Er hat recht: Es ist nie zu spät, etwas Neues auszuprobieren! Emma",
   "words": [
    {

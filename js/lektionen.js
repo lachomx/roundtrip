@@ -9,6 +9,7 @@ import { startWords } from './werkstatt.js';
 import { startGrammatik } from './grammatik.js';
 import { textUrl, play } from './audio.js';
 import { esc, toast } from './ui.js';
+import { stageLabel } from './niveau.js';
 
 export const LESSON = 'en-lektion|';
 export const lessons = () => Object.values(S.lessons ?? {}).sort((a, b) => b.createdAt - a.createdAt);
@@ -18,7 +19,7 @@ export const newLesson = () => { const l = latest(); return l && !seen()[l.id] ?
 /** Personal grammar joins the course patterns. Called after loading and whenever a lesson arrives. */
 export function registerLessons() {
   for (const l of lessons()) for (const p of l.grammar ?? []) GRAM[p.id] ??= { ...p, nr: 500, personal: true };
-  for (const l of lessons()) for (const w of l.words ?? []) if (w.auch?.length) (AUCH.satz[`${w.ex}|${w.gap}`] ??= w.auch), (AUCH.wort[slug(w.en)] ??= w.auch);
+  for (const l of lessons()) for (const w of l.words ?? []) if (w.auch?.length) (AUCH.satz[`${w.ex}|${w.gap}`.replace(/'/g, '’')] ??= w.auch), (AUCH.wort[slug(w.en)] ??= w.auch);
 }
 export const plan = () => latest()?.plan ?? {};
 export const lessonTopics = () => latest()?.topics ?? [];
@@ -71,7 +72,7 @@ export function renderLektionen(root, arg) {
       ${open.length ? `<button class="btn primary wide" id="words">Wörter jetzt lernen</button><p class="small">Oder du wartest: Sie kommen auch nach und nach beim Abrufen.</p>` : '<p class="small">Diese Wörter sind alle in deinen Karten.</p>'}
       ${gram.length ? `<section class="panel"><p><b>Neues Grammatikthema</b></p>${gram.map((p) => `<p><span class="en">${esc(p.name)}</span><br><span class="small">${esc(p.kurz)}</span></p>`).join('')}<button class="btn ghost wide" id="gram">Zur Grammatik</button></section>` : ''}
       ${l.topics?.length ? `<section class="panel"><p><b>Gesprächsthemen für dich</b></p><ul class="plain">${l.topics.map((t) => `<li>${esc(t.title)}</li>`).join('')}</ul><a class="btn ghost wide" href="#/gespraeche">Gespräch beginnen</a></section>` : ''}
-      ${l.plan?.stage && l.plan.stage !== S.course.stage && l.id === latest().id ? `<section class="panel"><p><b>Vorschlag: Etappe ${l.plan.stage}</b></p><p>${esc(l.plan.stageWhy ?? '')}</p><button class="btn ghost wide" id="stage">Zu Etappe ${l.plan.stage} wechseln</button></section>` : ''}
+      ${l.plan?.stage && l.plan.stage !== S.course.stage && l.id === latest().id ? `<section class="panel"><p><b>Vorschlag: ${stageLabel(l.plan.stage)}</b></p><p>${esc(l.plan.stageWhy ?? '')}</p><button class="btn ghost wide" id="stage">Zu ${stageLabel(l.plan.stage)} wechseln</button></section>` : ''}
     </main>`;
   root.querySelectorAll('[data-say]').forEach((b) => b.addEventListener('click', () => play(textUrl(b.dataset.say))));
   root.querySelector('#words')?.addEventListener('click', () => startWords(open, l.title, `#/lektionen/${encodeURIComponent(l.id)}`));

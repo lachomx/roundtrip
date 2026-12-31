@@ -2,7 +2,7 @@
  "nr": 2,
  "level": "A2",
  "name": "Mit Bus und Bahn",
- "en": "London, St Pancras",
+ "en": "London, King’s Cross",
  "cando": "Du kaufst eine Fahrkarte, fragst nach Gleis und Umstieg und verstehst einfache Durchsagen.",
  "dialog": {
   "title": "Am Fahrkartenschalter",
@@ -14,7 +14,7 @@
    },
    {
     "who": "You",
-    "en": "I'd like a ticket to Cambridge, please.",
+    "en": "I’d like a ticket to Cambridge, please.",
     "de": "Ich hätte gern eine Fahrkarte nach Cambridge, bitte."
    },
    {
@@ -24,12 +24,12 @@
    },
    {
     "who": "You",
-    "en": "A return, please. I'm coming back tomorrow.",
+    "en": "A return, please. I’m coming back tomorrow.",
     "de": "Hin und zurück, bitte. Ich komme morgen zurück."
    },
    {
     "who": "Clerk",
-    "en": "That's thirty-two pounds. The next train leaves at ten fifteen.",
+    "en": "That’s thirty-two pounds. The next train leaves at ten fifteen.",
     "de": "Das macht zweiunddreißig Pfund. Der nächste Zug fährt um zehn Uhr fünfzehn."
    },
    {
@@ -39,7 +39,7 @@
    },
    {
     "who": "Clerk",
-    "en": "No, it's a direct train. It leaves from platform nine.",
+    "en": "No, it’s a direct train. It leaves from platform nine.",
     "de": "Nein, das ist ein direkter Zug. Er fährt von Gleis neun."
    },
    {
@@ -217,7 +217,7 @@
    "en": "driver",
    "de": "Fahrer, Fahrerin",
    "ex": "Ask the driver for help.",
-   "exDe": "Frag den Fahrer um Hilfe.",
+   "exDe": "Bitte den Fahrer um Hilfe.",
    "gap": "driver"
   },
   {
@@ -405,34 +405,34 @@
  },
  "speak": {
   "situation": "Du stehst in London am Schalter und möchtest nach Cambridge fahren.",
-  "situationEn": "You work at the ticket office at St Pancras station in London. I want to travel to Cambridge. Ask what I need and mention a delay.",
+  "situationEn": "You work at the ticket office at King’s Cross station in London. I want to travel to Cambridge. Ask what I need and mention a delay.",
   "turns": [
    {
     "q": "Good morning. Where would you like to go?",
     "qDe": "Guten Morgen. Wohin möchten Sie fahren?",
     "hint": "Ziel und wann du fahren willst",
-    "model": "I'd like to go to Cambridge this morning, please."
+    "model": "I’d like to go to Cambridge this morning, please."
    },
    {
     "q": "Would you like a single or a return?",
     "qDe": "Möchten Sie eine einfache Fahrt oder hin und zurück?",
     "hint": "Hin und zurück, und wann du zurückkommst",
-    "model": "A return, please. I'm coming back tomorrow evening."
+    "model": "A return, please. I’m coming back tomorrow evening."
    },
    {
     "q": "The next train is in ten minutes. Is that all right?",
     "qDe": "Der nächste Zug fährt in zehn Minuten. Ist das in Ordnung?",
     "hint": "Zustimmen und nach dem Gleis fragen",
-    "model": "Yes, that's fine. Which platform does it leave from?"
+    "model": "Yes, that’s fine. Which platform does it leave from?"
    },
    {
     "q": "Platform nine. But there is a delay of about twenty minutes.",
     "qDe": "Gleis neun. Aber es gibt etwa zwanzig Minuten Verspätung.",
     "hint": "Reagieren und fragen, ob du umsteigen musst",
-    "model": "Oh, I see. That's no problem. Do I have to change trains?"
+    "model": "Oh, I see. That’s no problem. Do I have to change trains?"
    },
    {
-    "q": "No, it's direct. Is there anything else?",
+    "q": "No, it’s direct. Is there anything else?",
     "qDe": "Nein, er fährt direkt. Kann ich sonst noch etwas tun?",
     "hint": "Preis erfragen und bedanken",
     "model": "How much is it, please? Thank you very much for your help."

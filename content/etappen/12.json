@@ -14,7 +14,7 @@
    },
    {
     "who": "You",
-    "en": "Unforgettable. I've seen so much in such a short time.",
+    "en": "Unforgettable. I’ve seen so much in such a short time.",
     "de": "Unvergesslich. Ich habe in so kurzer Zeit so viel gesehen."
    },
    {
@@ -29,7 +29,7 @@
    },
    {
     "who": "Emma",
-    "en": "And was there anything you didn't like?",
+    "en": "And was there anything you didn’t like?",
     "de": "Und gab es etwas, das dir nicht gefallen hat?"
    },
    {
@@ -54,7 +54,7 @@
    },
    {
     "who": "You",
-    "en": "Definitely. And if you're ever in Germany, you must visit us.",
+    "en": "Definitely. And if you’re ever in Germany, you must visit us.",
     "de": "Auf jeden Fall. Und wenn du mal in Deutschland bist, musst du uns besuchen."
    }
   ],
@@ -484,19 +484,19 @@
     "q": "What will you remember most?",
     "qDe": "Woran wirst du dich am meisten erinnern?",
     "hint": "Ein Erlebnis und warum",
-    "model": "I'll always remember the walk around the lake, because it was so quiet there."
+    "model": "I’ll always remember the walk around the lake, because it was so quiet there."
    },
    {
     "q": "What did you learn on this trip?",
     "qDe": "Was hast du auf dieser Reise gelernt?",
     "hint": "Etwas über dich oder die Sprache",
-    "model": "I learnt that you don't have to speak perfectly. People are patient if you try."
+    "model": "I learnt that you don’t have to speak perfectly. People are patient if you try."
    },
    {
-    "q": "I'll miss you! When will we see each other again?",
+    "q": "I’ll miss you! When will we see each other again?",
     "qDe": "Ich werde dich vermissen! Wann sehen wir uns wieder?",
     "hint": "Bedanken, einladen, verabschieden",
-    "model": "I'll miss you too. Thank you for everything. Come and visit us in the summer!"
+    "model": "I’ll miss you too. Thank you for everything. Come and visit us in the summer!"
    }
   ],
   "check": [

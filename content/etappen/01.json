@@ -24,7 +24,7 @@
    },
    {
     "who": "You",
-    "en": "Yes, I'm travelling around Britain for a few weeks.",
+    "en": "Yes, I’m travelling around Britain for a few weeks.",
     "de": "Ja, ich reise ein paar Wochen durch Großbritannien."
    },
    {
@@ -34,12 +34,12 @@
    },
    {
     "who": "You",
-    "en": "I'm from Germany. I live in a small town near the border.",
+    "en": "I’m from Germany. I live in a small town near the border.",
     "de": "Ich komme aus Deutschland. Ich wohne in einer kleinen Stadt nahe der Grenze."
    },
    {
     "who": "Margaret",
-    "en": "I'm from Dover. I've just visited my daughter in France.",
+    "en": "I’m from Dover. I’ve just visited my daughter in France.",
     "de": "Ich bin aus Dover. Ich habe gerade meine Tochter in Frankreich besucht."
    },
    {
@@ -163,7 +163,7 @@
    {
     "en": "to keep in touch",
     "de": "in Kontakt bleiben",
-    "ex": "Let's keep in touch!",
+    "ex": "Let’s keep in touch!",
     "exDe": "Lass uns in Kontakt bleiben!",
     "gap": "keep in touch"
    },
@@ -410,7 +410,7 @@
     "q": "Hello! Where are you from?",
     "qDe": "Hallo! Woher kommen Sie?",
     "hint": "Land und Wohnort, dazu ein Satz über den Ort",
-    "model": "I'm from Germany. I live in a small town in the west. It's quiet, but I like it."
+    "model": "I’m from Germany. I live in a small town in the west. It’s quiet, but I like it."
    },
    {
     "q": "Do you have any family?",

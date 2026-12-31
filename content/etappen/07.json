@@ -14,7 +14,7 @@
    },
    {
     "who": "You",
-    "en": "I've had a sore throat for three days, and I've got a cough.",
+    "en": "I’ve had a sore throat for three days, and I’ve got a cough.",
     "de": "Ich habe seit drei Tagen Halsschmerzen, und ich habe Husten."
    },
    {
@@ -24,7 +24,7 @@
    },
    {
     "who": "You",
-    "en": "I don't think so, but I feel quite weak.",
+    "en": "I don’t think so, but I feel quite weak.",
     "de": "Ich glaube nicht, aber ich fühle mich ziemlich schwach."
    },
    {
@@ -39,7 +39,7 @@
    },
    {
     "who": "Pharmacist",
-    "en": "Then you shouldn't take this one. This syrup is safer for you.",
+    "en": "Then you shouldn’t take this one. This syrup is safer for you.",
     "de": "Dann sollten Sie dieses hier nicht nehmen. Dieser Saft ist sicherer für Sie."
    },
    {
@@ -49,7 +49,7 @@
    },
    {
     "who": "Pharmacist",
-    "en": "Twice a day after meals. If it doesn't get better, you should see a doctor.",
+    "en": "Twice a day after meals. If it doesn’t get better, you should see a doctor.",
     "de": "Zweimal am Tag nach dem Essen. Wenn es nicht besser wird, sollten Sie zum Arzt gehen."
    },
    {
@@ -402,7 +402,7 @@
    ],
    [
     6,
-    "shouldn't"
+    "shouldn’t"
    ],
    [
     8,
@@ -469,13 +469,13 @@
     "q": "Hello, what seems to be the problem?",
     "qDe": "Hallo, was fehlt Ihnen?",
     "hint": "Zwei Beschwerden nennen",
-    "model": "I've got a sore throat and a cough, and I don't feel well."
+    "model": "I’ve got a sore throat and a cough, and I don’t feel well."
    },
    {
     "q": "How long have you had it?",
     "qDe": "Wie lange haben Sie das schon?",
     "hint": "Seit wann? (for / since)",
-    "model": "I've had it for three days, since Sunday evening."
+    "model": "I’ve had it for three days, since Sunday evening."
    },
    {
     "q": "Do you take any medicine regularly?",
@@ -493,7 +493,7 @@
     "q": "After meals. And you should rest for a day or two.",
     "qDe": "Nach dem Essen. Und Sie sollten sich ein, zwei Tage ausruhen.",
     "hint": "Reagieren: Was machst du jetzt?",
-    "model": "You're right. I'll go back to the hotel and stay in bed today."
+    "model": "You’re right. I’ll go back to the hotel and stay in bed today."
    }
   ],
   "check": [
@@ -506,7 +506,7 @@
  },
  "postcard": {
   "place": "Edinburgh",
-  "en": "I hope you have recovered! When you feel better, climb Arthur's Seat. It is not as high as it looks, and you can see the whole city. Emma",
+  "en": "I hope you have recovered! When you feel better, climb Arthur’s Seat. It is not as high as it looks, and you can see the whole city. Emma",
   "de": "Ich hoffe, du hast dich erholt! Wenn es dir besser geht, steig auf Arthur’s Seat. Er ist nicht so hoch, wie er aussieht, und man sieht die ganze Stadt. Emma",
   "words": [
    {

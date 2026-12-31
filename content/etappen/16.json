@@ -1,0 +1,492 @@
+{
+ "nr": 16,
+ "level": "B2",
+ "name": "Diskutieren und überzeugen",
+ "en": "Bristol",
+ "cando": "Du vertrittst deinen Standpunkt, gehst auf Gegenargumente ein und findest einen Kompromiss.",
+ "dialog": {
+  "title": "Autos raus aus der Altstadt?",
+  "lines": [
+   {
+    "who": "Martin",
+    "en": "If they close the high street to cars, half the shops will go out of business.",
+    "de": "Wenn sie die Einkaufsstraße für Autos sperren, geht die Hälfte der Läden pleite."
+   },
+   {
+    "who": "You",
+    "en": "I see your point, but the evidence suggests otherwise.",
+    "de": "Ich verstehe, was du meinst, aber die Belege sprechen eher dagegen."
+   },
+   {
+    "who": "Martin",
+    "en": "Really? What evidence?",
+    "de": "Wirklich? Welche Belege?"
+   },
+   {
+    "who": "You",
+    "en": "In other cities, more people came into town once the traffic had gone.",
+    "de": "In anderen Städten kamen mehr Leute in die Innenstadt, sobald der Verkehr weg war."
+   },
+   {
+    "who": "Martin",
+    "en": "That may be true, but what about people who can’t walk far?",
+    "de": "Das mag sein, aber was ist mit Leuten, die nicht weit laufen können?"
+   },
+   {
+    "who": "You",
+    "en": "Fair enough. They should have been consulted before anything was decided.",
+    "de": "Da hast du recht. Man hätte sie fragen müssen, bevor irgendetwas entschieden wurde."
+   },
+   {
+    "who": "Martin",
+    "en": "Exactly. Nobody asked us either.",
+    "de": "Genau. Uns hat auch niemand gefragt."
+   },
+   {
+    "who": "You",
+    "en": "Couldn’t they compromise and allow deliveries in the morning?",
+    "de": "Könnte man nicht einen Kompromiss schließen und morgens Lieferungen erlauben?"
+   },
+   {
+    "who": "Martin",
+    "en": "I wouldn’t object to that, as long as they stick to it.",
+    "de": "Dagegen hätte ich nichts, solange sie sich daran halten."
+   },
+   {
+    "who": "You",
+    "en": "Then we agree on more than I thought.",
+    "de": "Dann sind wir uns einiger, als ich dachte."
+   }
+  ],
+  "glossary": {
+   "go out of business": "pleitegehen",
+   "evidence": "Belege, Beweise",
+   "suggests otherwise": "spricht dagegen",
+   "once": "sobald",
+   "fair enough": "da hast du recht, in Ordnung",
+   "consulted": "befragt, einbezogen",
+   "compromise": "einen Kompromiss schließen",
+   "deliveries": "Lieferungen",
+   "object": "etwas dagegen haben",
+   "as long as": "solange"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "evidence",
+    "de": "Belege, Beweise",
+    "ex": "There is no evidence for that.",
+    "exDe": "Dafür gibt es keine Belege.",
+    "gap": "evidence"
+   },
+   {
+    "en": "to object to",
+    "de": "etwas einzuwenden haben gegen",
+    "ex": "Would you object to a short break?",
+    "exDe": "Hätten Sie etwas gegen eine kurze Pause?",
+    "gap": "object to"
+   },
+   {
+    "en": "to compromise",
+    "de": "einen Kompromiss schließen",
+    "ex": "Neither side was willing to compromise.",
+    "exDe": "Keine Seite war zu einem Kompromiss bereit.",
+    "gap": "compromise"
+   },
+   {
+    "en": "as long as",
+    "de": "solange, sofern",
+    "ex": "You can stay as long as you’re quiet.",
+    "exDe": "Du kannst bleiben, solange du leise bist.",
+    "gap": "as long as"
+   },
+   {
+    "en": "fair enough",
+    "de": "na gut, in Ordnung",
+    "ex": "Fair enough, that’s a good argument.",
+    "exDe": "Na gut, das ist ein gutes Argument.",
+    "gap": "Fair enough"
+   },
+   {
+    "en": "to consult",
+    "de": "befragen, zurate ziehen",
+    "ex": "You should have consulted a lawyer.",
+    "exDe": "Du hättest einen Anwalt fragen sollen.",
+    "gap": "consulted"
+   }
+  ],
+  [
+   {
+    "en": "reasonable",
+    "de": "vernünftig, angemessen",
+    "ex": "That sounds like a reasonable plan.",
+    "exDe": "Das klingt nach einem vernünftigen Plan.",
+    "gap": "reasonable"
+   },
+   {
+    "en": "to assume",
+    "de": "annehmen, vermuten",
+    "ex": "I assumed you had already left.",
+    "exDe": "Ich nahm an, du wärst schon weg.",
+    "gap": "assumed"
+   },
+   {
+    "en": "to persuade",
+    "de": "überzeugen, überreden",
+    "ex": "She persuaded them to change the route.",
+    "exDe": "Sie überzeugte sie davon, die Strecke zu ändern.",
+    "gap": "persuaded"
+   },
+   {
+    "en": "to insist on",
+    "de": "bestehen auf",
+    "ex": "He insisted on paying the bill.",
+    "exDe": "Er bestand darauf, die Rechnung zu bezahlen.",
+    "gap": "insisted on"
+   },
+   {
+    "en": "controversial",
+    "de": "umstritten",
+    "ex": "It was a controversial decision.",
+    "exDe": "Es war eine umstrittene Entscheidung.",
+    "gap": "controversial"
+   },
+   {
+    "en": "to weigh up",
+    "de": "abwägen",
+    "ex": "We weighed up the pros and cons.",
+    "exDe": "Wir wägten das Für und Wider ab.",
+    "gap": "weighed up"
+   }
+  ],
+  [
+   {
+    "en": "to back up",
+    "de": "untermauern, belegen",
+    "ex": "Can you back that up with figures?",
+    "exDe": "Kannst du das mit Zahlen belegen?",
+    "gap": "back that up"
+   },
+   {
+    "en": "misleading",
+    "de": "irreführend",
+    "ex": "The headline was misleading.",
+    "exDe": "Die Überschrift war irreführend.",
+    "gap": "misleading"
+   },
+   {
+    "en": "to overlook the fact",
+    "de": "die Tatsache übersehen",
+    "ex": "You overlook the fact that it costs money.",
+    "exDe": "Du übersiehst die Tatsache, dass es Geld kostet.",
+    "gap": "overlook the fact"
+   },
+   {
+    "en": "to have a point",
+    "de": "nicht ganz unrecht haben",
+    "ex": "I hate to say it, but he has a point.",
+    "exDe": "Ich sage es ungern, aber er hat nicht ganz unrecht.",
+    "gap": "has a point"
+   },
+   {
+    "en": "to draw a conclusion",
+    "de": "einen Schluss ziehen",
+    "ex": "It’s too early to draw a conclusion.",
+    "exDe": "Es ist zu früh, um einen Schluss zu ziehen.",
+    "gap": "draw a conclusion"
+   },
+   {
+    "en": "biased",
+    "de": "voreingenommen",
+    "ex": "The report is clearly biased.",
+    "exDe": "Der Bericht ist eindeutig voreingenommen.",
+    "gap": "biased"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "proposal",
+   "de": "Vorschlag",
+   "ex": "The council rejected the proposal.",
+   "exDe": "Der Stadtrat lehnte den Vorschlag ab.",
+   "gap": "proposal"
+  },
+  {
+   "en": "council",
+   "de": "Stadtrat, Gemeinderat",
+   "ex": "The council meets once a month.",
+   "exDe": "Der Stadtrat tagt einmal im Monat.",
+   "gap": "council"
+  },
+  {
+   "en": "majority",
+   "de": "Mehrheit",
+   "ex": "The majority voted against it.",
+   "exDe": "Die Mehrheit stimmte dagegen.",
+   "gap": "majority"
+  },
+  {
+   "en": "to point out",
+   "de": "hinweisen auf",
+   "ex": "She pointed out a small mistake.",
+   "exDe": "Sie wies auf einen kleinen Fehler hin.",
+   "gap": "pointed out"
+  },
+  {
+   "en": "to deny",
+   "de": "abstreiten",
+   "ex": "He denied breaking the window.",
+   "exDe": "Er stritt ab, das Fenster zerbrochen zu haben.",
+   "gap": "denied"
+  },
+  {
+   "en": "to approve of",
+   "de": "gutheißen",
+   "ex": "My parents didn’t approve of it.",
+   "exDe": "Meine Eltern hießen es nicht gut.",
+   "gap": "approve of"
+  },
+  {
+   "en": "arguably",
+   "de": "wohl, wie man meinen könnte",
+   "ex": "It is arguably his best film.",
+   "exDe": "Es ist wohl sein bester Film.",
+   "gap": "arguably"
+  },
+  {
+   "en": "to stand by",
+   "de": "stehen zu",
+   "ex": "I stand by what I said.",
+   "exDe": "Ich stehe zu dem, was ich gesagt habe.",
+   "gap": "stand by"
+  },
+  {
+   "en": "debate",
+   "de": "Debatte",
+   "ex": "The debate lasted until midnight.",
+   "exDe": "Die Debatte dauerte bis Mitternacht.",
+   "gap": "debate"
+  },
+  {
+   "en": "to contradict",
+   "de": "widersprechen",
+   "ex": "The two reports contradict each other.",
+   "exDe": "Die beiden Berichte widersprechen einander.",
+   "gap": "contradict"
+  },
+  {
+   "en": "convincing",
+   "de": "überzeugend",
+   "ex": "Her argument was not very convincing.",
+   "exDe": "Ihr Argument war nicht sehr überzeugend.",
+   "gap": "convincing"
+  },
+  {
+   "en": "relevant",
+   "de": "relevant, zur Sache gehörend",
+   "ex": "That isn’t relevant to our discussion.",
+   "exDe": "Das ist für unsere Diskussion nicht relevant.",
+   "gap": "relevant"
+  },
+  {
+   "en": "to underestimate",
+   "de": "unterschätzen",
+   "ex": "Never underestimate your opponent.",
+   "exDe": "Unterschätze nie deinen Gegner.",
+   "gap": "underestimate"
+  },
+  {
+   "en": "concern",
+   "de": "Sorge, Anliegen",
+   "ex": "I understand your concerns.",
+   "exDe": "Ich verstehe deine Bedenken.",
+   "gap": "concerns"
+  },
+  {
+   "en": "to rule out",
+   "de": "ausschließen",
+   "ex": "We can’t rule out rain.",
+   "exDe": "Wir können Regen nicht ausschließen.",
+   "gap": "rule out"
+  },
+  {
+   "en": "to agree to differ",
+   "de": "sich darauf einigen, dass man uneins ist",
+   "ex": "Let’s just agree to differ.",
+   "exDe": "Lassen wir einfach beide Meinungen stehen.",
+   "gap": "agree to differ"
+  },
+  {
+   "en": "to reach an agreement",
+   "de": "sich einigen",
+   "ex": "They finally reached an agreement.",
+   "exDe": "Sie haben sich endlich geeinigt.",
+   "gap": "reached an agreement"
+  },
+  {
+   "en": "to take into account",
+   "de": "berücksichtigen",
+   "ex": "Take the weather into account.",
+   "exDe": "Berücksichtige das Wetter.",
+   "gap": "Take the weather into account"
+  },
+  {
+   "en": "beside the point",
+   "de": "nebensächlich, nicht das Thema",
+   "ex": "The price is beside the point.",
+   "exDe": "Der Preis ist nicht das Thema.",
+   "gap": "beside the point"
+  },
+  {
+   "en": "to have mixed feelings",
+   "de": "gemischte Gefühle haben",
+   "ex": "I have mixed feelings about it.",
+   "exDe": "Ich habe gemischte Gefühle dabei.",
+   "gap": "have mixed feelings"
+  }
+ ],
+ "cloze": {
+  "title": "Autos raus aus der Altstadt?",
+  "gaps": [
+   [
+    0,
+    "business"
+   ],
+   [
+    1,
+    "evidence"
+   ],
+   [
+    3,
+    "once"
+   ],
+   [
+    5,
+    "consulted"
+   ],
+   [
+    7,
+    "compromise"
+   ],
+   [
+    8,
+    "object"
+   ],
+   [
+    9,
+    "agree"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I have no ___ for this, but it is my impression.",
+   "options": [
+    "evidence",
+    "evidences"
+   ],
+   "answer": "evidence",
+   "de": "Ich habe dafür keine Belege, aber es ist mein Eindruck."
+  },
+  {
+   "en": "You can borrow it as ___ as you bring it back.",
+   "options": [
+    "long",
+    "far"
+   ],
+   "answer": "long",
+   "de": "Du kannst es ausleihen, solange du es zurückbringst."
+  },
+  {
+   "en": "They would never object ___ a good idea.",
+   "options": [
+    "to",
+    "against"
+   ],
+   "answer": "to",
+   "de": "Gegen eine gute Idee hätten sie nie etwas einzuwenden."
+  },
+  {
+   "en": "She ___ me to join the group.",
+   "options": [
+    "persuaded",
+    "convinced of"
+   ],
+   "answer": "persuaded",
+   "de": "Sie überredete mich, bei der Gruppe mitzumachen."
+  }
+ ],
+ "shadowing": [
+  1,
+  5,
+  9
+ ],
+ "talk": {
+  "de": "Sollten Innenstädte autofrei sein? Nenn zwei Gründe und ein Gegenargument.",
+  "en": "Should town centres be car-free? Give two reasons and one argument against."
+ },
+ "speak": {
+  "situation": "In einem Pub in Bristol diskutierst du mit Martin über eine autofreie Innenstadt.",
+  "situationEn": "You are Martin, a shop owner in Bristol. You are against a car-free town centre. Argue politely but firmly, react to what I say and be willing to compromise in the end.",
+  "turns": [
+   {
+    "q": "So you’re in favour of banning cars? Why?",
+    "qDe": "Du bist also dafür, Autos zu verbieten? Warum?",
+    "hint": "Meinung und Hauptgrund",
+    "model": "Yes, on the whole I am. The air would be cleaner, and people would stay longer."
+   },
+   {
+    "q": "But my customers come by car. Have you thought of that?",
+    "qDe": "Aber meine Kunden kommen mit dem Auto. Hast du daran gedacht?",
+    "hint": "Zustimmen und trotzdem widersprechen",
+    "model": "You have a point, but they could park nearby and walk for five minutes."
+   },
+   {
+    "q": "And what about people who find walking difficult?",
+    "qDe": "Und was ist mit Leuten, denen das Laufen schwerfällt?",
+    "hint": "Eine Ausnahme vorschlagen",
+    "model": "They should be allowed to drive in, of course. Nobody would object to that."
+   },
+   {
+    "q": "The council never listens to us anyway.",
+    "qDe": "Der Stadtrat hört uns sowieso nie zu.",
+    "hint": "Verständnis zeigen, Vorschlag machen",
+    "model": "I can see why you’re annoyed. They should have consulted you earlier."
+   },
+   {
+    "q": "All right. What would be a fair compromise?",
+    "qDe": "Na gut. Was wäre ein fairer Kompromiss?",
+    "hint": "Bedingung mit as long as oder if",
+    "model": "I’d say deliveries until ten, as long as the street is free after that."
+   }
+  ],
+  "check": [
+   "Ich konnte meine Meinung begründen.",
+   "Ich konnte auf ein Gegenargument eingehen.",
+   "Ich konnte höflich widersprechen.",
+   "Ich konnte Verständnis zeigen.",
+   "Ich konnte einen Kompromiss vorschlagen."
+  ]
+ },
+ "postcard": {
+  "place": "Bristol",
+  "en": "You argued with Martin for an hour and he still bought you a drink. That’s what I call a success. Emma",
+  "de": "Du hast eine Stunde mit Martin gestritten, und er hat dir trotzdem etwas zu trinken ausgegeben. Das nenne ich einen Erfolg. Emma",
+  "words": [
+   {
+    "en": "to argue",
+    "de": "streiten, diskutieren"
+   },
+   {
+    "en": "to buy someone a drink",
+    "de": "jemandem etwas zu trinken ausgeben"
+   },
+   {
+    "en": "success",
+    "de": "Erfolg"
+   }
+  ]
+ }
+}

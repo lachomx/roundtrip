@@ -1,0 +1,498 @@
+{
+ "nr": 17,
+ "level": "B2",
+ "name": "Lernen und Wissen",
+ "en": "Oxford",
+ "cando": "Du sprichst über Lernen, Schule und Erinnerungen und stellst dir vor, was anders hätte kommen können.",
+ "dialog": {
+  "title": "Nach dem Vortrag",
+  "lines": [
+   {
+    "who": "Dr Hale",
+    "en": "What did you make of the lecture?",
+    "de": "Wie fanden Sie den Vortrag?"
+   },
+   {
+    "who": "You",
+    "en": "Fascinating, although I struggled to keep up at times.",
+    "de": "Faszinierend, obwohl ich zeitweise Mühe hatte mitzukommen."
+   },
+   {
+    "who": "Dr Hale",
+    "en": "You’re not alone. He does tend to assume a lot of background knowledge.",
+    "de": "Da sind Sie nicht allein. Er setzt tatsächlich oft viel Vorwissen voraus."
+   },
+   {
+    "who": "You",
+    "en": "What struck me most was his point about curiosity.",
+    "de": "Am meisten hat mich seine Bemerkung über die Neugier beeindruckt."
+   },
+   {
+    "who": "Dr Hale",
+    "en": "That we lose it at school, you mean?",
+    "de": "Dass wir sie in der Schule verlieren, meinen Sie?"
+   },
+   {
+    "who": "You",
+    "en": "Yes. If my teachers had encouraged me, I might have gone to university.",
+    "de": "Ja. Wenn meine Lehrer mich ermutigt hätten, hätte ich vielleicht studiert."
+   },
+   {
+    "who": "Dr Hale",
+    "en": "It’s never too late. We have students in their seventies.",
+    "de": "Es ist nie zu spät. Wir haben Studierende in den Siebzigern."
+   },
+   {
+    "who": "You",
+    "en": "I’m not sure I could cope with exams any more.",
+    "de": "Ich weiß nicht, ob ich noch mit Prüfungen zurechtkäme."
+   },
+   {
+    "who": "Dr Hale",
+    "en": "You don’t have to sit any. You can simply attend out of interest.",
+    "de": "Sie müssen keine ablegen. Sie können einfach aus Interesse teilnehmen."
+   },
+   {
+    "who": "You",
+    "en": "In that case, I’d be tempted to sign up on the spot.",
+    "de": "In dem Fall wäre ich versucht, mich auf der Stelle anzumelden."
+   }
+  ],
+  "glossary": {
+   "make of": "halten von",
+   "lecture": "Vortrag, Vorlesung",
+   "struggled": "hatte Mühe",
+   "keep up": "mitkommen",
+   "background knowledge": "Vorwissen",
+   "struck": "fiel auf, beeindruckte",
+   "curiosity": "Neugier",
+   "encouraged": "ermutigt",
+   "sit": "(Prüfung) ablegen",
+   "attend": "teilnehmen, besuchen",
+   "tempted": "versucht",
+   "on the spot": "auf der Stelle"
+  }
+ },
+ "words": [
+  [
+   {
+    "en": "lecture",
+    "de": "Vorlesung, Vortrag",
+    "ex": "The lecture was packed.",
+    "exDe": "Der Vortrag war brechend voll.",
+    "gap": "lecture"
+   },
+   {
+    "en": "to struggle",
+    "de": "Mühe haben, kämpfen",
+    "ex": "I struggled to follow the film.",
+    "exDe": "Ich hatte Mühe, dem Film zu folgen.",
+    "gap": "struggled"
+   },
+   {
+    "en": "curiosity",
+    "de": "Neugier",
+    "ex": "She asked out of curiosity.",
+    "exDe": "Sie fragte aus Neugier.",
+    "gap": "curiosity"
+   },
+   {
+    "en": "to encourage",
+    "de": "ermutigen",
+    "ex": "My aunt encouraged me to write.",
+    "exDe": "Meine Tante ermutigte mich zu schreiben.",
+    "gap": "encouraged"
+   },
+   {
+    "en": "to attend",
+    "de": "teilnehmen an, besuchen",
+    "ex": "Over fifty people attended the course.",
+    "exDe": "Über fünfzig Leute besuchten den Kurs.",
+    "gap": "attended"
+   },
+   {
+    "en": "on the spot",
+    "de": "auf der Stelle",
+    "ex": "He was hired on the spot.",
+    "exDe": "Er wurde auf der Stelle eingestellt.",
+    "gap": "on the spot"
+   }
+  ],
+  [
+   {
+    "en": "to sign up for",
+    "de": "sich anmelden für",
+    "ex": "I’ve signed up for a pottery class.",
+    "exDe": "Ich habe mich für einen Töpferkurs angemeldet.",
+    "gap": "signed up for"
+   },
+   {
+    "en": "to grasp",
+    "de": "begreifen",
+    "ex": "I never grasped the rules of cricket.",
+    "exDe": "Ich habe die Regeln von Cricket nie begriffen.",
+    "gap": "grasped"
+   },
+   {
+    "en": "to memorise",
+    "de": "auswendig lernen",
+    "ex": "We had to memorise long poems.",
+    "exDe": "Wir mussten lange Gedichte auswendig lernen.",
+    "gap": "memorise"
+   },
+   {
+    "en": "subject",
+    "de": "Schulfach, Thema",
+    "ex": "History was my favourite subject.",
+    "exDe": "Geschichte war mein Lieblingsfach.",
+    "gap": "subject"
+   },
+   {
+    "en": "strict",
+    "de": "streng",
+    "ex": "Our headmaster was very strict.",
+    "exDe": "Unser Direktor war sehr streng.",
+    "gap": "strict"
+   },
+   {
+    "en": "to drop out",
+    "de": "abbrechen (Schule, Studium)",
+    "ex": "He dropped out after one year.",
+    "exDe": "Er brach nach einem Jahr ab.",
+    "gap": "dropped out"
+   }
+  ],
+  [
+   {
+    "en": "thorough",
+    "de": "gründlich",
+    "ex": "She did a thorough job.",
+    "exDe": "Sie hat gründliche Arbeit geleistet.",
+    "gap": "thorough"
+   },
+   {
+    "en": "to look up",
+    "de": "nachschlagen",
+    "ex": "I had to look up three words.",
+    "exDe": "Ich musste drei Wörter nachschlagen.",
+    "gap": "look up"
+   },
+   {
+    "en": "insight",
+    "de": "Einblick, Erkenntnis",
+    "ex": "The book offers new insights.",
+    "exDe": "Das Buch bietet neue Einblicke.",
+    "gap": "insights"
+   },
+   {
+    "en": "scholarship",
+    "de": "Stipendium",
+    "ex": "She won a scholarship to Oxford.",
+    "exDe": "Sie bekam ein Stipendium für Oxford.",
+    "gap": "scholarship"
+   },
+   {
+    "en": "to broaden",
+    "de": "erweitern",
+    "ex": "Travel broadens the mind.",
+    "exDe": "Reisen erweitert den Horizont.",
+    "gap": "broadens"
+   },
+   {
+    "en": "to be tempted to",
+    "de": "versucht sein zu",
+    "ex": "I was tempted to leave early.",
+    "exDe": "Ich war versucht, früher zu gehen.",
+    "gap": "was tempted to"
+   }
+  ]
+ ],
+ "more": [
+  {
+   "en": "degree course",
+   "de": "Studiengang",
+   "ex": "The degree course takes three years.",
+   "exDe": "Der Studiengang dauert drei Jahre.",
+   "gap": "degree course"
+  },
+  {
+   "en": "to revise",
+   "de": "(für eine Prüfung) lernen",
+   "ex": "He is revising for his exams.",
+   "exDe": "Er lernt gerade für seine Prüfungen.",
+   "gap": "revising"
+  },
+  {
+   "en": "to pass an exam",
+   "de": "eine Prüfung bestehen",
+   "ex": "She passed the exam with ease.",
+   "exDe": "Sie bestand die Prüfung mühelos.",
+   "gap": "passed the exam"
+  },
+  {
+   "en": "to fail",
+   "de": "durchfallen, scheitern",
+   "ex": "I failed my driving test twice.",
+   "exDe": "Ich bin zweimal durch die Fahrprüfung gefallen.",
+   "gap": "failed"
+  },
+  {
+   "en": "mark",
+   "de": "Note",
+   "ex": "He got good marks in maths.",
+   "exDe": "Er hatte in Mathe gute Noten.",
+   "gap": "marks"
+  },
+  {
+   "en": "knowledge",
+   "de": "Wissen, Kenntnisse",
+   "ex": "Her knowledge of plants is amazing.",
+   "exDe": "Ihr Wissen über Pflanzen ist erstaunlich.",
+   "gap": "knowledge"
+  },
+  {
+   "en": "research",
+   "de": "Forschung",
+   "ex": "More research is needed.",
+   "exDe": "Es ist mehr Forschung nötig.",
+   "gap": "research"
+  },
+  {
+   "en": "to figure out",
+   "de": "herausfinden, begreifen",
+   "ex": "I can’t figure out how it works.",
+   "exDe": "Ich begreife nicht, wie es funktioniert.",
+   "gap": "figure out"
+  },
+  {
+   "en": "to take notes",
+   "de": "sich Notizen machen",
+   "ex": "I took notes during the talk.",
+   "exDe": "Während des Vortrags machte ich mir Notizen.",
+   "gap": "took notes"
+  },
+  {
+   "en": "essay",
+   "de": "Aufsatz",
+   "ex": "The essay must be 500 words.",
+   "exDe": "Der Aufsatz muss 500 Wörter lang sein.",
+   "gap": "essay"
+  },
+  {
+   "en": "gifted",
+   "de": "begabt",
+   "ex": "She is a gifted musician.",
+   "exDe": "Sie ist eine begabte Musikerin.",
+   "gap": "gifted"
+  },
+  {
+   "en": "to concentrate on",
+   "de": "sich konzentrieren auf",
+   "ex": "I can’t concentrate on my book.",
+   "exDe": "Ich kann mich nicht auf mein Buch konzentrieren.",
+   "gap": "concentrate on"
+  },
+  {
+   "en": "to master",
+   "de": "beherrschen, meistern",
+   "ex": "It takes years to master the violin.",
+   "exDe": "Man braucht Jahre, um die Geige zu beherrschen.",
+   "gap": "master"
+  },
+  {
+   "en": "tuition fees",
+   "de": "Studiengebühren",
+   "ex": "Tuition fees have gone up again.",
+   "exDe": "Die Studiengebühren sind wieder gestiegen.",
+   "gap": "Tuition fees"
+  },
+  {
+   "en": "peer",
+   "de": "Gleichaltriger, Gleichgestellter",
+   "ex": "Children learn a lot from their peers.",
+   "exDe": "Kinder lernen viel von Gleichaltrigen.",
+   "gap": "peers"
+  },
+  {
+   "en": "challenging",
+   "de": "anspruchsvoll",
+   "ex": "The course was challenging but fun.",
+   "exDe": "Der Kurs war anspruchsvoll, machte aber Spaß.",
+   "gap": "challenging"
+  },
+  {
+   "en": "to brush up on",
+   "de": "auffrischen",
+   "ex": "I need to brush up on my French.",
+   "exDe": "Ich muss mein Französisch auffrischen.",
+   "gap": "brush up on"
+  },
+  {
+   "en": "by heart",
+   "de": "auswendig",
+   "ex": "He knows the poem by heart.",
+   "exDe": "Er kann das Gedicht auswendig.",
+   "gap": "by heart"
+  },
+  {
+   "en": "to catch on",
+   "de": "kapieren, begreifen",
+   "ex": "She catches on very quickly.",
+   "exDe": "Sie begreift sehr schnell.",
+   "gap": "catches on"
+  },
+  {
+   "en": "to pay attention",
+   "de": "aufpassen",
+   "ex": "Pay attention, this is important.",
+   "exDe": "Pass auf, das ist wichtig.",
+   "gap": "Pay attention"
+  }
+ ],
+ "cloze": {
+  "title": "Nach dem Vortrag",
+  "gaps": [
+   [
+    0,
+    "make of"
+   ],
+   [
+    1,
+    "keep up"
+   ],
+   [
+    3,
+    "struck"
+   ],
+   [
+    3,
+    "curiosity"
+   ],
+   [
+    5,
+    "encouraged"
+   ],
+   [
+    7,
+    "cope"
+   ],
+   [
+    8,
+    "attend"
+   ],
+   [
+    9,
+    "on the spot"
+   ]
+  ]
+ },
+ "choice": [
+  {
+   "en": "I ___ to follow the lecture.",
+   "options": [
+    "struggled",
+    "fought"
+   ],
+   "answer": "struggled",
+   "de": "Ich hatte Mühe, dem Vortrag zu folgen."
+  },
+  {
+   "en": "She asked out of ___.",
+   "options": [
+    "curiosity",
+    "curious"
+   ],
+   "answer": "curiosity",
+   "de": "Sie fragte aus Neugier."
+  },
+  {
+   "en": "Thirty people ___ the meeting.",
+   "options": [
+    "attended",
+    "visited to"
+   ],
+   "answer": "attended",
+   "de": "Dreißig Leute nahmen an der Sitzung teil."
+  },
+  {
+   "en": "If he had encouraged me, I might ___ studied music.",
+   "options": [
+    "have",
+    "had"
+   ],
+   "answer": "have",
+   "de": "Wenn er mich ermutigt hätte, hätte ich vielleicht Musik studiert."
+  }
+ ],
+ "shadowing": [
+  1,
+  3,
+  5
+ ],
+ "talk": {
+  "de": "Was hättest du gern gelernt, wenn du die Gelegenheit gehabt hättest?",
+  "en": "What would you have liked to learn if you had had the chance?"
+ },
+ "speak": {
+  "situation": "Nach einem öffentlichen Vortrag in Oxford kommst du mit Dr. Hale ins Gespräch.",
+  "situationEn": "You are Dr Hale, a friendly lecturer in Oxford. We talk after a public lecture. Ask me what I thought of it, about my own school days and about what I would still like to learn.",
+  "turns": [
+   {
+    "q": "What did you think of the talk?",
+    "qDe": "Wie fanden Sie den Vortrag?",
+    "hint": "Lob mit kleiner Einschränkung",
+    "model": "It was fascinating, although I struggled to keep up now and then."
+   },
+   {
+    "q": "What stayed with you most?",
+    "qDe": "Was ist Ihnen am meisten im Gedächtnis geblieben?",
+    "hint": "Beginne mit „What struck me …“",
+    "model": "What struck me most was the idea that curiosity can be learnt."
+   },
+   {
+    "q": "What were your own school days like?",
+    "qDe": "Wie war Ihre eigene Schulzeit?",
+    "hint": "Erinnerung mit used to oder had to",
+    "model": "Our teachers were strict, and we had to memorise a lot of poems."
+   },
+   {
+    "q": "Is there anything you regret not learning?",
+    "qDe": "Gibt es etwas, das Sie gern gelernt hätten?",
+    "hint": "Satz mit If … had …",
+    "model": "Yes, music. If my parents had had a piano, I might have learnt to play."
+   },
+   {
+    "q": "You could join one of our courses. Would that appeal to you?",
+    "qDe": "Sie könnten einen unserer Kurse besuchen. Würde Sie das reizen?",
+    "hint": "Interesse und eine Frage",
+    "model": "I’d be tempted to sign up. Would I have to sit any exams?"
+   }
+  ],
+  "check": [
+   "Ich konnte meinen Eindruck beschreiben.",
+   "Ich konnte das Wichtigste hervorheben.",
+   "Ich konnte von meiner Schulzeit erzählen.",
+   "Ich konnte sagen, was anders hätte sein können.",
+   "Ich konnte mein Interesse ausdrücken."
+  ]
+ },
+ "postcard": {
+  "place": "Oxford",
+  "en": "They’ve been teaching here for over nine hundred years, and the bicycles look nearly as old. Mind the cyclists! Emma",
+  "de": "Hier wird seit über neunhundert Jahren unterrichtet, und die Fahrräder sehen fast genauso alt aus. Pass auf die Radfahrer auf! Emma",
+  "words": [
+   {
+    "en": "over",
+    "de": "über, mehr als"
+   },
+   {
+    "en": "nearly",
+    "de": "fast"
+   },
+   {
+    "en": "to mind",
+    "de": "aufpassen auf"
+   }
+  ]
+ }
+}
