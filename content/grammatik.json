@@ -124,7 +124,7 @@
     "de": "Ich wohne in einem Dorf, und mein Sohn wohnt in der Stadt."
    },
    "erklaerung": "Für Gewohnheiten und Tatsachen nimmst du die Grundform. Bei he, she und it kommt ein -s ans Verb. Das ist die einzige Endung.",
-   "formen": "I/you/we/they work · he/she/it works\nNach -ch, -sh, -s, -o: watches, goes\ny wird zu ies: study → studies",
+   "formen": "I/you/we/they work · he/she/it works\nNach -ch, -sh, -s, -x, -o kommt -es: watches, goes\nKonsonant + y wird zu -ies: study → studies (aber: play → plays)",
    "beispiele": [
     {
      "en": "He works in a hospital.",
@@ -328,7 +328,7 @@
      "en": "I’m ___ engineer.",
      "options": [
       "an",
-      "the"
+      "a"
      ],
      "answer": "an",
      "de": "Ich bin Ingenieur."
@@ -375,7 +375,7 @@
      "en": "We love ___ garden.",
      "options": [
       "our",
-      "their"
+      "ours"
      ],
      "answer": "our",
      "de": "Wir lieben unseren Garten."
@@ -786,7 +786,15 @@
      "en": "I think she ___ like the present.",
      "answer": "will",
      "de": "Ich glaube, das Geschenk wird ihr gefallen.",
-     "loesung": "I think she will like the present."
+     "loesung": "I think she will like the present.",
+     "auch": [
+      "would",
+      "might",
+      "may",
+      "is going to",
+      "'s going to",
+      "'ll"
+     ]
     }
    ],
    "hinweis": "„I will“ heißt nicht „ich will“. „Ich will“ ist „I want to“.",
@@ -819,10 +827,10 @@
      "type": "choice",
      "en": "Tomorrow I ___ to Cologne. I have a ticket.",
      "options": [
-      "am driving",
-      "drive"
+      "am going",
+      "go"
      ],
-     "answer": "am driving",
+     "answer": "am going",
      "de": "Morgen fahre ich nach Köln. Ich habe eine Karte."
     },
     {
@@ -1229,7 +1237,16 @@
      "en": "If you ask her, she ___ help you.",
      "answer": "will",
      "de": "Wenn du sie fragst, hilft sie dir.",
-     "loesung": "If you ask her, she will help you."
+     "loesung": "If you ask her, she will help you.",
+     "auch": [
+      "might",
+      "may",
+      "can",
+      "is going to",
+      "'s going to",
+      "'ll",
+      "could"
+     ]
     }
    ],
    "hinweis": "Kein will direkt nach if: „If it will rain“ ist falsch.",
@@ -1483,7 +1500,7 @@
     },
     {
      "en": "What would you do if you won the lottery?",
-     "de": "Was würdest du tun, wenn du im Lotto gewinnst?"
+     "de": "Was würdest du tun, wenn du im Lotto gewinnen würdest?"
     }
    ],
    "uebungen": [
@@ -1502,7 +1519,12 @@
      "en": "If we lived by the sea, we ___ swim every day.",
      "answer": "would",
      "de": "Wenn wir am Meer wohnten, würden wir jeden Tag schwimmen.",
-     "loesung": "If we lived by the sea, we would swim every day."
+     "loesung": "If we lived by the sea, we would swim every day.",
+     "auch": [
+      "could",
+      "might",
+      "'d"
+     ]
     },
     {
      "type": "order",
@@ -1666,7 +1688,10 @@
      "en": "The film ___ already started when we came in.",
      "answer": "had",
      "de": "Der Film hatte schon angefangen, als wir hereinkamen.",
-     "loesung": "The film had already started when we came in."
+     "loesung": "The film had already started when we came in.",
+     "auch": [
+      "'d"
+     ]
     },
     {
      "type": "order",
@@ -1889,7 +1914,10 @@
      "en": "If I ___ known, I would have helped.",
      "answer": "had",
      "de": "Wenn ich es gewusst hätte, hätte ich geholfen.",
-     "loesung": "If I had known, I would have helped."
+     "loesung": "If I had known, I would have helped.",
+     "auch": [
+      "'d"
+     ]
     },
     {
      "type": "order",

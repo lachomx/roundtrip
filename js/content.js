@@ -19,14 +19,16 @@ const get = (path, fallback) => fetch(path).then((r) => (r.ok ? r.json() : fallb
 let index = { etappen: [], route: [] };
 export let GRAM = {}; // id → pattern
 export let EXTRAS = [];
+export let AUCH = { wort: {}, satz: {} }; // other correct answers: slug → [...], „sentence|gap“ → [...] (tools/inhalt/auch.py)
 export let ITEMS = null; // placement test
 const cache = {};
 
 export async function loadContent() {
-  const [i, g, x] = await Promise.all([get('content/index.json', index), get('content/grammatik.json', { patterns: [] }), get('content/extras.json', [])]);
+  const [i, g, x, a] = await Promise.all([get('content/index.json', index), get('content/grammatik.json', { patterns: [] }), get('content/extras.json', []), get('content/auch.json', AUCH)]);
   index = i;
   GRAM = Object.fromEntries(g.patterns.map((p) => [p.id, p]));
   EXTRAS = x;
+  AUCH = a;
 }
 export const loadTest = async () => (ITEMS ??= await get('content/test.json', null));
 export const loadIndex = async () => index;

@@ -3,7 +3,7 @@
 import { S, save, block } from './store.js';
 import { newCardFields, addDays, dayKey } from './scheduler.js';
 import { markChanged } from './sync.js';
-import { GRAM, EXTRAS, todayKey, loadStage, STAGES } from './content.js';
+import { GRAM, EXTRAS, AUCH, todayKey, loadStage, STAGES } from './content.js';
 import { openWords, plan } from './lektionen.js';
 
 const NEW_WORDS = 10; // new words a day (decided 28.12.2026); a personal lesson may change it
@@ -12,7 +12,7 @@ const perDay = () => 2 * wordGoal(); // cards: every word gives one card today a
 const PERSONAL_PER_DAY = 4;
 const EXTRAS_PER_DAY = 3;
 
-const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const isLearning = (c) => c.state === 'learning' || c.state === 'relearning';
 export const isGrammar = (c) => c?.kind === 'gram';
 
@@ -93,7 +93,7 @@ const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' ' };
 const decode = (s) => s.replace(/&(#?\w+);/g, (m, e) => ENT[e] ?? m);
 export const plain = (html) => decode(String(html ?? '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim();
 
-const SPELL = { color: 'colour', favorite: 'favourite', neighbor: 'neighbour', center: 'centre', theater: 'theatre', traveling: 'travelling', traveled: 'travelled', canceled: 'cancelled', apologize: 'apologise', realize: 'realise', organize: 'organise', recognize: 'recognise', program: 'programme', license: 'licence' };
+const SPELL = { tire: 'tyre', color: 'colour', favorite: 'favourite', neighbor: 'neighbour', center: 'centre', theater: 'theatre', traveling: 'travelling', traveled: 'travelled', canceled: 'cancelled', apologize: 'apologise', realize: 'realise', organize: 'organise', recognize: 'recognise', program: 'programme', license: 'licence' };
 /** Same text for „I'm“ and „I am“, British and American spelling, with or without punctuation. */
 export function norm(s) {
   return plain(s).toLowerCase().replace(/[’‘`´]/g, "'")
@@ -117,6 +117,16 @@ export function checkAnswer(typed, answer) {
   if (variants.some((v) => v.length > 3 && a.length > 3 && (` ${v} `.includes(` ${a} `) || ` ${a} `.includes(` ${v} `)))) return 'close';
   return 'miss';
 }
+/** Other correct answers for a gap and for a card. Looked up live, because a card keeps the text of the day it was made. */
+export const alsoGap = (sentence, gap) => AUCH.satz[`${sentence}|${gap}`] ?? [];
+export const alsoCard = (c) => (c.dir === 'de-en' ? AUCH.wort[c.id.slice(2, -2)] ?? [] : []);
+/** Like checkAnswer, plus 'also' = a different answer that is right too. */
+export function checkWithAlso(typed, answer, also = []) {
+  const v = checkAnswer(typed, answer);
+  return v !== 'match' && also.some((a) => checkAnswer(typed, a) === 'match') ? 'also' : v;
+}
+/** A saved mistake that was none: the answer is on the list of other correct answers. */
+export const realMistake = (m) => checkWithAlso(m.wrong, m.right, alsoGap(m.context, m.right)) !== 'also';
 function similarity(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
   for (let j = 1; j <= b.length; j++) d[0][j] = j;

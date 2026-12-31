@@ -193,7 +193,7 @@
    },
    {
     "en": "to lend",
-    "de": "verleihen",
+    "de": "leihen (jemandem), verleihen",
     "ex": "He lent me his map.",
     "exDe": "Er hat mir seine Karte geliehen.",
     "gap": "lent"
@@ -316,7 +316,7 @@
   {
    "en": "battery",
    "de": "Akku, Batterie",
-   "ex": "The battery is empty.",
+   "ex": "The battery is flat.",
    "exDe": "Der Akku ist leer.",
    "gap": "battery"
   },

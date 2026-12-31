@@ -2,7 +2,7 @@
 // Retrieval before reveal (P1: R28, R55).
 import { S, save, recordReview, block } from './store.js';
 import { schedule, formatInterval, MIN } from './scheduler.js';
-import { vocabDue as dueCards, vocabNew as newToday, addExtras, isLearning, checkAnswer } from './cards.js';
+import { vocabDue as dueCards, vocabNew as newToday, addExtras, isLearning, checkWithAlso, alsoCard } from './cards.js';
 import { markChanged } from './sync.js';
 import { audioUrl, play, stop } from './audio.js';
 import { esc, focusTop } from './ui.js';
@@ -111,7 +111,7 @@ function renderCard(root) {
     setTimeout(() => focusTop(inp), 50);
     const reveal = (typed) => {
       ses.typed = typed;
-      ses.verdict = checkAnswer(typed, c.answer);
+      ses.verdict = checkWithAlso(typed, c.answer, alsoCard(c));
       ses.revealed = true;
       renderRecall(root);
       const u = audioUrl(c);
@@ -127,6 +127,7 @@ function renderCard(root) {
 
 const VERDICT = {
   match: ['ok', 'Stimmt.'],
+  also: ['ok', 'Auch richtig. Auf der Karte steht ein anderes Wort dafür.'],
   close: ['near', 'Fast. Vergleich genau.'],
   miss: ['off', 'Anders als auf der Karte. Vergleich selbst: Ein anderes passendes Wort zählt auch.'],
   empty: ['', ''],
@@ -136,7 +137,7 @@ function revealed(c, enFront, url) {
   const [cls, text] = VERDICT[ses.verdict] ?? VERDICT.empty;
   const s = S.settings;
   const labels = [1, 2, 3, 4].map((r) => formatInterval(schedule(c, r, s)));
-  const suggest = ses.verdict === 'match' ? 3 : ses.verdict === 'close' ? 2 : ses.verdict === 'miss' || ses.verdict === 'empty' ? 1 : 0;
+  const suggest = ses.verdict === 'match' || ses.verdict === 'also' ? 3 : ses.verdict === 'close' ? 2 : ses.verdict === 'miss' || ses.verdict === 'empty' ? 1 : 0;
   return `
     <div class="card-back ${!enFront ? 'en' : ''}">${c.back}</div>
     ${!enFront && url ? `<button class="icon-btn" id="again" aria-label="Nochmal anhören">▶︎ Nochmal hören</button>` : ''}

@@ -410,19 +410,19 @@
  },
  "choice": [
   {
-   "en": "She is the ___. She makes the decisions.",
+   "en": "The ___ of a company makes the decisions.",
    "options": [
     "boss",
     "chef"
    ],
    "answer": "boss",
-   "de": "Sie ist die Chefin. Sie trifft die Entscheidungen."
+   "de": "Der Chef einer Firma trifft die Entscheidungen."
   },
   {
    "en": "He ___ for a job in Glasgow.",
    "options": [
     "applied",
-    "advertised"
+    "requested"
    ],
    "answer": "applied",
    "de": "Er hat sich um eine Stelle in Glasgow beworben."

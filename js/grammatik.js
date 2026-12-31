@@ -2,7 +2,7 @@
 // First come the patterns that went wrong in the placement test (S.profile.gramFirst), then the order of the course.
 import { S, save, recordReview, block } from './store.js';
 import { schedule, formatInterval } from './scheduler.js';
-import { isGrammar, gramCard, grammarParts, grammarPool, norm, checkAnswer } from './cards.js';
+import { isGrammar, gramCard, grammarParts, grammarPool, checkWithAlso } from './cards.js';
 import { markChanged, markMeta } from './sync.js';
 import { audioUrl, play, stop, textUrl } from './audio.js';
 import { esc, focusTop } from './ui.js';
@@ -171,7 +171,7 @@ function exercise(root) {
       ev.preventDefault();
       root.querySelector('#f').remove();
       x.loesung ??= x.en.replace('___', x.answer);
-      showSolution(norm(inp.value) === norm(x.answer) || checkAnswer(inp.value, x.answer) === 'match');
+      showSolution(['match', 'also'].includes(checkWithAlso(inp.value, x.answer, x.auch)));
     });
   } else if (x.type === 'order') {
     // { type, aufgabe?, parts: [in the right order], de? } – tap the pieces into a sentence

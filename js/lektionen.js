@@ -2,8 +2,8 @@
 // „en-lektion|<id>“ (text, words, grammar, talk topics, plan) and „en-ton|<id>“ (voice clips, see audio.js).
 // Lesson: { id, nr, createdAt, title, text, gut[], ueben[], words[], grammar[], topics[], plan: { newCards, gramFirst[], repeat[], stage, stageWhy } }
 import { S, save } from './store.js';
-import { GRAM, goToStage } from './content.js';
-import { hasWord } from './cards.js';
+import { GRAM, AUCH, goToStage } from './content.js';
+import { hasWord, slug } from './cards.js';
 import { markMeta, markChanged } from './sync.js';
 import { startWords } from './werkstatt.js';
 import { startGrammatik } from './grammatik.js';
@@ -18,6 +18,7 @@ export const newLesson = () => { const l = latest(); return l && !seen()[l.id] ?
 /** Personal grammar joins the course patterns. Called after loading and whenever a lesson arrives. */
 export function registerLessons() {
   for (const l of lessons()) for (const p of l.grammar ?? []) GRAM[p.id] ??= { ...p, nr: 500, personal: true };
+  for (const l of lessons()) for (const w of l.words ?? []) if (w.auch?.length) (AUCH.satz[`${w.ex}|${w.gap}`] ??= w.auch), (AUCH.wort[slug(w.en)] ??= w.auch);
 }
 export const plan = () => latest()?.plan ?? {};
 export const lessonTopics = () => latest()?.topics ?? [];

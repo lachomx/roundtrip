@@ -142,8 +142,8 @@
    {
     "en": "quality",
     "de": "Qualität",
-    "ex": "The quality is better than the price.",
-    "exDe": "Die Qualität ist besser als der Preis.",
+    "ex": "The quality of this coat is very good.",
+    "exDe": "Die Qualität dieses Mantels ist sehr gut.",
     "gap": "quality"
    },
    {
@@ -365,7 +365,7 @@
    "en": "change",
    "de": "Wechselgeld",
    "ex": "Keep the change.",
-   "exDe": "Das Wechselgeld ist für Sie.",
+   "exDe": "Behalten Sie das Wechselgeld.",
    "gap": "change"
   },
   {
@@ -433,13 +433,13 @@
    "de": "Blau ist deine Farbe. Es steht dir wirklich."
   },
   {
-   "en": "It is broken. I would like a ___.",
+   "en": "It is broken. I would like a full ___.",
    "options": [
     "refund",
     "receipt"
    ],
    "answer": "refund",
-   "de": "Es ist kaputt. Ich möchte mein Geld zurück."
+   "de": "Es ist kaputt. Ich möchte den vollen Preis zurück."
   },
   {
    "en": "We ___ fifty pounds on presents.",
@@ -474,7 +474,7 @@
     "q": "Oh dear. Do you have the receipt?",
     "qDe": "Oje. Haben Sie den Kassenbon?",
     "hint": "Du hast ihn. Sag, was du möchtest",
-    "model": "Yes, I have. I'd like to exchange it, please."
+    "model": "Yes, I do. I'd like to exchange it, please."
    },
    {
     "q": "We don't have your size any more. What about this green one?",

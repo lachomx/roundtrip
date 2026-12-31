@@ -1,0 +1,2673 @@
+{
+ "wort": {
+  "border": [
+   "frontier"
+  ],
+  "nearby": [
+   "around here",
+   "close by",
+   "in the area",
+   "near here"
+  ],
+  "grown-up": [
+   "adult"
+  ],
+  "to-introduce": [
+   "present"
+  ],
+  "to-look-forward-to": [
+   "be looking forward to"
+  ],
+  "relative": [
+   "family member",
+   "relation"
+  ],
+  "to-grow-up": [
+   "be brought up",
+   "be raised"
+  ],
+  "to-get-to-know": [
+   "meet"
+  ],
+  "quiet": [
+   "calm",
+   "peaceful"
+  ],
+  "to-keep-in-touch": [
+   "keep in contact",
+   "stay in contact",
+   "stay in touch"
+  ],
+  "to-have-in-common": [
+   "share"
+  ],
+  "to-get-married": [
+   "marry"
+  ],
+  "polite": [
+   "courteous"
+  ],
+  "a-few": [
+   "a couple of",
+   "several",
+   "some"
+  ],
+  "single": [
+   "unmarried"
+  ],
+  "kind": [
+   "nice"
+  ],
+  "funny": [
+   "amusing"
+  ],
+  "shy": [
+   "timid"
+  ],
+  "to-chat": [
+   "talk"
+  ],
+  "to-move-house": [
+   "move"
+  ],
+  "abroad": [
+   "in a foreign country",
+   "overseas"
+  ],
+  "hometown": [
+   "home town"
+  ],
+  "platform": [
+   "track"
+  ],
+  "journey": [
+   "drive",
+   "ride",
+   "trip"
+  ],
+  "return-ticket": [
+   "return",
+   "round-trip ticket"
+  ],
+  "to-change-trains": [
+   "change",
+   "switch trains"
+  ],
+  "direct": [
+   "non-stop"
+  ],
+  "timetable": [
+   "schedule"
+  ],
+  "to-get-off": [
+   "get out"
+  ],
+  "to-get-on": [
+   "board",
+   "get into"
+  ],
+  "luggage": [
+   "baggage"
+  ],
+  "fare": [
+   "ticket price"
+  ],
+  "crowded": [
+   "busy",
+   "full",
+   "overcrowded",
+   "packed"
+  ],
+  "to-cancel": [
+   "call off"
+  ],
+  "on-time": [
+   "punctual",
+   "punctually"
+  ],
+  "passenger": [
+   "traveller"
+  ],
+  "to-board": [
+   "enter",
+   "get on"
+  ],
+  "to-reserve": [
+   "book"
+  ],
+  "suitcase": [
+   "case"
+  ],
+  "queue": [
+   "line"
+  ],
+  "to-hurry-up": [
+   "be quick",
+   "get a move on",
+   "hurry"
+  ],
+  "to-catch": [
+   "get",
+   "make",
+   "take"
+  ],
+  "one-way": [
+   "single"
+  ],
+  "to-pick-up": [
+   "collect",
+   "fetch"
+  ],
+  "to-book": [
+   "reserve"
+  ],
+  "to-fill-in": [
+   "complete",
+   "fill out"
+  ],
+  "floor": [
+   "storey"
+  ],
+  "lift": [
+   "elevator"
+  ],
+  "stay": [
+   "visit"
+  ],
+  "heating": [
+   "heater",
+   "radiator"
+  ],
+  "blanket": [
+   "cover",
+   "duvet"
+  ],
+  "noisy": [
+   "loud"
+  ],
+  "available": [
+   "free",
+   "vacant"
+  ],
+  "to-repair": [
+   "fix",
+   "mend"
+  ],
+  "to-complain": [
+   "make a complaint"
+  ],
+  "comfortable": [
+   "comfy",
+   "cosy"
+  ],
+  "to-recommend": [
+   "suggest"
+  ],
+  "to-wake-up": [
+   "wake"
+  ],
+  "bill": [
+   "check",
+   "invoice"
+  ],
+  "guest": [
+   "visitor"
+  ],
+  "light-bulb": [
+   "bulb"
+  ],
+  "stairs": [
+   "staircase",
+   "steps"
+  ],
+  "to-switch-off": [
+   "put out",
+   "turn off"
+  ],
+  "to-switch-on": [
+   "put on",
+   "turn on"
+  ],
+  "deposit": [
+   "down payment"
+  ],
+  "double-room": [
+   "double"
+  ],
+  "starter": [
+   "appetiser",
+   "appetizer",
+   "first course"
+  ],
+  "main-course": [
+   "main",
+   "main dish"
+  ],
+  "to-contain": [
+   "have in it",
+   "include"
+  ],
+  "delicious": [
+   "tasty",
+   "very tasty",
+   "yummy"
+  ],
+  "spicy": [
+   "hot"
+  ],
+  "raw": [
+   "uncooked"
+  ],
+  "to-share": [
+   "split"
+  ],
+  "tip": [
+   "gratuity",
+   "hint"
+  ],
+  "to-pay-separately": [
+   "pay individually",
+   "split the bill"
+  ],
+  "to-taste": [
+   "try"
+  ],
+  "to-avoid": [
+   "stay away from"
+  ],
+  "to-be-full": [
+   "have had enough"
+  ],
+  "dessert": [
+   "pudding"
+  ],
+  "sour": [
+   "tart"
+  ],
+  "fried": [
+   "pan-fried"
+  ],
+  "boiled": [
+   "cooked"
+  ],
+  "tasty": [
+   "delicious",
+   "good",
+   "yummy"
+  ],
+  "to-pour": [
+   "pour out",
+   "serve"
+  ],
+  "leftovers": [
+   "leftover food"
+  ],
+  "to-be-allergic-to": [
+   "have an allergy to"
+  ],
+  "straight-on": [
+   "straight",
+   "straight ahead"
+  ],
+  "to-turn": [
+   "go",
+   "turn off"
+  ],
+  "to-reach": [
+   "arrive at",
+   "get to"
+  ],
+  "traffic-lights": [
+   "lights",
+   "stoplight",
+   "traffic light"
+  ],
+  "to-cross": [
+   "go across",
+   "go over",
+   "walk across"
+  ],
+  "within-walking-distance": [
+   "accessible on foot",
+   "reachable on foot"
+  ],
+  "to-get-lost": [
+   "lose one's way",
+   "lose your way"
+  ],
+  "roundabout": [
+   "traffic circle"
+  ],
+  "opposite": [
+   "across from",
+   "facing"
+  ],
+  "sign": [
+   "signpost"
+  ],
+  "pavement": [
+   "sidewalk"
+  ],
+  "to-be-worth": [
+   "be worth it",
+   "be worthwhile"
+  ],
+  "view": [
+   "panorama"
+  ],
+  "surroundings": [
+   "area",
+   "surrounding area"
+  ],
+  "at-least": [
+   "a minimum of"
+  ],
+  "to-repeat": [
+   "say again"
+  ],
+  "entrance": [
+   "entry",
+   "way in"
+  ],
+  "crossroads": [
+   "intersection",
+   "junction"
+  ],
+  "footpath": [
+   "path",
+   "walkway"
+  ],
+  "to-pass": [
+   "go past",
+   "pass by",
+   "walk by",
+   "walk past"
+  ],
+  "to-head-for": [
+   "be on the way to",
+   "go to",
+   "head to"
+  ],
+  "ahead": [
+   "ahead of us",
+   "in front",
+   "in front of us",
+   "up ahead"
+  ],
+  "beyond": [
+   "behind",
+   "on the other side of",
+   "past"
+  ],
+  "towards": [
+   "in the direction of",
+   "toward"
+  ],
+  "local": [
+   "local person",
+   "resident"
+  ],
+  "wide": [
+   "broad"
+  ],
+  "dead-end": [
+   "cul-de-sac"
+  ],
+  "shortcut": [
+   "short cut"
+  ],
+  "to-wander": [
+   "roam",
+   "stroll",
+   "walk"
+  ],
+  "nowhere": [
+   "no place"
+  ],
+  "halfway": [
+   "half way",
+   "midway"
+  ],
+  "to-exchange": [
+   "change",
+   "swap"
+  ],
+  "to-try-on": [
+   "try"
+  ],
+  "to-suit": [
+   "look good on"
+  ],
+  "bargain": [
+   "deal",
+   "good deal",
+   "steal"
+  ],
+  "refund": [
+   "money back",
+   "reimbursement"
+  ],
+  "to-spend": [
+   "pay"
+  ],
+  "discount": [
+   "price reduction",
+   "reduction"
+  ],
+  "to-return": [
+   "bring back",
+   "come back",
+   "give back",
+   "go back",
+   "take back"
+  ],
+  "useful": [
+   "handy",
+   "helpful",
+   "practical"
+  ],
+  "to-look-for": [
+   "be looking for",
+   "search for",
+   "try to find"
+  ],
+  "present": [
+   "gift"
+  ],
+  "customer": [
+   "client",
+   "shopper"
+  ],
+  "till": [
+   "cash desk",
+   "cash register",
+   "checkout",
+   "counter"
+  ],
+  "price-tag": [
+   "price",
+   "price label"
+  ],
+  "loose": [
+   "baggy",
+   "wide"
+  ],
+  "tight": [
+   "narrow"
+  ],
+  "striped": [
+   "stripey",
+   "stripy"
+  ],
+  "changing-room": [
+   "dressing room",
+   "fitting room"
+  ],
+  "to-queue": [
+   "line up",
+   "stand in a queue",
+   "stand in line",
+   "wait in line"
+  ],
+  "second-hand": [
+   "pre-owned",
+   "used"
+  ],
+  "brand": [
+   "label",
+   "make"
+  ],
+  "parcel": [
+   "package",
+   "packet"
+  ],
+  "faulty": [
+   "broken",
+   "defective"
+  ],
+  "guarantee": [
+   "warranty"
+  ],
+  "to-wrap": [
+   "gift-wrap",
+   "pack",
+   "wrap up"
+  ],
+  "to-choose": [
+   "decide",
+   "pick",
+   "select"
+  ],
+  "to-cost-a-fortune": [
+   "cost a bomb",
+   "cost an arm and a leg"
+  ],
+  "to-hurt": [
+   "ache",
+   "be painful"
+  ],
+  "advice": [
+   "piece of advice",
+   "tip",
+   "tips"
+  ],
+  "twice": [
+   "two times"
+  ],
+  "to-feel-dizzy": [
+   "be dizzy",
+   "feel giddy",
+   "feel light-headed"
+  ],
+  "injury": [
+   "wound"
+  ],
+  "to-recover": [
+   "get better",
+   "get well"
+  ],
+  "to-catch-a-cold": [
+   "get a cold"
+  ],
+  "pain": [
+   "ache"
+  ],
+  "to-give-up": [
+   "quit",
+   "stop"
+  ],
+  "stomach": [
+   "belly",
+   "tummy"
+  ],
+  "fever": [
+   "high temperature",
+   "temperature"
+  ],
+  "flu": [
+   "influenza"
+  ],
+  "pill": [
+   "tablet"
+  ],
+  "ointment": [
+   "cream",
+   "salve"
+  ],
+  "plaster": [
+   "band-aid",
+   "sticking plaster"
+  ],
+  "bandage": [
+   "dressing"
+  ],
+  "to-faint": [
+   "black out",
+   "pass out"
+  ],
+  "itchy": [
+   "itching"
+  ],
+  "surgery": [
+   "an operation",
+   "operation"
+  ],
+  "painkiller": [
+   "pain reliever"
+  ],
+  "to-rest": [
+   "have a rest",
+   "relax",
+   "take a rest",
+   "take it easy"
+  ],
+  "to-get-better": [
+   "get well",
+   "recover"
+  ],
+  "exhausted": [
+   "shattered",
+   "very tired",
+   "worn out"
+  ],
+  "colleague": [
+   "co-worker",
+   "workmate"
+  ],
+  "to-decide": [
+   "choose",
+   "make a decision"
+  ],
+  "company": [
+   "business",
+   "firm"
+  ],
+  "to-earn": [
+   "make"
+  ],
+  "skill": [
+   "ability"
+  ],
+  "to-be-responsible-for": [
+   "be in charge of"
+  ],
+  "meeting": [
+   "discussion"
+  ],
+  "to-manage": [
+   "cope with",
+   "handle",
+   "run"
+  ],
+  "to-improve": [
+   "become better",
+   "get better"
+  ],
+  "to-get-used-to": [
+   "become used to",
+   "get accustomed to"
+  ],
+  "training": [
+   "apprenticeship",
+   "education"
+  ],
+  "to-be-in-charge": [
+   "be in control",
+   "be responsible",
+   "be the boss"
+  ],
+  "employee": [
+   "member of staff",
+   "staff member",
+   "worker"
+  ],
+  "salary": [
+   "pay",
+   "wage"
+  ],
+  "to-hire": [
+   "employ",
+   "recruit",
+   "take on"
+  ],
+  "to-quit": [
+   "give up",
+   "leave",
+   "resign",
+   "stop"
+  ],
+  "to-be-made-redundant": [
+   "be laid off"
+  ],
+  "overtime": [
+   "extra hours"
+  ],
+  "deadline": [
+   "closing date",
+   "due date"
+  ],
+  "to-be-self-employed": [
+   "be freelance",
+   "work for oneself"
+  ],
+  "degree": [
+   "university degree"
+  ],
+  "apprenticeship": [
+   "traineeship"
+  ],
+  "to-be-promoted": [
+   "get promoted"
+  ],
+  "teamwork": [
+   "cooperation"
+  ],
+  "reliable": [
+   "dependable",
+   "trustworthy"
+  ],
+  "hard-working": [
+   "diligent",
+   "industrious"
+  ],
+  "demanding": [
+   "challenging",
+   "exhausting",
+   "tiring",
+   "tough"
+  ],
+  "rewarding": [
+   "fulfilling",
+   "satisfying"
+  ],
+  "to-deal-with": [
+   "cope with",
+   "handle"
+  ],
+  "to-run-a-business": [
+   "have a business",
+   "manage a business",
+   "own a business",
+   "run a shop"
+  ],
+  "forecast": [
+   "prediction",
+   "weather forecast"
+  ],
+  "path": [
+   "footpath",
+   "track",
+   "trail"
+  ],
+  "to-suggest": [
+   "advise",
+   "propose",
+   "recommend"
+  ],
+  "to-join": [
+   "come along",
+   "come with",
+   "take part"
+  ],
+  "careful": [
+   "cautious"
+  ],
+  "to-hike": [
+   "go hiking",
+   "walk"
+  ],
+  "scenery": [
+   "countryside",
+   "landscape"
+  ],
+  "outdoors": [
+   "in the open air",
+   "out of doors",
+   "outside"
+  ],
+  "to-be-keen-on": [
+   "be crazy about",
+   "be enthusiastic about",
+   "be into",
+   "be passionate about"
+  ],
+  "wildlife": [
+   "fauna"
+  ],
+  "to-relax": [
+   "unwind"
+  ],
+  "to-arrange": [
+   "agree",
+   "make an appointment",
+   "organise",
+   "plan"
+  ],
+  "drizzle": [
+   "light rain"
+  ],
+  "breeze": [
+   "gentle wind",
+   "light wind"
+  ],
+  "thunderstorm": [
+   "storm",
+   "thunder storm"
+  ],
+  "lightning": [
+   "flash of lightning"
+  ],
+  "fog": [
+   "mist"
+  ],
+  "to-freeze": [
+   "freeze over"
+  ],
+  "to-melt": [
+   "thaw"
+  ],
+  "branch": [
+   "bough"
+  ],
+  "meadow": [
+   "field",
+   "pasture"
+  ],
+  "shore": [
+   "bank",
+   "riverbank",
+   "waterfront",
+   "waterside"
+  ],
+  "peaceful": [
+   "calm",
+   "quiet",
+   "tranquil"
+  ],
+  "to-camp": [
+   "go camping"
+  ],
+  "to-go-fishing": [
+   "fish",
+   "go angling"
+  ],
+  "gardening": [
+   "garden work",
+   "working in the garden",
+   "yard work"
+  ],
+  "binoculars": [
+   "field glasses",
+   "pair of binoculars"
+  ],
+  "opinion": [
+   "view"
+  ],
+  "although": [
+   "even though",
+   "though"
+  ],
+  "to-change-your-mind": [
+   "change one's mind",
+   "change your opinion"
+  ],
+  "to-ban": [
+   "forbid",
+   "outlaw",
+   "prohibit"
+  ],
+  "advantage": [
+   "benefit",
+   "plus"
+  ],
+  "to-increase": [
+   "go up",
+   "raise",
+   "rise"
+  ],
+  "to-solve": [
+   "fix",
+   "resolve",
+   "sort out"
+  ],
+  "however": [
+   "but",
+   "nevertheless",
+   "yet"
+  ],
+  "to-support": [
+   "back",
+   "be in favour of"
+  ],
+  "to-argue": [
+   "fight",
+   "quarrel"
+  ],
+  "fair": [
+   "just"
+  ],
+  "to-affect": [
+   "concern",
+   "have an effect on",
+   "impact",
+   "influence"
+  ],
+  "to-disagree": [
+   "don't agree",
+   "have a different opinion",
+   "see it differently"
+  ],
+  "point-of-view": [
+   "opinion",
+   "position",
+   "standpoint",
+   "viewpoint"
+  ],
+  "to-convince": [
+   "persuade"
+  ],
+  "source": [
+   "origin"
+  ],
+  "to-vote": [
+   "go and vote"
+  ],
+  "waste": [
+   "garbage",
+   "rubbish",
+   "trash"
+  ],
+  "to-protect": [
+   "conserve",
+   "preserve"
+  ],
+  "to-decrease": [
+   "come down",
+   "drop",
+   "fall",
+   "go down"
+  ],
+  "disadvantage": [
+   "downside",
+   "drawback"
+  ],
+  "to-consider": [
+   "think about"
+  ],
+  "on-the-one-hand": [
+   "on one hand"
+  ],
+  "therefore": [
+   "for that reason",
+   "so",
+   "that's why",
+   "thus"
+  ],
+  "whether": [
+   "if"
+  ],
+  "to-break-down": [
+   "have a breakdown"
+  ],
+  "engine": [
+   "motor"
+  ],
+  "petrol-station": [
+   "filling station",
+   "garage",
+   "gas station",
+   "service station"
+  ],
+  "to-happen": [
+   "occur"
+  ],
+  "to-fix": [
+   "mend",
+   "repair"
+  ],
+  "safe": [
+   "secure"
+  ],
+  "to-steal": [
+   "nick",
+   "take"
+  ],
+  "wallet": [
+   "billfold",
+   "purse"
+  ],
+  "accident": [
+   "car accident",
+   "crash"
+  ],
+  "witness": [
+   "eyewitness"
+  ],
+  "driving-licence": [
+   "driver's licence",
+   "licence"
+  ],
+  "to-lend": [
+   "loan"
+  ],
+  "damage": [
+   "harm"
+  ],
+  "fault": [
+   "mistake"
+  ],
+  "flat-tyre": [
+   "flat",
+   "puncture"
+  ],
+  "boot": [
+   "trunk"
+  ],
+  "to-tow": [
+   "tow away"
+  ],
+  "to-crash": [
+   "collide",
+   "have an accident"
+  ],
+  "fire-brigade": [
+   "fire department",
+   "fire service"
+  ],
+  "power-cut": [
+   "blackout",
+   "power failure",
+   "power outage"
+  ],
+  "to-charge": [
+   "charge up",
+   "recharge"
+  ],
+  "out-of-order": [
+   "broken",
+   "not working",
+   "out of service"
+  ],
+  "to-apologise": [
+   "say sorry"
+  ],
+  "mess": [
+   "chaos"
+  ],
+  "to-sort-out": [
+   "clear up",
+   "deal with",
+   "settle",
+   "solve"
+  ],
+  "to-cope-with": [
+   "deal with",
+   "handle",
+   "manage"
+  ],
+  "to-panic": [
+   "get into a panic"
+  ],
+  "to-call-back": [
+   "phone back",
+   "ring back"
+  ],
+  "nightmare": [
+   "bad dream"
+  ],
+  "unforgettable": [
+   "memorable"
+  ],
+  "annoying": [
+   "irritating"
+  ],
+  "in-the-end": [
+   "at the end",
+   "eventually",
+   "finally"
+  ],
+  "definitely": [
+   "absolutely",
+   "certainly",
+   "for sure"
+  ],
+  "suddenly": [
+   "all of a sudden"
+  ],
+  "to-realise": [
+   "notice",
+   "recognise"
+  ],
+  "surprised": [
+   "amazed",
+   "astonished"
+  ],
+  "embarrassing": [
+   "awkward"
+  ],
+  "to-turn-out": [
+   "emerge"
+  ],
+  "luckily": [
+   "fortunately",
+   "thankfully"
+  ],
+  "grateful": [
+   "thankful"
+  ],
+  "to-say-goodbye": [
+   "say bye",
+   "say farewell"
+  ],
+  "to-remember": [
+   "recall"
+  ],
+  "invitation": [
+   "invite"
+  ],
+  "once": [
+   "one time"
+  ],
+  "at-first": [
+   "at the beginning",
+   "in the beginning",
+   "initially",
+   "to begin with",
+   "to start with"
+  ],
+  "meanwhile": [
+   "in the meantime"
+  ],
+  "as-soon-as": [
+   "once",
+   "the moment"
+  ],
+  "until": [
+   "till"
+  ],
+  "while": [
+   "as",
+   "whilst"
+  ],
+  "to-shout": [
+   "cry",
+   "scream",
+   "yell"
+  ],
+  "to-cry": [
+   "weep"
+  ],
+  "to-notice": [
+   "see",
+   "spot"
+  ],
+  "to-pretend": [
+   "act as if"
+  ],
+  "to-hug": [
+   "embrace",
+   "hug each other"
+  ],
+  "lonely": [
+   "alone"
+  ],
+  "excited": [
+   "nervous",
+   "thrilled"
+  ],
+  "memory": [
+   "recollection"
+  ],
+  "souvenir": [
+   "keepsake",
+   "memento"
+  ],
+  "farewell": [
+   "goodbye",
+   "parting"
+  ],
+  "to-come-true": [
+   "become reality",
+   "come to pass"
+  ],
+  "could-you-say-that-again": [
+   "can you repeat that",
+   "can you say that again",
+   "could you repeat that",
+   "could you say that once more"
+  ],
+  "to-get": [
+   "receive"
+  ],
+  "to-speak-more-slowly": [
+   "speak slower",
+   "talk more slowly",
+   "talk slower"
+  ],
+  "actually": [
+   "as a matter of fact",
+   "in fact",
+   "really"
+  ],
+  "what-does-it-mean": [
+   "what does that mean",
+   "what does this mean"
+  ],
+  "eventually": [
+   "at some point",
+   "finally",
+   "in the end",
+   "sooner or later"
+  ],
+  "how-do-you-say": [
+   "how do I say",
+   "how do we say",
+   "how does one say"
+  ],
+  "sensible": [
+   "rational",
+   "reasonable"
+  ],
+  "let-me-think": [
+   "let me see",
+   "let me think about it"
+  ],
+  "it-doesn-t-matter": [
+   "it's not a problem",
+   "never mind",
+   "no problem",
+   "that doesn't matter"
+  ],
+  "gift": [
+   "present"
+  ],
+  "that-sounds-good": [
+   "it sounds good",
+   "sounds good",
+   "this sounds good"
+  ],
+  "to-be-looking-for": [
+   "be searching for",
+   "look for",
+   "search for"
+  ],
+  "chef": [
+   "cook"
+  ],
+  "i-m-just-looking": [
+   "I'm just browsing",
+   "I'm just looking around",
+   "just looking"
+  ],
+  "brave": [
+   "courageous"
+  ],
+  "to-be-on-the-safe-side": [
+   "just in case",
+   "just to be safe",
+   "to be safe"
+  ],
+  "handy": [
+   "convenient",
+   "practical",
+   "useful"
+  ],
+  "it-s-up-to-you": [
+   "it's your choice",
+   "it's your decision",
+   "that's up to you",
+   "that's your decision",
+   "you decide"
+  ],
+  "mobile-phone": [
+   "cell phone",
+   "cellphone",
+   "mobile",
+   "phone",
+   "smartphone"
+  ],
+  "as-far-as-i-know": [
+   "to my knowledge",
+   "to the best of my knowledge"
+  ],
+  "self-confident": [
+   "confident",
+   "self-assured"
+  ],
+  "by-the-way": [
+   "incidentally"
+  ],
+  "self-conscious": [
+   "inhibited"
+  ],
+  "i-m-afraid": [
+   "sadly",
+   "sorry",
+   "unfortunately"
+  ],
+  "spare": [
+   "extra",
+   "left over"
+  ],
+  "no-worries": [
+   "no problem",
+   "not a problem"
+  ],
+  "it-depends": [
+   "that depends"
+  ],
+  "to-donate": [
+   "give",
+   "make a donation"
+  ],
+  "i-don-t-mind": [
+   "it doesn't bother me",
+   "that doesn't bother me"
+  ],
+  "map": [
+   "city map",
+   "street map"
+  ],
+  "to-be-about-to": [
+   "be just about to",
+   "be on the point of"
+  ],
+  "how-about": [
+   "what about"
+  ],
+  "to-be-in-a-hurry": [
+   "be in a rush"
+  ],
+  "warehouse": [
+   "depot",
+   "storehouse"
+  ],
+  "to-make-a-mistake": [
+   "make an error"
+  ],
+  "take-care": [
+   "look after yourself",
+   "take care of yourself"
+  ],
+  "to-overhear": [
+   "hear by accident",
+   "hear by chance"
+  ],
+  "it-s-worth-it": [
+   "it is worthwhile",
+   "it's worthwhile"
+  ],
+  "to-wonder": [
+   "ask oneself",
+   "ask yourself"
+  ],
+  "on-purpose": [
+   "deliberately",
+   "intentionally"
+  ],
+  "to-be-fed-up-with": [
+   "be sick of",
+   "be tired of",
+   "have had enough of"
+  ],
+  "fabric": [
+   "cloth",
+   "material",
+   "textile"
+  ],
+  "instead-of": [
+   "in place of",
+   "rather than"
+  ]
+ },
+ "satz": {
+  "We live close to the French border.|border": [
+   "frontier"
+  ],
+  "Is there a bakery nearby?|nearby": [
+   "close by",
+   "near here",
+   "around here",
+   "in the area"
+  ],
+  "They have two grown-up sons.|grown-up": [
+   "adult"
+  ],
+  "May I introduce my wife?|introduce": [
+   "present"
+  ],
+  "I look forward to the trip.|look forward to": [
+   "am looking forward to"
+  ],
+  "Most of my relatives live in the north.|relatives": [
+   "relations",
+   "family members",
+   "family"
+  ],
+  "I grew up in a village.|grew up": [
+   "was brought up",
+   "was raised"
+  ],
+  "I got to know her at work.|got to know": [
+   "met"
+  ],
+  "It is a quiet street with old trees.|quiet": [
+   "calm",
+   "peaceful"
+  ],
+  "Let's keep in touch!|keep in touch": [
+   "stay in touch",
+   "stay in contact",
+   "keep in contact"
+  ],
+  "They got married in May.|got married": [
+   "married"
+  ],
+  "The staff were very polite.|polite": [
+   "courteous"
+  ],
+  "I know a few words of French.|a few": [
+   "some",
+   "several",
+   "a couple of"
+  ],
+  "Is he married or single?|single": [
+   "unmarried"
+  ],
+  "That is very kind of you.|kind": [
+   "nice"
+  ],
+  "She told us a funny story.|funny": [
+   "humorous"
+  ],
+  "I was shy as a child.|shy": [
+   "timid"
+  ],
+  "We chatted for an hour.|chatted": [
+   "talked"
+  ],
+  "They moved house last year.|moved house": [
+   "moved"
+  ],
+  "Our son works abroad.|abroad": [
+   "overseas",
+   "in a foreign country"
+  ],
+  "My hometown is quite small.|hometown": [
+   "home town"
+  ],
+  "The train leaves from platform four.|platform": [
+   "track"
+  ],
+  "The journey takes two hours.|journey": [
+   "trip",
+   "ride",
+   "drive"
+  ],
+  "A return ticket is cheaper.|return ticket": [
+   "round-trip ticket",
+   "return"
+  ],
+  "You have to change trains in York.|change trains": [
+   "change",
+   "switch trains"
+  ],
+  "Is there a direct bus to the airport?|direct": [
+   "non-stop"
+  ],
+  "The timetable is on the wall.|timetable": [
+   "schedule"
+  ],
+  "Where do I have to get off?|get off": [
+   "get out"
+  ],
+  "We got on the wrong train.|got on": [
+   "boarded",
+   "got into",
+   "got onto"
+  ],
+  "You can leave your luggage here.|luggage": [
+   "baggage",
+   "bags"
+  ],
+  "The underground is crowded in the morning.|crowded": [
+   "packed",
+   "full",
+   "overcrowded",
+   "busy"
+  ],
+  "The train arrived on time.|on time": [
+   "punctually"
+  ],
+  "All passengers must leave the train.|passengers": [
+   "travellers"
+  ],
+  "Please board the train now.|board": [
+   "get on",
+   "enter"
+  ],
+  "I reserved two seats.|reserved": [
+   "booked"
+  ],
+  "This suitcase is too heavy.|suitcase": [
+   "case"
+  ],
+  "There was a long queue at the ticket office.|queue": [
+   "line"
+  ],
+  "Hurry up or we’ll be late!|Hurry up": [
+   "hurry",
+   "be quick"
+  ],
+  "We can still catch the last bus.|catch": [
+   "get",
+   "take",
+   "make"
+  ],
+  "A one-way ticket to Bath, please.|one-way": [
+   "single"
+  ],
+  "Can you pick me up at six?|pick me up": [
+   "collect me",
+   "fetch me"
+  ],
+  "We booked a room with a view.|booked": [
+   "reserved"
+  ],
+  "Please fill in this form.|fill in": [
+   "fill out",
+   "complete"
+  ],
+  "The lift is out of order.|lift": [
+   "elevator"
+  ],
+  "Did you enjoy your stay?|stay": [
+   "visit"
+  ],
+  "The heating does not work.|heating": [
+   "heater",
+   "radiator"
+  ],
+  "The room was noisy at night.|noisy": [
+   "loud"
+  ],
+  "Is there another room available?|available": [
+   "free",
+   "vacant"
+  ],
+  "Someone will repair it today.|repair": [
+   "fix",
+   "mend"
+  ],
+  "I do not like to complain.|complain": [
+   "make a complaint"
+  ],
+  "The bed is very comfortable.|comfortable": [
+   "comfy",
+   "cosy"
+  ],
+  "Can you recommend a restaurant?|recommend": [
+   "suggest"
+  ],
+  "I woke up at six.|woke up": [
+   "woke",
+   "awoke"
+  ],
+  "Could I have the bill, please?|bill": [
+   "check"
+  ],
+  "Breakfast is free for guests.|guests": [
+   "visitors"
+  ],
+  "The light bulb needs changing.|light bulb": [
+   "bulb"
+  ],
+  "The stairs are very narrow.|stairs": [
+   "steps"
+  ],
+  "Please switch off the light.|switch off": [
+   "turn off",
+   "put out"
+  ],
+  "How do I switch on the TV?|switch on": [
+   "turn on",
+   "put on"
+  ],
+  "We paid a small deposit.|deposit": [
+   "down payment"
+  ],
+  "We booked a double room.|double room": [
+   "double"
+  ],
+  "We shared a starter.|starter": [
+   "first course"
+  ],
+  "For the main course, I had fish.|main course": [
+   "main dish",
+   "main"
+  ],
+  "Does the soup contain milk?|contain": [
+   "include"
+  ],
+  "The cake was delicious.|delicious": [
+   "very tasty",
+   "tasty",
+   "yummy"
+  ],
+  "I do not like spicy food.|spicy": [
+   "hot"
+  ],
+  "The meat is still raw inside.|raw": [
+   "uncooked"
+  ],
+  "Shall we share a dessert?|share": [
+   "split"
+  ],
+  "We left a tip on the table.|tip": [
+   "gratuity"
+  ],
+  "We would like to pay separately.|pay separately": [
+   "split the bill",
+   "pay individually"
+  ],
+  "I try to avoid sugar.|avoid": [
+   "stay away from"
+  ],
+  "No, thank you, I am full.|full": [
+   "stuffed"
+  ],
+  "What would you like for dessert?|dessert": [
+   "pudding"
+  ],
+  "These apples are quite sour.|sour": [
+   "tart"
+  ],
+  "I had fried fish with chips.|fried": [
+   "pan-fried"
+  ],
+  "He has a boiled egg every morning.|boiled": [
+   "cooked"
+  ],
+  "The soup was really tasty.|tasty": [
+   "delicious",
+   "good",
+   "yummy"
+  ],
+  "Shall I pour the tea?|pour": [
+   "serve"
+  ],
+  "We ate the leftovers the next day.|leftovers": [
+   "leftover food",
+   "rest"
+  ],
+  "I am allergic to nuts.|am allergic to": [
+   "have an allergy to"
+  ],
+  "Go straight on for two minutes.|straight on": [
+   "straight ahead",
+   "straight"
+  ],
+  "Turn right at the traffic lights.|Turn": [
+   "Go"
+  ],
+  "We reached the top at noon.|reached": [
+   "arrived at",
+   "got to"
+  ],
+  "Stop at the traffic lights.|traffic lights": [
+   "traffic light",
+   "lights",
+   "stoplight"
+  ],
+  "Be careful when you cross the road.|cross": [
+   "go across",
+   "walk across",
+   "go over"
+  ],
+  "The shops are within walking distance.|within walking distance": [
+   "reachable on foot",
+   "accessible on foot"
+  ],
+  "We got lost in the old town.|got lost": [
+   "lost our way"
+  ],
+  "Take the second exit at the roundabout.|roundabout": [
+   "traffic circle"
+  ],
+  "The bank is opposite the station.|opposite": [
+   "across from",
+   "facing"
+  ],
+  "Follow the signs to the castle.|signs": [
+   "signposts",
+   "road signs"
+  ],
+  "Please stay on the pavement.|pavement": [
+   "sidewalk"
+  ],
+  "The view from the tower is great.|view": [
+   "panorama"
+  ],
+  "It takes at least an hour.|at least": [
+   "a minimum of"
+  ],
+  "The entrance is around the corner.|entrance": [
+   "entry",
+   "way in"
+  ],
+  "Stop at the crossroads.|crossroads": [
+   "intersection",
+   "junction"
+  ],
+  "This footpath leads to the river.|footpath": [
+   "path",
+   "walkway"
+  ],
+  "You will pass a small church.|pass": [
+   "go past",
+   "walk past",
+   "pass by",
+   "walk by"
+  ],
+  "We are heading for the castle.|heading for": [
+   "heading to",
+   "heading towards",
+   "going to",
+   "on our way to",
+   "on the way to"
+  ],
+  "There is a car park ahead.|ahead": [
+   "in front of us",
+   "ahead of us",
+   "up ahead",
+   "in front"
+  ],
+  "The beach is just beyond the hill.|beyond": [
+   "behind",
+   "past",
+   "on the other side of"
+  ],
+  "Walk towards the station.|towards": [
+   "toward",
+   "in the direction of"
+  ],
+  "A local showed us the way.|local": [
+   "resident",
+   "local person"
+  ],
+  "The river is very wide here.|wide": [
+   "broad"
+  ],
+  "This road is a dead end.|dead end": [
+   "cul-de-sac"
+  ],
+  "I know a shortcut through the park.|shortcut": [
+   "short cut"
+  ],
+  "We wandered through the old town.|wandered": [
+   "strolled",
+   "walked",
+   "roamed"
+  ],
+  "There was nowhere to sit.|nowhere": [
+   "no place"
+  ],
+  "We stopped halfway for lunch.|halfway": [
+   "half way",
+   "midway"
+  ],
+  "I would like to exchange these shoes.|exchange": [
+   "change",
+   "swap"
+  ],
+  "Can I try on the blue one?|try on": [
+   "try"
+  ],
+  "That colour suits you.|suits": [
+   "looks good on",
+   "looks great on"
+  ],
+  "This coat was a real bargain.|bargain": [
+   "steal",
+   "deal"
+  ],
+  "They gave me a full refund.|refund": [
+   "reimbursement"
+  ],
+  "I spent too much money.|spent": [
+   "paid"
+  ],
+  "Is there a discount for older people?|discount": [
+   "reduction",
+   "price reduction"
+  ],
+  "A small knife is always useful.|useful": [
+   "handy",
+   "helpful",
+   "practical"
+  ],
+  "I am looking for a present.|looking for": [
+   "searching for",
+   "trying to find"
+  ],
+  "She wrapped the present in blue paper.|present": [
+   "gift"
+  ],
+  "The shop was full of customers.|customers": [
+   "shoppers",
+   "clients"
+  ],
+  "Please pay at the till.|till": [
+   "checkout",
+   "cash desk",
+   "counter",
+   "cash register"
+  ],
+  "There is no price tag on this shirt.|price tag": [
+   "price label",
+   "price"
+  ],
+  "These trousers are a bit loose.|loose": [
+   "baggy",
+   "wide"
+  ],
+  "My shoes are too tight.|tight": [
+   "narrow"
+  ],
+  "She wore a striped dress.|striped": [
+   "stripy",
+   "stripey"
+  ],
+  "Where is the changing room?|changing room": [
+   "fitting room",
+   "dressing room"
+  ],
+  "We queued for twenty minutes.|queued": [
+   "stood in line",
+   "waited in line",
+   "lined up",
+   "queued up",
+   "stood in a queue"
+  ],
+  "I like second-hand books.|second-hand": [
+   "used",
+   "pre-owned"
+  ],
+  "I don’t know this brand.|brand": [
+   "make",
+   "label"
+  ],
+  "A parcel arrived for you.|parcel": [
+   "package",
+   "packet"
+  ],
+  "The new lamp is faulty.|faulty": [
+   "defective",
+   "broken"
+  ],
+  "It comes with a two-year guarantee.|guarantee": [
+   "warranty"
+  ],
+  "Could you wrap it, please?|wrap": [
+   "gift-wrap",
+   "pack"
+  ],
+  "I can’t choose between them.|choose": [
+   "decide",
+   "pick"
+  ],
+  "The jacket cost a fortune.|cost a fortune": [
+   "cost a bomb",
+   "cost an arm and a leg"
+  ],
+  "My knee hurts when I walk.|hurts": [
+   "aches",
+   "is painful"
+  ],
+  "She gave me good advice.|advice": [
+   "tips"
+  ],
+  "Take one tablet twice a day.|twice": [
+   "two times"
+  ],
+  "I feel dizzy when I stand up.|dizzy": [
+   "giddy",
+   "light-headed"
+  ],
+  "My insurance pays for it.|insurance": [
+   "insurance company"
+  ],
+  "It is not a serious injury.|injury": [
+   "wound"
+  ],
+  "He recovered quickly after the operation.|recovered": [
+   "got better"
+  ],
+  "I caught a cold on the boat.|caught a cold": [
+   "got a cold"
+  ],
+  "The pain is worse at night.|pain": [
+   "ache"
+  ],
+  "He gave up smoking years ago.|gave up": [
+   "stopped",
+   "quit"
+  ],
+  "Don’t take it on an empty stomach.|stomach": [
+   "tummy"
+  ],
+  "She has had a fever since Monday.|fever": [
+   "temperature",
+   "high temperature"
+  ],
+  "I was in bed with the flu.|flu": [
+   "influenza"
+  ],
+  "Take one pill after dinner.|pill": [
+   "tablet"
+  ],
+  "Put the ointment on twice a day.|ointment": [
+   "cream",
+   "salve"
+  ],
+  "Do you have a plaster for my finger?|plaster": [
+   "band-aid",
+   "sticking plaster"
+  ],
+  "The nurse changed the bandage.|bandage": [
+   "dressing"
+  ],
+  "She almost fainted in the heat.|fainted": [
+   "passed out",
+   "blacked out"
+  ],
+  "My skin is red and itchy.|itchy": [
+   "itching",
+   "itches"
+  ],
+  "He needs surgery on his hip.|surgery": [
+   "an operation"
+  ],
+  "I took a painkiller before bed.|painkiller": [
+   "pain reliever"
+  ],
+  "You should rest for a few days.|rest": [
+   "relax",
+   "take it easy",
+   "have a rest",
+   "take a rest"
+  ],
+  "I hope you get better soon.|get better": [
+   "get well",
+   "recover"
+  ],
+  "After the walk I was exhausted.|exhausted": [
+   "worn out",
+   "shattered",
+   "very tired"
+  ],
+  "My colleagues are helpful.|colleagues": [
+   "co-workers",
+   "workmates",
+   "fellow workers"
+  ],
+  "We decided to stay longer.|decided": [
+   "chose"
+  ],
+  "The company has two hundred workers.|company": [
+   "firm",
+   "business"
+  ],
+  "He earns more than before.|earns": [
+   "makes"
+  ],
+  "Listening is an important skill.|skill": [
+   "ability"
+  ],
+  "I was responsible for the accounts.|responsible for": [
+   "in charge of"
+  ],
+  "The meeting lasted two hours.|meeting": [
+   "discussion"
+  ],
+  "How do you manage all that work?|manage": [
+   "handle",
+   "cope with"
+  ],
+  "My English has improved.|improved": [
+   "got better",
+   "become better"
+  ],
+  "You get used to the noise.|get used to": [
+   "get accustomed to",
+   "become used to"
+  ],
+  "My training took three years.|training": [
+   "apprenticeship"
+  ],
+  "Who is in charge here?|in charge": [
+   "responsible",
+   "the boss",
+   "in control"
+  ],
+  "The firm has fifty employees.|employees": [
+   "workers",
+   "members of staff",
+   "staff members",
+   "staff"
+  ],
+  "The salary is paid monthly.|salary": [
+   "pay"
+  ],
+  "They want to hire two people.|hire": [
+   "employ",
+   "take on",
+   "recruit"
+  ],
+  "He quit his job in spring.|quit": [
+   "left",
+   "resigned from",
+   "gave up"
+  ],
+  "She was made redundant last year.|was made redundant": [
+   "was laid off"
+  ],
+  "We had to do overtime.|overtime": [
+   "extra hours"
+  ],
+  "The deadline is on Friday.|deadline": [
+   "due date",
+   "closing date"
+  ],
+  "My wife is self-employed.|is self-employed": [
+   "works for herself"
+  ],
+  "She has a degree in history.|degree": [
+   "university degree"
+  ],
+  "He was promoted after two years.|was promoted": [
+   "got promoted"
+  ],
+  "Good teamwork is important here.|teamwork": [
+   "cooperation"
+  ],
+  "She is a very reliable person.|reliable": [
+   "dependable",
+   "trustworthy"
+  ],
+  "Our neighbours are hard-working people.|hard-working": [
+   "industrious",
+   "diligent"
+  ],
+  "It was a demanding job.|demanding": [
+   "challenging",
+   "tough"
+  ],
+  "Teaching can be very rewarding.|rewarding": [
+   "fulfilling",
+   "satisfying"
+  ],
+  "I dealt with angry customers.|dealt with": [
+   "handled"
+  ],
+  "They run a business together.|run a business": [
+   "have a business",
+   "own a business",
+   "manage a business",
+   "run a shop"
+  ],
+  "The forecast was wrong again.|forecast": [
+   "weather forecast",
+   "prediction"
+  ],
+  "The path goes through the forest.|path": [
+   "trail",
+   "track",
+   "footpath"
+  ],
+  "What do you suggest?|suggest": [
+   "recommend",
+   "propose",
+   "advise"
+  ],
+  "Would you like to join us?|join": [
+   "come with",
+   "go with",
+   "accompany"
+  ],
+  "Be careful on the ice.|careful": [
+   "cautious"
+  ],
+  "We hiked for five hours.|hiked": [
+   "walked",
+   "went hiking"
+  ],
+  "The scenery is breathtaking.|scenery": [
+   "landscape",
+   "countryside"
+  ],
+  "I love being outdoors.|outdoors": [
+   "outside",
+   "in the open air",
+   "out of doors"
+  ],
+  "She is keen on photography.|keen on": [
+   "enthusiastic about",
+   "into",
+   "crazy about",
+   "passionate about"
+  ],
+  "I relax best by the sea.|relax": [
+   "unwind"
+  ],
+  "We arranged to meet at six.|arranged": [
+   "agreed",
+   "made plans"
+  ],
+  "A cool breeze came from the sea.|breeze": [
+   "wind"
+  ],
+  "The thunderstorm lasted an hour.|thunderstorm": [
+   "storm",
+   "thunder storm"
+  ],
+  "Lightning hit the old tree.|Lightning": [
+   "A flash of lightning",
+   "A bolt of lightning"
+  ],
+  "We couldn’t see much in the fog.|fog": [
+   "mist"
+  ],
+  "The lake freezes in winter.|freezes": [
+   "freezes over"
+  ],
+  "The snow melted overnight.|melted": [
+   "thawed"
+  ],
+  "A branch fell on the path.|branch": [
+   "bough"
+  ],
+  "Sheep were standing in the meadow.|meadow": [
+   "field",
+   "pasture"
+  ],
+  "We walked along the shore.|shore": [
+   "bank",
+   "waterside",
+   "waterfront",
+   "riverbank"
+  ],
+  "It is so peaceful up here.|peaceful": [
+   "quiet",
+   "calm",
+   "tranquil"
+  ],
+  "We camped near a stream.|camped": [
+   "put up our tent"
+  ],
+  "I go fishing on Sundays.|go fishing": [
+   "fish",
+   "go angling"
+  ],
+  "Gardening keeps me fit.|Gardening": [
+   "garden work",
+   "working in the garden"
+  ],
+  "Take your binoculars with you.|binoculars": [
+   "field glasses"
+  ],
+  "In my opinion, it is too expensive.|opinion": [
+   "view"
+  ],
+  "We went out although it was raining.|although": [
+   "though",
+   "even though"
+  ],
+  "I have changed my mind.|changed my mind": [
+   "changed my opinion"
+  ],
+  "They banned smoking in restaurants.|banned": [
+   "prohibited",
+   "outlawed",
+   "forbade",
+   "have banned"
+  ],
+  "The big advantage is the price.|advantage": [
+   "benefit",
+   "plus"
+  ],
+  "Prices have increased again.|increased": [
+   "gone up",
+   "risen"
+  ],
+  "That does not solve the problem.|solve": [
+   "resolve",
+   "sort out",
+   "fix"
+  ],
+  "It is small. However, it is cheap.|However": [
+   "nevertheless",
+   "still"
+  ],
+  "I support the idea.|support": [
+   "back",
+   "am in favour of"
+  ],
+  "They argue about money.|argue": [
+   "quarrel",
+   "fight",
+   "are arguing"
+  ],
+  "That is not fair.|fair": [
+   "just"
+  ],
+  "The strike affects many people.|affects": [
+   "has an effect on",
+   "concerns",
+   "impacts"
+  ],
+  "I’m sorry, but I disagree.|disagree": [
+   "don't agree",
+   "have a different opinion",
+   "see it differently"
+  ],
+  "I understand your point of view.|point of view": [
+   "viewpoint",
+   "opinion",
+   "position",
+   "standpoint"
+  ],
+  "You can’t convince me.|convince": [
+   "persuade"
+  ],
+  "What is the source of this story?|source": [
+   "origin"
+  ],
+  "I always vote.|vote": [
+   "go and vote",
+   "go to the polls"
+  ],
+  "We must protect the forest.|protect": [
+   "preserve",
+   "conserve"
+  ],
+  "Prices rarely decrease.|decrease": [
+   "go down",
+   "fall",
+   "drop",
+   "come down"
+  ],
+  "The only disadvantage is the noise.|disadvantage": [
+   "drawback",
+   "downside"
+  ],
+  "We are considering a new car.|considering": [
+   "thinking about",
+   "thinking of"
+  ],
+  "On the one hand, it is cheap.|On the one hand": [
+   "on one hand"
+  ],
+  "It was late and therefore dark.|therefore": [
+   "so",
+   "thus",
+   "consequently",
+   "for that reason"
+  ],
+  "I don’t know whether he agrees.|whether": [
+   "if"
+  ],
+  "Our car broke down near Galway.|broke down": [
+   "had a breakdown"
+  ],
+  "The engine makes a strange noise.|engine": [
+   "motor"
+  ],
+  "Is there a petrol station near here?|petrol station": [
+   "gas station",
+   "filling station",
+   "service station",
+   "garage"
+  ],
+  "He fixed it in ten minutes.|fixed": [
+   "repaired",
+   "mended"
+  ],
+  "Keep your passport in a safe place.|safe": [
+   "secure"
+  ],
+  "Someone has stolen my bag.|stolen": [
+   "taken",
+   "nicked"
+  ],
+  "I left my wallet in the taxi.|wallet": [
+   "purse",
+   "billfold"
+  ],
+  "Nobody was hurt in the accident.|accident": [
+   "crash",
+   "car accident"
+  ],
+  "Were there any witnesses?|witnesses": [
+   "eyewitnesses"
+  ],
+  "Can I see your driving licence?|driving licence": [
+   "driver's licence",
+   "licence"
+  ],
+  "He lent me his map.|lent": [
+   "loaned"
+  ],
+  "We had a flat tyre in Wales.|flat tyre": [
+   "puncture",
+   "flat"
+  ],
+  "The bags are in the boot.|boot": [
+   "trunk"
+  ],
+  "They had to tow the car.|tow": [
+   "tow away"
+  ],
+  "He crashed into a wall.|crashed": [
+   "drove",
+   "ran"
+  ],
+  "The fire brigade came quickly.|fire brigade": [
+   "fire service",
+   "fire department"
+  ],
+  "She slipped on the ice.|slipped": [
+   "slipped over",
+   "slid"
+  ],
+  "The roof leaks when it rains.|leaks": [
+   "is leaking"
+  ],
+  "There was a power cut last night.|power cut": [
+   "power failure",
+   "blackout",
+   "power outage"
+  ],
+  "I need to charge my phone.|charge": [
+   "recharge"
+  ],
+  "The lift is out of order.|out of order": [
+   "broken",
+   "out of service",
+   "not working"
+  ],
+  "He apologised for the noise.|apologised": [
+   "said sorry"
+  ],
+  "We’ll sort it out tomorrow.|sort it out": [
+   "clear it up",
+   "solve it",
+   "settle it",
+   "deal with it"
+  ],
+  "I can cope with the noise.|cope with": [
+   "deal with",
+   "manage",
+   "handle",
+   "live with"
+  ],
+  "Please don’t panic.|panic": [
+   "get into a panic"
+  ],
+  "Can I call you back later?|call you back": [
+   "ring you back",
+   "phone you back"
+  ],
+  "The noise was really annoying.|annoying": [
+   "irritating"
+  ],
+  "In the end, we took a taxi.|In the end": [
+   "finally",
+   "eventually",
+   "ultimately"
+  ],
+  "I will definitely come back.|definitely": [
+   "certainly",
+   "for sure"
+  ],
+  "Suddenly the lights went out.|Suddenly": [
+   "all of a sudden",
+   "all at once"
+  ],
+  "Then I realised my mistake.|realised": [
+   "noticed",
+   "recognised",
+   "saw"
+  ],
+  "I was surprised by the answer.|surprised": [
+   "astonished",
+   "amazed"
+  ],
+  "That was so embarrassing!|embarrassing": [
+   "awkward"
+  ],
+  "It turned out that he was right.|turned out": [
+   "emerged"
+  ],
+  "Luckily, nobody noticed.|Luckily": [
+   "fortunately",
+   "thankfully"
+  ],
+  "I am grateful for your help.|grateful": [
+   "thankful"
+  ],
+  "It is hard to say goodbye.|say goodbye": [
+   "say bye",
+   "say farewell"
+  ],
+  "I will always remember this day.|remember": [
+   "recall"
+  ],
+  "Thank you for the invitation.|invitation": [
+   "invite"
+  ],
+  "At first I was nervous.|At first": [
+   "in the beginning",
+   "at the beginning",
+   "initially",
+   "to begin with",
+   "to start with"
+  ],
+  "Meanwhile, the others made tea.|Meanwhile": [
+   "in the meantime"
+  ],
+  "Call me as soon as you arrive.|as soon as": [
+   "once",
+   "the moment"
+  ],
+  "We talked until midnight.|until": [
+   "till"
+  ],
+  "She read while I cooked.|while": [
+   "whilst",
+   "as"
+  ],
+  "You don’t have to shout.|shout": [
+   "scream",
+   "yell"
+  ],
+  "I cried at the end of the film.|cried": [
+   "wept"
+  ],
+  "I didn’t notice the sign.|notice": [
+   "see",
+   "spot"
+  ],
+  "We hugged at the station.|hugged": [
+   "embraced",
+   "hugged each other"
+  ],
+  "He felt lonely in the big city.|lonely": [
+   "alone"
+  ],
+  "The children were so excited.|excited": [
+   "nervous",
+   "thrilled"
+  ],
+  "I have good memories of that summer.|memories": [
+   "recollections"
+  ],
+  "I bought a souvenir for my wife.|souvenir": [
+   "keepsake",
+   "memento"
+  ],
+  "It was a quiet farewell.|farewell": [
+   "goodbye",
+   "parting"
+  ],
+  "My dream came true.|came true": [
+   "became reality",
+   "has come true"
+  ],
+  "Excuse me, is this seat free?|seat": [
+   "place"
+  ],
+  "Thank you. Are you on holiday?|holiday": [
+   "vacation"
+  ],
+  "Yes, I'm travelling around Britain for a few weeks.|travelling": [
+   "touring"
+  ],
+  "I'm from Germany. I live in a small town near the border.|near": [
+   "close to",
+   "by"
+  ],
+  "I'm from Dover. I've just visited my daughter in France.|visited": [
+   "seen"
+  ],
+  "That sounds nice. I have grown-up children too.|grown-up": [
+   "adult"
+  ],
+  "Do they live nearby?|nearby": [
+   "close by",
+   "near you",
+   "in the area"
+  ],
+  "Not all of them, but we talk on the phone every week.|phone": [
+   "telephone"
+  ],
+  "Single or return?|return": [
+   "round trip"
+  ],
+  "That's thirty-two pounds. The next train leaves at ten fifteen.|leaves": [
+   "departs",
+   "goes"
+  ],
+  "Do I have to change trains?|change": [
+   "switch"
+  ],
+  "No, it's a direct train. It leaves from platform nine.|platform": [
+   "track"
+  ],
+  "How long does the journey take?|journey": [
+   "trip",
+   "ride"
+  ],
+  "Good evening. Do you have a reservation?|reservation": [
+   "booking"
+  ],
+  "Yes, I booked a single room for two nights.|booked": [
+   "reserved",
+   "have booked",
+   "have reserved"
+  ],
+  "Could you fill in this form, please?|fill in": [
+   "fill out",
+   "complete"
+  ],
+  "Yes, it is. We serve it from seven until ten.|until": [
+   "till",
+   "to"
+  ],
+  "By eleven o'clock. Enjoy your stay!|stay": [
+   "visit"
+  ],
+  "Almost. What do you recommend?|recommend": [
+   "suggest"
+  ],
+  "Does it contain any nuts? I'm allergic to them.|contain": [
+   "have"
+  ],
+  "No, thanks. But I'd like to see the dessert menu later.|dessert": [
+   "pudding"
+  ],
+  "Of course. Your food will be ready in fifteen minutes.|ready": [
+   "done"
+  ],
+  "Excuse me, could you tell me how to get to the railway museum?|get to": [
+   "reach",
+   "go to",
+   "find"
+  ],
+  "Sure. Go straight on until you reach the bridge, then turn left.|turn": [
+   "go"
+  ],
+  "Yes, I bought this jacket yesterday, but the zip is broken.|broken": [
+   "damaged",
+   "faulty",
+   "defective"
+  ],
+  "Yes, here it is. I'd like to exchange it, if possible.|exchange": [
+   "change",
+   "swap"
+  ],
+  "I'm afraid we've sold out of this one in your size.|sold out": [
+   "run out"
+  ],
+  "Of course. Or you could try this one. It's warmer and slightly cheaper.|cheaper": [
+   "less expensive"
+  ],
+  "Have you got a temperature?|temperature": [
+   "fever",
+   "high temperature"
+  ],
+  "Then you shouldn't take this one. This syrup is safer for you.|shouldn't": [
+   "mustn't",
+   "ought not to"
+  ],
+  "Twice a day after meals. If it doesn't get better, you should see a doctor.|Twice": [
+   "two times"
+  ],
+  "Most of the time. I like my colleagues, but the job has changed a lot.|colleagues": [
+   "co-workers",
+   "workmates"
+  ],
+  "Same here. I used to be a teacher, but I run a small café now.|run": [
+   "have",
+   "own",
+   "manage"
+  ],
+  "That's a big change! Why did you decide to do that?|decide": [
+   "choose"
+  ],
+  "It might. The forecast says there'll be showers in the afternoon.|forecast": [
+   "weather forecast",
+   "weather report"
+  ],
+  "Then I'd better leave soon. Which path would you suggest?|suggest": [
+   "recommend",
+   "advise"
+  ],
+  "About three hours. You must be careful near the river. It's slippery.|careful": [
+   "cautious"
+  ],
+  "I will. Would you like to join me?|join": [
+   "come with",
+   "go with",
+   "accompany"
+  ],
+  "Have you read this? They want to ban cars from the city centre.|ban": [
+   "prohibit"
+  ],
+  "Do you? I'm not so sure. What about older people?|sure": [
+   "certain"
+  ],
+  "That's a good point. There should be more buses, though.|though": [
+   "however"
+  ],
+  "Yes, although some shopkeepers were against it at first.|although": [
+   "though",
+   "even though"
+  ],
+  "Well, maybe I should change my mind.|mind": [
+   "opinion"
+  ],
+  "I'm sorry to hear that. What exactly happened?|happened": [
+   "occurred"
+  ],
+  "I was driving along the coast when a red light came on. Then the engine stopped.|driving": [
+   "travelling",
+   "going"
+  ],
+  "I was driving along the coast when a red light came on. Then the engine stopped.|engine": [
+   "motor"
+  ],
+  "Yes, we managed to park next to a petrol station.|petrol": [
+   "gas",
+   "filling",
+   "service"
+  ],
+  "What should we do if he can't fix it?|fix": [
+   "repair",
+   "mend"
+  ],
+  "So this is your last evening. How was the whole trip?|whole": [
+   "entire"
+  ],
+  "The car trouble was annoying, but in the end we laughed about it.|annoying": [
+   "irritating",
+   "frustrating"
+  ],
+  "Definitely. And if you're ever in Germany, you must visit us.|Definitely": [
+   "certainly",
+   "absolutely",
+   "of course",
+   "for sure"
+  ]
+ }
+}

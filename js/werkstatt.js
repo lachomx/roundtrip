@@ -4,7 +4,7 @@
 import { mountCheer } from './eule.js';
 import { S, save, recordReview, block } from './store.js';
 import { schedule, MIN } from './scheduler.js';
-import { checkAnswer, wordCard, wordsOfToday } from './cards.js';
+import { checkAnswer, checkWithAlso, alsoGap, realMistake, wordCard, wordsOfToday } from './cards.js';
 import { markChanged, markMeta } from './sync.js';
 import { textUrl, play, stop, playSequence } from './audio.js';
 import { canRecord, startRecording } from './recorder.js';
@@ -125,9 +125,9 @@ function wireAudio(root) {
 const blank = (sentence, gap) => esc(sentence).replace(esc(gap), '<span class="gap">＿＿＿</span>');
 
 /** Typed answer for a gap: exact form counts; the dictionary form or a near miss counts as „fast“. */
-function judge(typed, gap, base) {
-  const v = checkAnswer(typed, gap);
-  if (v === 'match') return 'match';
+function judge(typed, gap, base, also) {
+  const v = checkWithAlso(typed, gap, also);
+  if (v === 'match' || v === 'also') return v;
   if (base && checkAnswer(typed, base) === 'match') return 'close';
   return v;
 }
@@ -195,8 +195,8 @@ EX.words = (root, st, idx = 0, done, frame) => {
     root.querySelector('#f').addEventListener('submit', (e) => {
       e.preventDefault();
       if (root.querySelector('#fb').dataset.done) return;
-      const v = judge(inp.value, w.gap, w.en);
-      const ok = v === 'match' || v === 'close';
+      const v = judge(inp.value, w.gap, w.en, alsoGap(w.ex, w.gap));
+      const ok = v !== 'miss' && v !== 'empty';
       if (first) {
         if (ok) result.right1 += 1;
         round2.push({ ...item, phase: 'gap2' });
@@ -206,7 +206,7 @@ EX.words = (root, st, idx = 0, done, frame) => {
       const fb = root.querySelector('#fb');
       fb.dataset.done = '1';
       fb.innerHTML = `
-        <p class="yours ${ok ? 'ok' : 'off'}">${ok ? (v === 'close' ? `Fast: im Satz heißt es <b class="en">${esc(w.gap)}</b>.` : 'Richtig.') : `Richtig ist <b class="en">${esc(w.gap)}</b>.`}</p>
+        <p class="yours ${ok ? 'ok' : 'off'}">${ok ? (v === 'close' ? `Fast: im Satz heißt es <b class="en">${esc(w.gap)}</b>.` : v === 'also' ? `Auch richtig. Neu im Kurs ist <b class="en">${esc(w.gap)}</b>.` : 'Richtig.') : `Gesucht ist <b class="en">${esc(w.gap)}</b>.`}</p>
         <div class="gap-sentence en small-en">${esc(w.ex)} ${audioBtn(w.ex)}</div>
         <button class="btn primary wide" id="n">Weiter</button>`;
       wireAudio(root);
@@ -227,7 +227,7 @@ EX.cloze = (root, st, mode, done, frame) => {
     const seen = new Set();
     const own = [...(S.mistakes ?? [])]
       .reverse()
-      .filter((m) => m.day < todayKey() && m.context && m.context.includes(m.right) && !seen.has(m.right) && seen.add(m.right))
+      .filter((m) => m.day < todayKey() && m.context && m.context.includes(m.right) && realMistake(m) && !seen.has(m.right) && seen.add(m.right))
       .slice(0, 8);
     if (own.length >= 3) {
       lines = own.map((m) => ({ who: '', en: m.context, de: '' }));
@@ -262,11 +262,12 @@ EX.cloze = (root, st, mode, done, frame) => {
     let right = 0;
     root.querySelectorAll('.gap-in').forEach((inp) => {
       const g = gaps[Number(inp.dataset.g)][1];
-      const ok = checkAnswer(inp.value, g) === 'match';
+      const v = checkWithAlso(inp.value, g, alsoGap(lines[gaps[Number(inp.dataset.g)][0]].en, g));
+      const ok = v === 'match' || v === 'also';
       if (ok) right += 1;
       else noteMistake('cloze', inp.value, g, lines[gaps[Number(inp.dataset.g)][0]].en);
       inp.classList.add(ok ? 'ok' : 'off');
-      if (!ok) inp.insertAdjacentHTML('afterend', `<span class="fix en">${esc(g)}</span>`);
+      if (v !== 'match') inp.insertAdjacentHTML('afterend', `<span class="fix">${ok ? '✓ auch: ' : ''}<span class="en">${esc(g)}</span></span>`);
       inp.disabled = true;
     });
     btn.dataset.checked = '1';
