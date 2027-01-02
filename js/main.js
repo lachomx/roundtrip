@@ -11,7 +11,7 @@ import { renderStatistik } from './statistik.js';
 import { mountReminder, refreshReminder } from './erinnerung.js';
 import { renderReise, renderAnker } from './reise.js';
 import { renderStart, renderLevel } from './start.js';
-import { renderTest } from './test.js';
+import { renderTest, freshTest, freshTestWaiting } from './test.js';
 import { renderGespraeche } from './gespraeche.js';
 import { renderLektionen, registerLessons } from './lektionen.js';
 import { renderStapel } from './stapel.js';
@@ -59,6 +59,7 @@ async function show() {
   else if (r === '/woerter' || r.startsWith('/woerter/')) page = renderStapel(root, r.slice(9));
   else if (r === '/neu') renderNeues(root);
   else if (r === '/' && newsWaiting()) return void (location.hash = '#/neu');
+  else if (r === '/' && freshTestWaiting()) return freshTest(), void (location.hash = '#/test');
   else if (r === '/statistik') renderStatistik(root);
   else if (r === '/anker') renderAnker(root);
   else renderHome(root);
@@ -110,7 +111,7 @@ function renderAccount() {
           <button class="btn ghost" type="button" id="forgot">Passwort vergessen</button>
           <p class="msg${note ? ' err' : ''}" id="msg" role="status">${esc(note)}</p>
         </form>`}
-      ${p ? `<section class="panel"><p><b>${p.name ? esc(p.name) + ', ' : ''}Niveau ${esc(p.level)}</b></p>${p.result ? `<p class="small">Einstufung vom ${p.result.day.split('-').reverse().join('.')}</p>` : ''}<button class="btn ghost wide" id="again">Einstufungstest ${S.test ? 'fortsetzen' : p.result ? 'wiederholen' : 'machen'}</button></section><a class="btn ghost wide" href="#/lektionen">Deine Lektionen</a><a class="btn ghost wide" href="#/neu">Neu in der App</a>` : ''}
+      ${p ? `<section class="panel"><p><b>${p.name ? esc(p.name) + ', ' : ''}Niveau ${esc(p.level)}</b></p>${p.result ? `<p class="small">Einstufung vom ${p.result.day.split('-').reverse().join('.')}</p>` : ''}<button class="btn ghost wide" id="again">${S.test?.result ? 'Testergebnis ansehen' : `Einstufungstest ${S.test ? 'fortsetzen' : p.result ? 'wiederholen' : 'machen'}`}</button></section><a class="btn ghost wide" href="#/lektionen">Deine Lektionen</a><a class="btn ghost wide" href="#/neu">Neu in der App</a>` : ''}
       ${p ? '<section class="panel stack" id="reminder"></section>' : ''}
     </main>`;
   mountReminder(root.querySelector('#reminder'), !!st.email);

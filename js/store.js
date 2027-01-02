@@ -49,8 +49,8 @@ function db() {
   dbp ??= new Promise((res, rej) => {
     const r = indexedDB.open(DB_NAME, 1);
     r.onupgradeneeded = () => r.result.createObjectStore(STORE);
-    r.onsuccess = () => res(r.result);
-    r.onerror = () => rej(r.error);
+    r.onsuccess = () => ((r.result.onclose = () => (dbp = null)), res(r.result));
+    r.onerror = () => ((dbp = null), rej(r.error));
   });
   return dbp;
 }
@@ -76,14 +76,26 @@ let t = null;
 export function save() {
   listeners.forEach((fn) => fn());
   clearTimeout(t);
-  t = setTimeout(async () => {
-    try {
-      (await db()).transaction(STORE, 'readwrite').objectStore(STORE).put(S, KEY);
-    } catch (e) {
-      console.error('Speichern fehlgeschlagen', e);
-    }
-  }, 150);
+  t = setTimeout(write, 150);
 }
+const put = async () => {
+  const tx = (await db()).transaction(STORE, 'readwrite');
+  tx.objectStore(STORE).put(S, KEY);
+  await new Promise((res, rej) => ((tx.oncomplete = res), (tx.onerror = tx.onabort = () => rej(tx.error))));
+};
+/** Phones cut the connection to the database while the app is in the background: open it again and repeat once. */
+async function write() {
+  t = null;
+  try {
+    await put().catch(() => ((dbp = null), put()));
+  } catch (e) {
+    console.error('Speichern fehlgeschlagen', e);
+  }
+}
+// leaving the app: write at once, the phone may close it
+const flush = () => t && (clearTimeout(t), write());
+document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && flush());
+window.addEventListener('pagehide', flush);
 
 export function resetTo(state) {
   S = { ...empty(), ...state };

@@ -98,7 +98,7 @@ export function renderHome(root) {
         <span><b>Lerntag ${dayIndex() + 1}</b> ${FOCUS[dayIndex()]}</span>
         <span class="tl-count">${todayDone}/${BLOCKS.length}</span>
       </div>
-      ${S.test ? '<a class="nudge" href="#/test">Einstufungstest fortsetzen ›</a>' : !S.profile.result ? '<a class="nudge" href="#/test">Einstufungstest machen, 10 bis 25 Minuten ›</a>' : S.profile.result.v !== 2 ? '<a class="nudge" href="#/test">Neuer Einstufungstest für dich ›</a>' : ''}
+      ${S.test ? '<a class="nudge" href="#/test">' + (S.test.result ? 'Testergebnis ansehen' : 'Einstufungstest fortsetzen') + ' ›</a>' : !S.profile.result ? '<a class="nudge" href="#/test">Einstufungstest machen, 10 bis 25 Minuten ›</a>' : S.profile.result.v !== 2 ? '<a class="nudge" href="#/test">Neuer Einstufungstest für dich ›</a>' : ''}
       ${lesson ? `<a class="nudge" href="#/lektionen/${encodeURIComponent(lesson.id)}">Neu für dich: ${esc(lesson.title)} ›</a>` : ''}
       ${reviewDue ? '<a class="nudge" href="#/reise">Wochenrückblick ist offen, 2 Minuten ›</a>' : ''}
       ${Object.values(an).some(Boolean) || S.profile.result?.v !== 2 || lesson || reviewDue ? '' : '<a class="nudge soft" href="#/anker">Wann übst du am liebsten? Feste Momente festlegen ›</a>'}

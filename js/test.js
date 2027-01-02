@@ -6,6 +6,7 @@
 import { S, save } from './store.js';
 import { loadTest, GRAM, todayKey } from './content.js';
 import { createProfile } from './start.js';
+import { markMeta } from './sync.js';
 import { checkWithAlso, isRight } from './cards.js';
 import { textUrl, play, stop } from './audio.js';
 import { esc, focusTop } from './ui.js';
@@ -32,8 +33,10 @@ function credit(list, ans, level, minus) {
 /** After the last item of a level: too hard to go on? */
 export function tooHard(list, ans, level, minus) {
   const k = LEVELS.indexOf(level);
+  if (k === 0) return false; // one or two slips at the start never end a part
   const c = credit(list, ans, level, minus);
-  return c < 0.34 || (k > 0 && c < 0.55 && credit(list, ans, LEVELS[k - 1], minus) < 0.55);
+  const few = list.filter((x) => x.level === level).length < 6; // with two or three items a single slip says little
+  return c < (few ? 0.1 : 0.34) || (c < 0.55 && credit(list, ans, LEVELS[k - 1], minus) < 0.55);
 }
 const toLevel = (v) => Math.min(6, Math.max(1, Math.floor((v + 0.15) * 2) / 2));
 
@@ -50,6 +53,16 @@ export function score(T, st) {
     .filter(([x, a]) => a !== 1 && a !== undefined && LEVELS.indexOf(x.level) + 1 <= overall + 1 && GRAM[x.gid])
     .sort(([a], [b]) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level)).map(([x]) => x.gid);
   return { v: VERSION, parts, raw, overall, weak: [...new Set(weak)] };
+}
+
+/** Once per person: whoever still has a result of version 1 gets the new test from the start. Noted in the synced row „en-neu“. */
+export const freshTestWaiting = () => !!S.profile?.result && S.profile.result.v !== VERSION && !S.newsSeen?.[FRESH];
+const FRESH = 'test-neustart';
+export function freshTest() {
+  (S.newsSeen ??= {})[FRESH] = Date.now();
+  S.test = { v: VERSION, part: 0, i: 0, intro: true, ans: {}, again: !!S.test };
+  save();
+  markMeta('en-neu');
 }
 
 export async function renderTest(root) {
@@ -73,7 +86,10 @@ export async function renderTest(root) {
     <main class="recall" id="m"></main>`;
   const m = root.querySelector('#m');
   if (st.intro) {
-    m.innerHTML = `<h2>${P.h}</h2><p class="cando">${P.p}</p><button class="btn primary wide" id="go">Beginnen</button>`;
+    const before = st.part ? `<p class="lead">Teil ${st.part} ist fertig. Jetzt kommt Teil ${st.part + 1} von ${PARTS.length}: ${P.name}.</p>`
+      : st.again ? '<p class="lead">Beim letzten Mal ist der Test nicht bis zum Ende gelaufen. Bitte mach ihn noch einmal von vorn.</p>' : '';
+    const note = st.part ? '' : '<p class="small">Der Test hat fünf Teile. Jeder Teil hört auf, sobald es zu schwer wird, das ist so gewollt. Am Ende siehst du dein Ergebnis. Du kannst jederzeit unterbrechen und später weitermachen.</p>';
+    m.innerHTML = `${before}<h2>${P.h}</h2><p class="cando">${P.p}</p>${note}<button class="btn primary wide" id="go">Beginnen</button>`;
     return m.querySelector('#go').addEventListener('click', () => ((st.intro = false), go()));
   }
   let answered = false; // a double tap must not answer the next item too
