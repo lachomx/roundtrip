@@ -2,7 +2,7 @@
 // First come the patterns that went wrong in the placement test (S.profile.gramFirst), then the order of the course.
 import { S, save, recordReview, block } from './store.js';
 import { schedule, statusFields } from './scheduler.js';
-import { isGrammar, gramCard, grammarParts, checkWithAlso } from './cards.js';
+import { isGrammar, gramCard, grammarParts, checkWithAlso, norm, isRight, typoOf, sentenceTypo } from './cards.js';
 import { markChanged, markMeta } from './sync.js';
 import { audioUrl, play, stop, textUrl } from './audio.js';
 import { esc, focusTop } from './ui.js';
@@ -144,10 +144,10 @@ function exercise(root) {
       </main>`;
   };
   const solution = (ok, extra = '') => `
-    <div class="card-back gram-sol">${ok === null ? '' : `<p class="gram-verdict ${ok ? 'ok' : 'off'}">${ok ? 'Richtig.' : 'So ist es richtig:'}</p>`}<div class="en">${esc(x.loesung ?? x.answer ?? '')}</div>${x.de ? `<div><i>${esc(x.de)}</i></div>` : ''}${extra}</div>
+    <div class="card-back gram-sol">${ok === null ? '' : `<p class="gram-verdict ${ok ? 'ok' : 'off'}">${ok ? 'Richtig.' : (x.type === 'gap' ? 'Gesucht ist:' : 'So ist es richtig:')}</p>`}${extra}<div class="en">${esc(x.loesung ?? x.answer ?? '')}</div>${x.de ? `<div><i>${esc(x.de)}</i></div>` : ''}</div>
     <button class="btn primary wide" id="next">Weiter</button>`;
-  const showSolution = (ok) => {
-    root.querySelector('#ans').innerHTML = solution(ok);
+  const showSolution = (ok, extra) => {
+    root.querySelector('#ans').innerHTML = solution(ok, extra);
     const u = textUrl(x.loesung ?? x.answer ?? '');
     if (u) play(u);
     root.querySelector('#next').addEventListener('click', goOn);
@@ -188,7 +188,11 @@ function exercise(root) {
       ev.preventDefault();
       root.querySelector('#f').remove();
       x.loesung ??= x.en.replace('___', x.answer);
-      showSolution(['match', 'also'].includes(checkWithAlso(inp.value, x.answer, x.auch)));
+      const v = checkWithAlso(inp.value, x.answer, x.auch);
+      const wholes = [x.answer, ...(x.auch ?? [])].map((a) => x.en.replace('___', a)); // the whole sentence counts too
+      const whole = wholes.some((s) => norm(s) === norm(inp.value)), slip = typoOf(inp.value, x.answer, x.auch) ?? wholes.find((s) => sentenceTypo(inp.value, s));
+      const ok = isRight(v) || whole || !!slip;
+      showSolution(ok, ok && !whole && !['match', 'also'].includes(v) ? `<p class="small">Nur vertippt, das zählt nicht als Fehler. So schreibt man es: <b class="en">${esc(slip)}</b></p>` : '');
     });
   } else if (x.type === 'order') {
     // { type, aufgabe?, parts: [in the right order], de? } – tap the pieces into a sentence
@@ -207,7 +211,7 @@ function exercise(root) {
         draw();
         if (!pool.length) {
           x.loesung ??= x.parts.join(' ');
-          showSolution(built.every((t, k) => t.i === k));
+          showSolution(built.every((t, k) => t.p === x.parts[k])); // by text: two equal pieces may be swapped
         }
       }));
       root.querySelectorAll('[data-k]').forEach((b) => b.addEventListener('click', () => {

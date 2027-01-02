@@ -141,6 +141,7 @@ function renderCard(root) {
 const VERDICT = {
   match: ['ok', 'Stimmt.'],
   also: ['ok', 'Auch richtig. Auf der Karte steht ein anderes Wort dafür.'],
+  typo: ['ok', 'Richtig, nur vertippt.'],
   close: ['near', 'Fast. Vergleich genau.'],
   miss: ['off', 'Anders als auf der Karte. Vergleich selbst: Ein anderes passendes Wort zählt auch.'],
   empty: ['', ''],
@@ -150,7 +151,7 @@ function revealed(c, enFront, url) {
   const [cls, text] = VERDICT[ses.verdict] ?? VERDICT.empty;
   const s = S.settings;
   const labels = [1, 2, 3, 4].map((r) => formatInterval(schedule(c, r, s)));
-  const suggest = ses.verdict === 'match' || ses.verdict === 'also' ? 3 : ses.verdict === 'close' ? 2 : ses.verdict === 'miss' || ses.verdict === 'empty' ? 1 : 0;
+  const suggest = ['match', 'also', 'typo'].includes(ses.verdict) ? 3 : ses.verdict === 'close' ? 2 : ses.verdict === 'miss' || ses.verdict === 'empty' ? 1 : 0;
   return `
     <div class="card-back ${!enFront ? 'en' : ''}">${c.back}</div>
     ${!enFront && url ? `<button class="icon-btn" id="again" aria-label="Nochmal anhören">▶︎ Nochmal hören</button>` : ''}

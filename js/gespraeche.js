@@ -2,6 +2,7 @@
 // (rows „en-talk|<id>“) and are what the personal lessons are built from (tools/lernstand.py, js/lektionen.js).
 import { S, save, block } from './store.js';
 import { currentStage, commitDay, todayKey, GRAM } from './content.js';
+import { norm, sentenceTypo } from './cards.js';
 import { markMeta } from './sync.js';
 import { lessonTopics } from './lektionen.js';
 import { esc, toast } from './ui.js';
@@ -82,6 +83,7 @@ ${t.words.length ? `- Words, use some of them: ${t.words.join(', ')}\n` : ''}${e
 CORRECTIONS
 - You hear me through speech recognition. If a word only sounds similar to the right word, assume I said it correctly. Never correct my pronunciation or my accent.
 - Correct only real grammar or word mistakes, at most one per answer. Say the correct sentence and let me repeat it once. Then go on.
+- Only grammar and meaning decide. Spelling, capital letters, punctuation or another correct wording are never mistakes, also not in the list at the end.
 
 END
 - After about ${turns} questions, or when I say "stop", finish. Tell me in German one thing that went well and at most two things to practise.
@@ -126,7 +128,7 @@ export function parseTalk(raw, prompt = '') {
     if (part === 'err') {
       const unsure = /\(unsicher\)/i.test(l);
       const [wrong, right] = l.replace(/\(unsicher\)/gi, '').split(/→|->|=>/).map((x) => x.trim().replace(/^["„“]|["“”]$/g, ''));
-      if (wrong && right && wrong !== right) errors.push({ wrong, right, unsure });
+      if (wrong && right && norm(wrong) !== norm(right) && !sentenceTypo(wrong, right)) errors.push({ wrong, right, unsure });
       continue;
     }
     if (part === 'words') {

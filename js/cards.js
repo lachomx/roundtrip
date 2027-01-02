@@ -3,7 +3,7 @@
 import { S, save, block } from './store.js';
 import { newCardFields, addDays, dayKey, statusFields } from './scheduler.js';
 import { markChanged } from './sync.js';
-import { GRAM, EXTRAS, AUCH, todayKey, loadStage, STAGES, stageLevel } from './content.js';
+import { GRAM, EXTRAS, AUCH, ECHT, todayKey, loadStage, STAGES, stageLevel } from './content.js';
 import { openWords, plan } from './lektionen.js';
 import { levelNumber, myLevel } from './niveau.js';
 
@@ -165,10 +165,13 @@ const decode = (s) => s.replace(/&(#?\w+);/g, (m, e) => ENT[e] ?? m);
 export const plain = (html) => decode(String(html ?? '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim();
 
 const SPELL = { tire: 'tyre', color: 'colour', favorite: 'favourite', neighbor: 'neighbour', center: 'centre', theater: 'theatre', traveling: 'travelling', traveled: 'travelled', canceled: 'cancelled', apologize: 'apologise', realize: 'realise', organize: 'organise', recognize: 'recognise', program: 'programme', license: 'licence', cozy: 'cosy', offense: 'offence', candor: 'candour', savor: 'savour', epitomize: 'epitomise', defense: 'defence', theaters: 'theatres', colors: 'colours', neighbors: 'neighbours', neighborhood: 'neighbourhood', humor: 'humour', rumor: 'rumour', memorize: 'memorise', labor: 'labour', behavior: 'behaviour', honor: 'honour', gray: 'grey', practicing: 'practising', learned: 'learnt', burned: 'burnt', dreamed: 'dreamt' };
+// Typed on a phone without the apostrophe. Only forms that are no other word (not „its“, „were“, „well“, „ill“).
+const NOAPO = { dont: "don't", doesnt: "doesn't", didnt: "didn't", isnt: "isn't", arent: "aren't", wasnt: "wasn't", werent: "weren't", wont: "won't", cant: "can't", couldnt: "couldn't", wouldnt: "wouldn't", shouldnt: "shouldn't", mustnt: "mustn't", neednt: "needn't", havent: "haven't", hasnt: "hasn't", hadnt: "hadn't", im: "i'm", ive: "i've", youre: "you're", youve: "you've", youll: "you'll", theyre: "they're", theyve: "they've", theyll: "they'll", weve: "we've", hes: "he's", shes: "she's", thats: "that's", whats: "what's", whos: "who's", theres: "there's", heres: "here's", wheres: "where's" };
 /** Same text for „I'm“ and „I am“, British and American spelling, with or without punctuation. */
 export function norm(s) {
-  return plain(s).toLowerCase().replace(/[’‘`´]/g, "'")
+  return plain(s).toLowerCase().replace(/[’‘`´]/g, "'").replace(/[äöüß]/g, (x) => ({ ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' })[x])
     .replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')
+    .replace(/\b[a-z]+\b(?!')/g, (w) => (Object.hasOwn(NOAPO, w) ? NOAPO[w] : w))
     .replace(/\bcan't\b/g, 'cannot').replace(/\bcan not\b/g, 'cannot').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not')
     .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ll\b/g, ' will').replace(/'ve\b/g, ' have')
     .replace(/[.,!?;:"„“”…\-–—~/]/g, ' ')
@@ -188,16 +191,63 @@ export function checkAnswer(typed, answer) {
   if (variants.some((v) => v.length > 3 && a.length > 3 && (` ${v} `.includes(` ${a} `) || ` ${a} `.includes(` ${v} `)))) return 'close';
   return 'miss';
 }
+// ---------- Typos (02.01.2027): grammar and meaning decide, a slip of the finger is never a mistake ----------
+/** One letter missing, added, changed, or two neighbours swapped? Returns 'swap' | 'sub' | 'len' | null and the place. */
+function oneSlip(a, b) {
+  if (a === b || Math.abs(a.length - b.length) > 1) return null;
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  let j = 0;
+  while (j < Math.min(a.length, b.length) - i && a.at(-1 - j) === b.at(-1 - j)) j++;
+  const x = a.slice(i, a.length - j), y = b.slice(i, b.length - j);
+  if (x.length === 2 && y.length === 2 && x[0] === y[1] && x[1] === y[0]) return { kind: 'swap', i };
+  if (x.length > 1 || y.length > 1) return null;
+  return { kind: x.length === y.length ? 'sub' : 'len', i };
+}
+/** typed is a typo of right, not another word or another form. ECHT lists the real words one letter away (tools/build.py):
+ *  „swum“ for „swam“ or „informations“ stays a mistake, „recieve“ does not. Words outside the course: only slips inside the word. */
+function wordTypo(typed, right) {
+  if (/[ds]$/.test(typed) && typed.slice(0, -1) === right && right.at(-1) !== typed.at(-1)) return false; // „workd“ for „work“ looks like a wrong ending
+  const single = (w) => w.replace(/(.)\1/g, '$1'); // „tommorow“, „accomodation“: double letters in the wrong place
+  if (right.length > 4 && typed !== right && single(typed) === single(right)) return !(` ${ECHT[right] ?? ''} `).includes(` ${typed} `) && !Object.hasOwn(ECHT, typed);
+  const s = right.length >= 3 && /^\p{L}+$/u.test(right) && /^\p{L}+$/u.test(typed) && oneSlip(typed, right);
+  if (!s || (right.length === 3 && s.kind !== 'swap')) return false;
+  if (Object.hasOwn(ECHT, right)) return !(` ${ECHT[right]} `).includes(` ${typed} `);
+  if (Object.hasOwn(ECHT, typed) || right.length < 5 || s.i === 0) return false;
+  return s.kind === 'swap' || (s.i < right.length - 2 && !(s.kind === 'sub' && /[aeiouäöü]/.test(typed[s.i]) && /[aeiouäöü]/.test(right[s.i])));
+}
+const onlyTypos = (a, b) => {
+  if (a === b) return false;
+  if (b.length > 4 && a.replace(/ /g, '') === b.replace(/ /g, '')) return true; // „alot“, „week end“
+  const x = a.split(' '), y = b.split(' ');
+  return x.length === y.length && x.every((w, i) => w === y[i] || wordTypo(w, y[i]));
+};
+/** The whole sentence is right except for typos. Articles count here, they are grammar. */
+export const sentenceTypo = (typed, right) => onlyTypos(norm(typed), norm(right));
+/** The answer he meant when he only mistyped it, otherwise null. */
+export function typoOf(typed, answer, also = []) {
+  const a = bare(typed);
+  if (!a) return null;
+  for (const v of [answer, ...also]) {
+    const raw = plain(v).replace(/\([^)]*\)/g, ' ');
+    const hit = [raw, ...raw.split(/[,;/]| oder /)].find((x) => bare(x) && onlyTypos(a, bare(x)));
+    if (hit) return hit.trim();
+  }
+  return null;
+}
 /** Other correct answers for a gap and for a card. Looked up live, because a card keeps the text of the day it was made. */
 export const alsoGap = (sentence, gap) => AUCH.satz[`${sentence}|${gap}`.replace(/'/g, '’')] ?? [];
 export const alsoCard = (c) => (c.dir === 'de-en' ? AUCH.wort[c.id.slice(2, -2)] ?? [] : []);
-/** Like checkAnswer, plus 'also' = a different answer that is right too. */
+/** Like checkAnswer, plus 'also' = a different answer that is right too, 'typo' = right, only mistyped. */
 export function checkWithAlso(typed, answer, also = []) {
   const v = checkAnswer(typed, answer);
-  return v !== 'match' && also.some((a) => checkAnswer(typed, a) === 'match') ? 'also' : v;
+  if (v === 'match' || v === 'empty') return v;
+  if (also.some((a) => checkAnswer(typed, a) === 'match')) return 'also';
+  return typoOf(typed, answer, also) ? 'typo' : v;
 }
-/** A saved mistake that was none: the answer is on the list of other correct answers. */
-export const realMistake = (m) => checkWithAlso(m.wrong, m.right, alsoGap(m.context, m.right)) !== 'also';
+export const isRight = (v) => v === 'match' || v === 'also' || v === 'typo';
+/** A saved mistake that was none: on the list of other correct answers or only mistyped. */
+export const realMistake = (m) => checkWithAlso(m.wrong, m.right, alsoGap(m.context, m.right)) !== 'also' && !typoOf(m.wrong, m.right, alsoGap(m.context, m.right));
 function similarity(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
   for (let j = 1; j <= b.length; j++) d[0][j] = j;

@@ -6,7 +6,7 @@
 import { S, save } from './store.js';
 import { loadTest, GRAM, todayKey } from './content.js';
 import { createProfile } from './start.js';
-import { checkWithAlso } from './cards.js';
+import { checkWithAlso, isRight } from './cards.js';
 import { textUrl, play, stop } from './audio.js';
 import { esc, focusTop } from './ui.js';
 import { LEVELS, NAME, START, stageLabel } from './niveau.js';
@@ -110,8 +110,8 @@ export async function renderTest(root) {
     m.querySelector('#f').addEventListener('submit', (e) => {
       e.preventDefault();
       if (!t.value.trim()) return t.focus();
-      const whole = [x.answer, ...x.auch].some((a) => checkWithAlso(t.value, x.en.replace('___', a).replace(/ (?=[’'])/g, '')) === 'match'); // the whole sentence counts too
-      answer(whole || ['match', 'also'].includes(checkWithAlso(t.value, x.answer, x.auch)) ? 1 : 0);
+      const whole = [x.answer, ...x.auch].some((a) => isRight(checkWithAlso(t.value, x.en.replace('___', a).replace(/ (?=[’'])/g, '')))); // the whole sentence counts too
+      answer(whole || isRight(checkWithAlso(t.value, x.answer, x.auch)) ? 1 : 0);
     });
   } else if (P.id === 'listening') {
     const u = textUrl(x.text);

@@ -4,7 +4,7 @@
 // A typed sentence that differs from the solution is never counted as wrong by the app: the learner compares and decides.
 import { S, save } from './store.js';
 import { GRAM, RUNDE, todayKey } from './content.js';
-import { isGrammar, norm, checkWithAlso } from './cards.js';
+import { isGrammar, norm, checkWithAlso, isRight, typoOf, sentenceTypo } from './cards.js';
 import { gramLevel, levelNumber } from './niveau.js';
 import { markMeta } from './sync.js';
 import { textUrl, play } from './audio.js';
@@ -87,8 +87,14 @@ function readings(s) {
 const same = (a, b) => { const r = readings(b); return readings(a).some((x) => r.includes(x)); };
 export function judge(t, typed) {
   if (!String(typed).trim()) return false;
-  if (t.type === 'luecke') return ['match', 'also'].includes(checkWithAlso(typed, t.a[0], t.a.slice(1))) || same(typed, t.full) ? true : null;
-  return t.a.some((a) => same(typed, a)) ? true : null; // null = not clear, compare
+  if (t.type === 'luecke') return isRight(checkWithAlso(typed, t.a[0], t.a.slice(1))) || same(typed, t.full) || sentenceTypo(typed, t.full) ? true : null;
+  return t.a.some((a) => same(typed, a) || sentenceTypo(typed, a)) ? true : null; // null = not clear, compare
+}
+/** Right, but mistyped: the correct spelling, otherwise null. */
+export function slipOf(t, typed) {
+  if (!typed || t.options || t.type === 'muster') return null;
+  if (t.type === 'luecke') return ['match', 'also'].includes(checkWithAlso(typed, t.a[0], t.a.slice(1))) || same(typed, t.full) ? null : typoOf(typed, t.a[0], t.a.slice(1)) ?? (sentenceTypo(typed, t.full) ? t.full : null);
+  return t.a.some((a) => same(typed, a)) ? null : t.a.find((a) => sentenceTypo(typed, a)) ?? null;
 }
 function remember(t, ok, typed) {
   const m = mem(t.gid);
@@ -150,16 +156,17 @@ export function gramRound(root, round, { frame, done }) {
   const others = t.a.slice(1).filter((x) => t.type !== 'luecke' && x !== t.full);
   /** ok: true, false or null = the learner compares and decides. */
   const show = (ok, typed = '') => {
-    const u = textUrl(t.full);
+    const u = textUrl(t.full), slip = ok ? slipOf(t, typed) : null;
     if (ok !== null) settle(ok, typed);
     ans.innerHTML = `<div class="card-back gram-sol">
         <p class="gram-verdict ${ok ? 'ok' : ok === false ? 'off' : ''}">${ok ? 'Richtig.' : ok === false ? 'So ist es richtig:' : 'Vergleich mit der Lösung:'}</p>
+        ${slip ? `<p class="small">Nur vertippt, das zählt nicht als Fehler. So schreibt man es: <b class="en">${esc(slip)}</b></p>` : ''}
         ${ok === null ? `<div class="gr-line"><span>Dein Satz</span><div class="en">${esc(typed)}</div></div><div class="gr-line"><span>Lösung</span><div class="en">${esc(t.full)}</div></div>` : `<div class="en">${esc(t.full)}</div>`}
         ${others.length ? `<div class="gr-line"><span>Auch richtig</span>${others.map((x) => `<div class="en gr-also">${esc(x)}</div>`).join('')}</div>` : ''}
         <details><summary>${esc(p.name)}</summary><p>${esc(p.erklaerung ?? p.kurz)}</p></details>
       </div>
       ${u ? '<button class="btn ghost" id="hear">▶︎ Anhören</button>' : ''}
-      ${ok === null ? '<p class="small">Kleine Unterschiede sind oft erlaubt, zum Beispiel ein anderes passendes Wort.</p><div class="row"><button class="btn ghost" id="no">War falsch</button><button class="btn primary" id="yes">War richtig</button></div>' : '<button class="btn primary wide" id="next">Weiter</button>'}`;
+      ${ok === null ? '<p class="small">Es zählen die Grammatik und der Sinn. Ein Tippfehler oder ein anderes passendes Wort ist kein Fehler.</p><div class="row"><button class="btn ghost" id="no">War falsch</button><button class="btn primary" id="yes">War richtig</button></div>' : '<button class="btn primary wide" id="next">Weiter</button>'}`;
     if (u && ok !== null) play(u);
     ans.querySelector('#hear')?.addEventListener('click', () => play(u));
     ans.querySelector('#next')?.addEventListener('click', next);

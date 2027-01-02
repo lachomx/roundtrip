@@ -20,11 +20,13 @@ let index = { etappen: [], route: [] };
 export let GRAM = {}; // id → pattern
 export let EXTRAS = [];
 export let AUCH = { wort: {}, satz: {} }; // other correct answers: slug → [...], „sentence|gap“ → [...] (tools/inhalt/auch.py)
+export let ECHT = {}; // word of an answer → real English words one letter away, to tell a typo from another word (tools/build.py)
 export let RUNDE = {}; // tasks of the grammar round: pattern id → [...] (tools/inhalt/runde.py)
 export let ITEMS = null; // placement test
 const cache = {};
 
 export async function loadContent() {
+  get('content/echt.json', {}).then((e) => (ECHT = e)); // in the background, never holds up the start
   const [i, g, x, a, r] = await Promise.all([get('content/index.json', index), get('content/grammatik.json', { patterns: [] }), get('content/extras.json', []), get('content/auch.json', AUCH), get('content/runde.json', {})]);
   RUNDE = r;
   index = i;
